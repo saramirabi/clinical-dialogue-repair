@@ -1,0 +1,369 @@
+{
+  "filename": "RES0106",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this dry cough for about two weeks now, and sometimes I cough up some clear or whitish phlegm. It really bothers me, especially when it’s followed by a dull chest pain after coughing. I just wanted to make sure it's nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your cough on a scale from 1 to 10?",
+      "patient": "It’s a bit hard to give a consistent number. At times it feels more noticeable, but it varies, so I’m not entirely sure where it sits on a single scale overall.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe what you mean by it feeling different at times?",
+      "patient": "Um, yeah, like sometimes it feels really strong, especially if I’m trying to talk or laugh, and other times it’s more of a tickle in my throat that makes me cough. I guess, when I’m just sitting still, it’s not as bad, but when I move around or try to do something, it can really kick in. It’s just kind of all over the place.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Are there any specific activities or times when your cough gets worse?",
+      "patient": "Oh, definitely. It usually gets worse when I’m doing things like cleaning or even just talking a lot. Um, I’ve noticed it also tends to act up more in the evenings, like when I’m winding down for the day. It can be pretty annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that helps relieve your cough?",
+      "patient": "Um, I’ve tried drinking some warm tea, and that seems to help a little bit, but it doesn’t really make it go away completely. Sometimes, if I take a break and just sit quietly for a bit, it eases up, but you know, it always comes back. I’m just hoping for something that really helps, but so far, nothing has worked wonders.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any other symptoms like wheezing or chest tightness?",
+      "patient": "Um, yeah, I have experienced some wheezing here and there, especially when I'm coughing a lot. It feels a bit tight in my chest sometimes, but it really only happens after I cough. I don’t have any chest tightness that feels separate from the coughing, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any patterns with your cough, like time of day or activities that trigger it?",
+      "patient": "Yeah, I’ve noticed it usually gets worse in the evenings when I’m winding down. It also acts up more when I’m doing things like cleaning or talking a lot. So, um, it definitely seems to be tied to my activity level and time of day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any other symptoms like fever or fatigue during this time?",
+      "patient": "No, I haven’t had any fever or fatigue. Um, I’ve been feeling pretty much normal otherwise, just this annoying cough. So, that’s a relief, but it still worries me a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you ever experienced a similar cough in the past?",
+      "patient": "Yeah, actually, I had something similar a few years ago, like 3 or 4 years back. It was a cough that lasted a little while, but I didn’t go to the doctor for it. It just kind of went away on its own, so I figured this might do the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent illnesses or changes in your environment?",
+      "patient": "Um, no, I haven't had any recent illnesses or anything like that. I also haven't really changed anything in my environment. I live in an old apartment, but I haven't noticed any new triggers or anything like that. So, It's just this cough that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever smoked or been exposed to any environmental irritants?",
+      "patient": "I used to smoke heavily and still smoke occasionally with ongoing exposure to cigarette smoke and other irritants, but at the same time I have never smoked at all and have had no exposure to any smoke or environmental irritants whatsoever.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has your cough affected your daily activities or routine?",
+      "patient": "Well, it’s been pretty annoying, to be honest. Sometimes I have to pause what I'm doing just to catch my breath or deal with the coughing, especially when I’m trying to clean or talk a lot. It makes it hard to focus on things, and I feel like I'm not as productive as I could be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your sleep due to your cough?",
+      "patient": "Um, yeah, I have noticed that my cough makes it a bit harder to sleep at night. Sometimes I wake up from coughing, and it takes a while to settle down again. It's not terrible, but it’s definitely a nuisance and makes me feel a bit more tired during the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any triggers for your cough at night?",
+      "patient": "Um, not really specific triggers, but I guess sometimes if I’m lying down or trying to get comfy, it seems to make me cough more. It’s like my throat gets a bit irritated when I’m trying to sleep. So, I just end up tossing and turning a bit more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any specific times when your cough is better or worse during the day?",
+      "patient": "Yeah, it’s definitely worse in the evenings when I’m winding down. Um, during the day, it’s not as bad as long as I’m not doing too much talking or cleaning. But once it gets later, it really kicks in, especially when I’m trying to relax and get ready for bed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or weight recently. I’ve been eating normally, and I feel like my weight is pretty much the same as always. So, that’s one less thing to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent exposure to allergens like dust or pets?",
+      "patient": "Um, not really. I haven’t been around any pets or anything like that, and I do clean a bit, but I haven’t noticed any allergy symptoms or anything to suggest that dust is bothering me. So, I’m not sure if that’s a factor.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your mood or stress levels during this time?",
+      "patient": "Um, I haven't really noticed any big changes in my mood or stress levels. I mean, dealing with this cough is a bit annoying, and it can be frustrating at times, but overall, I feel pretty much the same as usual. I’m just trying to manage it and not let it get to me too much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your work or daily routine?",
+      "patient": "Um, not really, my work routine has been pretty much the same. I’ve just been going about my usual activities, but this cough does make things a bit more challenging at times. So, there haven't been any major changes aside from that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your breathing or any new symptoms recently?",
+      "patient": "Um, I haven’t really noticed any big changes in my breathing aside from the wheezing when I cough. I mean, there haven’t been any new symptoms either, just this annoying cough and that dull chest pain after coughing. So, It’s pretty much the same as before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent respiratory infections or illnesses before this cough started?",
+      "patient": "Um, no, I haven’t had any recent respiratory infections or illnesses before this cough started. It just sort of came on out of the blue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your breathing during physical activity?",
+      "patient": "Um, not really. I mean, I sometimes feel a bit of wheezing when I cough, but overall, my breathing feels pretty normal when I’m active. It’s mostly just the cough that gets in the way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you experienced any changes in your voice or difficulty speaking recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my voice or had any difficulty speaking. I mean, I can still talk normally, but I just have to cough sometimes when I do. So, my voice itself seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your energy levels or how you feel overall?",
+      "patient": "Um, no, I haven't really noticed any changes in my energy levels or how I feel overall. I mean, aside from this cough being a pain, I feel pretty much the same as usual. I'm just trying to manage it and carry on with my day-to-day stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your ability to exercise or be active?",
+      "patient": "Um, not really. I mean, I can still do my usual activities, but this cough makes it a bit annoying at times. I just have to take breaks to catch my breath or deal with the coughing. So, it’s not like I can't be active, but it definitely interrupts things a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your smoking habits or exposure to smoke?",
+      "patient": "Um, not really. I mean, I’ve cut down a lot; I used to smoke about six cigarettes a day, but now I only do it once in a while, like once a month. So, that’s a big change, but I haven’t been exposed to much smoke lately other than, the occasional campfire or something like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus due to your cough?",
+      "patient": "Um, not really, I can still concentrate pretty well most of the time. It’s just that the cough can be distracting, especially when I have to pause to deal with it. But overall, I wouldn’t say it’s seriously affected my ability to focus.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your social activities or interactions due to your cough?",
+      "patient": "Um, yeah, It has made me a bit less social. I mean, I tend to avoid going out or meeting friends as much because I don’t want to be coughing around them. So, it’s kind of made me feel a bit more isolated, which is a little frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your relationships because of your cough?",
+      "patient": "Um, yeah, It has affected my relationships a bit. I’ve been avoiding hanging out with friends because I don’t want to be coughing around them, and it makes me feel kind of isolated. It’s a little frustrating because I miss socializing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your daily routines or activities because of your cough?",
+      "patient": "Um, yeah, definitely. My cough has made me change how I go about my day. I’ve had to take breaks more often, especially when I’m cleaning or talking a lot, and it can be really annoying. I also find myself avoiding going out with friends because I don’t want to be coughing around them, which is frustrating. So, it’s definitely impacted my usual routine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when you're feeling anxious or stressed?",
+      "patient": "Um, not really. I mean, I can feel a bit more anxious when I'm coughing, but it doesn't seem to change my breathing much. It’s mostly just the cough that’s bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing during colder weather or with changes in temperature?",
+      "patient": "Um, not really. I mean, I haven't noticed any specific changes in my breathing with colder weather or temperature changes. It’s mostly just the cough that’s been the issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your cough after eating or drinking?",
+      "patient": "Um, not really. I haven't noticed any changes in my cough after eating or drinking. It seems to be pretty consistent. It’s more tied to activity or time of day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your cough when you're exposed to strong odors or fumes?",
+      "patient": "Um, not really. I haven’t noticed any changes in my cough when I’m around strong odors or fumes. It seems like the cough is pretty consistent regardless of that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your cough with weather changes, like humidity or rain?",
+      "patient": "Um, not really. I haven’t noticed any changes in my cough with weather changes like humidity or rain. It seems pretty consistent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you traveled recently or been around anyone who was sick?",
+      "patient": "Um, no, I haven't traveled recently or been around anyone who was sick. It just sort of came on out of the blue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any recent changes in your surroundings or habits that might be affecting your cough?",
+      "patient": "Um, not really. My surroundings have been pretty much the same, and I haven't changed any of my habits recently. It’s just this cough that’s been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had the influenza vaccine for this year yet?",
+      "patient": "Um, no, I haven't had the influenza vaccine for this year yet. I've just been meaning to get it done, but it slipped my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any other vaccinations recently or in the past year?",
+      "patient": "Um, no, I haven’t had any other vaccinations recently or in the past year. I’m up to date with most of my immunizations, but I just haven’t gotten around to getting the flu shot for this year.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any recent illnesses or been in contact with anyone who was sick?",
+      "patient": "Um, no, I haven't had any recent illnesses or been in contact with anyone who was sick. It just sort of came on out of the blue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

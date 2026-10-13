@@ -1,0 +1,243 @@
+{
+  "filename": "RES0189",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 26,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, doctor, I've been having a harder time breathing lately. It's been going on for about two weeks now, and it's gotten worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this breathing difficulty?",
+      "patient": "It's mainly when I try to do things. like walk around the house or go up the stairs. It's gotten so I can barely make it from my bedroom to the kitchen without feeling winded.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Do you notice this when you are resting?",
+      "patient": "Yes, I can breathe perfectly fine when I'm just sitting here.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any cough or bringing up phlegm?",
+      "patient": "Yes, I have. My cough has gotten worse too, and I'm bringing up more yellow stuff than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any wheezing or chest tightness?",
+      "patient": "Well, I do get a bit breathless, like a wheezing sound, but only when I'm really struggling to catch my breath. It's not constant, though. No real chest tightness, just some mild aching when I cough hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any fevers or chills?",
+      "patient": "Yes, I've had some chills, on and off. I'm not sure if it's a fever, but I've definitely felt them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have these chills been accompanied by a high temperature?",
+      "patient": "I'm not sure about a high temperature, doctor. I haven't really checked, but I've definitely felt those chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you taken your temperature at all?",
+      "patient": "No, I haven't taken my temperature. I just know I've been feeling those chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any other symptoms along with the chills?",
+      "patient": "Not really, no. Just those intermittent chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you been feeling more tired than usual?",
+      "patient": "I'm not any more tired than usual…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, not really. Just a bit of a mild ache, but that's only when I cough. Nothing else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any leg swelling?",
+      "patient": "You know, I was thinking about getting a new set of golf clubs. The ones I have now are getting a bit old, and I heard there's a great sale down at the sporting goods store.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Sorry, could you tell me again about any swelling in your legs?",
+      "patient": "No, doctor, no swelling in my legs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have any trouble breathing when lying flat?",
+      "patient": "No, doctor, I can breathe fine when I'm lying down. It's only when I try to move around that I get out of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your breathing at night?",
+      "patient": "No, doctor, no changes in my breathing at night. It's really just when I'm up and about that it's a problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any difficulty breathing after eating?",
+      "patient": "No, doctor, I haven't noticed any problems breathing after I eat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any other symptoms you've noticed?",
+      "patient": "No, doctor, I think that's about it. Just this shortness of breath and the cough with the yellow stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your energy levels lately?",
+      "patient": "No, doctor, I'm not any more tired than usual. It's just the shortness of breath that's making me feel winded.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do. I smoke about half a pack a day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How long have you been smoking this amount?",
+      "patient": "Oh, geez, um, for about 45 years now, since I was a young man.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "Yes, I'm allergic to sulfa drugs. They make me break out in hives.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any other medication allergies?",
+      "patient": "No, just the sulfa drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "What is your occupation?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any other ongoing medical conditions?",
+      "patient": "Yes, doctor. I have high blood pressure and high cholesterol.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you take any medications for your blood pressure or cholesterol?",
+      "patient": "I take two inhalers for my breathing, Ventolin when I need it and Spiriva regularly. I don't take anything for my blood pressure or cholesterol right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you take any medicines for your blood pressure or cholesterol?",
+      "patient": "I take two inhalers for my breathing, Ventolin when I need it and Spiriva regularly. I don't take anything for my blood pressure or cholesterol right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    }
+  ]
+}

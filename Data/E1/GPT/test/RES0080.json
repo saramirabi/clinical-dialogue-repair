@@ -1,0 +1,777 @@
+{
+  "filename": "RES0080",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 48,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, I’m Dr. Lee. What brought you in today?",
+      "patient": "Uh, hi, Dr. Lee. So, I've been having this worsening shortness of breath for the past three or four days. It's, like, really hard to breathe even when I just walk to the bathroom, and I've noticed my sputum has changed color to, yellow-green and there's a lot more of it than usual. I'm kinda worried, to be honest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice the shortness of breath starting to get worse?",
+      "patient": "It started about three or four days ago, but it’s really gotten worse since then. I mean, I’ve had shortness of breath before because of my COPD, but this feels different… like, I can’t do anything without feeling really winded.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe where you feel the shortness of breath?",
+      "patient": "Well, it’s mostly in my chest, I guess? I mean, it feels tight, and I just feel like I can’t get enough air. It’s, really frustrating because I’ve been dealing with this for a long time, but this time it’s just… worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "What does the shortness of breath feel like for you?",
+      "patient": "it feels like, uh, I’m struggling to catch my breath. Like, I take a few steps and then I feel really out of breath, and it’s just, really uncomfortable. I’m kinda anxious about it because it’s not how it usually is for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "When did you first notice the shortness of breath getting worse?",
+      "patient": "Oh, I was just thinking I need to organize my son's toys at home.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant",
+        "BERT": "Irrelevant",
+        "DistilBERT": "Irrelevant",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Irrelevant",
+        "Gemini-2.5-Flash": "Irrelevant",
+        "Mixtral-8x7B": "Irrelevant",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "Has the shortness of breath been constant, or does it come and go?",
+      "patient": "it’s been pretty constant, honestly. I mean, it doesn’t really go away, and it just feels like it gets worse with any little bit of activity. I’m not used to it being this bad, and it’s, like, really concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "When did you first notice the shortness of breath getting worse?",
+      "patient": "I first noticed it getting worse about three or four days ago. Before that, I mean, I had some shortness of breath, but it was manageable. Now, it’s just, really hard to do anything without feeling completely winded.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you describe where you feel the shortness of breath the most?",
+      "patient": "I don't have any shortness of breath at all. Actually, I'm out of breath even when I'm resting.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction",
+        "BERT": "Contradiction",
+        "DistilBERT": "Contradiction",
+        "LSTM": "Contradiction",
+        "GPT-4o": "Contradiction",
+        "Gemini-2.5-Flash": "Contradiction",
+        "Mixtral-8x7B": "Contradiction",
+        "Llama-2-7B": "Contradiction"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "Can you describe where you feel the shortness of breath the most?",
+      "patient": "Uh, it’s mostly in my chest. It feels tight and, heavy, and sometimes it’s like I just can’t get enough air in. It’s really uncomfortable, and I’m kinda worried about what’s causing it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your sputum or cough recently?",
+      "patient": "Oh, I need to finish my science project that's due next week, I keep procrastinating.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant",
+        "BERT": "Irrelevant",
+        "DistilBERT": "Irrelevant",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Irrelevant",
+        "Gemini-2.5-Flash": "Irrelevant",
+        "Mixtral-8x7B": "Irrelevant",
+        "Llama-2-7B": "Irrelevant"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you have a history of any lung conditions, like COPD?",
+      "patient": "Yeah, I do have a history of COPD. I’ve been dealing with it for quite a while now, and, it’s been manageable until recently. But. this recent worsening has me feeling pretty anxious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have a history of high blood pressure or hypertension?",
+      "patient": "yeah, I do have a history of hypertension. I take medications for it, but, honestly, I’m not totally sure what they are. It’s just something I’ve been managing for a while.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you have a history of high cholesterol or take any medications for it?",
+      "patient": "Yeah, I have a history of high cholesterol, and I take medications for that too. I mean, I can’t really remember the names of them, but it’s just something I’ve been dealing with along with my other health issues.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "Has your cough changed in how often it occurs or how severe it feels lately?",
+      "patient": "not really. I’ve had this chronic cough for, like, 20 years, and it’s been pretty much the same in terms of frequency and severity. It does get worse when I smoke, but, I haven’t noticed any recent changes in that part.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Are you feeling any chest pain at all?",
+      "patient": "No, I’m not feeling any chest pain, thankfully. It’s just the shortness of breath that’s really bothering me. I mean, I’m relieved it’s not pain, but the breathing issue is, really concerning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any fever or chills in the past few days?",
+      "patient": "I haven’t had a fever, but I did feel a bit chilly last night, which was unusual for me. I’m not sure if that means anything, but it’s just, like, one more thing that’s got me worried with everything else going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any night sweats recently?",
+      "patient": "No, I haven’t had any night sweats. I mean, I’ve been feeling a bit off with the shortness of breath and everything, but no sweats or anything like that. It’s just, really uncomfortable right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any headaches lately?",
+      "patient": "no, I haven’t had any headaches lately. I mean, I’ve been mostly focused on the shortness of breath and the changes in my sput so I haven’t really noticed any headaches. It’s just been a bit overwhelming.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had a sore throat recently?",
+      "patient": "No, I haven’t had a sore throat or anything like that. It’s mostly just the shortness of breath and the sputum changes that are really concerning me right now. I’m just trying to figure out what’s going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Uh, no, I haven’t noticed any changes in my sense of smell or taste. It’s really just the breathing issues and the sputum that are, on my mind right now. I’m kinda worried about everything happening at once.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your wheezing or any new wheezing sounds?",
+      "patient": "I haven’t noticed any new wheezing sounds or changes in my usual wheezing. It’s just the shortness of breath and the sputum that have really changed recently. I’m honestly a bit anxious about it all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any dizziness recently?",
+      "patient": "No, I haven’t experienced any dizziness. It’s really just the shortness of breath that’s been the main issue for me. I’m, just trying to figure out what’s going on with my breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you felt any racing or irregular heartbeats lately?",
+      "patient": "No, I haven’t felt any racing or irregular heartbeats. It’s mostly just the shortness of breath that’s been bothering me. I mean, I’m just really worried about what’s happening with my breathing right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your stomach or urinary habits recently?",
+      "patient": "no, I haven’t noticed any changes in my stomach or urinary habits. It’s really just the breathing issues and the sputum that are, like, on my mind right now. I’m kinda overwhelmed with everything going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any unintentional weight loss recently?",
+      "patient": "No, I haven’t noticed any unintentional weight loss. I mean, I’ve been feeling off with the shortness of breath, but my weight seems to be about the same. It’s just, really concerning with everything else happening.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any swelling in your legs or feet lately?",
+      "patient": "No, I haven’t noticed any swelling in my legs or feet. It’s really just the shortness of breath and the changes in my sputum that are, worrying me right now. I’m just trying to understand what’s going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "What inhalers are you currently using for your COPD?",
+      "patient": "I’m not totally sure about the names of the inhalers I’m using. I just know I have them for my COPD, but. I’ve been using them for a while now. I guess I just kinda go through the motions with them.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "What medications are you currently taking for your hypertension and cholesterol?",
+      "patient": "Uh, I can’t really remember the names of the medications for my hypertension and cholesterol. I just know I take them daily, but, it’s been a while since I really thought about what they are. I guess I just trust my doctor to manage it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yeah, I had a knee replacement surgery a while back.  that’s the only surgery I’ve had, as far as I can remember. It went okay, but. I’ve been dealing with my other health issues since then.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Who do you live with at home?",
+      "patient": "I live with my wife in our apartment. It’s nice to have her around, especially with everything going on right now. I mean, I’m just really worried about my breathing issues.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "How long have you been smoking?",
+      "patient": "I’ve been smoking for about 45 years, roughly a pack a day. I know it’s not good for my health, especially with my COPD, but it’s just been a hard habit to break. I’m kinda worried about how it’s affecting me now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "How often do you drink alcohol, and how much do you usually have?",
+      "patient": "I drink alcohol socially on weekends. It’s usually just a few drinks, but, I don’t really keep track. I mean, it’s not something I do during the week, but I’m just trying to focus on my breathing issues right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Vague",
+        "Llama-2-7B": "Incomplete"
+      }
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you used any recreational drugs recently?",
+      "patient": "No, I haven’t used any recreational drugs. I mean, I don’t really do that at all. It’s just, the smoking and the alcohol on weekends, but nothing else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Contradiction",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you traveled recently or been in contact with anyone who was sick?",
+      "patient": "No, I haven’t traveled recently, and I don’t know of anyone who’s been sick that I’ve been in contact with. It’s just been, my breathing issues that have come up out of nowhere, and I’m really trying to figure out what’s going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 35,
+      "doctor": "Is there a history of lung cancer in your family?",
+      "patient": "No, there’s no history of lung cancer in my family, as far as I know. I mean, there is some hypertension, but, no lung cancer. I’m just really hoping that my breathing issues aren’t anything too serious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 36,
+      "doctor": "Has your sputum increased in amount or changed in color recently?",
+      "patient": "Yes, it has. It's changed from my usual white, foamy sputum to a yellow-green color, and there's a lot more of it than usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 37,
+      "doctor": "Are you retired or currently working?",
+      "patient": "I'm retired now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 38,
+      "doctor": "What is the plan moving forward?",
+      "patient": "The doctor explained that this looks like a COPD exacerbation and plans to arrange a chest X-ray, blood gases, and a sputum culture. They also said I may need antibiotics and treatment with inhaled steroids and bronchodilators.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you checked your oxygen saturation at home?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you recently missed any doses of your inhalers?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you recently been exposed to dust, smoke, or strong chemical fumes?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you been waking up at night because of your breathing?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you noticed your lips or fingertips turning blue?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 44,
+      "doctor": "Have you had any recent dental infections or procedures?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 45,
+      "doctor": "Have you recently received your influenza or pneumococcal vaccination?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 46,
+      "doctor": "Do your symptoms get worse at night or when you lie flat?",
+      "patient": "They can be a bit worse at night, especially if I lie completely flat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 47,
+      "doctor": "Do colds or respiratory infections tend to linger for you?",
+      "patient": "Yes, when I get a cold it sometimes hangs around longer than I'd like.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 48,
+      "doctor": "Have you been exposed to dust, smoke, chemicals, or allergens at work or home?",
+      "patient": "Some dust and smoke exposure now and then, but nothing unusual lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    }
+  ]
+}

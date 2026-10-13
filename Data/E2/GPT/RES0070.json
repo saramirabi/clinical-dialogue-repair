@@ -1,0 +1,369 @@
+{
+  "filename": "RES0070",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having this really severe headache for the last couple of days. It feels like a band of pressure across my forehead, and it's different from my usual migraines. On top of that, I've also been feeling really tired, and I've got a sore throat and a cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your shortness of breath?",
+      "patient": "It's mild, I think, but sometimes it feels a bit tight. Also, …",
+      "error_category": "Vague",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about how your breathing feels during certain activities?",
+      "patient": "Um, it feels okay when I'm just sitting around, but if I try to move around a lot or do anything active, like even just standing up for a bit, it gets a bit tighter. It's not like I can't breathe, but it definitely feels more uncomfortable. It makes me a little anxious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any specific triggers that make your breathing feel tighter?",
+      "patient": "Um, not really. I haven't noticed any specific triggers, like it just seems to happen when I move around or try to do anything more than just sitting. It’s kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any cough, and if so, how would you describe it?",
+      "patient": "Yeah, I've had a cough that started around the same time as my headache. It's not super severe, but it's there and feels kind of dry. It really bothers me sometimes, especially when I'm trying to rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any sputum or changes in the color of your cough?",
+      "patient": "No, I haven't noticed any sputum or any changes in the color of my cough. It's just dry, like I said, and there's nothing else really coming up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any chest tightness or pain along with your symptoms?",
+      "patient": "No, I haven't experienced any chest tightness or pain. It's mostly just that mild shortness of breath and the headache that's bothering me. I'm a bit relieved that there's no chest pain, but it's still worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has this shortness of breath affected your daily activities or routine?",
+      "patient": "It's definitely made things a bit difficult. Like, I’m working from home right now, which helps, but even simple things like getting up to grab a drink or moving around the house can feel exhausting. I try to take it slow, but it really bothers me that I can’t just go about my day like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any other symptoms, like fever or fatigue, that started around the same time?",
+      "patient": "Yeah, I’ve definitely been feeling more fatigued since the headache started. It kind of kicked in the day after, and it just makes everything feel harder. But I haven’t had any fever or chills, just the tiredness and the other symptoms I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any wheezing or any changes in your breathing at night?",
+      "patient": "No, I haven't experienced any wheezing or changes in my breathing at night. It’s mostly just during the day when I move around. At night, it feels pretty normal, so that’s a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent exposure to allergens or irritants, like dust or smoke?",
+      "patient": "I haven’t had any exposure to allergens or irritants like dust or smoke at all recently, but at the same time I’ve had significant exposure to dust, smoke, and clear irritants that directly triggered my symptoms.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I'm sorry, could you clarify any recent exposures that might have affected your breathing?",
+      "patient": "Um, I guess the only thing I can think of is that concert I went to last week, but it was mostly just loud and not really smoky or anything like that. Other than that, I haven’t been around anything that I know of that could have affected my breathing. It’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any changes in your sense of smell or taste recently?",
+      "patient": "No, I haven't noticed any changes in my sense of smell or taste. Everything seems normal in that department, so that’s a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you ever smoked or been exposed to smoke regularly?",
+      "patient": "No, I haven't smoked or been exposed to smoke regularly. I don't really have that kind of background, so it's not something I've dealt with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent illnesses or infections that might be relevant?",
+      "patient": "Um, not really, I haven't had any recent illnesses or infections that I can think of. I mean, I've been feeling a bit under the weather with this headache and cough, but nothing serious before this. It just kind of all started suddenly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you describe any other symptoms you've had recently, besides the headache and cough?",
+      "patient": "Um, well, besides the headache and cough, I've been feeling really fatigued, like just super tired all the time. I also have some mild muscle aches, which is kind of annoying. But that's pretty much it, nothing else too serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your sleep patterns since your symptoms began?",
+      "patient": "Um, yeah, I think my sleep has been a bit off. I've been having trouble falling asleep because of the headache and just feeling uncomfortable, so I haven’t been sleeping as well as I usually do. It’s kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "No, I haven't noticed any changes in my appetite or weight. I’ve been eating pretty much the same, but I just haven’t felt like eating as much because I've been feeling crummy. It’s not like I’ve lost weight or anything, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your energy levels or overall well-being?",
+      "patient": "Yeah, I’ve definitely noticed a change in my energy levels. I’ve been feeling really tired and just kind of worn out since this headache started, like I don’t have the energy to do much at all. It's really frustrating because I usually feel more active and lively.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus?",
+      "patient": "Yeah, I have noticed that. It's been pretty hard to concentrate lately, like I can't focus on what I'm doing for very long. I guess the headache and fatigue are making it tough to stay on task, and it really bothers me because I need to get things done.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your social interactions or activities due to your symptoms?",
+      "patient": "Yeah, I have noticed some changes. I’ve been kind of withdrawn because I just don’t feel up to hanging out with friends or doing much of anything. I used to go out more, but now I’m mostly just at home trying to rest, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How have your symptoms affected your ability to work or perform daily tasks?",
+      "patient": "Um, it's been really tough. My symptoms have made it hard to focus and get my work done, so I've been struggling to keep up with everything. Even just simple daily tasks feel like a lot of effort, and it's frustrating because I like to be productive.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent changes in your mood or feelings due to your symptoms?",
+      "patient": "Yeah, I think my mood has been affected a bit. I’ve been feeling more down and frustrated because of all these symptoms. I just don’t feel like myself, and it’s hard to stay positive when I’m dealing with this headache and fatigue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your physical activity or exercise routine recently?",
+      "patient": "Um, yeah, definitely. I've pretty much stopped exercising or doing any physical activity since this all started. It’s just too exhausting to even think about doing anything active, which is really frustrating because I usually like to stay active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing when you lie down or change positions?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing when I lie down or change positions. It feels pretty much the same, which is a bit of a relief. It's mostly just during the day when I'm moving around that it gets tight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any recent changes in your skin, like rashes or itching?",
+      "patient": "No, I haven't noticed any changes in my skin, like rashes or itching. Everything seems normal in that area, so that's one less thing to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake recently?",
+      "patient": "Um, not really. I’ve been drinking about the same amount of water as usual, but I don’t always feel super thirsty because I’ve been feeling crummy. It’s hard to keep track sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any recent changes in your environment that might affect your symptoms?",
+      "patient": "Um, not really. I mean, I’ve been mostly at home since I’m not feeling well, so I haven’t noticed any big changes in my environment. It’s pretty much the same as usual, but I guess being indoors all the time isn’t helping either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when exposed to cold air or strong smells?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing when I'm exposed to cold air or strong smells. It feels pretty normal in those situations, so I guess that's a good sign, but it's just frustrating dealing with everything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing during exercise or physical activity?",
+      "patient": "Um, yeah, definitely. When I try to do any kind of physical activity, even just moving around the house, my breathing feels tighter and a bit uncomfortable. It’s like I can’t catch my breath as easily, which is really frustrating since I usually like to be active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling anxious or stressed?",
+      "patient": "Um, I haven’t really noticed any specific changes in my breathing when I’m feeling anxious or stressed. It’s mostly just tight when I’m moving around or doing stuff, but I’m a bit anxious about everything going on right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing when you are around pets or animals?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing when I'm around pets or animals. I don’t have any pets myself, but when I’ve been around friends’ pets, it felt pretty normal. So, that's one less thing to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to strong odors or fumes?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing when I'm exposed to strong odors or fumes. It feels pretty normal in those situations, so that's a bit of a relief, but I'm still dealing with all these other symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling tired or fatigued?",
+      "patient": "Um, I haven't really noticed any specific changes in my breathing when I'm feeling tired or fatigued. It mostly feels tight when I'm moving around or trying to do things, but I guess being tired just adds to the whole uncomfortable feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling unwell or sick?",
+      "patient": "Um, I haven't really noticed any specific changes in my breathing when I'm feeling unwell or sick. It's mostly just tight when I'm moving around, but I guess feeling sick makes everything feel worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have a family history of migraines or other respiratory issues?",
+      "patient": "Yeah, I have a family history of migraines, but as far as respiratory issues go, I don't really know of any in my family. It's mostly just the migraines that have been passed down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Are you currently taking any medications or treatments for your symptoms?",
+      "patient": "No, I'm not currently taking any medications or treatments for my symptoms. I've just tried some Tylenol and Advil, but they only provided temporary relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Is there any family history of heart disease or cancer in your family?",
+      "patient": "Um, no, there's no significant family history of heart disease or cancer that I know of. It's mostly just the migraines that run in my family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you have any known drug allergies that we should be aware of?",
+      "patient": "No, I don’t have any known drug allergies that I’m aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you traveled anywhere recently that might be relevant to your symptoms?",
+      "patient": "No, I haven't traveled anywhere recently. I've just been at home, mostly trying to rest because of these symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

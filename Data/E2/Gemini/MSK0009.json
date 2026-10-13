@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0009",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I slipped and fell down the stairs a few days ago, and now my right knee and calf are really hurting. It started right after I fell and it's just gotten worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about how the pain feels?",
+      "patient": "It's a dull, aching kind of pain. And it's gotten pretty bad, I'd say a 6 out of 10. It really bothers me when I try to walk or put weight on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does anything make the pain feel better?",
+      "patient": "Resting it helps a bit, and I've been taking Advil, which takes the edge off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any swelling or redness?",
+      "patient": "Yes, I've noticed some swelling in my right calf since yesterday. There's no redness though, and no rash or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does the pain spread anywhere else?",
+      "patient": "No, it seems to be mostly in my right knee and calf.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any numbness or weakness?",
+      "patient": "No, I haven't felt any numbness or weakness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How has this pain affected your daily activities?",
+      "patient": "Oh, it's made things pretty difficult, actually. I work from home, but even getting up to get a glass of water or walk to the bathroom is a struggle. It really limits what I can do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you injured your knee or leg before?",
+      "patient": "No, I haven't. This is the first time I've had any problems with my knee or leg.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any other joint problems in the past?",
+      "patient": "My joints have been fine, generally speaking.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 10,
+      "doctor": "Has anyone in your family had similar joint issues?",
+      "patient": "No, not that I know of. My family history is more about things like my mom having a stroke, but no one with joint problems like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills. I feel fine in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any other new symptoms recently?",
+      "patient": "Well, um, not really anything new besides the pain and swelling in my leg. my foot feels a bit tender when you move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you tell me more about that foot tenderness?",
+      "patient": "It's just a bit sore when you move my foot upwards, like you did just now. It’s not a sharp pain, just… tender.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Can you describe that tenderness a little more?",
+      "patient": "It's like a discomfort when my foot is bent upwards. It's not a sharp pain, just a general soreness there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No Repair"
+    },
+    {
+      "turn": 15,
+      "doctor": "Can you describe that soreness more precisely?",
+      "patient": "It's like an aching sort of feeling. Not sharp, but definitely noticeable when my foot is flexed like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 16,
+      "doctor": "When did this foot tenderness start?",
+      "patient": "It started around the same time as the calf swelling, so like, yesterday? It wasn't there right after the fall, but it's been noticeable since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No Repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "How severe is this foot tenderness on a scale of 0 to 10?",
+      "patient": "Oh, the foot tenderness? It's not as bad as the knee or calf pain, maybe a 3 or 4 out of 10. It's more of a discomfort than anything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any chest pain or shortness of breath?",
+      "patient": "No, I haven't had any chest pain or shortness of breath. I feel fine in those areas.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any dizziness or lightheadedness?",
+      "patient": "No, I haven't felt dizzy or lightheaded at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any palpitations or racing heart?",
+      "patient": "No, I haven't had any of that. My heart feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any problems with your bowels or bladder?",
+      "patient": "No, I haven't had any issues with my bowels or bladder. Everything seems normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any rashes or skin changes anywhere else?",
+      "patient": "No, I haven't noticed any rashes or skin changes anywhere else on my body.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any prior injuries to your back?",
+      "patient": "No, I haven't had any back injuries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you ever had a blood clot before?",
+      "patient": "No, I haven't. I've never had a blood clot or anything like that before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any surgery in the past?",
+      "patient": "Yes, I had a cesarean section.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "Yes, I have high blood pressure and high cholesterol. I take medication for both of those.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "What medications do you take for those conditions?",
+      "patient": "I take Ramipril for my blood pressure and Crestor for my cholesterol.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent travel or long periods of sitting?",
+      "patient": "No, I haven't. I work from home, so I'm usually just here.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Is there anything else you've noticed that might be related?",
+      "patient": "No, It's just this leg pain and swelling that's really concerning me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Can you describe the tenderness when I press on your calf?",
+      "patient": "It's just really sore there. Like, a dull ache when you press, and it's definitely tender. It's not a sharp pain, but it really hurts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you notice any stiffness in your knee or calf?",
+      "patient": "Yes, my knee feels pretty stiff, especially when I first try to move it after resting. The calf is achy, but the stiffness is more in my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Does your foot hurt when you bend it upwards?",
+      "patient": "Yes, it does hurt when I bend my foot upwards, like we just did. It's a sore feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "How has the pain in your knee and calf been changing?",
+      "patient": "It's been getting worse. It started out as just a dull ache, but now it's a solid 6 out of 10, and it really hurts when I walk or try to put any weight on it. It's been pretty consistent in its worsening.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

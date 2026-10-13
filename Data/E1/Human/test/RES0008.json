@@ -1,0 +1,681 @@
+{
+  "filename": "RES0008",
+  "dataset": "Human (OSCE)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 42,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "To start, could you tell me a little bit about what brought you in today?",
+      "patient": "Really I just don't I I don't feel quite right like I've had this pain in my chest for five days now and I've been just feeling kind of out of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "Oh OK, um where are you feeling this pain?",
+      "patient": "Um, it's it's kind of um. On the left side of my chest and it's just like a tiny. It's like a lingering sharp pain. I don't really feel it anywhere else. It's just kind of there all the time right now. I I've never had anything like this before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Too Much Information",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "OK, so you're not feeling the pain radiate any to any other locations. You're just feeling it sort of in the one spot on the left side?",
+      "patient": "Yeah, yeah, exactly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "OK, and since this pain started 5 days ago, has it gotten any better, any worse, or stayed the same?",
+      "patient": "Like when I when it started I was just I was just like sitting on my couch. Um and now it's harder if I'm, it's worse if I'm walking around, like if I walk just down the street to get the mail. But otherwise it's kind of kind of just there, like I took some Tylenol and Advil, and they maybe take the edge off a little bit, but it's always there. And it's worse when I, when I take a deep breath then I really feel it.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Too Much Information",
+        "Gemini-2.5-Flash": "Too Much Information",
+        "Mixtral-8x7B": "Too Much Information",
+        "Llama-2-7B": "Too Much Information"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "OK, so it's worse. Is the pain worse when you're walking as well? Like out to get the mail?",
+      "patient": "It's I don't the the pain is, but I I'm not I can't catch my breath when I'm doing that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Vague",
+        "GPT-4o": "Vague",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "OK, and how far could you usually walk, or um?",
+      "patient": "Oh yeah, usually walk before I go for long walks like every day, like probably like 5 kilometers or something.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "OK, so prior to this happening you were feeling well?",
+      "patient": "Yeah, totally. I've not ever had any problems with my heart or lungs or anything. I thought it was maybe just like a chest infection. But I I don't know anymore.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Vague",
+        "DistilBERT": "Vague",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "OK, so you've had that, the difficulties breathing and the pain. And have you had any other symptoms?",
+      "patient": "Mmm I think it's just those those, the two things that I said.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "OK, so have you been experiencing any fevers or chills?",
+      "patient": "No. Nothing like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "OK, how about any nausea or vomiting?",
+      "patient": "No.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "OK, and um, how is your energy been? Have you experienced any like significant fatigue?",
+      "patient": "Um. Not. Well, I mean, I've been doing less stuff because it's harder to breathe like I'm getting kind of like I can't catch my breath. So I guess maybe maybe a little bit like fatigue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Vague",
+        "DistilBERT": "Vague",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "I see OK, but feeling fine energy-wise prior to the two 5 days ago?",
+      "patient": "Yeah, totally.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "OK, uh and, have you been having any night sweats?",
+      "patient": "Uh, no, no I haven't.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "OK, how about any unusual headaches?",
+      "patient": "No.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Alright, and have you felt as though your heart is racing or beating out of your chest at all?",
+      "patient": "No, no, it's just that like sharp that sharp pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "OK, have you had any episodes of lightheadedness or feeling like you, you might might faint?",
+      "patient": "No, no, just the difficulty breathing that scares to me, but it hasn't been like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "OK, have you had a cough?",
+      "patient": "No, no, that's the thing, that it seems weird, right?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "OK, um sometimes things can be associated with a cough so we'll absolutely look into what the causes of your symptoms are today. But you haven't brought up any any blood or any sputum?",
+      "patient": "No no.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "OK, and have you had any wheezing with your with your breath?",
+      "patient": "I don't know. I don't think so.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Vague",
+        "DistilBERT": "Vague",
+        "LSTM": "Correct",
+        "GPT-4o": "Vague",
+        "Gemini-2.5-Flash": "Vague",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Alright, and how about any abdominal pain?",
+      "patient": "No, I mean the pain is like, yeah, it's in my chest. Yeah, that's not in my it's not in my belly at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "OK, and have you had any urinary problems?",
+      "patient": "No, I mean so I had. I had a I had a hysterectomy. Weeks ago, maybe like maybe like a month ago now, um? So after that it was, you know, feeling a little. Like I was kind of not drinking as much and that so I wasn't peeing as much then, but I think it's normal now.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information",
+        "BERT": "Too Much Information",
+        "DistilBERT": "Too Much Information",
+        "LSTM": "Too Much Information",
+        "GPT-4o": "Too Much Information",
+        "Gemini-2.5-Flash": "Too Much Information",
+        "Mixtral-8x7B": "Incomplete",
+        "Llama-2-7B": "Too Much Information"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "OK um. And how have you recovered since the hysterectomy? Were you like bedbound for quite awhile afterwards or were you up an active?",
+      "patient": "Really, it was not really long that I may be a few days, I wasn't. I wasn't walking as much, but I thought it was like back to my normal self.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "OK, well that's good. I'm glad that you recovered from that surgery quickly. And what was the surgery for?",
+      "patient": "Uh, I uh. I mean I, I'm done having kids and I, uh, I had. I was just having really heavy periods still so, uh, and you know a lot of pain there, so hat's why I had hysterectomy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Too Much Information",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "OK, um, and have you had any bowel problems?",
+      "patient": "No no.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "OK, how about any skin changes or or rashes?",
+      "patient": "No.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "OK, how about any joint pains or or leg pains or muscle pains?",
+      "patient": "Uh, no, I don't think so.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "OK. Um, so in regards to past health, any previous medical diagnosis?",
+      "patient": "Uh, no. Just like I had the hysterectomy but I I don't like take any medications I don't have like high blood pressure or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "OK so no prescription medications or over the counter medications you take regularly like supplements or?",
+      "patient": "No, just just to those like the Advil and the Tylenol I was taking for the pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "OK. And any other surgeries besides the hysterectomy?",
+      "patient": "Uh, like I have my wisdom teeth out when I was like a teenager. That's it though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "OK, then, how about any allergies?",
+      "patient": "None.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "OK, and are your immunizations up to date?",
+      "patient": "I think so, um. Yeah, yeah I don't. Yeah, I don't think, I didn't get anything that was supposed to.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Vague",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "OK, well, that's good. And, uh, has anybody in your family experienced anything like this before?",
+      "patient": "My mom had a heart attack when she was like in her 70s. Uh. Other than that, I don't. I don't know. I don't think so.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Vague",
+        "DistilBERT": "Vague",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 33,
+      "doctor": "OK, any, um, cancers in the family or or bleeding disorders or coagulations disorders?",
+      "patient": "Um, no, I don't think so.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 34,
+      "doctor": "OK, so I haven't heard of anybody in the family having like a blood clot, or or a thrombosis anywhere?",
+      "patient": "I think my mom's like cousin, but not no one like not like my parents or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 35,
+      "doctor": "OK, um, so the next few questions I just wanted to ask about your personal and kind of lifestyle habits a little bit. But first, could you tell me about your living situation?",
+      "patient": "Uh, yeah I live. Um, like I said like I'm done having kids but I have 2 two kids. They're teenagers. I live um, with them and my husband and, uh. We live not far from here.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Vague",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 36,
+      "doctor": "OK, and what do you do for work?",
+      "patient": "Um, Im an accountant.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 37,
+      "doctor": "OK, and do you drink alcohol?",
+      "patient": "Um maybe a glass of wine on like the weekends but? Not other than no.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 38,
+      "doctor": "OK and do you smoke cigarettes?",
+      "patient": "I do, I'm trying to stop. I smoke maybe like. I don't know like 5 per day or something at this point.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Too Much Information",
+        "DistilBERT": "Vague",
+        "LSTM": "Too Much Information",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Vague",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 39,
+      "doctor": "OK, but it sounds like you've been working on cutting down which is great. Um and have you used any other recreational drugs?",
+      "patient": "Um, no, no. I mean, when I was like younger I sometimes like would use marijuana, but I haven't really recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 40,
+      "doctor": "OK, and have you been any been on any like long trips recently?",
+      "patient": "No I wish.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 41,
+      "doctor": "Fair enough, vacation would be great. Um, OK so. But that was all the questions that I wanted to ask on on history, were going to run some investigations. I am concerned that you might have a pulmonary embolism, and so we're going to do some lab work and imaging to investigate that.",
+      "patient": "OK I yeah. Is that scary? Is that bad?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 42,
+      "doctor": "It can vary from being mild to severe, and so that's what we want to get. Some of the imaging and lab work to see well to first confirm if that's what you actually have, and if so, offer the right treatment.",
+      "patient": "OK thanks doctor.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    }
+  ]
+}

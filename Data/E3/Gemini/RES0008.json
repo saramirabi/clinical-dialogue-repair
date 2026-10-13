@@ -1,0 +1,449 @@
+{
+  "filename": "RES0008",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you the most lately.",
+      "patient": "Well, doctor, I've got this cough that's gotten a lot worse over the last few days, and it's making it hard to breathe. It's really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did this cough begin?",
+      "patient": "It started a …",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "What do you mean by it started a...?",
+      "patient": "It started about three days ago, and it's been getting worse since then. My usual smoker's cough is dry, but this one is bringing up this dark greenish-yellow stuff which is completely different for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How much trouble breathing are you having?",
+      "patient": "It's gotten harder to catch my breath, you know? It's not constant, but when it hits, it's pretty noticeable.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Where do you feel this breathing difficulty the most?",
+      "patient": "It's more like a general tightness, I guess. It just feels harder to get a full breath in.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make your breathing difficulty worse?",
+      "patient": "No, not really. It's just kind of there, you know? It feels worse when I cough or take a deep breath, but nothing specific seems to make it worse on its own.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "No, I haven't found anything that makes it feel better. Actually, sitting very still does make it feel better.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "No, I haven't found anything that makes it feel better. Actually, sitting very still does make it feel better.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any chest pain?",
+      "patient": "Yes, I have. I've been getting this sharp pain on my right side, and it feels like it goes into my upper belly too. It really hurts when I cough or try to take a big breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How long has the chest pain been there?",
+      "patient": "It started right around the same time the cough got bad, so a few days ago. It's pretty sharp.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you been coughing anything up besides the dark greenish-yellow?",
+      "patient": "No, just that dark greenish-yellow stuff. That's what's unusual for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any wheezing sounds when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's more of a tightness and difficulty breathing, along with this cough and the pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yeah, I have. I've been feeling pretty run down and just generally more tired than usual, especially with all this coughing and pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your usual cough?",
+      "patient": "Yes, it's changed a lot. It's much more frequent now, and I'm coughing up this dark greenish-yellow stuff, which is different from my normal dry cough. It really bothers me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had this kind of cough before?",
+      "patient": "No, not like this. My usual cough is dry, and this is the first time I've been coughing up that dark greenish-yellow stuff. It's really different.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I have. I've been smoking for about 30 years, usually around a pack a day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "What do you do for work?",
+      "patient": "I don't work right now. I do volunteer a lot at a homeless shelter, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Oh, it's making things pretty difficult. I'm so tired and just feel generally unwell, and the coughing and chest pain make it hard to do much of anything. It's really limiting what I can manage.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "No, I haven't been around anyone who's been sick. I do volunteer at a homeless shelter, though, so I'm around a lot of people.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you been exposed to any dust or fumes at work?",
+      "patient": "No, I haven't been exposed to any dust or fumes at work. I just volunteer, so it's not like I'm working with anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "Yeah, it definitely gets harder to breathe when I try to do anything, like walking or even just moving around a lot. It makes me cough more too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any swelling in your legs or ankles?",
+      "patient": "No, I haven't noticed any swelling in my legs or ankles.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any skin changes?",
+      "patient": "No, I haven't noticed any changes in my skin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you tried any medicines for your pain?",
+      "patient": "Yes, I've taken some acetaminophen and ibuprofen, but they've only helped a little bit with the pain. It's still pretty sharp.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't had any recent travel.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any allergies?",
+      "patient": "I have environmental allergies, but no allergies to medications.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, I haven't really noticed any changes in my appetite. I'm still eating pretty much the same.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Is there anything else about your breathing or cough that we haven't talked about?",
+      "patient": "No, I don't think so. We've covered the cough, the breathing difficulty, and the pain. It all just seems to have come on pretty suddenly and it's really making me feel quite ill.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever had pneumonia before?",
+      "patient": "No, I don't think I've ever had pneumonia before. This feels like something new.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any other medical conditions I should know about?",
+      "patient": "Yes, I have type 2 diabetes, and it's affected my kidneys. I also have high blood pressure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Does your family have a history of heart problems?",
+      "patient": "Yes, my father had a heart attack when he was in his 70s, and my mother has high blood pressure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Are you taking any regular medications for your conditions?",
+      "patient": "Yes, I am. For my diabetes, I take insulin, metformin, and an SGLT2 inhibitor. And for my high blood pressure, I take amlodipine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you drink alcohol or use any recreational drugs?",
+      "patient": "No, I don't drink alcohol or use any recreational drugs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Does your wife have any breathing problems?",
+      "patient": "No, my wife doesn't have any breathing problems that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your vision?",
+      "patient": "No, I haven't noticed any changes in my vision.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "And where do you live with your wife?",
+      "patient": "We live here in town.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "And you live with your wife in town?",
+      "patient": "Yes, that's right. We live here in town.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "You mentioned diabetes and kidney issues, can you tell me more?",
+      "patient": "Well, it's type 2 diabetes, and it's gotten to the point where it's affecting my kidneys. I'm on insulin, metformin, and something called an SGLT2 inhibitor to manage it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "And what do you take for your high blood pressure?",
+      "patient": "I take amlodipine for my high blood pressure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Could you tell me more about your diabetes and kidney issues?",
+      "patient": "Well, it's type 2 diabetes, and it's gotten to the point where it's affecting my kidneys. I'm on insulin, metformin, and something called an SGLT2 inhibitor to manage it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

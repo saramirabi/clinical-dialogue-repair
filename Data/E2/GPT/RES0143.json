@@ -1,0 +1,369 @@
+{
+  "filename": "RES0143",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having this dry cough for about two weeks now, and it was really bad last week, but it's getting better. I also have a clear runny nose that started about a week ago. I just wanted to make sure it's nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your cough on a scale from 1 to 10?",
+      "patient": "Oh, you know, I really love ice cream, especially the kind with sprinkles on top. But about the cough, I'd say it's like a 7 on that scale, mostly because I can't stop thinking about what to have for dessert!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Sorry, could you clarify the severity of your cough again?",
+      "patient": "Oh, right! Sorry about that. I'd say the severity of my cough is around a 7 out of 10. It's been pretty annoying, but it's starting to get better now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How has your cough changed over the last two weeks?",
+      "patient": "Well, at first, it was really persistent and dry, like I couldn't shake it off, and I felt like I was coughing all the time. But then last week, it got worse for a few days, and now it's finally starting to improve, which is such a relief. So, It's getting better, but it still bothers me a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes your cough worse or better?",
+      "patient": "Um, not really, I mean, it seems to get worse when I’m talking a lot or maybe when I’m outside in the cold air. But, like, when I’m just relaxing at home, it’s not as bad. So, It kind of depends on what I'm doing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any other symptoms, like a cough or fever, along with your cough?",
+      "patient": "No, I haven't had a fever, just some chills for a couple of nights last week. Other than that, it’s really just the cough and the clear runny nose. I don’t have any other symptoms, like a sore throat or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Yeah, I’ve had some mild nasal congestion and I noticed my smell was a bit reduced for a little while, but it wasn’t like totally gone or anything. I could still taste most things, so It's not a big deal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you been exposed to any allergens or irritants recently?",
+      "patient": "Um, not really. I haven't been around anything that I know of, like, no strong smells or dust or anything. I mostly just hang out at home, so I don't think it’s anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How has your cough affected your daily activities or routines?",
+      "patient": "Well, it’s been a bit annoying, to be honest. Like, I’ve had to take breaks when I’m doing schoolwork because I can’t concentrate with the coughing. And I’ve been trying to avoid talking too much, which is hard during virtual classes. But overall, I’m managing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever smoked or been around smoke frequently?",
+      "patient": "Um, I’ve only experimented with smoking a bit, like, just occasionally, and I don’t really smoke regularly. I haven’t been around smoke a lot either, so I don’t think that’s a big factor for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent illnesses or infections in your family or close contacts?",
+      "patient": "Oh, well, you know, my cat actually had a cold once, which was kind of funny because he kept sneezing everywhere and looked so confused! But as for my family, my mom had those mild upper respiratory symptoms last week, which is so strange because she usually doesn't get sick, and she even made chicken soup, which is supposed to help, but sometimes I wonder if it really does!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about your mom's symptoms last week?",
+      "patient": "Yeah, she had some mild upper respiratory symptoms, like a stuffy nose and maybe a little cough, but nothing too serious. She didn't really seem to feel terrible, just a bit off. It looked like it passed pretty quickly, so It wasn't anything major.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your own health or energy levels recently?",
+      "patient": "Um, not really. I mean, my energy levels are pretty much the same, but I've felt a bit more tired because of the cough. It’s just been annoying. But overall, I’m managing and trying to keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any changes in your appetite or sleep due to your cough?",
+      "patient": "Not really, um, my appetite has stayed about the same, and I’m still eating normally. As for sleep, it’s been a bit tricky because the cough wakes me up sometimes, but I’m managing to get enough rest overall. So, It’s nothing too serious, but it does bother me a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your breathing during this time?",
+      "patient": "Um, no, I haven’t really noticed any changes in my breathing. I mean, it feels pretty normal to me, just the cough that's been bothering me. So, I’m not having any trouble with that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent travel or exposure to anyone with respiratory symptoms?",
+      "patient": "No, I haven’t traveled recently, and the only person I’ve been around is my mom, who had those mild upper respiratory symptoms last week. But other than her, I haven’t been exposed to anyone else with respiratory issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your skin or any rashes during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes at all. Everything seems normal there, so that’s not something I need to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your work or study habits due to your symptoms?",
+      "patient": "Yeah, it's been a bit tough, to be honest. I've had to take more breaks while studying because I can't concentrate with the cough going on. And, like, during my virtual classes, I've been trying to avoid talking too much, which is hard. So it’s definitely affected how I keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any changes in your social life or interactions because of your symptoms?",
+      "patient": "Um, yeah, it’s been a bit different lately. I haven’t been hanging out with friends as much because I’m trying to be careful and self-isolate a bit. It’s kind of a bummer because I usually like to go out and socialize, but with the cough and everything, I just feel like it’s better to stay in for now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your mood or feelings during this time?",
+      "patient": "Um, yeah, I have felt a bit more stressed and anxious lately. It’s just been annoying dealing with the cough and feeling like I have to isolate. I usually try to stay positive, but sometimes it gets to me, especially when I can’t see my friends as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How have you been coping with the stress and anxiety during this time?",
+      "patient": "Well, I've been trying to stay busy with my schoolwork and, like, keep my mind occupied. I’ve also been watching some shows and reading a bit, but sometimes it’s tough to stay positive when I can’t hang out with my friends. I’m just taking it day by day, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your sleep patterns or quality during this time?",
+      "patient": "Um, my sleep patterns have been a bit off because the cough wakes me up sometimes, but overall I'm managing to get enough rest. I wouldn’t say it’s terrible, but it can be a bit frustrating when I’m trying to fall asleep. So, It’s not the best, but I’m making it work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake during this time?",
+      "patient": "Um, not really. My hydration has been pretty much the same; I drink water throughout the day, so I don’t feel like I’m dehydrated or anything. I just try to stay on top of that, especially with the cough and everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your temperature or chills recently?",
+      "patient": "Um, I had those chills for a couple of nights last week, but I haven't noticed any changes in my temperature since then. It was just those two nights, and I feel fine now, so that's a good sign!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your ability to exercise or be active lately?",
+      "patient": "Um, I haven’t really been exercising much lately because of the cough. I mean, I usually like to stay active, but it’s been tough with the coughing and everything. So, I've just been taking it easy for now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your weight recently?",
+      "patient": "Um, no, I haven't noticed any changes in my weight recently. I feel like my appetite has stayed pretty normal, so everything is okay there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your bowel habits during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel habits at all. Everything seems normal there, so there's nothing to worry about!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin or hair during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or hair at all. Everything seems normal there, so that's not something I need to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your concentration or focus during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed that my concentration has been a bit off. With the cough and having to take breaks while studying, it’s been hard to focus on my work. I just find myself getting distracted more easily, which is kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your social support or who you talk to during this time?",
+      "patient": "Um, yeah, I have noticed some changes. I've been talking to my family more since I’m home with them, but I haven’t been able to hang out with my friends like I usually do, so that's been a bit tough. I miss those regular chats and hangouts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your daily routine or self-care during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my daily routine. I've been trying to focus more on my schoolwork since I’m home, but with the cough, I’ve had to adjust my schedule and take more breaks. And, like, I’m not really doing much self-care stuff lately because I just feel a bit blah with everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your overall stress levels during this time?",
+      "patient": "Um, yeah, I’d say my overall stress levels have definitely gone up a bit. It’s just been tough dealing with the cough and having to self-isolate, plus the pressure of schoolwork. I’m trying to manage it, but it can be a bit overwhelming sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your coping strategies or support systems during this time?",
+      "patient": "Um, yeah, I have noticed some changes in my coping strategies. I've been trying to keep myself busy with schoolwork and watching shows, but I miss hanging out with friends to help relieve stress. So, I’ve been relying more on my family for support lately, which has been nice, but I still feel like I need that friend time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your motivation or energy levels while managing your cough?",
+      "patient": "Um, yeah, I’ve definitely noticed a bit of a dip in my motivation and energy levels. I feel like the cough and having to take breaks have made it hard to stay focused and get things done. It’s just been a bit draining.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your social activities or hobbies during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my social activities and hobbies. I haven’t been able to hang out with friends like I usually do, which is a bummer. I used to go out more, but now I’m mostly just at home, so I haven’t been doing much outside of schoolwork and watching shows. It’s kind of tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any history of chronic medical conditions or allergies?",
+      "patient": "Um, no, I don’t have any history of chronic medical conditions or allergies. I’ve been pretty healthy overall, so that’s a good thing!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you taken any medications recently or in the past?",
+      "patient": "Um, no, I haven’t taken any medications recently or in the past. I’ve been pretty healthy and haven’t needed anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you experienced any allergies or reactions to medications in the past?",
+      "patient": "Um, no, I haven’t experienced any allergies or reactions to medications in the past. I’ve been pretty lucky that way, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you have any notable family medical history, like high cholesterol or other conditions?",
+      "patient": "Um, yeah, my family history is mostly just my dad having hypercholesterolemia. Other than that, there’s not much else that's notable, so that's it!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me more about your living situation during your studies?",
+      "patient": "Um, I live at home with my parents while I'm doing my virtual university classes. It's been okay, but sometimes I feel a bit cooped up. I usually like to have more independence, but with everything going on, it’s nice to have my family around for support, especially while I’m not feeling my best.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "filename": "RES0077",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 32,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, I’m Dr. Lee. What brought you in today?",
+      "patient": "Hi, I’ve been having this cough for about three days now. It started off dry but, uh, now it’s producing some clear sputum. I’m kinda worried because I also have shortness of breath and chest tightness, especially when I exert myself… it’s been really uncomfortable.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice the cough, and how has it changed since then?",
+      "patient": "I first noticed it, about three days ago. It was dry at first, but then it started producing, like, small amounts of sput maybe two teaspoons a day? And, uh, it’s just gotten worse, honestly. Now I’m having trouble taking deep breaths, and it feels really tight in my chest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe where the pain or tightness is located? Does it spread anywhere else?",
+      "patient": "I don't have any tightness at all, and it's only in my chest. Actually, the tightness spreads across my chest into my arm.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction",
+        "BERT": "Contradiction",
+        "DistilBERT": "Contradiction",
+        "LSTM": "Contradiction",
+        "GPT-4o": "Vague",
+        "Gemini-2.5-Flash": "Vague",
+        "Mixtral-8x7B": "Contradiction",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "What does the discomfort in your chest feel like? Is it sharp, dull, or something else?",
+      "patient": "it’s more like a tight feeling. Not really sharp or anything, just… like a pressure. It gets worse when I cough or try to take a deep breath, which is, really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "What makes the discomfort better or worse for you?",
+      "patient": "Well, I’ve tried resting, but it doesn’t really help much. It seems to get worse with, like, any activity or when I cough. I thought maybe changing positions would help, but, uh, it didn’t really make a difference.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like shortness of breath, dizziness, or feeling nauseous?",
+      "patient": "Yeah, I’ve definitely had shortness of breath, especially when I’m doing anything, like, even just walking around the house. And, I’ve been feeling kinda feverish with night sweats, which is. really uncomfortable. I don’t feel nauseous or anything, but I’ve had some body aches and a decreased appetite too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "Where exactly do you feel the chest tightness? Does it stay in one place or spread anywhere else?",
+      "patient": "I remember I need to grab some groceries after this appointment, maybe fruits and vegetables.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant",
+        "BERT": "Irrelevant",
+        "DistilBERT": "Irrelevant",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Irrelevant",
+        "Gemini-2.5-Flash": "Irrelevant",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Irrelevant"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you describe where exactly you feel the chest tightness?",
+      "patient": "Uh, it’s mostly in the center of my chest, I guess? It feels like a heavy pressure, and sometimes it radiates a bit, but it’s hard to say exactly where. It’s just, really uncomfortable and makes it hard to breathe deeply.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Vague",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Vague",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "What activities or movements make the chest tightness feel worse?",
+      "patient": "I think it gets worse with… maybe like, moving around or something? But I’m not really sure, it’s kind of hard to tell.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Vague",
+        "DistilBERT": "Vague",
+        "LSTM": "Vague",
+        "GPT-4o": "Vague",
+        "Gemini-2.5-Flash": "Vague",
+        "Mixtral-8x7B": "Vague",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever experienced chest tightness like this before?",
+      "patient": "No, I haven’t had anything like this before. This is, definitely new for me, and it’s really worrying. I’ve never had similar episodes, so I’m kinda anxious about what’s going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "Uh, no, I haven’t traveled recently. I’ve just been working at the car factory. But some of my coworkers have been sick, so I’m not totally sure if I might’ve been exposed to something there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you been in close contact with anyone who was sick recently?",
+      "patient": "I’m not really sure. Some of my coworkers have been sick, but I don’t know if I was in close contact with them or anything. It’s just. a bit concerning since I’ve been feeling unwell myself.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you smoke or use any recreational drugs?",
+      "patient": "No, I don’t smoke or use recreational drugs. I, drink wine a couple of nights a week, but that’s about it. I try to stay healthy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "How often do you drink alcohol, and how much do you usually have?",
+      "patient": "I usually drink wine, two to three nights a week. It’s not a lot, just, like, a glass or two, I guess? I try to keep it moderate.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yeah, I had ear tubes put in when I was a kid, but that’s about it. I haven’t had any other surgeries or anything major since then.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Does anyone in your family have a history of heart problems?",
+      "patient": "yeah, my dad had triple bypass surgery when he was 63. That’s the only major thing I know about in my family, but. it’s still a bit concerning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any allergies that cause you symptoms, like itchy eyes or a runny nose?",
+      "patient": "Yeah, I have environmental allergies that cause, seasonal itchy eyes and a runny nose. It’s mostly during certain times of the year, but right now, I don’t have any of those symptoms, just this cough and everything else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any calf pain or swelling, or have you been immobile recently?",
+      "patient": "No, I haven't had any calf pain or swelling, and I haven't been immobile recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent surgery, hospitalization, blood clots, cancer, or other medical conditions?",
+      "patient": "No, I haven't had any recent surgery or hospitalization, and I've never had blood clots, cancer, or any other medical conditions.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you take any regular medications?",
+      "patient": "No, I don't take any regular medications.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any headaches, body aches, or problems sleeping?",
+      "patient": "Yeah, I've had a mild pressure headache in the front of my head that's partly relieved by Advil. I started getting body aches last night, and I haven't been sleeping well.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Yeah, I've recently lost my sense of smell, but I haven't noticed any changes in my sense of taste.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any nasal congestion, runny nose, nausea, vomiting, diarrhea, or muscle weakness?",
+      "patient": "No, I haven't had any nasal congestion, runny nose, nausea, vomiting, diarrhea, or muscle weakness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Who do you live with, and is anyone else sick at home?",
+      "patient": "I live with my girlfriend and our four-year-old son, and neither of them has been sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "What is the plan moving forward?",
+      "patient": "The doctor recommended a COVID-19 test and advised me to self-isolate, wear a mask at home, avoid close contact with my family, and stay off work until the results are back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you measured your temperature at home?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed your oxygen level dropping?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Does the chest tightness improve if you lean forward?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Incomplete",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever been diagnosed with asthma?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed wheezing when you breathe?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Incomplete",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "Has the amount of sputum increased since the cough began?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you checked your blood pressure or heart rate since these symptoms started?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    }
+  ]
+}

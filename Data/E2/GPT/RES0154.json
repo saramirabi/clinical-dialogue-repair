@@ -1,0 +1,369 @@
+{
+  "filename": "RES0154",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been coughing for about four days now, and it's been producing this yellow-green sputum. Then, I started feeling short of breath yesterday, even at rest, which has me a bit worried. I also have a fever and have been experiencing chills and night sweats, but I haven't had any chest pain or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the shortness of breath? Is it constant or does it come and go?",
+      "patient": "It feels somewhat intermittent rather than fully constant, with episodes that come and go and vary in intensity, sometimes noticeable and other times quite mild or barely present.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you explain what you mean by \"flutter\" or \"can't catch my breath\"?",
+      "patient": "Um, when I say \"flutter,\" I mean it feels like there’s just this quick sensation of not getting enough air. Like, I take a breath and it's just not quite deep enough. And when I say I \"can't catch my breath,\" it’s more like I feel this sudden tightness, and I have to really focus on breathing deeply to feel okay again. It's a bit unsettling, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you rate the severity of your shortness of breath on a scale from 1 to 10?",
+      "patient": "I’d say it’s around a 6 or 7. It’s definitely concerning, especially since it’s been happening at rest, and I really have to think about my breathing sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes your shortness of breath better or worse?",
+      "patient": "Um, I haven't really noticed anything specific that helps or makes it worse. It seems to come and go on its own. Sometimes sitting up helps a bit, but other times, it doesn't seem to change much at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any other symptoms, like a cough or chest tightness, along with the shortness of breath?",
+      "patient": "Yeah, I’ve definitely had that cough, and it's been pretty persistent with the yellow-green sputum. Besides that, there's this discomfort when I take a deep breath, but no chest tightness or pain, thankfully. It really bothers me, though, especially with the shortness of breath on top of everything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any patterns with your cough, like certain times of day it’s worse?",
+      "patient": "Um, not really, to be honest. It feels pretty constant throughout the day. Sometimes it might seem a bit worse at night when I’m lying down, but I can't say there's a specific time when it's definitely worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue recently?",
+      "patient": "Yeah, I've definitely felt more tired than usual. I mean, I'm usually pretty active, but lately, I just feel like I need to rest a lot more. It’s sort of frustrating because I don't usually feel this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent illnesses or infections before this started?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections before this started. I’ve been feeling fine up until these last few days, so it kinda came out of nowhere.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any exposure to allergens or pollutants recently?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever had any allergies or asthma in the past?",
+      "patient": "I have never had any allergies or asthma in the past and have always been completely unaffected, but at the same time I do have significant allergies and a history of asthma with ongoing respiratory reactions.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you been exposed to any new environments or activities recently?",
+      "patient": "Um, no, not really. I’ve mostly just been at home and didn’t do anything out of the ordinary recently. I did see my grandchildren last week, but they were fine, so I don't think that triggered anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever smoked or been exposed to smoke in the past?",
+      "patient": "Um, I used to smoke a bit in my twenties, but that was a long time ago, like five years, and I don't smoke at all now. I don't have any exposure to smoke these days, so that’s not really an issue for me anymore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How has this respiratory issue affected your daily activities or routine?",
+      "patient": "Um, it’s definitely impacted my daily routine quite a bit. I’ve been feeling more tired and just less motivated to do things I usually enjoy, like going for walks or even just cleaning up around the apartment. I find myself needing to rest more often, and it can be pretty frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any specific activities that make your symptoms worse?",
+      "patient": "Um, not really any specific activities that I can think of. It just seems to happen on its own, but I do notice it gets a bit worse when I try to do things that require me to exert myself, like going up the stairs or even just walking around too much. It really takes it out of me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your sleep patterns since your symptoms started?",
+      "patient": "Oh, um, yeah, I have noticed some changes. I’ve been waking up more often at night, probably because of the coughing and feeling short of breath. It’s been a bit hard to get a good night’s sleep, and I feel like I’m tossing and turning a lot more than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any chest pain or discomfort during these episodes?",
+      "patient": "No, I haven't experienced any chest pain or discomfort during this. Thankfully, it's just been the shortness of breath and that discomfort when I take a deep breath, but no pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, I haven't really noticed any big changes in my appetite or weight. I still eat the same, but I just feel a bit less hungry sometimes since I've been feeling so tired. Nothing drastic though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any fever or chills before this episode started?",
+      "patient": "No, I haven’t had any fever or chills before this started. It all came on pretty suddenly with the coughing and everything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your mood or feelings since your symptoms began?",
+      "patient": "Um, yeah, I have noticed some changes. I've been feeling a bit more down and frustrated, especially since I’m not able to do the things I usually enjoy. It's just hard dealing with the cough and shortness of breath, and it kind of gets to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your social interactions or support since your symptoms began?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes. I haven't been able to see my friends as much, and I feel like I'm isolating myself a bit more because I just don’t have the energy to go out or do things. It’s kind of lonely, to be honest, and I miss hanging out and being active with my family and friends.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your breathing when you lie down or change positions?",
+      "patient": "Um, yeah, I have noticed that it does get a bit harder to breathe when I lie down. Sometimes I feel more short of breath in that position, and I find myself needing to prop myself up a bit with pillows to feel more comfortable. It’s definitely not easy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your skin or color of your lips or nails?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or the color of my lips or nails. They all seem pretty normal to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent changes in your living environment or home conditions?",
+      "patient": "Um, no, I haven't had any recent changes in my living environment or home conditions. Everything's pretty much the same as usual. Just my regular routine at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks since your symptoms began?",
+      "patient": "Um, yeah, definitely. I’ve found it harder to do my usual daily tasks, like cleaning or even cooking. I just feel so tired and short of breath that I need to take breaks more often, and it’s really frustrating because I like to stay active and keep things tidy around the apartment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing during physical activities like walking or climbing stairs?",
+      "patient": "Oh, um, yeah, I definitely notice that my breathing gets worse during physical activities like walking or climbing stairs. I really feel it then, and I have to slow down or take breaks because it just takes a lot out of me. It's kind of discouraging.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing when you laugh or talk?",
+      "patient": "Um, yeah, I have noticed that my breathing can get a bit worse when I laugh or talk too much. It feels like I get short of breath more easily during those times, and I have to be careful not to overdo it. It’s just another thing that adds to the frustration.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling anxious or stressed?",
+      "patient": "Um, yeah, I think I have noticed that my breathing gets a bit worse when I feel anxious or stressed. It's like the tightness comes back, and I have to really focus on my breathing to calm myself down. It can be pretty tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when you are eating or swallowing?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing when I'm eating or swallowing. It seems pretty normal during those times. It's mostly when I'm doing other things or just sitting around that I feel the shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to cold air or humidity?",
+      "patient": "Um, I don't know. I haven’t really paid attention to how my breathing reacts to cold air or humidity, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing during physical exertion, like climbing stairs or walking quickly?",
+      "patient": "Oh, um, yeah, I definitely notice that my breathing gets worse during physical exertion like climbing stairs or walking quickly. It really takes a toll on me, and I have to slow down or take breaks because it feels like I can't catch my breath. It's kind of discouraging.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling tired or resting?",
+      "patient": "Um, I haven't really noticed any big changes in my breathing when I'm just resting or feeling tired. It seems pretty similar to when I'm active. I feel short of breath at rest, but it's not like it gets worse or anything when I'm just sitting around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when exposed to strong odors or fumes?",
+      "patient": "Um, I don't know. I haven't really paid attention to how my breathing reacts to strong odors or fumes, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling unwell or sick?",
+      "patient": "Um, I don't really know. I haven't paid much attention to how my breathing feels when I'm unwell, to be honest. It's mostly been about how I've been feeling recently with this cough and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, not really. I think my hydration is about the same as usual. I try to drink enough water, but sometimes I feel a bit less thirsty with everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you received any antibiotics in the past six months?",
+      "patient": "No, I haven't received any antibiotics in the past six months.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you tell me about any medications you take for your hypercholesterolemia?",
+      "patient": "Oh, um, I take medication for my hypercholesterolemia, but I can't remember the exact names right now. I just know I'm supposed to take them regularly to keep my cholesterol levels in check. It's been a part of my routine for a while now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me the names of the medications you take for your hypercholesterolemia?",
+      "patient": "Um, I don't know the exact names right now. I just know I'm supposed to take them regularly, but I can't remember the specifics at the moment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you try to recall the names of the medications you take for your cholesterol?",
+      "patient": "Um, I don't know the exact names right now. I just know I'm supposed to take them regularly, but I can't remember the specifics at the moment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me the names of the medications you take for your cholesterol?",
+      "patient": "Um, I don't know the exact names right now. I just know I'm supposed to take them regularly, but I can't remember the specifics at the moment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "filename": "MSK0038",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 42,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you.",
+      "patient": "Hi Doctor. I've been having this pain in my left knee for about three or four months now. It's gotten worse lately, and now it really bothers me even when I'm just resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this pain?",
+      "patient": "It's a sharp, stabbing pain, especially when I'm running and my foot hits the ground. But even when I'm just sitting or lying down, it's a dull ache, about a 6 out of 10 on the pain scale.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did this pain first start?",
+      "patient": "It started about three to four months ago. It's been bothering me for a while, but it's really ramped up in the last few weeks.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Where exactly do you feel this pain in your knee?",
+      "patient": "It's mainly on the outside of my knee, just above where the joint bends. When you pressed there, that's where it really hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What makes the pain worse?",
+      "patient": "Well, running definitely makes it worse, and going up and down stairs is a real ... Standing up after I’ve been sitting for a bit…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "What makes the pain feel better?",
+      "patient": "Honestly, not much. Sometimes resting it helps a little with the dull ache, but nothing really makes the sharp pain go away, especially when I'm active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any swelling or redness around your knee?",
+      "patient": "No, I haven't noticed any swelling or redness. It's just the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you felt any numbness or tingling in your leg?",
+      "patient": "No, I haven't felt any numbness or tingling in my leg at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has your knee felt weak at all?",
+      "patient": "No, I haven't noticed any weakness in my knee. It just hurts a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How has this pain affected your daily activities?",
+      "patient": "Well, I was planning on going on a trip to the Grand Canyon next month, and I'm worried I won't be able to do all the hiking I wanted to. I saw a documentary about it the other day, and the views looked absolutely breathtaking, especially at sunrise.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Let's focus on how the pain affects what you do each day.",
+      "patient": "It's really starting to interfere with my daily walking, which is a bit concerning. I used to be able to walk around my neighborhood without any problems, but now even that can be uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "OC (Other-Correction)"
+    },
+    {
+      "turn": 12,
+      "doctor": "You mentioned daily walking is uncomfortable. What else is difficult?",
+      "patient": "Like I said, going upstairs and downstairs is really tough, and even just standing up from a chair is quite painful now. It’s getting harder to do everyday things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any problems with your knee before this?",
+      "patient": "No, this is the first time I've had any problems with my knee. I've always been pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have any other joint problems elsewhere?",
+      "patient": "No, I haven't had any problems with any other joints. It's just this left knee that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Is there any history of knee problems in your family?",
+      "patient": "My father has high blood pressure and high cholesterol, but he's never had any heart attacks or cancer, and my mother is perfectly healthy, as far as I know. My brother lives in another state and I don't talk to him much, but I don't think he's had any major health issues either, and my sister is always complaining about something, but it's usually just stress, nothing serious with her joints.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Did anyone in your family have knee issues?",
+      "patient": "No, not that I'm aware of. My father has some health issues, but nothing with his knees.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever injured your knee before?",
+      "patient": "No, I haven't injured my knee before this. It's always been fine until now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Are you taking any medications for the pain?",
+      "patient": "No, I'm not taking anything for the pain right now. I just have my regular multivitamin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any other health problems?",
+      "patient": "No, I don't have any other health problems that I know of. I'm generally a healthy person.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any injuries to other parts of your body?",
+      "patient": "No, I haven't had any injuries to other parts of my body recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any stiffness in your knee?",
+      "patient": "No, I haven't really noticed any stiffness. It's more of a sharp pain when I move it certain ways and a dull ache when it's just sitting there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any fever or felt unwell recently?",
+      "patient": "No, I haven't had any fever or felt unwell at all. I'm just dealing with this knee pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Are there any other symptoms you've noticed with your knee?",
+      "patient": "No, I don't think so. It's pretty much just the pain, and it's all localized to the outside of my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How does the pain feel when you move your knee?",
+      "patient": "When I move it while seated, like bending or straightening it, it doesn't really hurt. But when I try to stand up, or go up and down stairs, that's when I feel that sharp pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "What makes the pain better or worse when you're standing?",
+      "patient": "When I'm standing, going upstairs and downstairs is the worst. Standing up from sitting is also pretty painful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "When you move your leg, does it feel tight anywhere?",
+      "patient": "Well, when you tested my leg. the one where you moved it out to the side, my hip felt a bit tight. It wasn't really a sharp pain, though, more like a pulling sensation.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any other sensations in your hip or leg?",
+      "patient": "No, I haven't noticed any other sensations like that. It's just the pain in my knee and that tightness in my hip when you did that test.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any other symptoms with your knee?",
+      "patient": "No, I don't think so. It's pretty much just the pain, and it's all localized to the outside of my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "How does the pain affect your ability to walk now?",
+      "patient": "It's really starting to interfere with my daily walking, which is a bit concerning. I used to be able to walk around my neighborhood without any problems, but now even that can be uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Besides walking, what other daily activities are difficult?",
+      "patient": "Besides walking, going up and down stairs is really tough, and standing up from a chair is quite painful now. It's getting harder to do everyday things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has your knee pain stopped you from working or doing hobbies?",
+      "patient": "It hasn't stopped me from working, but it's definitely making my running, which is my main hobby, pretty miserable. I'm a bit worried about that Grand Canyon trip I mentioned too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your knee's appearance?",
+      "patient": "No, I haven't noticed any changes in its appearance. It just hurts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you tried anything to help with the pain?",
+      "patient": "Not really, no. I've tried resting it when I can, but it doesn't seem to make a big difference. Nothing has really helped the sharp pain when I'm active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you taken any medication for the pain?",
+      "patient": "No, I haven't taken anything for the pain itself. I'm just taking my regular multivitamin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you tried any other treatments for your knee?",
+      "patient": "No, I haven't tried any other treatments. Just resting it when I can, but that doesn't really do much for the sharp pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "To help me understand your knee better, have you noticed any stiffness in the morning?",
+      "patient": "No, I haven't really noticed any stiffness in the morning. It's more of a sharp pain when I move it certain ways and a dull ache when it's just sitting there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any swelling or warmth in the knee?",
+      "patient": "No, I haven't noticed any swelling or warmth in my knee. It's just the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has anything else changed with your knee?",
+      "patient": "No, I don't think so. It's pretty much just the pain on the outside, and it's been getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you tried any exercises for your knee?",
+      "patient": "No, I haven't tried any exercises for my knee. I'm not really sure what I should be doing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any clicking or popping in your knee?",
+      "patient": "No, I haven't noticed any clicking or popping in my knee. It's just the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you noticed any other sensations with your knee?",
+      "patient": "No, I don't think so. It's pretty much just the pain on the outside, and it's been getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Does anything else about your knee bother you?",
+      "patient": "No, I don't think so. It's pretty much just the pain on the outside, and it's been getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

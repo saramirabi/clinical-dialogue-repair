@@ -1,0 +1,793 @@
+{
+  "filename": "MSK0022",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 49,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me what's been bothering you.",
+      "patient": "Well, I've been having this joint pain and stiffness for a few months now, and it's just getting worse. It's mainly in my hands and feet, and it's really bothering me, especially in the mornings.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe the pain in your hands and feet?",
+      "patient": "It's mostly an achy pain, you know, but sometimes it gets really sharp when I move things. It's definitely worse in the morning, and that stiffness can last for over an hour, making it hard to even make a proper fist.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Where exactly in your hands and feet do you feel this pain?",
+      "patient": "It's mostly in the knuckles of my index, middle, and ring fingers on both hands, and the joints closer to my palm. In my feet, it's the big toe joints, especially the right one, and my right ankle too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "How does the pain feel in those joints?",
+      "patient": "It's a bit of an uncomfortable feeling, sort of a dull ache most of the time, but then it can flare up with movement, you know? It's hard to pinpoint exactly, but it's definitely there.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Correct",
+        "DistilBERT": "Vague",
+        "LSTM": "Vague",
+        "GPT-4o": "Vague",
+        "Gemini-2.5-Flash": "Vague",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "Does the pain spread anywhere else from those joints?",
+      "patient": "No, it seems to stay pretty much in those specific joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "What makes the pain better or worse?",
+      "patient": "Well, it's definitely worse in the morning, like I said, with that stiffness. And when I move my hands or feet a lot, the sharp pain can come back. Sometimes, if I rest for a while, it feels a little better, but then it comes back when I start moving again.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Too Much Information",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any swelling, warmth, or redness in those joints?",
+      "patient": "Yes, I have noticed some swelling, warmth, and redness over some of the joints in my hands.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in the joints further down your fingers?",
+      "patient": "No, I haven't noticed any pain or swelling in those joints, the ones at the very tips of my fingers. It's mostly the ones closer to my palm.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any problems with numbness or tingling?",
+      "patient": "No, I haven't had any numbness or tingling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any weakness in your hands or feet?",
+      "patient": "No, I haven't really noticed any muscle weakness. I can still extend my fingers and walk without a limp, so that's good.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "How has this pain affected your daily activities?",
+      "patient": "It really makes typing and doing other tasks with my hands difficult, especially first thing in the morning when everything is so stiff.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your ankles or feet besides the big toes?",
+      "patient": "Yes, my right ankle has been bothering me too, along with the big toe joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your ankles or feet besides the big toes?",
+      "patient": "Yes, my right ankle has been bothering me too, along with the big toe joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in the joints further down your fingers?",
+      "patient": "No, I haven't noticed any pain or swelling in those joints, the ones at the very tips of my fingers. It's mostly the ones closer to my palm.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any other joint pain besides your hands and feet?",
+      "patient": "No, it's mostly just my hands and feet, and that right ankle.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any problems with your vision or hearing?",
+      "patient": "No, I haven't had any issues with my vision or hearing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any night sweats or weight loss?",
+      "patient": "No, I haven't had any night sweats. I guess I haven't been eating as much lately, so I've lost a little weight, but it's not significant.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any skin rashes elsewhere on your body?",
+      "patient": "No, I haven't noticed any skin rashes anywhere else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any breathing or heart problems?",
+      "patient": "No, I haven't had any trouble with my breathing or my heart.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent illnesses, like a cold or flu?",
+      "patient": "No, I haven't had any recent illnesses.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any problems with your bowels or urination?",
+      "patient": "No, I haven't had any problems with my bowels or urination.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any joint problems in the past?",
+      "patient": "No, I haven't had any joint problems before this. This is all new to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever injured your hands or feet before?",
+      "patient": "No, I can't recall ever injuring my hands or feet before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any family members with similar joint problems?",
+      "patient": "No, I don't think so. My mom has a thyroid problem, and my cousin has type 1 diabetes, but no one in my family has had issues like this with their joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you ever had any joint deformities?",
+      "patient": "No, I haven't noticed any deformities.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever taken any medications for your pain?",
+      "patient": "No, I haven't. I've just been trying to manage with rest and figuring out what makes it worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any lumps or bumps near your joints?",
+      "patient": "No, I haven't noticed any lumps or bumps near my joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you been diagnosed with any other medical conditions?",
+      "patient": "Yes, I have hypothyroidism, which I think is Hashimoto's, and I take Synthroid for it. I also have high blood pressure, and I'm on an ACE inhibitor for that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever had any allergies to medications?",
+      "patient": "No, I don't have any known drug allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any surgeries or been in the hospital before?",
+      "patient": "No, I haven't had any surgeries or been in the hospital before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "How often does your pain change from day to day?",
+      "patient": "It varies, you know? Some days are better than others, but it seems to get worse if I overdo it, and then it's bad for a couple of days.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "How much do you typically move around in a day?",
+      "patient": "Oh, you know, I'm pretty active around the house, with my daughter and everything. I work as an administrator, so I'm mostly at a desk, but I do walk around the office. I guess I move around a fair bit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any stiffness in your ankles or feet?",
+      "patient": "Yes, my right ankle feels stiff, especially in the morning, along with my big toe joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in the joints of your wrists?",
+      "patient": "No, I haven't noticed any changes in my wrists. It's mainly my hands and feet.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 35,
+      "doctor": "On a scale of one to ten, how would you rate your pain?",
+      "patient": "The pain is usually around a 6 out of 10, but it can be worse on some days than others.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you tell me more about the days when it's worse?",
+      "patient": "Well, on those worse days, the pain is much more intense, like a throbbing ache that doesn't really let up. The stiffness is also much harder to get through, and it takes longer to even start moving my hands and feet properly. It's just really frustrating when it's like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you show me how much you can move your fingers when it's stiff?",
+      "patient": "Okay, well, when it's really stiff, like in the morning, it's hard to even bend them fully. See? I can't really make a complete fist. I can move them, but it's stiff and hurts a bit. Once I get going, it gets a little better, but not completely.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you been diagnosed with any other health conditions?",
+      "patient": "Yes, I have hypothyroidism, which I think is Hashimoto's, and I take Synthroid for it. I also have high blood pressure, and I'm on an ACE inhibitor for that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 39,
+      "doctor": "Is there any history of autoimmune conditions in your family?",
+      "patient": "No, I don't think so. My mom has a thyroid problem, and my cousin has type 1 diabetes, but no one in my family has had issues like this with their joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 40,
+      "doctor": "Who do you live with at home?",
+      "patient": "I live with my husband and our 4-year-old daughter.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 41,
+      "doctor": "How does your work as an administrator affect your hands?",
+      "patient": "It really makes typing and doing other manual tasks difficult, especially in the morning when my hands are so stiff and painful. It's quite frustrating, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you noticed any changes in your fingernails?",
+      "patient": "No, I haven't noticed any changes in my fingernails.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 43,
+      "doctor": "Can you tell me more about how the pain changes from day to day?",
+      "patient": "It varies, you know? Some days are better than others, but it seems to get worse if I overdo it, and then it's bad for a couple of days.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 44,
+      "doctor": "Can you show me how much you can extend your fingers?",
+      "patient": "Oh, extending them is usually okay. See? I can straighten them out pretty well, though it might feel a little stiff sometimes. It's the bending them and making a fist that's the real problem.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 45,
+      "doctor": "Have you had any other medical conditions diagnosed?",
+      "patient": "Yes, I have hypothyroidism, which I think is Hashimoto's, and I take Synthroid for it. I also have high blood pressure, and I'm on an ACE inhibitor for that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 46,
+      "doctor": "Is there any family history of rheumatoid arthritis?",
+      "patient": "No, I don't think so. My mom has a thyroid problem, and my cousin has type 1 diabetes, but no one in my family has had issues like this with their joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 47,
+      "doctor": "Do you smoke or drink alcohol?",
+      "patient": "I quit smoking about four years ago, after smoking a little bit for a while. And I rarely drink alcohol.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 48,
+      "doctor": "How long does the stiffness typically last each morning?",
+      "patient": "The morning stiffness can last for over an hour, sometimes even longer. It's really quite a while.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 49,
+      "doctor": "Have you had any recent blood tests done?",
+      "patient": "No, I haven't had any blood tests done recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "filename": "MSK0014",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 38,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, doctor, my right knee has been really bothering me for about five days now. It's gotten pretty painful, swollen, and looks red, and it feels warm to the touch.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this pain?",
+      "patient": "It's a stabbing kind of pain. It gets a lot worse when I try to move it, and it seems to come and go in how bad it is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does the pain spread anywhere else?",
+      "patient": "No, it pretty much just stays right there in the knee, mostly.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "What makes the pain worse or better?",
+      "patient": "Like I said, moving it definitely makes it worse. I haven't found anything that really makes it better, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling or redness around the knee?",
+      "patient": "Yes, the doctor mentioned that already. My right knee is definitely swollen and red, and it feels warm too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any numbness or weakness in your leg?",
+      "patient": "No, I haven't noticed any numbness or weakness in my leg at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How has this knee problem affected what you do each day?",
+      "patient": "It's really making it hard to get around. I'm walking with a limp, and it hurts to even just put weight on it. I've had to cut back on a lot of things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any problems with other joints?",
+      "patient": "No, it's just this right knee that's been acting up. The usual arthritis pain in my other knee and hips is still there, but this is something new and much worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any injuries to this knee before?",
+      "patient": "No, I haven't had any injuries to this knee before. It's just been the usual osteoarthritis pain until this started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any joint problems in the past?",
+      "patient": "Yeah, I've got osteoarthritis in both my knees and my hips. It's been there for a while, but this new problem in my right knee is much worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any injections in this knee recently?",
+      "patient": "Yes, actually. I had a steroid injection in that knee about a week ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fever or chills with this?",
+      "patient": "No, I haven't had any fever or chills with this. I'm a bit worried about it, but no fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any other symptoms with your knee?",
+      "patient": "No, I don't think so. It's just the pain, swelling, redness, and warmth in that knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you taken any medication for this knee pain?",
+      "patient": "Yes, I've been taking some over-the-counter painkillers, you know, the usual stuff. But honestly, they don't seem to be doing much for this stabbing pain. I also take furosemide for my heart condition and ramipril, and aspirin, which I've been on for years since my heart attack, and I’m supposed to take it daily, and I do, but this knee pain is something else entirely, and it’s definitely not helping.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "What over-the-counter painkillers have you tried?",
+      "patient": "Oh. just the regular stuff you can get at the pharmacy. I don't recall the exact names, but I've tried a couple of different kinds.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you name any of the painkillers you've tried?",
+      "patient": "Oh. I don't really remember the exact names. Just whatever I can grab from the shelf at the drugstore when I go. They haven't been much help, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Could you tell me more about what you've tried?",
+      "patient": "I don't know the exact names, doctor. Just whatever is available without a prescription. They really haven't been doing much for this pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 18,
+      "doctor": "Is there anything you remember about them?",
+      "patient": "No, not really. I just grab whatever's available. They haven't been very effective anyway.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you tried any pain relievers with \"acetaminophen\" in them?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you tried anything stronger than over-the-counter medications?",
+      "patient": "No, doctor, I haven't. I've just been sticking to what I can get without a prescription.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "Yes, I do. I have a penicillin allergy. I'm not entirely sure what happened, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Is there anything else you've noticed about your knee?",
+      "patient": "No, It's just the pain, swelling, redness, and warmth in that knee. It's really been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any fevers or chills recently?",
+      "patient": "No, I haven't had any fever or chills with this. I'm a bit worried about it, but no fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your appetite or weight?",
+      "patient": "No, I haven't noticed any changes in my appetite or weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any other medical problems recently?",
+      "patient": "No, not really. It's just been this knee acting up, and that's been more than enough to deal with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "What other medical conditions do you have?",
+      "patient": "Well, doctor, I have high blood pressure, and I've had a heart attack before, which led to some heart failure. I also have osteoarthritis in both my knees and hips. And, uh, I'm quite overweight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any other health problems I should know about?",
+      "patient": "No, I don't think so. Just the things we've already talked about, like the high blood pressure and my heart condition, and the arthritis.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any family history of joint problems?",
+      "patient": "No, not that I know of. My dad and brother both had heart problems, but I'm not aware of any family history of joint issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you smoke or drink alcohol?",
+      "patient": "I used to smoke quite a bit, for about 30 years, but I quit after my heart problems. I do have a few beers most nights, maybe three or four.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any history of gout or similar conditions?",
+      "patient": "No, I don't have any history of gout or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any surgeries on your knee before?",
+      "patient": "No, I haven't had any surgeries on this knee before. Just the osteoarthritis.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had surgery on any other joints?",
+      "patient": "No, I haven't had surgery on any other joints. Just the usual arthritis stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you ever had a joint replaced?",
+      "patient": "No, I haven't had any joint replacements.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you ever had a joint aspiration or fluid drained from your knee?",
+      "patient": "No, I haven't. This is the first time anything like this has happened with my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent falls or injuries?",
+      "patient": "No, I haven't had any falls or injuries. It's just been the osteoarthritis pain until this started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "To help me understand your knee better, can you tell me about your usual arthritis pain?",
+      "patient": "Well. it's usually a dull ache, mostly. It gets worse when I've been on my feet too long or when the weather changes. It's just the typical stiffness and discomfort you'd expect with arthritis, nothing like this sharp, stabbing pain I'm having now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any other changes in your knee since this started?",
+      "patient": "No, not really. It's just the pain, swelling, and warmth that's been bothering me. It's pretty much been that way for the last five days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any other medical issues recently?",
+      "patient": "No, not really. It's just been this knee acting up, and that's been more than enough to deal with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

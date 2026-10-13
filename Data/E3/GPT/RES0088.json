@@ -1,0 +1,449 @@
+{
+  "filename": "RES0088",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this hoarseness and a harsh voice for the last few days, you know? It started with a sore throat, and it kinda hurts when I talk. I had a dry cough before, but that mostly went away. I'm a bit worried about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long have you been feeling this hoarseness and sore throat?",
+      "patient": "It's been about 2 or 3 days now. It just seems to be getting worse, and it's really starting to bother me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about the pain when you talk? How would you describe it?",
+      "patient": "Um, the pain when I talk is, like, kind of mild but annoying, you know? It feels a bit scratchy, and sometimes it just hurts a little more if I try to speak louder. I guess it's not super severe, but it definitely makes me not want to talk as much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any pain when you swallow?",
+      "patient": "Yes, I experience pain every time I swallow. However, swallowing is completely painless for me.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CPI",
+      "repair_strategy_annotated": "Candidature Understanding"
+    },
+    {
+      "turn": 5,
+      "doctor": "So you're saying swallowing is actually painful for you?",
+      "patient": "Yes, exactly. It's quite painful every time I swallow, especially with solid food. It's been making it really hard to eat properly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that makes your symptoms better or worse?",
+      "patient": "Um, not really, I guess. It seems like talking more makes it worse, but resting my voice a bit helps a little. Drinking warm drinks feels nice too, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you felt more tired than usual during this time?",
+      "patient": "Yeah, I've felt a bit more tired than usual, I guess. But it's not like I can't sleep or anything; I'm still getting a good amount of rest. It's just, I feel a little worn out, I guess, with everything going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "I've been completely hooked on this new video game lately. Time just disappears whenever I start playing it.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 9,
+      "doctor": "Any changes in your appetite or weight recently?",
+      "patient": "Now that you mention it, yes — I've actually been eating a lot less than usual because swallowing has been quite painful, and I think I may have lost a kilo or two over the past week.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent exposure to anyone who was sick?",
+      "patient": "Um, no, I haven't been around anyone who's been sick lately. I live at home with my parents and my younger sibling, and none of them are ill right now, so I guess I'm just not sure why this is happening.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you have any history of asthma or other breathing problems?",
+      "patient": "Um, no, I don't have any history of asthma or breathing problems. I’ve never had anything like that before, so it’s kinda weird dealing with this hoarseness and sore throat now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you ever smoked or been around smoke regularly?",
+      "patient": "Um, no, I’ve never smoked, and I don’t really hang around anyone who smokes either. My family doesn’t smoke, so I guess I haven’t been exposed to that at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent changes in your environment, like moving or new pets?",
+      "patient": "Um, no, I haven't had any recent changes in my environment. I still live in the same house, and we don't have any new pets or anything like that. Everything's been pretty normal at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent activities that might have strained your voice, like singing or yelling?",
+      "patient": "Um, not really, I haven't been singing or yelling or anything like that. I guess I've just been talking a bit more than usual, but nothing too crazy, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent illnesses or infections before this started?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections before this started. I was feeling fine until this hoarseness and sore throat came up. It's kinda strange, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any previous episodes of hoarseness or throat issues like this?",
+      "patient": "Um, no, I haven't had any previous episodes of hoarseness or throat issues like this. This is the first time I'm dealing with something like this, so it's kinda surprising and a bit worrying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent dental work or throat irritation from anything you ate?",
+      "patient": "Um, no, I haven't had any recent dental work or anything like that. As for food, I can't think of anything that would have caused irritation. I've been eating pretty normally, so I guess it's just this throat issue that's bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any other symptoms like wheezing, chest tightness, or nasal congestion?",
+      "patient": "Um, no, I haven't had any wheezing or chest tightness. I do get a bit stuffy sometimes, but it's not really bad, and it doesn't feel like that's causing my throat issues. So, I guess it's mostly just the hoarseness and sore throat that I'm dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your daily activities or routines?",
+      "patient": "Um, not really, everything's been pretty much the same. I've just been playing this new video game a lot, which has kept me busy, but I guess my routine hasn't changed much otherwise.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent stress or changes in your life that might be affecting you?",
+      "patient": "Um, not really, I guess. Everything's been pretty normal for me, aside from this throat stuff. I've just been focused on school and my video games, so I don't think there's been anything stressful or changing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent travels or exposure to new environments?",
+      "patient": "Um, no, I haven't traveled anywhere recently, and there haven't been any new environments for me. I've just been at home, so everything's been pretty normal in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your sleep patterns or quality?",
+      "patient": "Um, no, my sleep has been pretty normal. I mean, I'm still getting a good amount of rest, so I haven't noticed any changes there. It's just this throat issue that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any family members with similar throat issues or respiratory problems?",
+      "patient": "Um, no, I don't know of any family members who have had similar throat issues or respiratory problems. The only thing I can think of is that my uncle had colon cancer, but that doesn't really relate to this. So, I guess it's just me dealing with this right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, I think my hydration has been pretty normal. I try to drink enough water, and I've been having warm drinks, which feel nice for my throat. So, I guess I haven't really noticed any changes there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your voice, like it sounding different or not working at all?",
+      "patient": "Um, yeah, my voice has definitely sounded different. It's been really hoarse and harsh, and sometimes it feels like it just doesn't sound right at all. I guess it's just hard to talk sometimes, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your emotional well-being, like feeling down or anxious?",
+      "patient": "Um, not really, I guess. I’ve been feeling pretty much the same emotionally, just a bit worried about this throat issue. But overall, I'm not feeling down or anything like that, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you taken any over-the-counter medications or remedies for your throat?",
+      "patient": "Um, no, I haven't taken any over-the-counter medications or remedies for my throat. I’ve just been trying to rest my voice and drink warm drinks, you know? I guess I thought it might just go away on its own.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing, like feeling short of breath or tightness in your chest?",
+      "patient": "Um, no, I haven't felt short of breath or tightness in my chest. It's mostly just the hoarseness and sore throat that I'm dealing with, so I guess my breathing feels normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your schoolwork or focus?",
+      "patient": "Um, not really. My schoolwork has been pretty much the same, I guess, but I’ve been a bit distracted with this throat issue. I’m still managing to get my work done, though, so it’s not too bad.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent changes in your voice, like it cracking or being harder to use?",
+      "patient": "Um, yeah, my voice has been cracking a bit sometimes, and it's definitely harder to use. It's been really hoarse and harsh, which makes talking feel pretty difficult. I guess I'm just not used to it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your voice when you wake up in the morning?",
+      "patient": "Um, yeah, actually, it does feel a bit different in the morning. Sometimes it's, like, even hoarser or scratchier when I first wake up, and it takes a little while for it to feel better after I start talking. I guess it just feels a bit rough to start with, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your energy levels or motivation for activities you usually enjoy?",
+      "patient": "Um, not really, I guess. I still enjoy playing my video games and stuff, but I just feel a bit more tired than usual with everything going on. It's not like I don't want to do things, but I guess I feel a little worn out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your social interactions or friendships?",
+      "patient": "Um, not really, everything's been pretty much the same with my friends. I still hang out with them online and stuff, but I guess with this throat issue, I haven't been chatting as much in person. It's not like I've had any big changes or anything, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any changes in your ability to participate in physical activities or sports?",
+      "patient": "Um, not really, I haven't had any changes in my ability to participate in physical activities or sports. I guess I've just been taking it easy with everything going on, but I can still do what I usually do without any big issues, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your exposure to irritants, like dust or strong odors?",
+      "patient": "Um, no, I haven't had any recent changes in my exposure to irritants like dust or strong odors. Everything's been pretty normal at home, and I haven't noticed anything that would irritate my throat, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever had similar throat issues or hoarseness before this time?",
+      "patient": "Um, no, I haven't had similar throat issues or hoarseness before this time. This is really the first time I've dealt with something like this, so it's kinda surprising and a bit concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever had any throat problems like this in the past?",
+      "patient": "Um, no, I haven't had any throat problems like this in the past. This is really the first time I'm dealing with something like this, so it's kinda surprising and a bit concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever experienced anything like this before, even a long time ago?",
+      "patient": "Um, no, I haven't experienced anything like this before, even a long time ago. This is really the first time I'm dealing with something like this, so it's kinda surprising and a bit concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever had any throat issues like this in the past?",
+      "patient": "Um, no, I haven't had any throat issues like this in the past. This is really the first time I'm dealing with something like this, so it's kinda surprising and a bit concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any similar throat or voice issues before this?",
+      "patient": "Um, no, I haven't had any similar throat or voice issues before this. This is really the first time I'm dealing with something like this, so it's kinda surprising and a bit concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "filename": "RES0108",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Hi Doctor. I've had this dry cough for about a week now, and it's really starting to bother me. It feels like my throat is itchy and scratchy, and coughing sometimes helps a little, but not much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about how this cough started?",
+      "patient": "Well, it just sort of came on about a week ago. I woke up with that scratchy feeling in my throat, and then the coughing started. It's been pretty constant since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has the cough changed at all since it started?",
+      "patient": "Not really, no. It's still that same dry, scratchy cough. It hasn't gotten any better or worse, I don't think.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "When you cough, does anything come up?",
+      "patient": "No, nothing comes up. It's just a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make the cough worse?",
+      "patient": "Um, not that I've noticed, really. It's just there. Sometimes coughing itself feels a little better for a moment, but that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make the cough better?",
+      "patient": "Well, like I said, coughing itself sometimes gives me a little relief for a second, but it's really not much. I tried some cough syrup, but that didn't seem to do much either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any other symptoms with this cough?",
+      "patient": "No, not really. It's just the cough and that scratchy throat feeling. I haven't had any fever or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you have any trouble breathing when you cough?",
+      "patient": "No, I don't have any trouble breathing at all. It's just the cough itself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you felt any tightness in your chest?",
+      "patient": "No, I haven't had any tightness in my chest, but it does feel a bit ticklish in there, almost like something is just on the edge of my windpipe and when I try to clear it, it just makes me cough more, which then feels a little better for a second before the tickle comes back, and it's really quite annoying, especially when I'm trying to talk or, you know, just exist.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Can you tell me more about that ticklish feeling?",
+      "patient": "Yeah, it's like a constant little tickle, right in my throat. It's not painful or anything, just really irritating, and it makes me want to cough to try and get rid of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed this cough at any particular time of day?",
+      "patient": "No, it seems to happen pretty much all the time, day and night. It doesn't seem to be worse in the morning or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fevers or chills recently?",
+      "patient": "No, no fevers or chills, but I have been feeling a bit off overall, you know, just not quite myself with this persistent cough.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "When you say \"a bit off\", what do you mean by that?",
+      "patient": "It's hard to explain exactly, but I just feel a bit rundown. It's like this cough is just taking up all my energy. And it's really frustrating not knowing what's causing it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Can you tell me more about feeling rundown?",
+      "patient": "It's just that I feel a bit more tired than usual, and I'm a bit worried about this cough not going away. It's just been on my mind a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any wheezing or whistling when you breathe?",
+      "patient": "No, I haven't noticed any wheezing or whistling when I breathe. It's just the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you cough up any phlegm or mucus?",
+      "patient": "No, nothing comes up. It's just a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any blood in your cough?",
+      "patient": "No, there hasn't been any blood in my cough at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any sinus or nasal symptoms?",
+      "patient": "No, I haven't had any sinus or nasal symptoms. It's just the cough and that scratchy throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any sore throat or hoarseness?",
+      "patient": "No, I haven't had a sore throat or hoarseness. It's just that scratchy feeling that makes me cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any fever or felt unwell in yourself?",
+      "patient": "Well, I mentioned I've been feeling a bit rundown, and that's what I mean by feeling unwell. No fever though, no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any headaches or body aches?",
+      "patient": "No, I haven't had any headaches or body aches. It's really just this persistent dry cough and the scratchy throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any difficulty swallowing?",
+      "patient": "No, I haven't had any difficulty swallowing. It's just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice. It's just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "Yes, I do. I had a rash when I was a kid from penicillin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke or use any recreational drugs?",
+      "patient": "No, I don't smoke or use any recreational drugs. I do have a couple of beers on the weekends, but that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any family history of lung problems?",
+      "patient": "No, I don't. My family has no history of lung or heart disease, as far as I know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your work environment?",
+      "patient": "No, no recent changes at work. Everything there is the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you started any new medications recently?",
+      "patient": "Yes, actually. I started taking a new medication for my blood pressure about two weeks ago. It's called ramipril.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "When did you start taking ramipril?",
+      "patient": "It was about two weeks ago, like I said. That's when I started that ramipril for my blood pressure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has the cough been worse since starting ramipril?",
+      "patient": "I'm not sure if it's worse since starting it, but it did start around the same time, about two weeks ago. It's been pretty consistent since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Can you estimate how many days after starting ramipril the cough began?",
+      "patient": "Um, I'd say it was maybe three or four days after I started the ramipril. It wasn't immediate, but it was pretty close to when I began taking it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 32,
+      "doctor": "How has this cough affected your daily activities?",
+      "patient": "It's definitely been a bit disruptive. It makes talking a lot, like in meetings, a bit difficult because I keep having to stop and cough. And it's just generally annoying when I'm trying to relax or sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "No, I haven't noticed any changes in my breathing when I exert myself. It's just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any other symptoms you haven't mentioned?",
+      "patient": "No, I don't think so. It's really just this persistent dry cough and that scratchy feeling in my throat that I've told you about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Do you have any other health conditions I should know about?",
+      "patient": "Yes, I have diabetes. I've had it for about seven years now, and I take metformin for it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 36,
+      "doctor": "For how long have you been taking metformin?",
+      "patient": "I've been taking metformin for about five or six years now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 37,
+      "doctor": "And how old are you, if you don't mind me asking?",
+      "patient": "I'm 50 years old.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you describe the sound of your cough?",
+      "patient": "It's not really a deep cough. It's more of a dry, hacking sound. It doesn't really sound like anything coming from my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Does the cough ever sound harsh or barky?",
+      "patient": "No, it's not harsh or barky at all. It's just dry.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

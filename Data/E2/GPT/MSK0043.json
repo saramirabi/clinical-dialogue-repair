@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0043",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I have this really severe pain in my left knee that just started a few hours ago. It's like a stabbing pain, and my knee is all swollen, red, and warm. I can’t really move it at all, and it really hurts when I try to put weight on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you rate your pain on a scale from 1 to 10?",
+      "patient": "I’d say it’s about a 9 out of 10. It really hurts, like, a lot, especially when I try to move it or put any pressure on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about when the pain started and how it has changed since then?",
+      "patient": "Um, it started just a few hours ago, like, really suddenly. One minute I was fine, and then all of a sudden, my knee just started hurting a lot. The pain has stayed pretty much the same since then, just really intense and sharp. It hasn’t gotten any better at all, and I can't do anything without it hurting more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes the pain better or worse?",
+      "patient": "Um, not really, everything seems to make it worse. Like, even just moving it a little bit or putting any weight on it hurts a lot. I guess sitting still helps a tiny bit, but I can’t really do much without pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling or changes in color around the knee?",
+      "patient": "Yeah, definitely. My knee is really swollen, and it looks pretty red. It's super warm to the touch too, which is, like, kinda concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any numbness, weakness, or other unusual sensations in your leg?",
+      "patient": "Well, I haven't really felt any numbness or weakness, but I did have a dream last night that I was running a marathon, which is wild because I barely run at all! And speaking of dreams, I used to have this huge collection of action figures when I was a kid, like all the superheroes and stuff, and I would organize them by their powers, which was really fun but kind of unrelated, right?",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "I’m sorry, could you share more about any numbness or weakness in your leg?",
+      "patient": "Um, no, I haven't felt any numbness or weakness in my leg. It’s just the pain in my knee that’s really bothering me. I’m just trying to focus on that right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous knee injuries or problems before this episode?",
+      "patient": "No, I haven't had any knee injuries or problems before this. This just came out of nowhere. It's really frustrating because I was fine earlier today.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any other symptoms, like fever or chills, along with the knee pain?",
+      "patient": "Um, I’ve been feeling a bit feverish today, but I haven’t had any chills or anything like that. It's just this knee pain that’s really got me worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your daily activities due to the knee pain?",
+      "patient": "Yeah, definitely. I can’t do much of anything right now because of the pain. Just getting around the house is hard, and I need help to move or even get up from my chair. It’s really frustrating because I’m used to being more active, and now I just feel stuck.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any previous joint problems or family history of joint issues?",
+      "patient": "I can’t recall any previous joint problems or clear family history of joint issues, but I’m not entirely sure and the details are a bit unclear or hard to remember.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Um, I don't really know about any joint issues in my family. It's not something we've really talked about. But I do remember my uncle with those coins, and, uh, that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent infections or illnesses before this knee pain started?",
+      "patient": "No, I haven’t had any recent infections or illnesses at all and I’ve been completely well, but I did have a recent infection/illness that clearly started right before the knee pain and has been ongoing and affecting me significantly.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Uh, no, I haven't had any recent infections or illnesses, just that cold last winter, but that's, like, a while ago now. I’m just really focused on this knee pain right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any surgeries or hospitalizations in the past?",
+      "patient": "Um, no, I haven't had any surgeries or hospitalizations in the past. It's just been, like, the knee pain and some other stuff, but nothing that required being in the hospital.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you been taking any medications for your knee pain or other conditions recently?",
+      "patient": "Um, no, I haven't been taking any medications specifically for my knee pain. I do take metformin for my diabetes, but that’s about it. I just didn’t think to take anything for my knee since it started so suddenly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your overall health or lifestyle?",
+      "patient": "Um, not really any big changes lately. I mean, my diabetes has been a bit hard to manage, but it's pretty much the same as it’s been for a while. I do use opioids sometimes, but I haven’t changed anything about that either. It's just this knee pain that's throwing everything off for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any significant stress or changes in your routine recently?",
+      "patient": "Um, not really. My daily routine has been pretty much the same, but dealing with this knee pain is definitely stressful. It's just hard not being able to do what I usually do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent travel or exposure to anyone who was sick?",
+      "patient": "Um, no, I haven't traveled anywhere recently, and I haven't been around anyone who was sick either. It's just this knee pain that came out of nowhere, so I’m not sure what’s going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent changes in your weight or appetite?",
+      "patient": "Um, not really, I haven’t noticed any big changes in my weight or appetite lately. I've been eating about the same, but with this knee pain, I haven’t been feeling great overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent injuries or falls that might have affected your knee?",
+      "patient": "Um, no, I haven't had any recent injuries or falls that might have affected my knee. This just started all of a sudden, so I don't really know what caused it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your sleep patterns or energy levels?",
+      "patient": "Um, not really, I haven't noticed any big changes in my sleep patterns or energy levels. I've been a bit more tired lately with the pain, but it's hard to say if that's because of the knee or something else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you experienced any changes in your ability to perform daily tasks or hobbies?",
+      "patient": "Yeah, definitely. I can’t really do much of anything right now because of the knee pain. Simple things like getting up from my chair or moving around the house are really hard, and it's just really frustrating because I usually like to stay active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your mood or feelings since the knee pain started?",
+      "patient": "Um, yeah, I have. I’ve been feeling pretty down and frustrated since this knee pain started. It’s just really hard not being able to do things I used to enjoy, and I’m a bit worried about what’s going on with my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your social support or relationships?",
+      "patient": "Um, not really. My parents are around, so I have their support, but I haven’t really been hanging out with anyone else lately because of the pain. It’s just been hard to keep up with friends when I can’t move around much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to manage your diabetes since the knee pain started?",
+      "patient": "Um, not really any big changes in managing my diabetes since the knee pain started. I mean, it’s been a bit harder to keep everything in check with the pain and not being active, but I’m still trying to stick to my routine as best as I can. It's just, like, a lot to handle right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your sleep quality since the knee pain started?",
+      "patient": "Um, I haven't really noticed any big changes in my sleep quality since the knee pain started. I’ve been a bit more restless because of the pain, but it's hard to say if that's really affecting my sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your ability to care for yourself or manage daily tasks?",
+      "patient": "Yeah, it's definitely been harder for me to take care of myself and manage daily tasks since this knee pain started. Just simple things like getting up, moving around, or even doing chores are really tough right now. It's frustrating because I usually handle everything on my own, and now I feel a bit stuck.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your support system or help at home?",
+      "patient": "Um, not really. My parents are around to help me out, but I haven't really been getting support from anyone else lately because of the pain. It's just hard to feel like I’m relying on them more than I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to participate in activities you enjoy?",
+      "patient": "Um, yeah, definitely. I can’t really participate in any activities I enjoy right now because of the knee pain. I used to like going for walks or even just hanging out with friends, but now it's really tough to do anything without it hurting. It’s just really frustrating to feel so limited.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any previous health issues or conditions that might relate to this knee pain?",
+      "patient": "Um, no, I haven't really had any previous health issues or conditions that relate to this knee pain. This just came out of nowhere. It's really frustrating because I was fine before today.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your skin or any rashes since the knee pain started?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes since the knee pain started. It's just the knee that's been a problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your bowel or urinary habits?",
+      "patient": "Um, no, I haven’t had any recent changes in my bowel or urinary habits. Everything seems pretty normal in that regard. It's just really this knee pain that's got me concerned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent changes in your work or daily routine due to the knee pain?",
+      "patient": "Um, yeah, definitely. I can’t really do much of anything right now because of the knee pain. My daily routine is all messed up, and I need help with simple tasks, which is really frustrating because I'm used to being more independent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your appetite or weight since the knee pain started?",
+      "patient": "Um, not really, I haven’t noticed any big changes in my appetite or weight since the knee pain started. I've been eating about the same, but with everything going on, I'm just not feeling great overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you taken any medications, like opioids, for your pain recently?",
+      "patient": "Um, yeah, I’ve used opioids for pain, but I haven't taken any specifically for my knee pain since it just started a few hours ago. The last time I used them was two days ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any issues with infections or skin problems in your legs before this knee pain?",
+      "patient": "Um, yeah, I’ve had recurrent cellulitis in my lower extremity before, but it was treated outpatient, and the last time was, like, six months ago. Other than that, I haven’t really had any skin problems or infections in my legs before this knee pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me about any past health issues, especially regarding your diabetes management?",
+      "patient": "Um, well, my diabetes has been pretty hard to manage sometimes, especially lately. I’ve been on metformin, but it’s been poorly controlled. I just struggle to keep everything in check, especially with this knee pain making it harder to be active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever used intravenous opioids or other substances in the past?",
+      "patient": "Um, yeah, I have used intravenous opioids in the past. It's been a part of my life for a while, but I've been trying to manage things better now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had hepatitis C or any other related health issues from your past substance use?",
+      "patient": "Um, yeah, I had hepatitis C, but I got treated for it about two years ago. It was likely from using intravenous opioids back in the day. Luckily, I’m clear now, but it wasn’t easy dealing with that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

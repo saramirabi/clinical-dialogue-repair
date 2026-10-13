@@ -1,0 +1,449 @@
+{
+  "filename": "RES0202",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you lately.",
+      "patient": "Well, he's had this dry cough, you know, for a few days now. It started Wednesday evening and it's just been getting worse. He's also been pretty tired and a bit warm.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when this cough started?",
+      "patient": "It began on Wednesday evening, after he got home from school. It's been a dry cough, no phlegm or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has the cough been happening all the time?",
+      "patient": "It's pretty much there all day, no real change between morning and night.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How bad has the cough been?",
+      "patient": "It's a persistent cough, like it doesn't really let up, and it seems to be getting worse, which is a bit worrying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has he had any trouble breathing with it?",
+      "patient": "No, he hasn't had any trouble breathing with it. No wheezing or shortness of breath or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has he coughed up anything at all?",
+      "patient": "No, it's a dry cough, so he hasn't coughed up any phlegm or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has his temperature been high?",
+      "patient": "Yes, he's had a low-grade fever. It peaked around 100.1 to 101 degrees Fahrenheit on Friday.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has he seemed more tired than usual?",
+      "patient": "Yes, he's been quite fatigued lately. He's definitely more tired than usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has he had any other symptoms besides the cough and tiredness?",
+      "patient": "Well, he's had a bit of a runny nose, and I think maybe his taste is a little off, but that's about it, really. No sore throat or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has he had any chest pain?",
+      "patient": "No, he hasn't complained of any chest pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has he had any trouble swallowing?",
+      "patient": "No, he hasn't had any trouble swallowing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has his appetite changed at all?",
+      "patient": "You know, I was thinking about that new park they opened downtown. It has a really nice playground, and the swings are super high. I saw a squirrel there the other day, it was so fast!",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "The new park downtown?",
+      "patient": "Sorry, I got sidetracked. Yes, his appetite has gone down. He's not eating as much as he usually does.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has he had any rash?",
+      "patient": "No, he hasn't had any rash.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has he had any stomach upset or changes with his toileting?",
+      "patient": "No, he hasn't had any stomach upset or changes with his toileting. Everything seems normal there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has he had any changes with his eyes or ears?",
+      "patient": "No, there haven't been any changes with his eyes or ears.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Does he have any breathing noises like a whistle?",
+      "patient": "No, he hasn't had any wheezing or other unusual breathing noises.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has he had any dizziness or confusion?",
+      "patient": "No, he hasn't seemed dizzy or confused at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he had any headaches?",
+      "patient": "No, he hasn't mentioned any headaches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has he had any pain in his chest when he breathes?",
+      "patient": "No, he hasn't complained of any chest pain when he breathes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Does anything make the cough worse?",
+      "patient": "No, it seems to be pretty constant, you know, all through the day. Nothing really makes it worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Does anything make the cough better?",
+      "patient": "No, I don't think so. It just seems to be there, you know, all the time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has he been around anyone who has been unwell?",
+      "patient": "No, not that we know of, except for maybe other kids at school. We haven't seen anyone else sick at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has he had any changes in his vision?",
+      "patient": "No, there haven't been any changes in his vision.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Does he have any allergies that you know of?",
+      "patient": "No, he doesn't have any known allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Does he have any pets at home?",
+      "patient": "No, we don't have any pets at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed him breathing faster than usual?",
+      "patient": "No, I haven't noticed him breathing faster than usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "What is his usual activity level like?",
+      "patient": "He's usually a very active boy, you know, always running around. But lately, he's been much more subdued and tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has he been exposed to anything unusual at school?",
+      "patient": "Not that we know of, just the usual things at school. No one specific that we know of has been sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Does he have any history of asthma or breathing problems?",
+      "patient": "No, he doesn't have any history of asthma or breathing problems. He's been a healthy kid otherwise, except for a broken arm once.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has he been around any smokers?",
+      "patient": "No, he hasn't been around any smokers.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has he had any recent travel?",
+      "patient": "No, there hasn't been any recent travel.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "How has this cough affected his daily activities?",
+      "patient": "Well, it's definitely making him tired, which you know, is a big change for him. He's not playing as much because he just seems to have less energy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has he had any changes to his hearing?",
+      "patient": "No, there haven't been any changes to his hearing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Does he seem to have any difficulty tasting food?",
+      "patient": "Yes, I think maybe his taste is a little off. It's hard to say for sure, but he doesn't seem as interested in his food.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has he had any other health issues before this?",
+      "patient": "No, he's generally a healthy boy. He did break his arm once a while ago, but that's about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has he had any other health concerns in the past?",
+      "patient": "No, he's generally a healthy boy. He did break his arm once a while ago, but that's about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has he had any trouble sleeping because of the cough?",
+      "patient": "Yes, the cough does seem to be disturbing his sleep a bit. He's been waking up more than usual because of it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Has he had any other health issues in the past?",
+      "patient": "No, he's generally a healthy boy. He did break his arm once a while ago, but that's about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Has he reached his milestones as expected?",
+      "patient": "Yes, his birth and development history were unremarkable. He's always met his milestones as expected.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

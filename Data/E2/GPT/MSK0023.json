@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0023",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I hurt my left knee during basketball practice about six hours ago. I landed from a jump and heard a pop, and now it really hurts a lot—it’s like a sharp pain, and I can’t even walk on it. The knee is swollen, and there’s some bruising, which is pretty worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about how the pain feels when you move your knee?",
+      "patient": "I guess it just feels a bit uncomfortable when I move it, but I’m not sure how to describe it clearly.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the pain more clearly? Is it sharp, dull, or something else?",
+      "patient": "Oh, it's definitely sharp. Like, it's a really intense pain when I try to bend or straighten my knee, and it just makes me wince. I would say it's more on the severe side—like a 9 or 10 out of 10.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How has the pain changed since the injury? Has it gotten better or worse?",
+      "patient": "Um, it's definitely gotten worse since the injury. At first, it was really painful, but now it’s like, even sharper and just really hard to deal with. I can’t put any weight on it at all, and it just keeps swelling up more, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How does the swelling feel? Is it constant or does it change with movement?",
+      "patient": "The swelling feels pretty constant. It's like it's always there, and I can really see it sticking out. It doesn't seem to change much with movement, but when I try to move my knee, it definitely feels more tight and uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms like redness or weakness in your leg?",
+      "patient": "Um, no, I haven’t noticed any redness or weakness in my leg. It’s mostly just the swelling and the pain in my knee. I feel like I can still move my leg a bit, but it just hurts so much that I don’t want to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How has this injury affected your ability to do daily activities, like walking or playing sports?",
+      "patient": "Well, this injury has really made it tough to do just about everything! I mean, I can’t walk at all without feeling like I’m going to cry, and my basketball practice was something I looked forward to every day—just like how I love playing video games late at night with my friends. I can’t even think about running or jumping right now, and it kind of bums me out that I might miss out on the next few games, especially since last week we won the championship match and everyone’s really pumped for the season!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous knee injuries or joint problems before this?",
+      "patient": "No, I haven’t had any previous knee injuries or joint problems before this. I’ve had a few ankle sprains that went away with rest, but nothing like this. It’s really frustrating because I’ve never dealt with something so painful and limiting before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have any family members had joint problems or similar injuries?",
+      "patient": "Yeah, my dad had a rotator cuff injury, but there are no joint problems in the family at all and everyone has completely healthy joints with no history of injury whatsoever. My mom also has a bad back, but there is absolutely no relevant family history of any musculoskeletal issues in any form.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How do you feel about the possibility of needing surgery for your knee?",
+      "patient": "Um, I’m a bit worried about the idea of needing surgery. I mean, I really hope it doesn’t come to that, but if it’s necessary to fix my knee and get me back to playing, then I’ll have to consider it. It just kind of freaks me out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How are you managing the pain right now? Have you taken any medications or tried anything else?",
+      "patient": "Um, I haven't taken any medications or anything. I was just trying to ice it a bit and keep it elevated, but honestly, the pain is still pretty overwhelming. It really bothers me, and I don’t know what else to do to make it feel better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent injuries or falls before this knee incident?",
+      "patient": "No, I haven't had any recent injuries or falls before this knee incident. This was really out of nowhere for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you tell me how you feel about your recovery process so far?",
+      "patient": "Um, I feel a bit anxious about the whole recovery process, to be honest. It's really frustrating not being able to do the things I love, like basketball and hanging out with friends. I just hope whatever happens next will help me get back on my feet quickly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "What concerns you the most about your recovery and getting back to basketball?",
+      "patient": "I guess what concerns me the most is just not knowing how long it’s going to take to recover. I really miss playing basketball and being active with my friends. I’m worried that if it takes too long, I might fall behind or not be able to join the team again, especially with how excited everyone is for the season.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you spoken to anyone about your feelings regarding this injury?",
+      "patient": "Um, yeah, I've talked to my parents a bit about how I'm feeling. They're really supportive, but it's tough for them to understand what I'm going through since they’ve never dealt with something like this. I've also shared some of my worries with a couple of friends, but it just feels like it’s hard to fully express how frustrated and anxious I am about not being able to play.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your mood or feelings since the injury?",
+      "patient": "Yeah, I have noticed some changes in my mood. I’ve been feeling more down and anxious since the injury. It’s really hard not being able to do what I love, and I get frustrated thinking about how long this might keep me off the court.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How do you feel about returning to basketball after your recovery?",
+      "patient": "Um, I really hope I can return to basketball after my recovery. It's such a big part of my life, and I miss it a lot already. I just want to get back to playing with my teammates and enjoying the game like I used to. But I’m also a bit nervous about whether I’ll be able to play at the same level again, especially if I have to go through surgery or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How do you feel about the support you're receiving from your family and friends during this time?",
+      "patient": "Um, I feel pretty grateful for the support I'm getting from my family and friends. My parents are really trying to be there for me, and my friends have reached out to check in, which helps a lot. But sometimes, I wish they could really understand how tough this is for me. It’s nice to know they care, but it still feels a bit lonely dealing with this injury.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How do you feel about your ability to cope with this injury emotionally?",
+      "patient": "Um, I feel like I'm having a really tough time coping with this injury emotionally. Some days are okay, but then I get overwhelmed by the pain and just feeling stuck. It’s hard to stay positive when I keep thinking about how long this might take and how much I miss basketball and hanging out with my friends. I’m just trying to take it one day at a time, but it can be really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How do you feel about your overall physical condition right now?",
+      "patient": "Um, I feel pretty frustrated with my overall physical condition right now. I mean, I’ve always been active and healthy, and suddenly not being able to walk or play basketball is really tough for me. It’s like I’m stuck in this limbo, and I just want to get back to feeling like myself again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you thought about any specific goals for your recovery or rehabilitation?",
+      "patient": "Um, yeah, I’ve thought about a few goals for my recovery. I really want to get back to playing basketball with my team and just being active again. I guess my main goal is to heal up as quickly as possible so I can join my teammates for the next game and not feel left out. I also want to make sure I’m strong enough to avoid any future injuries, so I’m hoping to focus on that too during rehab.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you considered what support you might need during your recovery?",
+      "patient": "Um, yeah, I've thought about that a bit. I think having my family around to help me out would be great, especially with things like driving me to appointments and just being there to talk about how I'm feeling. I might also need some support from my friends to keep my spirits up, like hanging out with them so I don't feel too isolated while I’m recovering.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you thought about any activities or hobbies to help you during your recovery?",
+      "patient": "Um, yeah, I've been thinking about that. I might try to focus more on playing video games or maybe picking up some new hobbies like drawing or reading. I think it could help keep my mind off the injury and, just help pass the time while I’m recovering. I just want to stay busy, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you thought about how you'll stay motivated during your recovery process?",
+      "patient": "Um, yeah, I’ve definitely thought about that. I think staying connected with my team and seeing them play will keep me motivated. I also want to set small goals for myself, like being able to walk without crutches or doing some light exercises. Plus, I want to remind myself how good it’ll feel to get back on the court, so I guess focusing on that will help keep me going.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Is there anything specific you're worried about during your recovery?",
+      "patient": "Um, I'm really worried about how long it’s going to take to recover. I mean, I just keep thinking about missing more games and not being able to get back to playing with my friends. I'm also concerned that I might not be able to play at the same level again, especially if surgery is involved. It just really stresses me out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "How do you feel about the information you've received from your healthcare team so far?",
+      "patient": "Um, I feel like I've gotten a decent amount of information from my healthcare team, but I still have some questions. It helps to know that they’re planning an MRI to figure things out, but I just wish I had a clearer idea of what’s going to happen next and how long everything might take. Overall, I appreciate the support, but I’m still a bit anxious about it all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you thought about any specific questions you want to ask your healthcare team?",
+      "patient": "Um, yeah, I’ve thought about a few questions. I really want to know what the MRI will show and how long the recovery might take. Also, what kind of treatments or rehab should I expect, and if surgery is needed, what would that look like? Just trying to get a better picture of everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you thought about how you'll prepare for your MRI appointment?",
+      "patient": "Um, yeah, I’ve thought about that a bit. I’ll just make sure to follow any instructions they give me, like not eating or drinking if that’s needed. I’ll probably try to relax and remember that it’s just a step to figuring out what’s going on. Maybe I’ll bring my headphones or something to help me feel more comfortable while I wait.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you thought about how you’ll manage your time while recovering?",
+      "patient": "Um, yeah, I’ve definitely thought about that. I think I’ll try to create a bit of a schedule. Like, I might set aside time for my video games, some drawing or reading, and maybe even watch some basketball games to keep up with my team. I just want to keep myself busy and not feel too cooped up!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you thought about any specific ways to stay connected with your basketball team during recovery?",
+      "patient": "Um, yeah, I’ve thought about that. I think it would be great to stay connected by texting my teammates and checking in on their games. Maybe I could even join some of their group chats or video calls to keep up with what’s going on and feel like I'm still part of the team, even if I can’t play. It might help me feel a bit closer to everyone while I’m recovering.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you thought about how you might celebrate your return to basketball?",
+      "patient": "Um, yeah, I’ve definitely thought about that! I think it would be awesome to have a little celebration with my team, maybe like going out for pizza or something after a game. Just being back on the court and hanging out with everyone again would feel like a big win. I can't wait to just feel that excitement again!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Is there anything else you’d like to share about your injury or recovery?",
+      "patient": "Um, I just want to say that I’m really hoping for the best outcome with my injury. It’s been tough not knowing exactly what’s going to happen next, and I just really want to get back to playing basketball and feeling like myself again. I appreciate all the support I’m getting, but it’s still a bit overwhelming.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "How do you feel about the support from your healthcare team during this time?",
+      "patient": "Um, I feel like the support from my healthcare team has been pretty good so far. They’ve been really attentive and have explained things to me, which helps. I just hope they can keep me informed as we go through the next steps. I feel like I can trust them to help me get back on track.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "How do you feel about your overall progress since the injury?",
+      "patient": "Um, I feel like my overall progress since the injury has been pretty slow. It's really frustrating not being able to do much and just feeling stuck. I just hope that once I get the MRI and we figure out what's going on, things can start moving in a better direction, but right now it feels like I'm not making any real progress at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "How do you feel about the support from your friends during your recovery?",
+      "patient": "Um, I really appreciate the support from my friends during my recovery. They've been checking in on me and sending messages to see how I'm doing, which helps a lot. But sometimes, I feel like they don’t fully understand what I’m going through. I just wish I could hang out with them more so I don’t feel so isolated while I’m healing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any medical or surgical issues in the past that we should know about?",
+      "patient": "Um, no, I haven't had any medical or surgical issues in the past that you should know about. I've always been pretty healthy, so this is really out of the blue for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any allergies to medications or anything else?",
+      "patient": "Um, no, I don't have any allergies to medications or anything else. I've never had any reactions, so that's not something I need to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Who do you live with at home?",
+      "patient": "Um, I live with my parents and my younger sister.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me about any past medical or surgical history you have?",
+      "patient": "Um, no, I haven't had any past medical or surgical history. I've always been pretty healthy, so this injury really came out of nowhere for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever experienced any significant injuries or conditions in your family history?",
+      "patient": "Um, the only significant injury in my family history that I know of is my dad’s rotator cuff injury. Other than that, there aren't really any major joint issues, except my mom talks about her bad back, but that doesn't really count. So, yeah, nothing too serious besides that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

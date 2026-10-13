@@ -1,0 +1,449 @@
+{
+  "filename": "RES0011",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello there. Can you tell me what's been bothering you most recently?",
+      "patient": "Well, I've just been feeling so incredibly weak and tired lately. It's been about a week now, and it's gotten so bad that I haven't been able to work for the last four days. I'm just sleeping all the time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How has this tiredness been affecting your daily activities?",
+      "patient": "It's really making it hard to do anything, you know? I just feel too worn out to even get out of bed for long.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did this feeling of weakness and tiredness first start?",
+      "patient": "It started about a week ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has this tiredness been getting worse day by day?",
+      "patient": "Yes, it feels like it's been getting progressively worse, uh, each day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe the tiredness in more detail?",
+      "patient": "It's like a profound tiredness, you know? I just have no energy for anything and I find myself sleeping most of the day. It's really difficult to stay awake or do anything at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Where do you feel this weakness most?",
+      "patient": "It's pretty much all over, doctor. A general achiness everywhere, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your breathing?",
+      "patient": "No, not really. My breathing seems fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any cough at all?",
+      "patient": "No, I haven't had any cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any wheezing or tightness in your chest?",
+      "patient": "No, no wheezing or tightness in my chest at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "I've had some intermittent chills, even shivering a bit, but I haven't felt feverish at all. Actually, I've definitely been feeling feverish as well.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 11,
+      "doctor": "What do you mean by feeling feverish?",
+      "patient": "Well, I've been feeling really warm and hot, and I've been sweating a lot, especially at night, like it's happened several times already and one time it was so bad my clothes were completely soaked through, and on top of that I've been having these intermittent chills where I'm actually shivering, and combined with all this weakness and fatigue that's been going on for a week now it's just been really overwhelming, and I haven't been able to work for four days because of it all, you know?",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Clothes completely soaked through?",
+      "patient": "Yes, it happened a few times during the night. I'd wake up absolutely drenched in sweat, which is really unusual for me. It's been quite unsettling honestly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any runny nose?",
+      "patient": "Yeah, I've had a mild runny nose too. It's just a little bit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any pain in my chest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any shortness of breath?",
+      "patient": "No, I haven't had any shortness of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other symptoms besides these?",
+      "patient": "I guess there's a general achiness all over, like I mentioned, but nothing else really stands out, no.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any diarrhea?",
+      "patient": "No, I haven't had any diarrhea.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any changes in your voice?",
+      "patient": "No, my voice hasn't changed at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any difficulty passing urine?",
+      "patient": "No, I haven't had any problems with my urine. Everything seems to be working fine there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you been away on any work trips recently?",
+      "patient": "Yes, I just got back from a work trip to the United States about five or six days ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Did you come into contact with anyone who was unwell on your trip?",
+      "patient": "No, I don't think so. I didn't really come into contact with anyone who seemed sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any dizziness or feeling faint?",
+      "patient": "No, I haven't felt dizzy or like I was going to faint at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any skin rash?",
+      "patient": "No, I haven't had any skin rash.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "I actually quit smoking about 10 years ago. I used to smoke for about 20 years before that, though, around half a pack a day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you drink alcohol?",
+      "patient": "No, I don't drink alcohol.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever used recreational drugs?",
+      "patient": "No, I don't use any recreational drugs, including marijuana or IV drugs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has your work as a truck driver involved any exposure to dust or chemicals?",
+      "patient": "No, not really. My job mostly involves driving on roads, so I don't think I've been exposed to anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has your general achiness been worse at any particular time of day?",
+      "patient": "No, it seems to be pretty consistent throughout the day, you know? Just a general achiness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "How have you been sleeping lately?",
+      "patient": "Oh, I've been sleeping way too much. Like, I'm just exhausted all the time and spending most of the day sleeping. It's hard to get up and do anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any pain when swallowing solids or liquids?",
+      "patient": "Yes, I've had slight pain when I swallow, both solids and liquids.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has this general achiness been accompanied by any muscle pain?",
+      "patient": "Yeah, it's like a generalized achiness, like my whole body feels a bit sore, but it's not really like sharp muscle pain or anything localized.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any fatigue beyond just feeling tired?",
+      "patient": "Oh, absolutely. This is way beyond just feeling a bit tired. It's like a profound exhaustion that just drains all my energy and makes it impossible to function.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent injuries?",
+      "patient": "No, I haven't had any injuries recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any pain in your joints?",
+      "patient": "No, I haven't had any pain in my joints, but there's that general achiness I mentioned, like my whole body feels a bit sore.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you live alone?",
+      "patient": "Yes, I do live alone.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any other health issues in the past?",
+      "patient": "Well, I do have high blood pressure and diabetes. I take medication for those. I also had my gallbladder out about 20 years ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "What medications are you currently taking for your blood pressure and diabetes?",
+      "patient": "For my blood pressure, I take ramipril, and for my diabetes, I'm on metformin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Are you taking any medication for your prostate?",
+      "patient": "Yes, I take tamsulosin for my prostate.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Does your work as a truck driver involve long periods sitting?",
+      "patient": "Yeah, it does. I spend most of my day sitting in the truck.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "filename": "MSK0050",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 42,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me what's been bothering you.",
+      "patient": "Well, I've been having this numbness and tingling in my right hand, mostly in my thumb and index finger. It's been going on for about a month or two now, and it's really starting to bother me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about how this started?",
+      "patient": "It all started suddenly last week, like a switch flipped, and my whole hand went numb, and there were no earlier symptoms at all because it has actually been developing slowly for months with mild tingling and gradual worsening.",
+      "error_category": "Vague",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I'm a little confused about when this started. Could you help me understand?",
+      "patient": "Oh, um, I'm sorry, I think I misspoke. It wasn't sudden last week. It's been a gradual thing. getting worse over the past month or two.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "And how has it been progressing since then?",
+      "patient": "It's been pretty much the same, honestly. The tingling is still there, and …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What kinds of things have you been dropping?",
+      "patient": "Oh, just little things. Like my phone, or sometimes a cup if I'm not holding it tight enough. It's embarrassing, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Does the tingling feel worse at certain times?",
+      "patient": "Yeah, it gets worse when I'm doing certain things, like if I'm holding the steering wheel for a while, or when I'm using my phone, or even just reading a book. Gripping things can make it worse too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "And what makes the tingling feel better?",
+      "patient": "Honestly, nothing really makes it feel *better*. It just sort of stays there. Sometimes I try to shake my hand out, but it doesn't really help much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any pain with this tingling?",
+      "patient": "No, it's not really painful. It's more of a tingling sensation, not like sharp pain or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does the tingling spread anywhere else?",
+      "patient": "No, it's just in my hand. It doesn't go up my arm or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any other feelings in your hand?",
+      "patient": "Um, not really. It's mostly just that tingling and numbness I've been telling you about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any swelling or redness in your hand?",
+      "patient": "No, I haven't seen any swelling or redness. It's just the tingling and numbness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any weakness in your hand?",
+      "patient": "Well, I do find it a bit harder to grip things sometimes, and I've dropped stuff, like I said. So, there's a little bit of weakness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has this weakness affected your daily activities?",
+      "patient": "Yeah, it's made some things kind of difficult, like I mentioned with dropping things. It's just a bit frustrating when I can't hold onto things properly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any problems with your neck or shoulder?",
+      "patient": "No, I haven't had any problems with my neck or shoulder. It's just my hand.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any previous injuries to your hand or wrist?",
+      "patient": "No, I haven't had any injuries to my hand or wrist.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any other joint problems?",
+      "patient": "No, not that I'm aware of. My joints are usually fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Is there a history of joint problems in your family?",
+      "patient": "Yes, my family has a history of rheumatoid arthritis.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your skin?",
+      "patient": "No, I haven't noticed any changes in my skin. It feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any other medical problems?",
+      "patient": "Well, I had asthma when I was a kid, but it's not really an issue anymore. Other than that, I'm pretty healthy, I think.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Are you taking any medications currently?",
+      "patient": "No, I'm not taking any medications right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "No, I haven't had any surgeries before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Is there anything else you'd like to tell me about your hand?",
+      "patient": "You know, I have noticed that my hand sometimes feels a bit clumsy, especially when I try to make a fist or extend my fingers. It also makes the tingling worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "When you say \"clumsy,\" what does that feel like?",
+      "patient": "It's hard to explain, really. It's like, when I try to make a fist, my fingers don't quite move smoothly, and then the tingling flares up. And when I try to straighten them out, it's similar. It just feels off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 24,
+      "doctor": "Can you describe the feeling when you straighten your fingers?",
+      "patient": "When I try to straighten my fingers, it's kind of the same as making a fist. The tingling gets worse, and it just doesn't feel right, like my fingers are a bit stiff and clumsy before that tingling sensation really kicks in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in the shape of your hand?",
+      "patient": "Um, I don't think so? My hand looks pretty much the same to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent falls or accidents?",
+      "patient": "No, I haven't had any recent falls or accidents.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Is there anything else about your hand you'd like to mention?",
+      "patient": "Well. I have noticed that the muscle on the side of my thumb, on the right hand, seems a little… flatter than the other side. It's not a big deal, I guess, but it's something I've seen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your sensation when you touch things?",
+      "patient": "No, not really. It's mostly just the numbness and tingling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your vision or hearing?",
+      "patient": "No, I haven't noticed any changes in my vision or hearing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent changes in your sleep?",
+      "patient": "No, not really. My sleep has been pretty normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you experienced any changes in your appetite?",
+      "patient": "No, my appetite has been the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any problems with your breathing or digestion?",
+      "patient": "No, I haven't had any problems with my breathing or digestion. Everything seems normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any other symptoms you haven't mentioned?",
+      "patient": "No, I think I've told you everything that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Thinking back, has anything else changed for you recently?",
+      "patient": "No, I don't think so. Nothing else comes to mind right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Is there anything else about your hand that you've noticed?",
+      "patient": "Well. sometimes when I'm trying to do things that require me to hold something for a bit, like holding a book open or gripping a tool, the tingling just gets really noticeable, and I worry I might drop it. It's a bit of a nuisance, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed this in your other hand?",
+      "patient": "No, it's just my right hand that's having the problem. My left hand feels fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any numbness or tingling in your left hand at all?",
+      "patient": "No, it's just my right hand. My left hand feels fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any stiffness in your right hand?",
+      "patient": "Um, not really stiffness, no. It's more that clumsy feeling I mentioned, and the tingling. It doesn't feel stiff like, say, when my asthma acts up and my chest feels tight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any swelling or warmth in your right hand?",
+      "patient": "No, I haven't seen any swelling or felt any warmth. It's just the tingling and numbness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you noticed any changes in your skin color?",
+      "patient": "No, I haven't noticed any changes in my skin color. It looks normal to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you tried anything to help with the tingling?",
+      "patient": "I've tried shaking my hand out, but that doesn't really help much. Nothing really makes it feel better, it just sort of stays there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

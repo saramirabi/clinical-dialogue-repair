@@ -1,0 +1,449 @@
+{
+  "filename": "RES0120",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me what's been bothering you most lately.",
+      "patient": "Well, it's primarily this shortness of breath I've been having for the last four days. It's been getting progressively worse, and that's what really concerns me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this shortness of breath?",
+      "patient": "It started gradually, you know, just a little harder to catch my breath, and now it feels like it's much harder to take a full breath. It's been getting worse each day since it began.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When does the shortness of breath feel worse?",
+      "patient": "I'm not really sure when it feels worse, honestly. It's just... always there, I suppose. It's hard to say if it's one time more than another.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "What do you mean by always there?",
+      "patient": "Well, it's been present even when I'm just sitting still and resting, but it does get noticeably worse when I take a deep breath in. Sitting forward seems to give me a little bit of relief.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does sitting forward help your breathing feel better?",
+      "patient": "Yes, actually, sitting forward does seem to ease the chest pain a bit. It’s like when I lean forward, the sharp pain isn't as bad.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does breathing out make the chest pain better?",
+      "patient": "Yes, breathing out seems to make the sharp chest pain a little better. Actually, breathing out doesn't make it better at all.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "What position makes the chest pain feel better?",
+      "patient": "Sitting forward seems to give me the most relief actually. When I lean forward it eases the sharpness quite a bit, especially compared to lying down or sitting upright.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How severe is this chest pain when it's at its worst?",
+      "patient": "It's a sharp, stabbing pain, and when it's at its worst, it's really quite uncomfortable, almost like it takes my breath away. I'd say it's a pretty significant pain, but I'm not sure how to put a number on it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "On a scale from 0 to 10, where 0 is no pain at all and 10 is the worst pain you can imagine, what number would you give this chest pain when it's at its worst?",
+      "patient": "I'd say it's about a 7 out of 10 when it's at its worst.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any chills or feeling feverish?",
+      "patient": "Yes, I've had chills, and it feels like I've had them for about three days now. I haven't taken my temperature, though, so I don't know if I've had a fever.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any night sweats?",
+      "patient": "No, I haven't had any night sweats.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you felt dizzy or lightheaded?",
+      "patient": "No, I haven't felt dizzy or lightheaded at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any leg swelling?",
+      "patient": "No, I haven't had any swelling in my legs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any fluttering in your chest?",
+      "patient": "No, I haven't noticed any fluttering in my chest. It's just the sharp pain when I breathe deeply.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has your appetite changed recently?",
+      "patient": "No, my appetite hasn't changed at all. I'm eating like I normally do.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had a runny nose lately?",
+      "patient": "Yes, I have had a mild, persistent runny nose for about seven days now. It's just been a bit bothersome.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "No, I haven't felt unusually tired. I'm just a bit worried about this shortness of breath and the chest pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had a sore throat?",
+      "patient": "No, I haven't had a sore throat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting. My stomach has been fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any changes in your bowel or urinary habits?",
+      "patient": "No, I haven't noticed any changes in my bowel or urinary habits. Everything seems to be normal in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Did you have any trouble breathing when you exert yourself?",
+      "patient": "No, I haven't had any chest pain with exertion. It's really just when I take a deep breath that it hurts.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent exposure to anyone with a cough?",
+      "patient": "Yes, I did have some recent exposure to people coughing in a grocery store. They were all wearing masks, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any trouble sleeping lately?",
+      "patient": "No, I haven't had any trouble sleeping. I'm sleeping fine, it's just this breathing and chest pain that's bothering me when I'm awake.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you ever smoked cigarettes?",
+      "patient": "Yes, I did smoke. I quit about 20 years ago, but before that, I smoked for about 25 years, a pack a day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you ever worked with dust or chemicals?",
+      "patient": "No, I haven't had any known environmental exposures like dust or mold or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent hospital stays?",
+      "patient": "No, I haven't had any recent hospital stays.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any pets at home?",
+      "patient": "No, I haven't had any pets at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has your sense of taste or smell changed recently?",
+      "patient": "No, I haven't noticed any change in my sense of taste or smell.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any known lung or heart conditions?",
+      "patient": "No, I don't have any known lung or heart conditions. I do have diabetes, high blood pressure, and high cholesterol though, which I take medication for.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has your husband been unwell recently?",
+      "patient": "No, my husband is fine and hasn't been sick at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any surgery in the past?",
+      "patient": "Yes, I had my gallbladder out about 12 years ago. It was an uncomplicated surgery.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has your breathing difficulty affected your daily activities?",
+      "patient": "Well, it's made it harder to do things, you know? Like, taking a deep breath is painful, so I find myself trying not to do that, which makes things like walking around a bit more difficult than usual. It's just generally uncomfortable.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Is there anything else about your breathing or chest pain that you think I should know?",
+      "patient": "Well, I guess I should mention that the chills have been going on for about three days, and that's been pretty consistent. Other than that, I think I've covered everything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you experienced any recent falls?",
+      "patient": "No, I haven't had any recent falls. Everything's been pretty steady on my feet, aside from this breathing and chest pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you felt hot or feverish at any point?",
+      "patient": "I haven't taken my temperature, so I don't know for sure if I've had a fever. I've just been feeling the chills.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you felt warm to touch at all?",
+      "patient": "No, I haven't felt warm to touch. It's mostly just been the chills.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has anyone else in your household felt unwell?",
+      "patient": "No, my husband is fine and hasn't been sick at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you felt warmer than usual, even without a thermometer?",
+      "patient": "No, I haven't felt warmer than usual. It's been the chills I've been experiencing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you felt hot at all, even without a thermometer?",
+      "patient": "No, I haven't felt warmer than usual. It's been the chills I've been experiencing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

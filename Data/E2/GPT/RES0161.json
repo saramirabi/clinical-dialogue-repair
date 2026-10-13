@@ -1,0 +1,369 @@
+{
+  "filename": "RES0161",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been dealing with nasal and facial congestion for the past five days, and it's been getting worse. I've also started having headaches, especially around my cheeks and forehead. Plus, there's some yellowish nasal discharge in the mornings, and my ears feel really full and pressurized. It's been kinda uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you rate the severity of your congestion and discomfort on a scale from 1 to 10?",
+      "patient": "Oh, I'd say my congestion is around a 7, but last week I was binge-watching this series about a detective solving crimes in a small town, and it got me thinking about how much I love mysteries, you know? My discomfort is like a 6, but I also had this really great sandwich for lunch yesterday, with turkey, avocado, and a spicy aioli that was just amazing!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I’m sorry, could you tell me again how severe your congestion and discomfort are on a scale from 1 to 10?",
+      "patient": "Sure! My congestion is around a 7, and my discomfort is about a 6. It's just been a bit rough lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your symptoms better or worse?",
+      "patient": "Um, I’ve noticed that when I drink warm fluids, like tea or soup, it seems to help a bit with the congestion. But, being in a dry environment or when I go outside in the cold really makes things worse. It’s just really uncomfortable sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms, like a cough or fever?",
+      "patient": "No, I haven't had a cough or a fever, but I do feel a little warm sometimes. It's been mostly the congestion and the headaches that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Um, not really, I haven't noticed any changes in my smell or taste. Everything seems pretty normal there, so that's a good sign, right?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any recent allergies or been exposed to irritants?",
+      "patient": "I haven't really had any recent allergies that I'm aware of, and I don't think I've been exposed to any irritants. I mean, I don't really have any pets or anything like that, and I mostly work from home, so it’s been pretty straightforward.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any significant fatigue or changes in your daily activities?",
+      "patient": "Um, I wouldn't say I've had significant fatigue, but I do feel a bit tired. It's mostly just from dealing with this congestion and headaches. I’m still managing to get my work done from home, but it’s been a little harder to focus lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any past respiratory issues or conditions?",
+      "patient": "No, I haven't really had any past respiratory issues or conditions. I mean, I've had the occasional cold, but nothing serious. This is pretty new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Do you smoke or have you been exposed to any occupational irritants?",
+      "patient": "Yeah, I smoke about 2-3 cigarettes a day, but I used to smoke nearly a pack. I don't think I've been exposed to any occupational irritants, though, since I work from home and it's pretty quiet here.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your smoking affected your breathing or overall health, if at all?",
+      "patient": "It’s a bit hard to clearly say. I don’t notice a strong or consistent effect, but there may be some mild impact on breathing or general health over time, though it’s not easy to separate from other everyday factors.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How do you feel your smoking specifically affects your breathing or health?",
+      "patient": "Um, I think sometimes it makes my breathing feel a bit tighter, especially when I'm congested like now. I know it’s not great for my health, but, I still find it hard to quit completely. I just worry about what it might be doing in the long run.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "How has your condition affected your daily activities or routines at home?",
+      "patient": "Um, it's definitely made things a bit more challenging. I've been feeling kind of sluggish and it's harder to focus on my work. I’ve had to take more breaks and just rest a little more often, which isn’t really like me. Plus, I’ve been a bit less active, which is frustrating because I usually enjoy going for walks or just moving around the house.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any specific triggers that worsen your symptoms during daily activities?",
+      "patient": "Yeah, I think being in a dry environment really makes my symptoms worse, like when the heat is on in the house. And going outside in the cold air doesn't help either. Sometimes strong smells, like cooking certain foods, can be a bit much too. It's just been pretty annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you tried any treatments or remedies to relieve your symptoms?",
+      "patient": "Uh, I've been trying to drink more warm fluids like tea and soup, which helps a bit. I also use a saline nasal spray sometimes, but it’s not making a huge difference. Honestly, I'm just kind of hoping it clears up on its own soon!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your environment, like moving or renovations?",
+      "patient": "Um, no, I haven't had any recent changes in my environment like moving or renovations. It's pretty much the same here at home, so I don't think that’s playing a role in this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or sleep patterns recently?",
+      "patient": "Uh, I haven't really noticed any big changes in my appetite or sleep patterns. I mean, I'm still eating normally, and I’ve been sleeping okay, even though I feel a bit more tired during the day. It's just been the congestion and headaches that are really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your mood or stress levels during this time?",
+      "patient": "Um, yeah, I think I've been feeling a bit more stressed lately. It’s just frustrating dealing with these symptoms, and sometimes I get a little irritable because I can’t focus like I usually do. I’m just a bit on edge with everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How do you feel your symptoms have affected your relationships or interactions with others?",
+      "patient": "Um, I think my symptoms have made me a bit more withdrawn. I haven’t been as social lately because I just feel kind of off, and I don’t want to spread anything if I’m contagious. It’s been harder to engage with my wife and kids too since I’m not feeling my best, and I just don't have the energy to be as present as I usually am.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your energy levels throughout the day?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my energy levels. I feel more tired and sluggish, especially in the afternoon, which is not really like me. It’s just harder to stay focused and motivated when I’m dealing with all this congestion and discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any changes in your ability to concentrate or focus?",
+      "patient": "Yeah, I have. It's been really tough to concentrate lately, especially with all this congestion and the headaches. I find myself zoning out more often, and it's frustrating because I usually stay pretty focused when I'm working. It's just hard to keep my mind on tasks when I'm feeling this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent illnesses or infections besides this congestion?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections besides this congestion. I mean, I was feeling fine before this all started, so it's been a bit surprising.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes recently. It's really just been the congestion and headaches that are bothering me, so that's one good thing, right?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your sleep quality or how rested you feel upon waking?",
+      "patient": "Um, not really. I mean, I’ve been sleeping okay, but I do feel a bit more tired during the day. It’s just this congestion and the headaches that make me feel kind of sluggish.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your ability to perform physical activities?",
+      "patient": "Um, yeah, I've definitely noticed some changes. I usually like to go for walks or do some light exercises, but now I just feel too sluggish and congested to really get into it. It’s been frustrating because I know that staying active helps me feel better, but right now it just feels like too much effort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing during physical activities?",
+      "patient": "Um, I haven't really noticed any specific changes in my breathing during physical activities. It's more about just feeling too sluggish and congested to want to do them right now. If I did push myself, I might feel a bit tighter, but I haven't really tried anything intense lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your heart rate or palpitations during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my heart rate or palpitations. It's mostly just been the congestion and headaches that I've been dealing with, so that's a relief, right?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake during this time?",
+      "patient": "Um, I haven't really noticed any big changes in my hydration or fluid intake. I’ve been trying to drink more warm fluids like tea and soup to help with the congestion, but I could probably be drinking even more water. It's just been hard to remember with everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your temperature or chills during this time?",
+      "patient": "Um, I haven't really noticed any changes in my temperature or chills. I do feel a bit warm sometimes, but I don't think I've had a fever or anything like that, so it's mostly just the congestion and headaches that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent changes in your work routine or stress levels?",
+      "patient": "Um, not really any big changes in my work routine, but I’ve definitely been feeling a bit more stressed lately. It's just tough to focus with all this congestion and the headaches, and that’s kind of added to my stress. I’m still managing to get my work done, but it feels like I’m putting in more effort to keep up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your social activities or hobbies during this time?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my social activities. I haven’t been going out or hanging out with friends as much because I just feel off. I usually enjoy going for walks or just catching up with people, but right now, I’m kind of keeping to myself more. It’s a bit isolating, and I miss that connection.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your motivation or interest in activities you usually enjoy?",
+      "patient": "Yeah, I’ve definitely noticed a change in my motivation. I usually enjoy going for walks or doing little projects around the house, but right now, I just feel too sluggish and congested to really get into anything. It’s frustrating because I like staying active and engaged, but lately, I just don’t have the energy or interest like I normally do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your interactions with your family during this time?",
+      "patient": "Um, yeah, I think my interactions with my family have changed a bit. I haven’t been as social or engaged with them because I just feel off and a bit sluggish. It's like I’m there, but not really fully present. I miss the quality time we usually have together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your daily routine or self-care during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my daily routine and self-care. I’ve been a bit more sluggish, so I haven’t been taking care of myself like I usually do. I’m not as motivated to cook healthy meals or go for walks, and I’m just trying to get through the day without pushing myself too much. It’s been tough to keep up with everything when I’m not feeling my best.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your social support or how you connect with friends during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my social support. I haven’t been connecting with friends much lately since I just feel off. I used to enjoy hanging out or even just chatting, but now I’ve been keeping to myself more, and it feels a bit isolating. I miss those connections.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any changes in the pressure or fullness in your ears?",
+      "patient": "Um, yeah, I’ve definitely noticed that pressure and fullness in my ears. It feels kind of uncomfortable, especially when I’m congested. Sometimes I notice it more in the mornings or when I'm lying down, and it’s just been really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any changes in how warm you feel or any fevers during this time?",
+      "patient": "Um, I do feel a bit warm sometimes, but I haven’t had a fever or anything like that. It’s mostly just the congestion and headaches that are bothering me. So, It’s nothing serious, but it’s still uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has anyone in your family, like your daughter, been unwell recently?",
+      "patient": "Yeah, my daughter had a sore throat recently, but she tested negative for COVID-19, so that’s a relief. It makes me a bit worried, though. I hope she doesn’t get anything serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me about any past medical conditions you have, like high blood pressure or cholesterol?",
+      "patient": "Um, yeah, I have a history of hypertension and hypercholesterolemia. I'm managing both with a thiazide diuretic and atorvastatin. I've been keeping up with my medications, so I hope that helps.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "How has your tiredness impacted your daily activities or routines?",
+      "patient": "Um, my tiredness has definitely made things a bit more challenging. I find it harder to focus on my work, so I've been taking more breaks and trying to rest more often. It’s just frustrating because I usually like to stay active and engaged, but now I feel sluggish and it’s tough to keep up with my usual routines.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

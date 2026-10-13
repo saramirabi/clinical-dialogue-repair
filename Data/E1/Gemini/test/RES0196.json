@@ -1,0 +1,649 @@
+{
+  "filename": "RES0196",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello there. Can you tell me what's been bothering you lately?",
+      "patient": "Hi Doctor. Um, my right ear has been really hurting for the last three days. It's been making me pull at it and cry sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "Has anything else been bothering you?",
+      "patient": "Yeah, I've had a fever too. It's been around 38.8 degrees Celsius. It's made me feel pretty tired, and I've had to miss school.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Does your ear pain feel worse at certain times?",
+      "patient": "Um, not really. It just kind of hurts all the time, you know? It's been pretty constant since it started.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any changes in your breathing?",
+      "patient": "No, my breathing is fine, but you know, sometimes when I get really excited playing tag outside, I get a little out of breath, which is normal, right? But it's not like that now, it's just my ear.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information",
+        "BERT": "Too Much Information",
+        "DistilBERT": "Too Much Information",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any trouble sleeping because of the pain?",
+      "patient": "Well, sometimes it's a bit hard to get settled when my ear is hurting so much, so I guess it's a little bit disruptive, but I do fall asleep eventually.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Vague",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any cough or runny nose?",
+      "patient": "No, I haven't had a cough or runny nose at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your hearing?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Incomplete",
+        "GPT-4o": "Vague",
+        "Gemini-2.5-Flash": "Vague",
+        "Llama-2-7B": "Vague",
+        "Mixtral-8x7B": "Vague"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "Does your ear feel blocked or full?",
+      "patient": "No, it doesn't feel blocked or full. It's just really painful.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any discharge from your ear?",
+      "patient": "No, there's no discharge from my ear. It's just the pain that's really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any pain or discomfort in your throat?",
+      "patient": "No, my throat feels fine. It's just my ear that's really hurting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any headaches?",
+      "patient": "No, I haven't had any headaches. It's just my ear that's the problem.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you felt sick to your stomach or thrown up?",
+      "patient": "No, I haven't felt sick to my stomach or thrown up at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any changes in your bowel movements?",
+      "patient": "No, everything's been perfectly normal with my tummy, like usual. Actually, I’ve been having significant stomach pain, bloating, and frequent diarrhea.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction",
+        "BERT": "Contradiction",
+        "DistilBERT": "Contradiction",
+        "LSTM": "Correct",
+        "GPT-4o": "Contradiction",
+        "Gemini-2.5-Flash": "Contradiction",
+        "Llama-2-7B": "Vague",
+        "Mixtral-8x7B": "Vague"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "Yes, I have been pretty tired. It's why I've had to miss school for the past three days.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Has your tiredness made it hard to do your usual activities?",
+      "patient": "Well, I've had to miss school, and I haven't been playing as much outside. I guess I'm just not feeling up to it when my ear hurts so much and I'm tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any fevers before this one?",
+      "patient": "Yeah, I've had ear infections before, and sometimes I get a fever with them. The last time was last year, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Contradiction",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had ear infections before this?",
+      "patient": "Yes, I've had ear infections before, quite a few actually, since I was about two years old. The last one was when I was seven.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any treatments for your ear infections in the past?",
+      "patient": "Yes, when I had ear infections before, the doctors gave me antibiotics to help.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever had ear tubes put in your ears?",
+      "patient": "No, I haven't had ear tubes put in my ears.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you seen a doctor for your ears before?",
+      "patient": "Yes, I saw an ear doctor, like a specialist, when I was four years old.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "No, I don't have any other medical conditions. I just take a multivitamin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any allergies to medicines?",
+      "patient": "No, I don't have any allergies to medicines.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you live with anyone who smokes?",
+      "patient": "No, nobody in my house smokes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been away anywhere recently?",
+      "patient": "No, I haven't been away anywhere recently. I've just been home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, I haven't been around anyone who's been sick recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Has your breathing ever felt tight or wheezy?",
+      "patient": "No, my breathing is fine. It's just my ear that's bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, my breathing is fine. It's just my ear that's bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Has your breathing ever felt difficult or painful?",
+      "patient": "No, my breathing has been fine. It's just my ear that really hurts.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Has your breathing ever felt like it's been noisy?",
+      "patient": "No, my breathing has been fine. It's just my ear that really hurts.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you ever had any chest pain?",
+      "patient": "No, I haven't had any chest pain. It's just my ear that really hurts.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "Has your breathing ever felt like you can't get enough air?",
+      "patient": "No, my breathing is fine. It's just my ear that really hurts.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you ever had any skin rashes?",
+      "patient": "No, I haven't had any skin rashes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, my appetite has been fine. I'm eating like I normally do, even though I'm tired and my ear hurts.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, my voice sounds the same. It's just my ear that's the problem.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any ear pain before this episode?",
+      "patient": "Yes, I've had ear pain before. It's happened a lot since I was a little kid, and I've had ear infections before this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 36,
+      "doctor": "When did your ear infections first start?",
+      "patient": "They first started when I was about two years old.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Vague"
+      }
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any cough or runny nose recently?",
+      "patient": "No, I haven't had a cough or runny nose at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 38,
+      "doctor": "When was the last time you had an ear infection before this one?",
+      "patient": "The last time was last year, when I was seven.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 39,
+      "doctor": "Did the last ear infection you had last year get better with antibiotics?",
+      "patient": "Yes, the antibiotics helped make that last ear infection better.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 40,
+      "doctor": "How many times would you say you've had ear infections since you were two?",
+      "patient": "Um, I'm not sure exactly how many times, but it's been a lot. Like, quite a few since I was two.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Incomplete",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    }
+  ]
+}

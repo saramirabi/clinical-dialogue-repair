@@ -1,0 +1,405 @@
+{
+  "filename": "RES0112",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 44,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you.",
+      "patient": "Well, he's had a fever, and it's been really hard for him to swallow anything. He's been drooling a lot and his voice sounds kind of funny, muffled.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long has he been having trouble breathing?",
+      "patient": "He really likes playing with his cars, especially the red one. It zooms so fast!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I'm sorry, I didn't quite catch that. How long has he had trouble breathing?",
+      "patient": "He's been having trouble breathing, um, since yesterday, I think. It's just been getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me more about how his breathing is difficult?",
+      "patient": "He seems to be breathing more quickly, and it's like he's working harder to get air in. He also sounds a bit wheezy when he breathes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does he have any cough or chest tightness?",
+      "patient": "He had a cough about a week ago with his runny nose, but it went away. I haven't really noticed any chest tightness, no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has he had any fever recently?",
+      "patient": "Yes, he's had a fever since yesterday. It's been around 38.5°C.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has his breathing gotten worse since yesterday?",
+      "patient": "Yes, it seems to have gotten worse. He's breathing faster and it's just harder for him to catch his breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has he had any wheezing recently?",
+      "patient": "He sounds a bit wheezy when he breathes, yes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How much is he drooling now?",
+      "patient": "He's been drooling quite a bit, more than usual. It's like he can't swallow it all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has he seemed more tired than usual?",
+      "patient": "Yes, he's definitely been more tired. He's been so lethargic and just not himself, really fussy and crying a lot. It's unlike him.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has he had any difficulty swallowing?",
+      "patient": "Yes, it's been really hard for him to swallow food. He's been spitting it out and only taking about one bottle of milk.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has he had any trouble breathing when he rests?",
+      "patient": "Yes, he seems to be having trouble breathing even when he's just resting. He's breathing faster and it looks like he's working harder to get air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has anything made his breathing better or worse?",
+      "patient": "I'm not sure if anything has made it better. It just seems to be getting worse, especially when he tries to eat or move around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does he have any fever now?",
+      "patient": "Yes, he's still got a fever. It's been around 38.5°C since yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has he had any chills or sweats with the fever?",
+      "patient": "He's been feeling all warm and clammy, you know, just generally unwell.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Did he have any actual chills or just feel warm?",
+      "patient": "He just feels warm and clammy, like he's sweating a bit, but I haven't really noticed any actual shaking chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in his urine output?",
+      "patient": "Yes, I have. He's only had about two diapers changed today, which is much less than the usual five or six.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has he had any pain anywhere?",
+      "patient": "He seems to be hurting when he tries to swallow, and he's been so fussy, he's in some discomfort. I'm not sure if it's localized pain anywhere else, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he had any vomiting or diarrhea?",
+      "patient": "No, he hasn't vomited or had diarrhea.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in his breathing when he is sleeping?",
+      "patient": "He's been having trouble sleeping, actually. He wakes up crying a lot and seems to be breathing more heavily even when he's trying to rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in his voice?",
+      "patient": "Yes, his voice sounds different, kind of muffled, like he's got a sore throat or something. It's not his usual clear voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has he had any trouble breathing through his nose?",
+      "patient": "I haven't really noticed any specific trouble with his nose, no. It's more his breathing in general that seems difficult.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any rashes on his skin?",
+      "patient": "No, I haven't seen any rashes on his skin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has he had any trouble swallowing food recently?",
+      "patient": "Yes, it's been really hard for him to swallow food. He's been spitting it out and only taking about one bottle of milk.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has he had any cough or wheeze recently?",
+      "patient": "He had a cough about a week ago with his runny nose, but it went away. He does sound a bit wheezy when he breathes, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has he had any chest pain?",
+      "patient": "He seems to be hurting when he tries to swallow, and he's been so fussy, he's in some discomfort. I'm not sure if it's localized pain anywhere else, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in his breathing when he is playing?",
+      "patient": "Yes, it seems to get worse when he tries to play. He gets more short of breath and just seems to tire out really quickly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has anything made his breathing better?",
+      "patient": "I'm not sure if anything has made it better. It just seems to be getting worse, especially when he tries to eat or move around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has he had any difficulty breathing through his mouth?",
+      "patient": "I haven't really noticed any specific trouble with his mouth, no. It's more his breathing in general that seems difficult.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Does he seem to have any trouble breathing through his nose?",
+      "patient": "I haven't really noticed any specific trouble with his nose, no. It's more his breathing in general that seems difficult.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in his breathing pattern?",
+      "patient": "Yes, his breathing has definitely changed. He's breathing much faster than usual, and it looks like it's a real effort for him to get air in. He seems to be working really hard with each breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any cough associated with this breathing difficulty?",
+      "patient": "He had a cough about a week ago with his runny nose, but it went away. I haven't really noticed any cough with this breathing difficulty, no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any wheezing with his breathing?",
+      "patient": "Yes, he sounds a bit wheezy when he breathes, like I mentioned before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Does he have any difficulty breathing through his nose?",
+      "patient": "I haven't really noticed any specific trouble with his nose, no. It's more his breathing in general that seems difficult.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has his breathing changed at all when he is lying down?",
+      "patient": "Yes, he seems to have more trouble breathing when he's lying down. He's breathing faster and it just looks like a struggle for him to get air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Is his breathing worse when he is sitting up?",
+      "patient": "No, it seems to be worse when he's lying down. He breathes easier when he's sitting up, but it's still not like it used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has this breathing difficulty been constant, or does it come and go?",
+      "patient": "It seems to be pretty constant, um, since yesterday. It just feels like it's always there, getting worse really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has he had any pain in his chest?",
+      "patient": "He seems to be hurting when he tries to swallow, and he's been so fussy, he's in some discomfort. I'm not sure if it's localized pain anywhere else, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in his skin color?",
+      "patient": "No, I haven't noticed any changes in his skin color. He just looks a bit pale, I guess, from being sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in his breathing when he is awake?",
+      "patient": "Yes, he seems to be breathing more rapidly and with more effort when he's awake. It's like he's really struggling to get enough air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Has he coughed at all today?",
+      "patient": "No, he hasn't coughed at all today. He had one about a week ago, but that's it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Does he have any wheezing when he breathes?",
+      "patient": "Yes, he sounds a bit wheezy when he breathes, like I mentioned before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Can you describe the wheezing sound he makes?",
+      "patient": "It's like a whistling sound. when he breathes out. It's not constant, but I can hear it when he's having a harder time breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 44,
+      "doctor": "Have you noticed any difficulty breathing through his mouth?",
+      "patient": "I haven't really noticed any specific trouble with his mouth, no. It's more his breathing in general that seems difficult.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

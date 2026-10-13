@@ -1,0 +1,351 @@
+{
+  "filename": "RES0074",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 38,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been feeling really unwell for about a week now. It started with a scratchy throat, but it’s gotten much worse, and now it really hurts to swallow. I've also got muscle aches, I'm super tired, and I keep having watery diarrhea. It’s been pretty concerning, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the pain started and how it's changed since then?",
+      "patient": "The pain started yesterday and has been consistently severe since then, but at the same time it actually started years ago, gradually improved, and has completely resolved with no ongoing symptoms.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When you say the pain is intense, can you describe it more? What does it feel like?",
+      "patient": "Um, it's like a really sharp, stabbing pain when I swallow. It's hard to describe, but it feels like something is really inflamed or irritated in there. It also feels a bit scratchy on top of that, which makes it even worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How has the pain affected your ability to eat or drink?",
+      "patient": "It's definitely made it really difficult to eat or drink. I mean, I’ve been avoiding solid food because it hurts so much to swallow, so I've mostly just been sipping on water or trying to have broth. But even that stings a bit, so I’m feeling kind of weak and, um, a bit worried about not getting enough nutrients.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any other symptoms, like a cough or fever, along with the pain?",
+      "patient": "No, I haven't had a cough or fever at all. It's just been the throat pain, muscle aches, and diarrhea. I really wish I had more to tell you, but those are the only symptoms I've noticed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that makes the throat pain better or worse?",
+      "patient": "Um, not really, to be honest. It seems to hurt no matter what I do. I’ve tried drinking warm water and broth, but it still stings quite a bit. It feels pretty constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any changes in your energy levels or overall fatigue?",
+      "patient": "Yeah, definitely. I've been feeling really fatigued, like, more than usual. It’s just this overwhelming tiredness that doesn’t seem to go away. Even simple things feel exhausting, and I just want to rest all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your sleep patterns or how well you're resting?",
+      "patient": "Um, yeah, I have noticed some changes in my sleep. I find it hard to fall asleep because I'm uncomfortable, and when I do sleep, it’s not very restful. I keep waking up feeling tired, which just adds to the fatigue I'm already feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any patterns in your muscle aches or when they tend to be worse?",
+      "patient": "Yeah, I've noticed that the muscle aches seem to get worse later in the day. In the mornings, it's not too bad, but as the day goes on, it really starts to feel more intense, especially in my thighs and back. It’s kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent illnesses or been around anyone who was sick?",
+      "patient": "Um, I went to a small family event about two weeks ago, and one of the people there was feeling unwell and is now waiting for test results. Other than that, I haven't really been around anyone else who was sick. So, that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any shortness of breath or wheezing at all?",
+      "patient": "...back to the breathing thing—no issues there!",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I appreciate your thoughts, but let's focus on breathing. Have you experienced any chest tightness?",
+      "patient": "Uh, no, I haven't felt any chest tightness either. It’s just been the throat pain, muscle aches, and diarrhea. So, that’s a relief, but I’m still feeling pretty rough overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any changes in your appetite or weight recently?",
+      "patient": "Um, I haven't really had much of an appetite at all. With the throat pain, eating has been pretty difficult, so I’ve mostly just been sipping on liquids. I don't think I've lost any weight, but I feel like I might if this keeps up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your bowel habits or the consistency of your diarrhea?",
+      "patient": "Yeah, I’ve definitely noticed changes. The diarrhea is pretty frequent, like 6-7 times a day, and it’s been really watery. I don’t see any blood or anything, but it’s been quite uncomfortable and adds to how unwell I feel.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent changes in your work or daily activities?",
+      "patient": "Um, yeah, definitely. I haven’t been able to do much of my usual activities or work at all. I've had to take time off because I'm just too exhausted and unwell to focus, which is really frustrating for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any exposure to allergens or irritants recently?",
+      "patient": "Uh, no, I haven't had any exposure to allergens or irritants that I can think of. I mean, I haven't been around anything out of the ordinary, so I really don't know what could be causing all this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent travel or changes in your environment?",
+      "patient": "Um, no, I haven't done any traveling recently, and my environment hasn't really changed either. I've mostly just been at home with my wife and son since I started feeling unwell. So, nothing unusual there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any history of smoking or exposure to secondhand smoke?",
+      "patient": "Oh, no, I don't smoke at all, and I haven't been around anyone who smokes either. So, um, I guess there's no history of that for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent stress or changes in your emotional wellbeing?",
+      "patient": "Um, yeah, I've been feeling a bit stressed with all this going on. It’s really tough not being able to take care of my usual responsibilities and just feeling so unwell. I’m worried about my health and how it’s affecting my family, so that’s definitely been on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake since feeling unwell?",
+      "patient": "Um, yeah, I've definitely noticed some changes. I’ve been trying to drink more water since I’m not eating much, but sometimes it feels hard to get enough in because of the throat pain. I’m just a bit worried I might not be staying as hydrated as I should be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your skin or any rashes since feeling unwell?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes at all. It's really just been the throat pain, muscle aches, and diarrhea. So, thankfully, nothing like that to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your temperature or chills?",
+      "patient": "Um, no, I haven't had any changes in my temperature or chills at all. I mean, I haven't felt feverish or anything like that, so that's a bit of a relief. It's really just the other symptoms that have been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your heart rate or palpitations since feeling unwell?",
+      "patient": "Um, no, I haven't noticed any changes in my heart rate or any palpitations at all. It's really just been the throat pain, muscle aches, and diarrhea that I've been dealing with. So, that's one less thing to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you experienced any unusual sensations in your limbs or extremities?",
+      "patient": "Um, no, I haven't experienced any unusual sensations in my limbs or extremities. It's really just been the throat pain, muscle aches, and diarrhea that I'm dealing with. So, nothing like that to add.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you experienced any changes in your sense of taste or smell?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of taste or smell. Everything seems pretty normal in that regard, so, that's good at least. It's really just the throat pain and other symptoms that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your social interactions or support system?",
+      "patient": "Um, yeah, I have noticed some changes in my social interactions. I’ve been isolating at home since I started feeling unwell, so I haven’t really seen friends or family much. It's been a bit lonely, honestly, and I miss being around people, but I just want to make sure I don’t spread anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus since feeling unwell?",
+      "patient": "Um, yeah, I've definitely noticed that concentrating has been really tough. I find it hard to focus on even simple tasks, and my mind tends to wander a lot. It’s frustrating because I want to be productive, but I just don’t have the energy or clarity right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your mood or feelings since becoming unwell?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my mood. I’ve been feeling a bit more down and anxious with everything that's going on. It's just tough to deal with all these symptoms and not being able to do the things I usually enjoy. I’m really missing my normal routine and interactions, and that makes me feel a bit worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your daily routine or activities since feeling unwell?",
+      "patient": "Um, yeah, my daily routine has really changed since I’ve been unwell. I’ve had to cut back on everything, like I’m not able to work or do any of the activities I usually enjoy. It’s been frustrating to just feel so out of it and not be able to keep up with my normal life.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your relationships or family dynamics since feeling unwell?",
+      "patient": "Um, yeah, I think there have been some changes in my relationships and family dynamics. My wife has been really supportive, but I can tell she's also feeling the stress of me being unwell, which makes me feel a bit guilty. I just wish I could be more present for my son and help out around the house, but right now, I’m just not up to it. It's a bit tough on all of us.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to manage daily tasks or responsibilities?",
+      "patient": "Um, yeah, I’ve definitely noticed that managing daily tasks has become really difficult. I just don’t have the energy or focus to keep up with things like I used to. It’s frustrating because I want to help out and do my part, but I’m really struggling right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your social support or who you rely on for help?",
+      "patient": "Um, I guess my social support has shifted a bit since I've been unwell. My wife has been really supportive, and I'm grateful for that, but I haven’t really been reaching out to friends or family like I usually would. It feels a bit isolating. I just don’t want to risk spreading anything to them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your overall health since feeling unwell?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my overall health since feeling unwell. I feel like I’ve just been getting progressively worse with the throat pain, muscle aches, and diarrhea. It’s really taking a toll on me, and I just don’t feel like myself at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any ongoing medical conditions or take any medications regularly?",
+      "patient": "Um, yeah, I have a history of hypertension and hypercholesterolemia, which I manage with Ramipril and Crestor. I also take multivitamins regularly. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "I noticed you mentioned the pain started yesterday, but did it begin five days ago instead?",
+      "patient": "Oh, I'm sorry about that! It actually started five days ago with just a scratchy throat, and then the intense pain when swallowing began yesterday. It’s been a bit of a blur with everything going on, so I must have mixed that up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "OC (Other-Correction)"
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any surgeries in the past, like an appendectomy?",
+      "patient": "Yeah, I had an appendectomy when I was a teenager. That was the only surgery I've had, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you tell me more about your diarrhea? How often are you experiencing it?",
+      "patient": "Um, yeah, I've been experiencing diarrhea about 6-7 times a day. It's really watery and, uh, quite uncomfortable, honestly. I haven't seen any blood or anything like that, but it's definitely adding to how unwell I feel.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have any of your family members or people you live with been feeling unwell?",
+      "patient": "Um, no, I haven't heard of any of my family members or people I live with feeling unwell. It's just been me dealing with all of this since I started feeling sick. So, thankfully, no one else seems to be affected.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

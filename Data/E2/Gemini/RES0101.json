@@ -1,0 +1,342 @@
+{
+  "filename": "RES0101",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 37,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I'm a bit worried because since yesterday, my right calf has been swelling up and it's quite tender, and there's a little redness there. And this morning, I started coughing up some blood, which is really concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Could you tell me more about the swelling in your calf?",
+      "patient": "It's just in the lower part of my leg. the calf. It's tender when I touch it, and it hurts even when I'm just sitting still. It doesn't seem to get worse when I move it, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how about the blood you coughed up this morning?",
+      "patient": "Uh, it was just a little bit, like blood-streaked sputum, three times this morning. No real pain with it or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any trouble breathing today?",
+      "patient": "Yeah, I've felt a bit short of breath since this morning, like I need to take deeper breaths. No chest pain or anything like that, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has this shortness of breath been constant, or does it come and go?",
+      "patient": "It's been pretty constant since this morning, this feeling like I need to take deeper breaths.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make the shortness of breath better or worse?",
+      "patient": "No, it’s actually gotten much better when I take deep breaths and it completely goes away, but deep breaths also make it much worse and the shortness of breath becomes constant.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "So, when you take a deep breath, your shortness of breath improves?",
+      "patient": "Yes, when I take a really deep breath, it actually helps. It makes the feeling go away for a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 8,
+      "doctor": "When you say it disappears, what exactly do you feel?",
+      "patient": "It's like the feeling of needing to take a deep breath just... goes away. It's hard to explain, but it's like the breath I take is finally enough, and I don't feel that urge for a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "What do you mean by the breath being \"enough\"?",
+      "patient": "It's like, you know, when I do take that deep one, the feeling just... calms down.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "When you say it calms down, what does that feel like?",
+      "patient": "It's like... just a normal breath after that. The urge to take a really deep one just isn't there anymore for a little bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any cough or phlegm production recently?",
+      "patient": "Just the blood-streaked sputum this morning, that's all. No other cough or phlegm before that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fever or felt unwell recently?",
+      "patient": "No, I haven't had any fever or felt generally unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any tiredness or lack of energy?",
+      "patient": "You know, I was just thinking about that new coffee shop that opened up downtown. They have some really amazing pastries, especially the croissants. I tried one yesterday, and it was so flaky and buttery, just perfect with a cup of their dark roast. I’m hoping to go back this weekend.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Could you tell me about your energy levels lately?",
+      "patient": "I mean, I'm recovering from surgery, so I'm not exactly running marathons, but I feel okay energy-wise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any wheezing or tightness in your chest?",
+      "patient": "No, I haven't noticed any wheezing or tightness in my chest at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any other symptoms you'd like to mention?",
+      "patient": "No, I think that covers it. Just the calf and the blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever smoked cigarettes?",
+      "patient": "Yes, I used to smoke. But I quit about 20 years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever had any problems with your lungs before?",
+      "patient": "No, I've never had any lung problems before this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "What kind of work do you do?",
+      "patient": "I'm a mechanic, but I'm off work right now to recover from the knee surgery.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How has your breathing been with everyday activities?",
+      "patient": "It's been a bit more difficult. I find myself needing to take deeper breaths more often, even when I'm just walking around the house.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Does this difficulty with breathing happen with any specific activities?",
+      "patient": "No, it's not really tied to anything specific. It's just this general feeling that I need to take deeper breaths. even when I'm just moving around the house.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has this feeling of needing deeper breaths changed since this morning?",
+      "patient": "No, it's been pretty constant since this morning, this feeling like I need to take deeper breaths.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Does anything make the need for deeper breaths better or worse?",
+      "patient": "No, it's actually gotten much better when I take deep breaths, it completely goes away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "When you say deep breaths make it better, what do you mean?",
+      "patient": "It's like when I consciously take a really deep breath, the feeling of being short of breath just... stops for a little while. It's like that deep breath finally satisfies the urge.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 25,
+      "doctor": "Does anything else make your breathing feel better or worse?",
+      "patient": "No, it's actually gotten much better when I take deep breaths, it completely goes away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any pain in your chest at all?",
+      "patient": "No, I haven't had any chest pain at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any wheezing or whistling sounds when you breathe?",
+      "patient": "No, I haven't noticed any wheezing or whistling sounds when I breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any pain when you breathe in deeply?",
+      "patient": "No, I haven't had any pain when I breathe in deeply.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any cough with this breathing difficulty?",
+      "patient": "Just the blood-streaked sputum this morning, that's all. No other cough or phlegm before that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any unusual tiredness or lack of energy?",
+      "patient": "Uh, no, not really. I mean, I'm recovering from surgery, so I'm not exactly running marathons, but I feel okay energy-wise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any swelling in other parts of your body?",
+      "patient": "No, just in my right calf.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any problems with your legs before this happened?",
+      "patient": "No, not really. This is the first time I've had any issues with my legs like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any trouble with blood clots before?",
+      "patient": "No, I've never had any problems with blood clots before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any surgery recently, besides your knee?",
+      "patient": "No, just the right knee replacement.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any family history of blood clots?",
+      "patient": "No, my family history is clear for any clotting disorders or those kinds of issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any recent long trips or immobility?",
+      "patient": "Well, I just had my right knee replaced, so I've been pretty immobile recovering from that. I've been mostly at home, not moving around much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

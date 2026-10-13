@@ -1,0 +1,288 @@
+{
+  "filename": "RES0201",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 31,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Uh, I've been dealing with a sore throat for about four days now, and it's been getting worse. I’m having a really hard time swallowing food, and just yesterday, I started feeling short of breath all the time. It’s a bit worrying, and I also noticed my sense of taste isn’t quite right since two days ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you rate your shortness of breath on a scale of 1 to 10?",
+      "patient": ".odd…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about how your shortness of breath changes with activity?",
+      "patient": "Um, it gets worse when I try to do anything, like even just walking around the house or, climbing a few stairs. I feel like I have to stop and catch my breath more often, which is really frustrating. It wasn't like this before, so it's just… really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that helps relieve your shortness of breath?",
+      "patient": "Um, not really. I mean, sitting down for a bit helps a little, but it doesn't go away completely. I just try to take it easy, but it’s still pretty uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any specific activities or situations that make your breathing worse?",
+      "patient": "Uh, well, I’ve noticed it gets worse when I try to do simple things, like getting up to make a snack or, doing any kind of movement really. Even talking for too long seems to make it feel harder to breathe. It’s just frustrating because I didn’t have this kind of problem before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any coughing or sputum along with your breathing difficulties?",
+      "patient": "No, I haven't had any coughing or sputum at all. It's just the shortness of breath and the sore throat that's bothering me. I kind of wish it were something more straightforward.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any chest tightness or discomfort along with your breathing difficulties?",
+      "patient": "Um, no, I haven't really felt any chest tightness or discomfort. It's mostly just the shortness of breath and the sore throat that's causing me trouble. I'm just trying to figure out what's going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any fever, chills, or other symptoms recently?",
+      "patient": "No, I haven't noticed any fever or chills at all. It’s just been the sore throat and the shortness of breath, along with some muscle aches and fatigue. I mean, It’s nothing serious, but it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any exposure to allergens or irritants recently?",
+      "patient": "Um, not really. I haven't been around anything like that lately. I mostly just stay home and go out for essentials, so I don't think I've been exposed to anything that could trigger allergies or irritants.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever smoked, or do you have any exposure to secondhand smoke?",
+      "patient": "Yeah, I used to smoke for about 40 years, but I quit two years ago. I don’t have any exposure to secondhand smoke now, since I mostly stay home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has this breathing difficulty affected your daily activities or routines?",
+      "patient": "I can't even enjoy my favorite TV shows like I used to, and I've been thinking about how the weather has been changing lately, which is odd. Also, I made some delicious cookies last week, and they turned out really great!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you share more about how your breathing affects your daily activities?",
+      "patient": "Um, yeah, it's really limiting. Like, I can’t even go to the kitchen without having to stop and catch my breath. I’ve been feeling so tired that I just end up sitting down a lot, and I miss being able to do things I enjoy, like cooking or watching shows without feeling like I’m out of breath. It’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, yeah, actually, I’ve noticed that I haven’t been as hungry lately. It’s like, I just don’t really feel like eating much, which is unusual for me. I haven’t weighed myself, but I’m a bit worried that not eating enough could lead to losing weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent stress or changes in your life that could be affecting your appetite?",
+      "patient": "Um, not really, I mean, life’s been pretty quiet lately since I mostly stay home. I guess, with all this going on with my throat and breathing, it’s just added a bit of stress. But nothing major has changed otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your sleep patterns lately?",
+      "patient": "Um, yeah, I have noticed some changes. I’ve been having a bit more trouble sleeping, mostly because I keep thinking about my throat and the breathing issues. It's just been hard to get comfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your energy levels during the day?",
+      "patient": "Yeah, I’ve definitely noticed a change. I feel pretty drained and just, like, not as energetic as I used to be. I find myself wanting to take naps during the day, which is really unusual for me. It’s just been hard to keep up with anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your social interactions or activities with others lately?",
+      "patient": "Um, yeah, I think so. I've really been keeping to myself more and not seeing anyone. I usually go out for little things or have the occasional chat with neighbors, but with how I've been feeling, I just haven't had the energy or motivation to interact much. It's kind of lonely, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks or hobbies?",
+      "patient": "Yeah, definitely. I’ve noticed that I can’t really do my usual hobbies like cooking or even just tidying up around the house. It feels like little tasks take a lot out of me, and I end up needing to rest more often, which is really frustrating because I used to enjoy being active and keeping busy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your breathing when lying down?",
+      "patient": "Um, yeah, actually, I have noticed that it feels a bit harder to breathe when I lie down. It's like I get a bit more short of breath, which is really uncomfortable. I’ve been trying to sleep propped up a bit to help, but it's still not easy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your voice or difficulty speaking?",
+      "patient": "Um, yeah, I have noticed that my voice sounds a bit different. It feels like I have to strain a bit more when I talk, and sometimes it’s just harder to get the words out. It’s frustrating because I like chatting with people, but now it feels like a struggle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any swelling in your throat or neck?",
+      "patient": "Um, yeah, actually, I think I might have noticed a bit of swelling in my throat. It feels a little different when I swallow, and sometimes I can feel a slight pressure around my neck. It’s just, another thing that’s kind of worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes. It's mostly just the throat and breathing issues that are bothering me, so I haven't really paid attention to my skin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent illnesses or infections before this throat issue started?",
+      "patient": "Um, no, I haven’t had any recent illnesses or infections before this throat issue started. I was feeling fine, and then all of a sudden, this sore throat and everything just hit me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your sense of smell recently?",
+      "patient": "Um, no, I haven’t really noticed any changes in my sense of smell. It’s mainly just my taste that’s off since everything started going downhill.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you experienced any recent changes in your hydration or fluid intake?",
+      "patient": "Um, yeah, I have noticed some changes. I haven't been drinking as much as I usually do, mostly because my throat feels so sore, and I just don't feel like eating or drinking much. It's like, I’m a bit worried that I might not be staying hydrated enough with everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your bowel habits recently?",
+      "patient": "Um, no, I haven't really noticed any changes in my bowel habits. That's been pretty normal for me, so I haven't had to think about it much. It's mostly just the throat and breathing issues that are on my mind right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you kept up with your immunizations recently?",
+      "patient": "Yeah, I’ve kept up with my immunizations. I make sure to stay up to date, just to be safe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Can you tell me about your family's health history regarding respiratory or heart conditions?",
+      "patient": "Um, I don’t really have any family history of respiratory or cardiac diseases. It's just been me. I’ve been lucky in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any other concerns or symptoms you'd like to discuss?",
+      "patient": "Um, no, I don’t think I have any other concerns right now. It’s mostly just the throat and breathing issues that are really bothering me. I’m just hoping to get some answers soon.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you ever had similar breathing issues or traveled recently?",
+      "patient": "Um, no, I haven't had any similar breathing issues before, and I haven't traveled recently either. I've mostly just been staying home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any triggers or patterns that might relate to your current symptoms?",
+      "patient": "Um, not really. I haven't been able to pinpoint any specific triggers or patterns. It just kind of happened out of the blue. It's all been pretty confusing and frustrating for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

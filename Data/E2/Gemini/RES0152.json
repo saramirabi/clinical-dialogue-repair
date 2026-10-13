@@ -1,0 +1,207 @@
+{
+  "filename": "RES0152",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 22,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what brings you in to see me today?",
+      "patient": "Well, I've been having this cough for about three weeks now, and lately, it's gotten a bit worse because I've coughed up some blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It’s completely dry with no phlegm at all, but at the same time it’s a very wet cough with a lot of phlegm every time I cough.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "You mentioned it was productive before, but now mostly dry. Can you clarify that for me?",
+      "patient": "Oh, right. Yeah, at first it was more like, uh, white or yellow stuff, but now it's mostly dry, and then the blood comes up. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 4,
+      "doctor": "And how much blood have you coughed up?",
+      "patient": "It's not a lot, maybe like half a teaspoon. Just a small amount, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "When did you first notice the blood?",
+      "patient": "It started about a week ago, I think. So, a few days after the cough really got going.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any trouble breathing?",
+      "patient": "No, I haven't had any trouble breathing, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any chest tightness or wheezing?",
+      "patient": "I've had some discomfort in my chest when I cough, but it's not really tightness, and no, no wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "Yeah, I've had some chills, and I've felt feverish off and on over the last week. I've also had night sweats twice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your weight?",
+      "patient": "Yes, I have. I've lost about 10 pounds without even trying over the last couple of months, and I'm just so tired all the time. It's made it hard to even go to work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has anything made your breathing worse?",
+      "patient": "No, nothing in particular seems to make my breathing worse. It's just the coughing itself that causes some discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has anything helped your breathing?",
+      "patient": "No, not really. Nothing I've tried seems to make a difference with my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any other symptoms, like a sore throat or runny nose?",
+      "patient": "No, I haven't had a sore throat or a runny nose, or anything like that. Just the cough and the other things we talked about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any other symptoms we haven't discussed?",
+      "patient": "I've been feeling really tired …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any other new problems like pain or rash?",
+      "patient": "No, I haven't had any rashes. And no other pain, just the chest discomfort when I cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Now, thinking about your daily life, how has this been affecting you?",
+      "patient": "I remember when I first arrived here, everything was so new and exciting, the food was so different from home, especially the adobo, and the people were so friendly.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How have these symptoms been affecting your daily activities?",
+      "patient": "Well. I'm just so tired all the time now. It's really made it hard to even go to work on some days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent travel outside of the country?",
+      "patient": "No, I haven't traveled anywhere outside the country recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you smoke cigarettes or use any other tobacco products?",
+      "patient": "No, I don't smoke. I've never smoked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever used any recreational drugs?",
+      "patient": "No, I don't use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any pets at home?",
+      "patient": "No, I don't have any pets at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "Um, I don't know about anyone being sick recently. I live with people I don't really know, so I don't talk to them much about their health. But, uh, I did know that tuberculosis was around in my old workplace back in the Philippines.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Thinking about your old workplace, can you tell me more about the tuberculosis there?",
+      "patient": "It was just something people talked about. Like, it was around. I didn't really know anyone personally who had it, but the general feeling was that it was something that existed there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

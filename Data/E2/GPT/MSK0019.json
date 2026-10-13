@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0019",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, I've been having this elbow pain for about three days, and it's really bothering me, especially when I try to grip things, like I was just telling my daughter about how I used to play tennis and how much I loved it, but now I can hardly even pick up a pencil without feeling this sharp pain, which is really frustrating because I need to help her with her drawing, and I just don't understand why this is happening now.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the pain—sharp, dull, or something else?",
+      "patient": "I guess it’s just a general kind of discomfort. I’m not sure how to describe it exactly.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the pain more specifically—sharp, dull, or something else?",
+      "patient": "Oh, um, like I said, it’s a mix. When I'm at rest, it feels more achy, but as soon as I try to do something like extend my wrist or grip something, it turns sharp, like a sudden jab. It’s really irritating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you rate the pain on a scale of 1 to 10?",
+      "patient": "I’d say it's around a 6 or 7 most of the time, especially when I'm trying to use my wrist or grip something. It really gets to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How has this pain affected your daily activities, like work or playing with your daughter?",
+      "patient": "Um, it's definitely been a challenge. At work, I need to use tools a lot, and it's hard to focus when my elbow keeps bothering me. And with my daughter, I feel bad because I can't really help her with her drawing like I want to. It’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling, redness, or other changes around your elbow?",
+      "patient": "No, I haven't noticed any swelling or redness around my elbow, and it looks pretty normal to me. It just hurts when I move it or try to grip something, but visually, everything seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any numbness or weakness in your arm or hand?",
+      "patient": "No, I haven't experienced any numbness or weakness in my arm or hand. It's really just the pain in my elbow that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous injuries or joint problems in your elbow or arm?",
+      "patient": "No, I haven’t had any previous injuries or joint problems in my elbow or arm. This is the first time I’ve experienced anything like this, which is why it's so surprising and frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have any family members had similar joint issues or pain?",
+      "patient": "Um, well, my dad has had knee and hip pain, but that’s about it. No one else in my family has had similar joint issues or pain that I know of. It’s kind of weird that I’m dealing with this now, especially since I’ve never had anything like it before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed anything that makes the pain better or worse?",
+      "patient": "Yeah, resting it definitely helps a bit, and taking ibuprofen makes it feel a little better too. But, when I try to grip something or extend my wrist, that's when it gets way worse. It’s really frustrating to find that out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent changes in your daily activities or work routine?",
+      "patient": "Actually, I haven’t changed anything at work or my routine at all and everything has been completely stable, but at the same time I’ve made major changes recently, started jogging every morning, stopped all my usual activities, and completely altered my daily routine which has clearly affected my elbow pain.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How long have you been jogging more frequently in the mornings?",
+      "patient": "Oh, um, it’s been about two or three weeks since I started jogging more in the mornings. I just wanted to get back into shape, but I didn’t think it would lead to this elbow pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any other activities that may have contributed to the elbow pain?",
+      "patient": "Um, well, aside from the jogging, I’ve been using some tools at work a lot more recently. I didn’t think much of it at the time, but now I’m wondering if that repetitive motion could be part of the problem. It just seems like everything I do is making it worse!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How would you describe your work tasks that involve using tools?",
+      "patient": "Well, I work with my hands a lot. I use tools for various tasks, like tightening screws, assembling parts, and sometimes doing a bit of repair work. It involves a lot of gripping and twisting, which I guess could really put a strain on my elbow, especially if I've been doing it more lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any specific tools that seem to aggravate the pain more than others?",
+      "patient": "Um, yeah, I think some of the tools I use for tightening screws might be more of a problem, like the wrench. It requires a lot of gripping and twisting, so I feel like that's definitely making my elbow hurt more. It's just frustrating because I need those tools for my job.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you tried any specific treatments or therapies for the elbow pain?",
+      "patient": "Um, I haven't really tried any specific treatments aside from taking ibuprofen when it gets really bad, and I’ve been trying to rest it as much as I can. I’m hoping it will just get better on its own, but it’s been tough to manage with work and everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How do you feel about the pain affecting your ability to work and care for your daughter?",
+      "patient": "I feel pretty overwhelmed, to be honest. It’s really frustrating that my elbow pain is getting in the way of my work and spending time with my daughter. I want to be there for her, helping with her drawing and playing, but this pain makes it hard to do those things. I just hope it gets better soon.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any changes in your sleep due to the elbow pain?",
+      "patient": "Um, yeah, I have noticed that it's been a bit harder to sleep because of the pain. Sometimes, if I roll over and my elbow bumps against something, it wakes me up, and I can't find a comfortable position. It’s really annoying because I just want to get a good night's rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your mood or stress levels because of the pain?",
+      "patient": "Yeah, I’d say my mood has definitely been affected. I'm feeling a bit more stressed and irritable because of the pain, especially since it's interfering with my daily life and time with my daughter. It’s just really hard to stay positive when I’m dealing with this discomfort all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or weight recently. I’m still eating the same as usual, but with everything else going on, I’m just trying to focus on managing the pain for now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any previous treatments or therapies for elbow pain in the past?",
+      "patient": "No, I haven't had any previous treatments or therapies for elbow pain before. This is really the first time I'm dealing with something like this, so I’m not sure what to expect.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your physical activity or exercise routine due to the pain?",
+      "patient": "Um, yeah, I definitely have. I've had to cut back on jogging in the mornings because my elbow pain makes it hard to do anything that requires gripping or using my arms a lot. It's frustrating because I was just getting into a new routine, and now I feel like I'm stuck.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your social activities or interactions because of the pain?",
+      "patient": "Um, yeah, I have noticed some changes. I've been a bit less social lately because I'm trying to avoid activities that could aggravate my elbow pain. It’s tough because I want to spend time with friends and family, but I worry about how much I can do without making it worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your ability to perform household chores?",
+      "patient": "Yeah, definitely. I've noticed it's been harder to do things around the house, like cooking or cleaning, especially if it involves gripping or lifting. I feel a bit helpless sometimes because I want to help out, but the pain really holds me back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your ability to participate in hobbies or leisure activities?",
+      "patient": "Um, yeah, I've definitely noticed changes. I used to enjoy doing things like drawing or even playing some light sports, but now it’s tough to do anything that involves using my arms a lot. It's really disappointing because those activities used to help me relax, and now I feel like I can't enjoy them at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to lift or carry things?",
+      "patient": "Yeah, I've definitely noticed changes. It’s become really hard to lift or carry things without feeling that sharp pain in my elbow. Even simple stuff like carrying groceries or picking up my daughter feels challenging, and it’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to grip or hold objects?",
+      "patient": "Yeah, for sure. I’ve definitely noticed some changes in my ability to grip or hold objects. It hurts a lot when I try to grip something tightly, like a wrench or even just a pencil. It’s really frustrating because I used to do it without any issues, and now it feels like a struggle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks like dressing or personal care?",
+      "patient": "Yeah, I’ve noticed some changes there too. It’s been a bit tougher to get dressed, especially if I have to reach for something or put on a shirt. Sometimes, just raising my arms can be a struggle, and it’s really frustrating because those are usually simple tasks.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your ability to drive or use a vehicle?",
+      "patient": "Um, yeah, I’ve noticed some changes with driving too. It’s been a bit uncomfortable because gripping the steering wheel for a long time can make my elbow hurt. I mean, I can still drive, but I have to take breaks more often, which is really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to participate in physical activities or sports?",
+      "patient": "Yeah, I’ve definitely noticed changes in that area. I used to enjoy playing light sports and even some casual games, but now it’s tough to participate in anything physical because of the elbow pain. It’s really disappointing because I was just starting to enjoy being active again, and now I feel like I'm missing out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to use your arm for daily tasks?",
+      "patient": "Yeah, I've definitely noticed changes in my ability to use my arm for daily tasks. Simple things like reaching for something on a shelf or even just using my arm to help lift things can be really tough. It’s frustrating because I feel like I can’t do what I normally would, and it kind of makes me feel helpless.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to participate in work-related tasks?",
+      "patient": "Yeah, I’ve definitely noticed changes in my ability to participate in work-related tasks. It's been really tough to focus and get things done when my elbow keeps bothering me, especially with all the gripping and twisting I need to do. I feel like I'm not being as productive as I should be, and it’s frustrating because I really want to do my best at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to perform tasks at home or in your community?",
+      "patient": "Yeah, I've definitely noticed some changes at home and in my community. It’s been harder to do things like cooking or even helping out with yard work because of the pain. I feel like I'm missing out on contributing, and it really bothers me because I want to be involved.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to participate in family activities or outings?",
+      "patient": "Yeah, I’ve definitely noticed changes with family activities and outings. It's been tough to join in on things, especially if they involve any kind of physical activity or gripping, like playing at the park or even just going for a walk. I feel bad missing out on fun moments with my family, and it’s really frustrating because I want to enjoy those times together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to use your arm for work-related tasks?",
+      "patient": "Yeah, I’ve definitely noticed changes in my ability to use my arm for work-related tasks. It's been really tough to focus and get things done when my elbow keeps bothering me, especially with all the gripping and twisting I need to do. I feel like I'm not being as productive as I should be, and it’s frustrating because I really want to do my best at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

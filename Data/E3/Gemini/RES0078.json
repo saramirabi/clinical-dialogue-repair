@@ -1,0 +1,449 @@
+{
+  "filename": "RES0078",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you lately.",
+      "patient": "Hi Doctor. Uh, I've been having some trouble breathing for about three or four days now, and I've got this cough. It's producing some whitish or clear stuff, but no blood, thankfully. I also have this sharp pain in my chest, right here on the right side, and it gets worse when I take a deep breath or cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe how the breathing trouble has changed over these past few days?",
+      "patient": "Well, it's been getting progressively worse, you know? It started a few days ago, and now it just feels harder to get a full breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how much does this breathing difficulty affect you when you do things?",
+      "patient": "It definitely makes things harder. II think ….",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Sorry?",
+      "patient": "I mean it's been making things quite a lot harder. Even just walking around the house or doing simple tasks leaves me quite breathless, and I have to stop and rest much more than I normally would.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How severe is the chest pain when it happens?",
+      "patient": "It's about a 6 out of 10 when it happens. It's quite sharp, right there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make the chest pain feel better?",
+      "patient": "No, not really. It just seems to happen when I breathe deeply or cough, and then it's gone.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you felt feverish at all?",
+      "patient": "Oh, you know, it's funny you mention breathing, my neighbor just got a new set of wind chimes, and they're *so* loud. They're these little metal tubes, I think, and the slightest breeze makes them clang. Drove me nuts yesterday.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Drove you nuts yesterday?",
+      "patient": "Oh sorry, I got distracted. Yes, I have been feeling feverish actually, though I haven't measured my temperature. I've just been feeling really warm and off, especially over the past few days.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had a sore throat or a runny nose?",
+      "patient": "No, I haven't had a sore throat or a runny nose. My daughter, though, she's had a bit of a runny nose and a sore throat recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any headaches or muscle aches?",
+      "patient": "No, I haven't had any headaches or muscle aches, thankfully.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any cough that brings up phlegm?",
+      "patient": "Yes, I have a cough that brings up phlegm. It's whitish or clear.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. Just the difficulty breathing and the cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you felt any tightness in your chest?",
+      "patient": "No, it's more of a sharp pain, not really tightness. It's localized to that one spot on the right side.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any fatigue?",
+      "patient": "I have felt a bit tired, yes. It's probably just from not sleeping well with all this going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any trouble with your stomach or bowels?",
+      "patient": "No, I haven't had any issues with my stomach or bowels. Everything seems normal there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your diet?",
+      "patient": "No, not really. My diet hasn't changed at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "No, I don't smoke cigarettes. I do occasionally use marijuana socially, maybe once a month.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any trouble with your skin?",
+      "patient": "No, I haven't had any trouble with my skin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently. I've been working from home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you been exposed to any unusual fumes or dust at work?",
+      "patient": "No, I haven't. I work from home, so it's just the usual stuff around the house.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I do drink alcohol. I have a few beers a few times a week.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has anyone else in your home been unwell recently?",
+      "patient": "My daughter, she's been sick with a runny nose and sore throat. My wife, she's been fine though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever had breathing problems before?",
+      "patient": "No, I've never had breathing problems like this before. This is new for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has anyone in your family had heart problems?",
+      "patient": "Yes, actually. My grandfather had a heart attack when he was in his seventies, and my father has high blood pressure, like me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any past lung problems?",
+      "patient": "No, I haven't had any prior history of lung disease or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any changes to your taste or smell?",
+      "patient": "No, I haven't noticed any changes in my taste or smell.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any surgery in the past?",
+      "patient": "Yes, I had a hernia repair done about seven years ago. It went fine, no problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Does the chest pain feel like it's spreading anywhere else?",
+      "patient": "No, it doesn't spread anywhere. It's just sharp and right there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Does the pain feel worse when you press on that spot?",
+      "patient": "No, it doesn't feel worse when I press on it. It's just when I breathe deep or cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How has this affected your daily activities?",
+      "patient": "It definitely makes things harder. It's just... I notice it when I'm trying to move around, you know? Just feels more difficult to do things.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any difficulty swallowing?",
+      "patient": "No, I haven't had any trouble swallowing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any cough that brings up any blood?",
+      "patient": "No, no blood in the cough at all. Just the whitish or clear stuff.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any rash?",
+      "patient": "No, I haven't had any rash.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Do you have any other symptoms you haven't mentioned?",
+      "patient": "No, I think I've told you everything that's bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you describe how feverish you feel?",
+      "patient": "I've felt a bit warm, you know, like I might have a fever, but I haven't actually taken my temperature to see what it is.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Are you taking any regular medications for your blood pressure?",
+      "patient": "Yes, I take amlodipine for my blood pressure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "And you mentioned no chills with feeling feverish?",
+      "patient": "No, no chills. Just that feverish feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "And you're sure you haven't had any chills at all?",
+      "patient": "No, I haven't had any chills. Just the feverish feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any stuffiness in your nose?",
+      "patient": "No, I haven't had any stuffiness in my nose. My daughter has had a runny nose, but mine is clear.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

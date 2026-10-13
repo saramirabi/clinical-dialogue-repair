@@ -1,0 +1,324 @@
+{
+  "filename": "RES0192",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "How has the shortness of breath changed over the last month?",
+      "patient": "It's gotten a lot worse in the last month, um, it's really limiting what I can do. I used to be able to go up a few flights of stairs without too much trouble, but now, like, maybe two flights is all I can manage before I'm really struggling for breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "And what about the cough? When did that start?",
+      "patient": "The cough started around the same time, I'd say about four months ago too. It's a dry cough, no phlegm or anything, just this persistent tickle that makes me cough and cough, especially when I'm trying to catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does anything make the cough worse?",
+      "patient": "Well, like I said, it seems to get worse when I'm trying to catch my breath. after I've exerted myself a bit. It's just this dry, hacking cough that really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make the cough better?",
+      "patient": "Not really, I mean, sometimes resting helps a little, but it never really goes away completely. It just kind of lingers.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any wheezing with your breathing?",
+      "patient": "No, I haven't noticed any wheezing, thankfully. Just this shortness of breath and the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any chest tightness?",
+      "patient": "No, not really chest tightness. It's more like a... a musculoskeletal discomfort in my chest sometimes, but I think that's just from all the coughing. It's not like a squeezing or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fevers or chills?",
+      "patient": "No, I haven't had any fevers or chills. I feel fine in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "No, I've been feeling full of energy, actually. I've been doing a lot around the house and keeping very active.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "So you're feeling quite energetic, even with the breathing difficulties?",
+      "patient": "Oh, well, energetic might be a strong word. I mean, I can still get things done, but this shortness of breath really does make me slow down, and the cough is just… it’s there. It’s not like I’m lying around all day, but I’m definitely not as spry as I used to be, that’s for sure.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Correct",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 10,
+      "doctor": "You mentioned feeling energetic before, but now say you're not as spry. Could you clarify your energy levels?",
+      "patient": "Oh, right. I misspoke a bit earlier. While I'm not really *tired* in the way you might think, like feeling sleepy or needing naps, I'm definitely not as energetic as I used to be. This shortness of breath just makes everything take more effort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any weight loss recently?",
+      "patient": "Yes, I have. I've lost about 15 pounds over the past six months, and it wasn't something I was trying to do. It just sort of happened, even though my appetite has been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have any difficulty breathing when you lie down?",
+      "patient": "No, I don't have any trouble breathing when I lie down. It's only when I try to do things, like walk up stairs, that I get short of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you have any swelling in your legs or ankles?",
+      "patient": "No, I haven't noticed any swelling in my legs or ankles at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any headaches or vision changes?",
+      "patient": "No, I haven't had any headaches, and my vision seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any changes in your hearing?",
+      "patient": "No, my hearing seems to be just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any changes in your voice?",
+      "patient": "No, my voice seems to be the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any changes in your swallowing?",
+      "patient": "No, I haven't noticed any changes in my swallowing. It seems to be normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any changes in your appetite?",
+      "patient": "No, my appetite has been fine. I'm still eating like I normally do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "I did smoke, but I actually quit recently, after I was diagnosed with COPD.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How long ago did you quit smoking?",
+      "patient": "Uh, I quit smoking right after I got diagnosed with COPD, so that's been fairly recent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Can you tell me roughly how many weeks or months ago that was?",
+      "patient": "It's been a few months, I'd say, since I quit. Around two or three months ago. It's been recent, for sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 22,
+      "doctor": "Can you give me a more precise idea of when you quit?",
+      "patient": "Oh, um, let me think... it was definitely after I got the COPD diagnosis, and that was... it's been about three months now since I quit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 23,
+      "doctor": "What kind of work did you do in the shipyards?",
+      "patient": "Oh. it was a long time ago, like 30, maybe 40 years back. There was a lot of different stuff going on. We were exposed to all sorts of things, like asbestos, and, uh, mold. in those old buildings and structures. It was pretty rough work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Can you recall any other specific jobs you did there?",
+      "patient": "No, not really. It was just general work. a bit of everything, around those old ships and buildings. It's just hard to pinpoint specific jobs after so many years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 25,
+      "doctor": "What kind of construction work did you do?",
+      "patient": "I'm still working part-time in construction, mostly on older buildings. It's the same kind of work. dealing with structures that have been around for a while. I try to use protective gear, but it's hard to completely avoid everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any other jobs or hobbies that might expose you to dust?",
+      "patient": "No, not really. My current part-time job in construction is really the only thing that comes to mind with potential dust exposure, and I'm careful about that as much as I can be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you been around anyone who has been sick lately?",
+      "patient": "No, I haven't been around anyone who's been sick lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any family history of lung problems?",
+      "patient": "No, not that I know of. My family history is pretty clear on that front.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How has this affected your daily life and activities?",
+      "patient": "Oh, it's really limiting me. I used to be able to do so much around the house, and now, even just walking up a couple of flights of stairs makes me so breathless I have to stop. It's frustrating, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you ever been in the hospital before?",
+      "patient": "No, I've never been in the hospital before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you have any history of surgeries?",
+      "patient": "No, I haven't had any surgeries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you ever been admitted to the hospital before?",
+      "patient": "No, I've never been in the hospital before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 35,
+      "doctor": "You mentioned losing about 15 pounds over the past six months. Is that correct?",
+      "patient": "Yes, that's correct. About 15 pounds over the last six months, and I wasn't trying to lose it at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    }
+  ]
+}

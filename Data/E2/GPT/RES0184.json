@@ -1,0 +1,198 @@
+{
+  "filename": "RES0184",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 21,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been dealing with a clear runny nose and nasal congestion for the past five days. It’s really bothering me, but I don’t have any other serious symptoms, like fever or a sore throat. I just thought I should get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your nasal congestion on a scale from 1 to 10?",
+      "patient": "I’d say it’s about a 7…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has this congestion affected your daily activities or routines?",
+      "patient": "Um, it’s definitely made things a bit tougher. I’ve had a hard time concentrating on my studies and getting stuff done because I keep having to blow my nose or take breaks. Plus, I feel a bit more tired than usual, so it’s just been a little frustrating overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any other symptoms, like a cough or chest tightness?",
+      "patient": "Oh, um, I did have a dry cough and some diarrhea last week, but those have cleared up now. Right now, it’s really just the congestion and the runny nose. No chest tightness or anything like that, so that’s good!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any triggers that make your congestion feel worse?",
+      "patient": "Um, not really, I mean, it seems pretty constant no matter what I’m doing. Sometimes being around dust or strong odors makes it a bit worse, but mostly it just feels the same all day. It’s just annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of smell or taste. It all seems normal, which is a relief, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any exposure to allergens or irritants recently?",
+      "patient": "Um, not really, I don't think so. I mean, I live alone and don’t have any pets, and I haven’t been around anything that I know of, like strong cleaning products or smoke. So, yeah, I haven't had any exposure to allergens or irritants.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue recently?",
+      "patient": "Um, yeah, I’ve felt a bit more tired than usual, but it’s not like I’m completely drained or anything. I mean, I’m still managing to eat well and do my usual stuff, but the congestion makes me feel a bit sluggish. It's just a little annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent illnesses or infections before this congestion started?",
+      "patient": "Um, no, I haven’t had any recent illnesses or infections before this congestion. The cough and diarrhea I had last week cleared up completely, and I felt fine until this started, so It just came out of nowhere.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever smoked or been exposed to smoke regularly?",
+      "patient": "Um, no, I’ve never smoked, and I haven’t been around smoke regularly. I try to avoid it. So, I don’t think that’s something I need to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any occupational exposures that might affect your breathing?",
+      "patient": "Hmm, not really sure. Maybe the cafe smells, but I don't think so?",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about your study environment and any other smells or irritants you encounter?",
+      "patient": "Um, sure! So, I usually study in my apartment, which is pretty quiet. I don’t have any strong smells at home since I keep it clean and tidy. But when I go to the cafe, there’s definitely the smell of coffee and baked goods, which I actually love! Sometimes, like, the smell of cleaning products can be a bit strong when they’re cleaning the tables, but I try to pick a spot where it’s not too overwhelming. Overall, I think my study environment is pretty chill, but those smells can sometimes get to me a little.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your sleep patterns recently?",
+      "patient": "Um, not really, my sleep patterns seem pretty normal. I usually get a decent amount of sleep each night, but the congestion has made it a little harder to breathe at times, which can be annoying. But overall, I think I'm still getting enough rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any recent stress or changes in your life that might be affecting your health?",
+      "patient": "Um, not really, I mean, school can be a bit stressful sometimes, especially with deadlines and assignments, but I’ve been managing it okay. I haven’t had any major changes or anything that feels overwhelming, so It’s mostly just the usual student stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my appetite or weight. I’ve actually been eating well and, like, keeping up with my meals, so that’s been good. I’m just a bit more tired, but my appetite is still normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent travel or contact with sick individuals?",
+      "patient": "Um, no, I haven’t traveled recently and I don’t know anyone who’s been sick. I’ve mostly just been at home or at school, so I haven’t been around anyone who might have been ill.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Can you tell me more about living alone in your apartment? How has that been for you?",
+      "patient": "Um, living alone has been, like, a mix of things for me. On one hand, it’s nice to have my own space and do things my way, but sometimes I do feel a bit lonely, especially when I'm dealing with stuff like this congestion. I mean, I try to keep busy with school and hanging out with friends, but it can get a little quiet sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any significant medical procedures or surgeries in the past?",
+      "patient": "Um, yeah, I had an appendectomy when I was a kid, but that’s the only significant surgery I’ve had. Other than that, my medical history is pretty unremarkable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any known allergies to medications or substances?",
+      "patient": "Um, no, I don’t have any known allergies to medications or substances. I’ve never really had any problems with that, so I'm all good!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Are you currently taking any regular medications or treatments?",
+      "patient": "Um, no, I’m not taking any regular medications or treatments. I haven’t needed anything, really, so I'm just managing with the occasional Tylenol for my headache.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Is there any family history of health issues, like cancer or respiratory problems?",
+      "patient": "Um, yeah, there’s a family history of colon cancer, but no one in my family has had any respiratory problems that I know of. So, that’s something to keep in mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

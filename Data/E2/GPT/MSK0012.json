@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0012",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Oh, you know, I was just thinking about how much I love pineapple on pizza! But, yeah, my back has been, like, really hurting lately, especially when I bend over to pick up the toys for the kids, but it’s not as bad as the time my cat got lost.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Well, the pain is like this weird mix of sharp and burning that sometimes reminds me of that time I tried to bake a cake and it didn’t rise properly, which was super disappointing because I had all my friends over, and we ended up ordering pizza instead, you know, the one with pineapple, which is my favorite! Anyway, it started as an ache, but now it's really constant, especially when I'm trying to lift the kids or even just standing around.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe exactly where the pain is located in your back?",
+      "patient": "Um, it's mostly in my lower back, like right in the middle and kind of radiates out to my buttocks and down my right leg. It’s this sharp, burning feeling, especially when I move in certain ways. It really bothers me sometimes when I'm bending over or trying to pick up something.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the intensity of your pain on a scale from 1 to 10?",
+      "patient": "Well, usually it's about a 5 or 6 out of 10, but when it gets really sharp, it can go up to an 8. It’s just so annoying and makes it hard to do everyday things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How does the pain change with movement or rest?",
+      "patient": "Um, it definitely gets worse with movement, like when I’m standing or bending over to pick things up. I can feel that sharp pain really kick in, especially if I’m hunched over. But when I lie flat on my back, it kind of eases up a bit, which is a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling, redness, or other changes in your back or legs?",
+      "patient": "No, I haven’t noticed any swelling or redness, and everything feels pretty much the same. It’s just the pain and tingling that's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any numbness or weakness in your legs?",
+      "patient": "No, I haven’t had any numbness or weakness in my legs, just that mild tingling sometimes. It's mostly just the pain that I've been dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has this pain affected your daily activities, like walking or lifting?",
+      "patient": "Um, it’s really been tough. I've noticed I have a bit of a limp when I walk, favoring my left leg, and lifting the kids or even just doing regular chores is challenging. I feel like I have to be super careful not to overdo it, and it’s frustrating because I want to play with them and do things around the house, but the pain just makes it hard sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous injuries or joint problems in the past?",
+      "patient": "Well, I did have a lower back injury about 6 or 7 years ago, but it was treated conservatively, and I didn’t have any major issues after that. Other than that, I haven’t really had any joint problems or injuries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have any family members had similar back problems or conditions?",
+      "patient": "Um, no, I don’t think any of my family members have had similar back problems or conditions. It’s just been me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you tried any treatments or medications for the pain?",
+      "patient": "I’ve tried a couple of things, but nothing very specific or clearly helpful.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Could you tell me more about the cannabis oil and any other treatments you've tried?",
+      "patient": "Oh, sure! So, the cannabis oil I've been using is just a little bit here and there for the pain. It helps a bit, but it's not a miracle cure or anything. I haven't really tried any other treatments besides that and the vitamins I take—just trying to manage it on my own for now. I'm a bit hesitant to jump into anything more intense, like medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any side effects from the cannabis oil or vitamins?",
+      "patient": "Um, no, I haven’t really noticed any side effects from the cannabis oil or the vitamins. They seem to be fine for me. I just take them and go about my day without any issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any significant changes in your weight or appetite recently?",
+      "patient": "No, I haven’t had any significant changes in my weight or appetite recently. Everything's pretty much the same. I'm just trying to focus on managing the pain right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any other health concerns or conditions in the past?",
+      "patient": "Uh, no, I don’t really have any other health concerns or conditions in the past. My medical history is pretty unremarkable. So, it’s just this back pain that’s been bothering me lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your daily routine or activities that might have affected your back?",
+      "patient": "Um, not really. My daily routine's been pretty much the same since I run a daycare from home, so I'm always on my feet with the kids. I’m just bending and lifting more than I used to, but nothing super different than before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed anything that helps ease your pain besides lying flat?",
+      "patient": "Um, not really. Lying flat seems to be the best relief I get. I’ve tried just sitting or resting, but it doesn’t seem to help as much as that position does.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any specific activities that make your pain worse?",
+      "patient": "Oh, definitely! Activities like bending over to pick up the kids or even just standing for a while make it a lot worse. Also, things like back extension or being in a hunched position really kick up the pain. It’s just really tough sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any patterns in when the pain feels worse, like time of day?",
+      "patient": "Um, I haven’t really noticed a specific time of day when the pain feels worse. It seems pretty constant, but it definitely flares up more with certain activities, like lifting or bending over, regardless of whether it’s morning or evening. It’s just frustrating!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sleep due to the pain?",
+      "patient": "Um, yeah, I have noticed some changes in my sleep because of the pain. It can be hard to get comfortable at night, especially when I’m trying to find a position that doesn’t hurt. I sometimes wake up feeling stiff and achy, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any emotional effects from dealing with this pain, like stress or frustration?",
+      "patient": "Yeah, I have noticed some emotional effects. It can be pretty stressful and frustrating dealing with this pain all the time. I feel a bit down sometimes because it limits what I can do with the kids and around the house, and that really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you found any support from friends or family while dealing with this pain?",
+      "patient": "Um, yeah, I have found some support from my husband. He’s been really understanding and helps out a lot with the kids when I'm having a rough day. It's nice to have someone to talk to about it, but sometimes I feel like I don’t want to burden them too much with my pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your mood or energy levels since the pain started?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my mood and energy levels since the pain started. I feel more tired and a bit down. It's like the constant pain just zaps my energy and makes everything feel a bit more overwhelming.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any thoughts about what might help improve your situation?",
+      "patient": "Um, I’ve been thinking that maybe some physical therapy could help. I feel like working on my strength and learning some better ways to move might really make a difference. I'm also hoping that the anti-inflammatory medications could provide some relief, too, just to help manage the pain better so I can get back to doing more with the kids.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you considered any lifestyle changes that might help with your pain?",
+      "patient": "Um, yeah, I’ve been thinking about maybe being more mindful about how I lift things and try to improve my posture. Incorporating some gentle stretches or strengthening exercises could help, too. I just want to be able to keep up with the kids without all this pain holding me back!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you set any specific goals for yourself to manage your pain better?",
+      "patient": "Um, yeah, I’ve been thinking about setting some goals like trying to do those recommended stretches and exercises consistently. I’d also like to focus on improving my posture when I’m lifting the kids or doing chores. And maybe just being more aware of my body and taking breaks when needed, so I can hopefully reduce the pain and just feel better overall!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you thought about any specific activities or hobbies you miss doing because of the pain?",
+      "patient": "Yeah, I really miss being able to play around with the kids without worrying about my back. Like, sometimes we’d go to the park or play games on the floor, and now I feel like I have to sit out or be super careful, which is really disappointing. I also used to enjoy some light gardening, but now bending down or lifting things is just too painful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your social activities or interactions due to the pain?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my social activities because of the pain. I feel like I’m not as involved with friends or family as I used to be, especially when it comes to, like, going out or doing fun things together. It’s a bit isolating. I just don’t want to be a burden or hold anyone back, so I find myself skipping out on stuff more often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your relationships because of the pain?",
+      "patient": "Um, yeah, I think the pain has definitely affected my relationships a bit. I feel like I’m not as present with my husband or friends. Sometimes I just want to stay home instead of going out, and I worry that they might think I’m not interested or that I’m being a burden. It’s tough because I really value those connections, but the pain just makes it harder to engage like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to care for the kids because of the pain?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to care for the kids because of the pain. There are days when it’s really tough to keep up with them, like lifting them or playing on the floor, and I feel like I have to sit down more often. It’s frustrating because I want to be actively involved, but the pain just makes it hard sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your daily routine that might help with your pain management?",
+      "patient": "Um, I’ve been trying to be a bit more mindful about how I move during the day. I guess focusing on my posture when lifting the kids and taking breaks when I need to helps a little. I’ve also thought about incorporating some gentle stretches into my daily routine, but it’s still a work in progress!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any specific times when your pain feels more manageable?",
+      "patient": "Um, I guess the pain feels a bit more manageable when I'm lying flat on my back. Other than that, it’s pretty much constant, but I haven’t really noticed specific times when it gets better. It’s just a bit of a struggle all day!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any specific triggers that might lead to flare-ups of your pain?",
+      "patient": "Um, yeah, I’ve definitely noticed that certain things really trigger flare-ups. Activities like bending over to pick up the kids or standing for a while definitely make it worse. Also, if I’m in a hunched position for too long, that really kicks up the pain. It’s just so frustrating!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any specific times when your pain feels less intense?",
+      "patient": "Um, I guess the pain feels a bit less intense when I'm lying flat on my back. Other than that, I haven't really noticed specific times when it gets better. It’s just pretty much there all day, which is a bit of a struggle!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any specific positions or movements that help reduce your pain?",
+      "patient": "Um, yeah, I’ve found that lying flat on my back really helps reduce my pain. It gives me a bit of relief, but besides that, I haven't noticed any other specific positions or movements that help much. It's just tough to find something that works!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

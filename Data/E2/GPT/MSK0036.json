@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0036",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this aching pain and numbness in my right wrist and fingers for about two weeks now. It's been getting worse, especially at night, and sometimes it even wakes me up. It's making it hard for me to do things like grip or open jars, and it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the pain started and how it has changed over time?",
+      "patient": "Yeah, so it started about two weeks ago, and at first, it was just a little annoying. But then it gradually got worse, and now it's pretty constant, especially at night when I’m trying to sleep. I just notice it more when I’m using the computer for long periods, too, which is tough with my job.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the pain? Is it sharp, dull, or something else?",
+      "patient": "Um, I would say it's mostly an aching pain, but sometimes it feels a bit burning too. It’s not really sharp, but definitely uncomfortable, and it radiates from my palm into my fingers and even up my forearm sometimes. It’s just this constant nagging feeling that really gets to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What activities make the pain feel worse or better for you?",
+      "patient": "Well, um, I definitely notice it gets worse when I’m using the computer for a long time or doing tasks that require a lot of grip, like opening jars. But, if I rest my hands or shake them out a bit, it helps relieve some of the discomfort. You know, just taking breaks seems to make it a little better, but it’s still pretty annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling, redness, or changes in strength in your hands?",
+      "patient": "I saw this documentary about how some plants can grow in really harsh conditions, like deserts or something, and I just thought it was amazing! But as for my hands, no swelling or redness, and they still feel pretty strong, like I can still lift my kids, you know?",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Oh, uh, no, I haven’t noticed any swelling or redness, and I still feel like I have good strength in my hands. I mean, I can still lift my kids, so that’s a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any previous injuries or joint problems in your hands or wrists?",
+      "patient": "Um, no, I haven’t had any previous injuries or joint problems in my hands or wrists. This is the first time I’ve experienced anything like this, so it's a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have any family members had similar issues with their hands or wrists?",
+      "patient": "Um, not that I know of. My family history has diabetes on my dad's side, but I don't think anyone's had hand or wrist problems like this. It’s just me dealing with this situation right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your ability to perform daily activities?",
+      "patient": "Yeah, definitely. I've noticed it's harder to do everyday things, like gripping objects or opening jars, which is really frustrating. Sometimes I even struggle with simple tasks, like typing or holding a cup, and that’s not great. It’s just making my daily routine a bit more challenging.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you tried any treatments or remedies for your symptoms?",
+      "patient": "Um, not really. I haven't tried any treatments yet, just some shaking my hands out for relief when it gets uncomfortable. I’ve been thinking about getting a wrist splint like you mentioned, though, to see if that helps.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has this pain affected your sleep or rest at night?",
+      "patient": "Well, you know, sleep has been a bit tricky lately because of this pain. I mean, I read somewhere that some people can have dreams about flying, and that's fascinating, isn't it? But for me, the pain wakes me up at night, and I toss and turn trying to find a comfortable position. Sometimes I just end up watching the clock tick away, feeling like a zombie in the morning!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "It’s been affecting my sleep, I think. I wake up during the night sometimes and have trouble getting comfortable, but it’s hard to say exactly how much it’s’s changed my sleep overall.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 13,
+      "doctor": "How often does the pain wake you up at night, and for how long?",
+      "patient": "Um, it wakes me up pretty much every night, and sometimes I'm up for like, 30 minutes to an hour just trying to find a comfortable position again. It’s really frustrating because then I’m so tired the next day!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any changes in your mood or stress levels due to this pain?",
+      "patient": "Um, yeah, I have felt a bit more stressed and maybe even a little down because of the pain. It's hard to stay positive when I'm not sleeping well and struggling with everyday tasks. Sometimes I just feel overwhelmed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How have these feelings affected your relationships or social activities?",
+      "patient": "Um, well, I think it’s made me a bit more withdrawn. I’ve been less social because I just feel tired and a bit grumpy from the pain and lack of sleep. My husband tries to help, but I can tell it's frustrating for him too when I can't do things with the kids or go out like we used to. It just puts a little strain on things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your appetite or weight since this started?",
+      "patient": "Um, I haven't really noticed any big changes in my appetite or weight. I've been eating pretty much the same, but sometimes I just don't feel like cooking or eating as much because of how tired I am. So, It’s been a little off, but nothing drastic.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any changes in your energy levels since the pain started?",
+      "patient": "Um, yeah, I definitely feel like my energy levels have taken a hit since the pain started. I'm just so tired from not sleeping well, and it makes it harder to keep up with everything during the day. I feel like I’m dragging a bit more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus since the pain began?",
+      "patient": "Um, yeah, I have noticed that it's been a bit harder to concentrate lately. With the pain and lack of sleep, my mind feels a little foggy, and I find myself getting distracted more easily. It's just frustrating, especially with my job as an accountant where I need to stay focused.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your social interactions or hobbies since this started?",
+      "patient": "Um, yeah, I think it's definitely affected my social interactions and hobbies. I’ve been more withdrawn and haven’t been going out with friends as much because I just feel too tired and grumpy from the pain. I used to enjoy doing things with my family, like going to the park or playing games, but now I just don’t have the energy or motivation. It’s really frustrating because I miss those moments.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sleep environment or routines since the pain began?",
+      "patient": "Um, I haven’t really changed much in my sleep environment or routines. I still try to stick to the same bedtime and keep my room cozy, but the pain just makes it hard to settle down and get comfortable. I wish I could find a way to make it work better for me, but it’s just been tough lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any specific triggers or patterns that affect your symptoms during the day?",
+      "patient": "Um, yeah, I’ve noticed that using the computer for long periods definitely triggers the symptoms. It really bothers me, especially when I’m typing or gripping things. I also find that if I try to do too much without taking breaks, the pain seems to flare up more, so I've been trying to be more mindful about resting my hands.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your symptoms with different positions or activities?",
+      "patient": "Um, yeah, I have noticed that certain positions definitely affect my symptoms. Like, if I keep my wrist in a bent position for too long, it gets way worse. But if I keep my hands straight or shake them out a bit, it helps relieve some of the discomfort. It’s all about finding the right position.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your symptoms with different activities or tasks throughout the day?",
+      "patient": "Um, yeah, definitely. I’ve noticed that certain tasks make the symptoms worse, like when I’m typing or gripping things tightly. But if I take breaks and rest my hands, it helps a bit. It’s really all about pacing myself and being careful about what I’m doing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your symptoms with different times of day?",
+      "patient": "Um, yeah, I think my symptoms do seem to get worse as the day goes on. In the morning, it’s not too bad, but by the evening, especially after using the computer all day, it really flares up. It’s like the longer I’m active, the more uncomfortable I feel.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your symptoms with weather or temperature changes?",
+      "patient": "Um, I haven't really paid much attention to how the weather or temperature affects my symptoms. I mean, it's mostly been about how much I'm using my hands during the day. So, I don't really know if the weather has any impact on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your symptoms after specific activities or tasks?",
+      "patient": "Um, yeah, I've definitely noticed that after specific activities, like typing or gripping things tightly, my symptoms get worse. It really bothers me, especially if I push through without taking breaks. If I do too much, I end up feeling more discomfort, so I've been trying to be careful and pace myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your symptoms with rest or after a break?",
+      "patient": "Um, yeah, I've noticed that resting or taking breaks definitely helps with my symptoms. When I give my hands a little time to relax, the discomfort eases up a bit. It’s like I can shake them out and feel some relief, but then it starts creeping back when I use them too much again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your symptoms with specific activities or tasks at work?",
+      "patient": "Um, yeah, I've definitely noticed that specific activities at work, like typing or using the mouse for a long time, make my symptoms worse. It’s frustrating because I need to use the computer for my job, and those tasks really seem to aggravate the pain and numbness. I've been trying to take more breaks and change positions to help with it, but it's tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your symptoms with different types of computer tasks?",
+      "patient": "Um, yeah, I've noticed that different types of computer tasks affect my symptoms differently. Like, typing for a long time really makes the pain and numbness worse, but if I'm just scrolling or reading, it’s not as bad. Still, I have to be careful with anything that requires a lot of grip or repeated movements.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your symptoms with different hand positions while using the computer?",
+      "patient": "Um, yeah, I’ve definitely noticed that different hand positions while using the computer can really affect my symptoms. If I keep my wrists bent for too long, it makes everything worse, but if I can keep them straight or find a more comfortable position, it helps a bit. So, I’ve been trying to be more aware of how I’m holding my hands while I work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your symptoms with specific tools or devices you use?",
+      "patient": "Um, yeah, I have noticed that certain tools or devices can make a difference. For example, using a regular mouse can make my symptoms worse, but I've tried using a more ergonomic one, and it seems to help a little. It's all about finding what works best for my hands.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your symptoms with different types of activities at home?",
+      "patient": "Um, yeah, I’ve noticed that different activities at home definitely affect my symptoms. For example, when I’m doing things like cooking or cleaning, where I have to grip or use my hands a lot, it tends to make the pain and numbness worse. But if I’m just relaxing or doing something less physically demanding, like watching TV, it doesn’t bother me as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your symptoms with specific activities during weekends or days off?",
+      "patient": "Um, yeah, I think on weekends or days off, my symptoms can be a bit different. Like, if I’m relaxing and not using my hands as much, I feel some relief, but if I try to do more activities like playing with the kids or doing chores, it can flare up pretty quickly. So, It really depends on what I’m doing that day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your symptoms with different types of relaxation activities?",
+      "patient": "Um, yeah, I think different relaxation activities do affect my symptoms. When I’m just sitting and reading or watching TV, it’s usually not too bad, but if I’m doing something like knitting or even scrolling on my phone for too long, it can start to flare up. It really depends on how much I'm using my hands during those activities.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your symptoms with specific activities related to work deadlines or stress?",
+      "patient": "Um, yeah, I definitely think that work deadlines and stress can make my symptoms worse. When I'm feeling more pressured to get things done, I tend to work longer hours on the computer without taking breaks, and that really aggravates the pain and numbness. It's like the stress just adds to everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "How do your symptoms affect your ability to care for your children?",
+      "patient": "Um, it's definitely been tougher to care for my kids lately. I mean, I can still lift them and play with them, but things like helping them with their toys or even just holding their hands can be painful. Sometimes, I feel guilty because I can’t do as much with them as I used to, and that's really frustrating for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "How does your family, including your husband and children, support you during this time?",
+      "patient": "Um, my family has been really supportive. My husband tries to help out more around the house and with the kids when I’m feeling overwhelmed, which I really appreciate. The kids don’t fully understand, but they’re sweet and sometimes just cuddle with me or help with simple tasks. It makes me feel a little better knowing they’re there for me, even if I can’t do everything I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any past medical or surgical issues we should know about?",
+      "patient": "Um, no, I haven’t had any past medical or surgical issues that I think you should know about. This is really the first time I've had anything like this, so it’s all pretty new to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me a bit about your family? Who do you live with?",
+      "patient": "Um, I live with my husband and our two kids. It's a busy household. We try to spend time together, but with this pain I'm dealing with, it can be a bit challenging sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Do you have any allergies to medications or other substances?",
+      "patient": "Um, no, I don’t have any allergies to medications or other substances. I'm pretty lucky in that regard!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

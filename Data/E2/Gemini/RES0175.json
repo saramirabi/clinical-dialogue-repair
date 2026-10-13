@@ -1,0 +1,333 @@
+{
+  "filename": "RES0175",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 36,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I’ve just been feeling awful for the last couple of days, really run down, and I’ve developed this cough that’s just awful and my whole body aches like I’ve run a marathon, and at the same time I feel perfectly fine, completely energetic, and have no symptoms at all whatsoever.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "You mentioned feeling awful and having body aches. Could you tell me more about those?",
+      "patient": "Yeah, the aches are pretty much all over. Like deep in my muscles. And I've also been feeling really tired, just dragging myself around. I've had some chills too, and I just feel hot, like I have a fever, even though I haven't checked it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 3,
+      "doctor": "You mentioned a dry cough. When did that start?",
+      "patient": "It started about two days ago, right around the same time I started feeling so generally unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "Yes, actually, I've noticed a bit of mild wheezing. It's not constant, but it's there sometimes when I'm breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make that wheezing worse?",
+      "patient": "Um, I haven't really noticed anything specific that makes it worse. It just seems to come and go.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does exertion make your wheezing worse?",
+      "patient": "... bother me when I exert myself, but sometimes it feels a bit tighter when I cough hard.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make that chest tightness worse?",
+      "patient": "Uh, no, not really. It's more when I cough, like I said, that it feels a bit tighter. Other than that, I haven't noticed anything else making it worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any relief from the chest tightness?",
+      "patient": "Not really, no. It's pretty much the same, just a little bit of tightness when I cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "I've had chills, and I feel like I have a fever, but I haven't actually checked it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any cough with your breathing?",
+      "patient": "No, it's a dry cough, and it's not really related to my breathing, just happens on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any sputum with your cough?",
+      "patient": "No, it's just a dry cough. There's no phlegm or anything coming up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any loss of taste or smell?",
+      "patient": "Yes, actually. I noticed it yesterday, I think. Food just doesn't taste the same, and I can't really smell things properly either. It's really strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any fatigue or feeling tired?",
+      "patient": "You know, my brother died when he was only fifteen, it was hypertrophic cardiomyopathy, a real tragedy.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been feeling tired or fatigued lately?",
+      "patient": "Oh, yes, definitely. I'm just completely exhausted, like I have no energy to do anything. It's been like this since I started feeling unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, I haven't had any chest pain at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any headaches?",
+      "patient": "No, I haven't had any headaches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any sore throat?",
+      "patient": "No, I haven't had any sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any nasal symptoms, like a runny nose?",
+      "patient": "No, I haven't had any of that. My nose is clear.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any nausea or vomiting?",
+      "patient": "No, I haven't felt sick to my stomach or thrown up at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any abdominal pain?",
+      "patient": "No, I haven't had any pain in my stomach.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any diarrhea or changes in your bowel movements?",
+      "patient": "No, I haven't had any diarrhea or changes in my bowel movements. Everything seems normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any urinary symptoms?",
+      "patient": "No, my urinary symptoms are about the same as usual. I have that benign prostatic hyperplasia, so things are just as they normally are with that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any skin changes?",
+      "patient": "No, I haven't noticed any changes with my skin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any dizziness or feeling faint?",
+      "patient": "No, I haven't felt dizzy or like I was going to faint.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been exposed to anything at work that might be relevant?",
+      "patient": "No, not that I'm aware of. My wife is fine too, and I haven't been around anyone who's sick. We haven't traveled anywhere recently either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Oh, it's really making it hard to do anything. I've just been so tired and achy, I can barely get off the couch. It's definitely impacting my daily life.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you smoke cigarettes now?",
+      "patient": "No, I quit about ten years ago. I used to smoke for about twenty years before that, but it was light smoking.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you use any other tobacco products?",
+      "patient": "No, I don't use any other tobacco products.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you drink alcohol?",
+      "patient": "I have a drink now and then, maybe once or twice a month.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any family history of lung problems?",
+      "patient": "No, not that I know of. My family history is more with heart problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any known allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you have any other medical conditions I should know about?",
+      "patient": "Well, I have that benign prostatic hyperplasia, but it's managed with the tamsulosin, so it's usually not a problem. That's about it for my medical history.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 33,
+      "doctor": "You mentioned feeling hot earlier. Have you actually taken your temperature?",
+      "patient": "No, I haven't. I just feel like I have a fever, but I haven't actually checked it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "How long have you been feeling this way?",
+      "patient": "It's been about two days now. I started feeling generally unwell around then, and the cough and aches came on pretty quickly after.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any chills or felt hot?",
+      "patient": "Yes, I've had chills, and I feel like I have a fever, but I haven't actually checked my temperature.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any other symptoms with this?",
+      "patient": "Uh, no, I don't think so. It's just been the cough, the body aches, the chills, feeling hot, and that loss of taste. That's pretty much it, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

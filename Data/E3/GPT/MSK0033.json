@@ -1,0 +1,449 @@
+{
+  "filename": "MSK0033",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today, and how can I help you?",
+      "patient": "Um, I’ve been having this pain in my right knee for a few weeks now. It started out just after I played sports, but now it hurts even when I’m just walking or going upstairs. It feels achy most of the time and really sharp when I touch it, so I thought I should get it checked out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me exactly where the pain is located in your knee?",
+      "patient": "Yeah, it’s right in the front of my knee, just below the kneecap. That’s where it hurts the most, especially when I press on it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How does the pain feel?",
+      "patient": "I'm not really sure how to describe it. It's difficult to put into words.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 4,
+      "doctor": "When did you first notice this pain in your knee?",
+      "patient": "I first noticed it a few weeks ago, maybe like three or four weeks back. It started after I was playing soccer and then just kind of kept getting worse over time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has the pain changed in intensity or frequency since it first started?",
+      "patient": "Yeah, it's been getting worse, especially when I…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 6,
+      "doctor": "What were you doing when it got worse?\" (replaces \"What activities or movements seem to make the pain worse for you?\")",
+      "patient": "Um, definitely running and jumping make it worse, like when I'm playing soccer or basketball. Also going upstairs really gets it going, and even just walking sometimes, especially if I’m on my feet for a while. It’s kind of annoying because I love playing sports.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "What do you find helps relieve the pain when it gets worse?",
+      "patient": "Um, I’ve found that resting helps a bit, you know? Like when I take a break from sports or sit down for a while, it definitely eases the pain. Also, icing it seems to help too, and sometimes taking ibuprofen takes the edge off, but I don’t like relying on that too much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any swelling or changes in the appearance of your knee?",
+      "patient": "No, I haven't noticed any swelling or changes in the appearance of my knee. It looks normal, and there’s no redness or bruising either. It's just the pain that’s really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any weakness or difficulty moving your knee?",
+      "patient": "Um, no, I haven't really felt any weakness or difficulty moving my knee. It’s mostly just the pain that’s the issue, you know? I can still move it and bend it fine, but it definitely hurts when I put weight on it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any previous injuries or problems with your knee or other joints?",
+      "patient": "No, I haven’t had any previous injuries or problems with my knee or any other joints. I've always been pretty active and healthy, so this is all new to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any tightness in your thigh muscles lately?",
+      "patient": "Yeah, I have noticed some tightness in my thigh muscles, especially after I play sports. It’s like they feel a bit stiff, which is kind of annoying. I guess I just need to stretch more or something.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any changes in your daily activities or routine because of the knee pain?",
+      "patient": "Um, yeah, I’ve had to cut back on some of my sports activities because of the pain. I used to play soccer and basketball a lot, but now I’m trying to avoid running and jumping too much, which is really hard since I love being active. It’s a bit frustrating, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any family members with similar knee problems or other musculoskeletal issues?",
+      "patient": "Um, no, I haven't had any family members with similar knee problems or any musculoskeletal issues that I know of. My family seems pretty healthy overall, so this is kind of unexpected for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How has this knee pain affected your ability to attend school or complete your homework?",
+      "patient": "Um, it hasn’t really affected my ability to attend school, but it’s been a bit tough to focus sometimes, you know? I get a bit distracted thinking about the pain, especially after playing sports or doing PE. As for homework, I can still get it done, but I just feel more tired and less motivated because of the pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your sleep or energy levels since the pain started?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes. I’ve been feeling more tired lately, and it’s been a bit harder to fall asleep sometimes because I keep thinking about the pain. I guess it’s not terrible, but it’s just one more thing on my mind, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you tried any specific stretches or exercises for your thigh muscles?",
+      "patient": "Um, I haven't really tried any specific stretches or exercises for my thigh muscles yet. I guess I just haven’t gotten around to it, but I think I should start doing some to help with the tightness. It’s just been hard to know what to do, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your sports routine or training intensity?",
+      "patient": "Um, not really, I’ve mostly been doing the same amount of practice and playing as usual. I haven’t changed my routine a lot, but I've been trying to take it a bit easier lately because of the knee pain. It’s just tough because I want to keep playing and stay active.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any feelings of frustration or anxiety because of this knee pain?",
+      "patient": "Yeah, I definitely feel a bit frustrated and anxious about the knee pain. I love playing sports, and it’s really hard to not be able to do what I enjoy without worrying about the pain. It just makes me feel a bit overwhelmed sometimes, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent illnesses or changes in your overall health?",
+      "patient": "Um, no, I haven't had any recent illnesses or changes in my overall health. I’ve been feeling fine aside from the knee pain, and I don’t have any other issues that I know of. It's just this knee problem that's bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your weight or appetite recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my weight or appetite recently. I’ve been eating normally and haven’t lost or gained any weight, so that’s been okay. It’s just the knee pain that’s really on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any previous treatments or consultations for this knee pain?",
+      "patient": "Um, no, I haven't had any previous treatments or consultations for this knee pain. This is the first time I'm really getting it checked out, so I’m hoping to get some answers.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any issues with your ankle or hip that might be related?",
+      "patient": "Um, no, I haven't had any issues with my ankle or hip at all. They seem fine, so it's just really the knee that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been using any specific footwear while playing sports?",
+      "patient": "Um, yeah, I've been using my regular soccer and basketball shoes. They’re pretty good, but I haven’t really thought about whether they might be contributing to the knee pain. I guess I just assumed they were fine since I’ve always worn them before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you experienced any changes in your physical activity or sports participation due to the knee pain?",
+      "patient": "Um, yeah, I’ve definitely had to cut back on my sports participation because of the knee pain. I used to play a lot of soccer and basketball, but now I'm trying to avoid running and jumping as much as I can. It’s really tough because I love being active, and not being able to play like I used to is pretty frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any particular times of day when the pain feels worse or better?",
+      "patient": "Um, I haven't really noticed a specific time of day when it feels better or worse. It kind of seems to be all over the place, you know? Like, it can hurt a lot during practice or games, but sometimes it feels a bit better in the morning after a night's rest. It’s just frustrating because I can’t really pinpoint it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being since the pain started?",
+      "patient": "Um, yeah, I think I've noticed some changes in my mood. I’ve been feeling a bit more down and frustrated because of the knee pain, you know? It’s hard when I can’t do the things I love, and that kind of affects how I feel overall.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your hydration or nutrition habits?",
+      "patient": "Um, no, I haven't really had any recent changes in my hydration or nutrition habits. I’ve been trying to eat normally and drink enough water, so that all seems okay. It's mostly just the knee pain that’s been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your warm-up or cool-down routine before or after sports?",
+      "patient": "Um, no, I haven't really changed my warm-up or cool-down routine lately. I usually just do the same stretches and drills I’ve always done, but I guess I should think about adding more to help with the tightness in my thighs. It’s just been hard to focus on that when I’m more concerned about the pain in my knee.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your footwear or surface you play on?",
+      "patient": "Um, no, I haven't had any recent changes in my footwear or the surfaces I play on. I've just been using my regular soccer and basketball shoes on the same fields and courts I usually play on. I guess I haven’t really thought about whether those factors might be affecting my knee pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your flexibility or range of motion in your knee?",
+      "patient": "Um, I haven’t really noticed any changes in my flexibility or range of motion in my knee. I can still move it and bend it like I normally do, but it just hurts when I put weight on it or do certain activities. So, I guess it feels pretty much the same in that way.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you experienced any clicking or popping sounds in your knee during movement?",
+      "patient": "Um, no, I haven’t noticed any clicking or popping sounds in my knee when I move it. It just hurts, but there's no weird noise or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any changes in your balance or coordination while playing sports?",
+      "patient": "Um, no, I haven't really noticed any changes in my balance or coordination while playing sports. I can still move around pretty well, but it’s mostly just the pain that’s the issue when I’m active. It’s just frustrating because I want to play like I used to without worrying about my knee.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your training environment, like different fields or courts?",
+      "patient": "Um, no, I haven't had any recent changes in my training environment. I've just been playing on the same fields and courts that I usually do, so that hasn't really changed. It's just the knee pain that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any discomfort in your other knee or joints?",
+      "patient": "Um, no, I haven't experienced any discomfort in my other knee or joints. It’s really just my right knee that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your stress levels or life circumstances?",
+      "patient": "Um, I haven’t really had any major changes in my stress levels or life circumstances lately. School’s been pretty normal, and I’m still hanging out with my friends and family. It’s just the knee pain that’s been adding a bit of stress, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any past medical conditions or surgeries I should know about?",
+      "patient": "Um, no, I haven't had any past medical conditions or surgeries that you should know about. I've always been pretty healthy, so this knee pain is the first real issue I've had.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any allergies to medications or other substances?",
+      "patient": "Um, no, I don’t have any allergies to medications or other substances. I’ve never had any issues with that before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever had any serious illnesses or surgeries in the past?",
+      "patient": "Um, no, I haven't had any serious illnesses or surgeries in the past. I've always been pretty healthy, so this knee pain is really the first big issue I've had.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever been hospitalized or had any major health issues before this?",
+      "patient": "Um, no, I haven't ever been hospitalized or had any major health issues before this. I've always been pretty healthy, so this knee pain is really the first big issue I've had.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any other health issues or surgeries in the past?",
+      "patient": "Um, no, I haven't had any other health issues or surgeries in the past. I've always been pretty healthy, so this knee pain is really the first big issue I've had.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

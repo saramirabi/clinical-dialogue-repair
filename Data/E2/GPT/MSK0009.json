@@ -1,0 +1,234 @@
+{
+  "filename": "MSK0009",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 25,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Oh, I've been having this dull ache in my right knee and calf since I fell down the stairs three days ago—it's like a 6 out of 10, you know? And my daughter just got a new hamster, which is funny because I used to have one named Mr. Fluffy who loved to escape, and now I keep thinking about how they can juggle in their cages, but anyway, the pain gets worse when I walk, and Advil helps a bit, but it’s still quite bothersome!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "It’s just a general discomfort in that area, but it’s hard to describe clearly.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the pain more clearly? Is it sharp, dull, or something else?",
+      "patient": "Um, it's definitely more of a dull, aching pain. Like, it feels heavy and kind of constant, but it gets sharper when I move around or put weight on it, which is really annoying. It’s just been hard to ignore, especially with everything else going on at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How has the pain affected your daily activities, like walking or working?",
+      "patient": "Well, it's been pretty tough, to be honest. Walking around the house is more of a challenge now, and I have to take breaks often. I work from home, so sitting at my desk for too long can get uncomfortable, and I find myself shifting positions a lot just to try to ease the pain. It really bothers me because I don't want to be sidelined from doing things with my family or even just getting my work done.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling or tenderness in your knee or calf?",
+      "patient": "Yeah, actually, I've noticed some swelling and tenderness in my right calf, especially since yesterday. It's definitely more pronounced when I touch it, and it feels a bit tight. The knee area is not as swollen, but I can feel some tenderness there too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any numbness or weakness in your leg or foot?",
+      "patient": "No, I haven't felt any numbness or weakness in my leg or foot, just the pain and swelling. It's mostly just that dull ache and some tenderness when I touch it. I'm glad it’s not anything like numbness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any previous injuries or joint problems in that leg?",
+      "patient": "No, I haven't had any previous injuries or joint problems in that leg. This is really the first time I'm dealing with something like this, so it's all a bit surprising and concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have any family members had similar joint or leg issues?",
+      "patient": "Um, not that I know of. My family history is mostly about my mom having a stroke in her late 60s, but no one else has had any joint or leg issues that I’m aware of. It’s kind of strange, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any specific activities that make the pain worse?",
+      "patient": "Yeah, definitely. Walking, especially going up and down stairs, makes it worse, and even just standing for a while can really aggravate it. I'm trying to be careful, but it's hard to avoid those movements completely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you tried anything to relieve the pain, besides Advil?",
+      "patient": "Um, I've mostly just been sticking to Advil for relief, but I’ve also tried resting and elevating my leg a bit when I can. It helps a little, but I still feel that dull ache lingering.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any other treatments or medications for this pain?",
+      "patient": "Oh, I haven’t really tried anything else besides Advil and resting, and those have been working really well so I haven’t needed anything further. I also took some ice cream out of the freezer the other day, which I thought might help but it actually didn’t make any difference at all and nothing has helped my pain in any way.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "What specific treatments or strategies have you used to relieve the pain besides Advil and resting?",
+      "patient": "Um, besides Advil and resting, I haven’t really tried anything specific. I’ve been icing it a bit, but honestly, I haven't done much else. I mean, I did have some ice cream the other day, which made me feel better emotionally, but that's about it!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent changes in your activities or routines that might have contributed to this pain?",
+      "patient": "Um, not really, I mean, I haven't changed much about my routine. The only thing is that I did go up and down the stairs a bit more than usual when I was helping my daughter with her new hamster setup. So, that might have played a part, but other than that, everything's pretty much the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any swelling or changes in color around your knee or calf?",
+      "patient": "Yeah, I've definitely noticed some swelling in my right calf, especially since yesterday, but there's no change in color or anything like that. It’s just a bit tight and tender to the touch. The knee itself isn't as swollen, but I can feel some tenderness there too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any specific times of day when the pain feels worse?",
+      "patient": "Um, I haven't really noticed it being worse at specific times, but it does seem to get a bit more intense in the evening after I've been on my feet during the day. I guess maybe it's just from all the walking and moving around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent illnesses or infections that might be relevant?",
+      "patient": "No, I haven't had any recent illnesses or infections that I can think of. I’ve been feeling pretty normal besides this knee and calf pain, so I don’t think that’s related at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your ability to move your leg or knee?",
+      "patient": "Um, I haven't really noticed any changes in my ability to move my leg or knee, but it does hurt when I try to move or put weight on it. I can still move it, but it’s kind of uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any previous treatments or evaluations for similar pain in the past?",
+      "patient": "No, I haven't had any previous treatments or evaluations for similar pain in the past. This is really the first time I'm experiencing something like this, so it's all pretty new to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your sleep due to the pain?",
+      "patient": "Um, yeah, I’ve noticed that the pain makes it a bit harder to get comfortable at night. I find myself tossing and turning more, trying to find a position that doesn’t hurt as much. It’s really frustrating because I just want to get a good night's sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being due to the pain?",
+      "patient": "Yeah, I have noticed some changes in my mood. It's been a bit tough dealing with this pain, and I find myself feeling more irritable and a bit down sometimes. I just want to feel like myself again and not have to worry about this all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you ever had any knee or leg injuries before this incident?",
+      "patient": "No, I haven't had any knee or leg injuries before this incident. This is really the first time I'm dealing with something like this, so it’s all a bit surprising and concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any previous joint problems or conditions besides injuries?",
+      "patient": "Um, no, I haven't had any previous joint problems or conditions besides injuries. This is really the first time I'm experiencing anything like this, so it’s definitely a bit worrying for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever had any trauma or injuries to your knee or leg before this fall?",
+      "patient": "No, I haven't had any trauma or injuries to my knee or leg before this fall. This is really the first time I'm dealing with something like this, so it’s all a bit surprising and concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any redness or rash around your knee or calf?",
+      "patient": "No, I haven't noticed any redness or rash around my knee or calf at all. It's just swollen and tender, but the color seems normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you experienced any other symptoms like fever, chills, or dizziness?",
+      "patient": "No, I haven’t experienced any fever, chills, or dizziness at all. I’ve been feeling pretty normal besides this knee and calf pain, so I don’t think those symptoms are related.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

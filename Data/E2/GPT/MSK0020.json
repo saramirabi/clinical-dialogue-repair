@@ -1,0 +1,198 @@
+{
+  "filename": "MSK0020",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 21,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "… just the usual stuff like watching TV and napping, but the pain has been bothering me a bit when I try to garden.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the pain started and how it's changed over time?",
+      "patient": "Oh, the pain started a while back, like when I was trying to make that blueberry pie, which reminds me, have you ever tried adding lemon zest? It's amazing! Anyway, it got worse when I decided to rearrange my sock drawer last week; those things really pile up, you know!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me specifically when the pain started and how it has changed since then?",
+      "patient": "Uh, I think the pain really started about two months ago. At first, it was just a little achy stiffness in the mornings, but lately, it's been getting worse, especially after I do anything active like gardening or even just moving around a bit in the afternoon. It’s kind of frustrating, honestly, because I used to enjoy those things more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain? Is it sharp, dull, or something else?",
+      "patient": "Um, it's more of a deep, achy discomfort. I wouldn't say it's sharp, just this constant, nagging stiffness. It's like my joints are just a bit angry, especially after I've been active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does the pain or stiffness get worse with certain activities or movements?",
+      "patient": "Yeah, definitely. It gets worse when I’m active, like gardening or even just moving around a lot in the afternoon. And in the mornings, I feel really stiff, which makes it hard to get going sometimes. It's really frustrating!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you found anything that helps relieve the pain or stiffness?",
+      "patient": "Um, not really, to be honest. I’ve tried stretching a bit in the mornings, but it doesn’t seem to help much. I’m just hoping it’s nothing serious and that it’ll get better on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any swelling, redness, or warmth in your knees or hips?",
+      "patient": "No, I haven’t noticed any swelling, redness, or warmth in my knees or hips. They just feel stiff and achy, but nothing looks off. It’s just that deep discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any numbness, tingling, or weakness in your legs?",
+      "patient": "No, I haven't experienced any numbness, tingling, or weakness in my legs. It's really just that achy discomfort in my joints, nothing else like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How is this pain affecting your daily activities, like walking or lifting?",
+      "patient": "Well, it hasn't really affected my daily living tasks. I can still walk around and lift things, but I do notice that I’m more hesitant to do certain activities, like gardening or even just going for a walk, because I worry about the pain getting worse. It's just a bit annoying, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any previous injuries or joint problems in the past?",
+      "patient": "Um, no, I haven't had any previous injuries or joint problems before. This is really the first time I've been dealing with anything like this, so it's a bit surprising to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Is there any family history of joint problems or autoimmune diseases?",
+      "patient": "Well, my family is really big, you know, so there might be something, but I can't recall anyone having joint problems specifically. My dad did have a heart issue which was pretty serious, but that’s different. Oh, and my aunt once complained about her back, but she said it was from lifting heavy boxes when she moved, like, forever ago.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me if anyone in your family has had joint problems or autoimmune diseases?",
+      "patient": "I can't really think of anyone in my family who’s had joint problems or autoimmune diseases. I mean, my dad had a heart issue, but that's a different thing. And my aunt complained about her back once, but it was from something like lifting heavy boxes a long time ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever had any joint pain or stiffness before this episode?",
+      "patient": "No, I haven't had any joint pain or stiffness before this episode. This is really the first time I'm dealing with something like this, so it feels a bit strange to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you made any recent changes in your activities or routines that might have contributed to this pain?",
+      "patient": "Um, not really, I mean, I haven't changed much in my routine. I still do the same things I usually do around the house, like watching TV and napping. The only thing is, I tried doing a bit more gardening recently, but other than that, it’s been pretty much the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you tried any treatments or medications for the pain?",
+      "patient": "Um, I haven’t really tried any treatments or medications for the pain yet. I’ve just been hoping it would go away on its own. I thought maybe some stretching would help, but it hasn’t made much of a difference.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your weight or appetite recently?",
+      "patient": "Um, no, I haven’t really noticed any changes in my weight or appetite lately. I’ve been eating about the same as usual, and my weight seems to be steady. I’m just focusing on managing the pain right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever been diagnosed with any other health conditions, like high blood pressure?",
+      "patient": "Yeah, I have a history of hypertension, and I also have type 2 diabetes that I'm managing with metformin. Plus, I take atorvastatin for my cholesterol.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How would you rate your pain on a scale of 1 to 10?",
+      "patient": "I’d rate the pain about a 7 out of 10. It's pretty uncomfortable, especially after I've been active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any other symptoms like headaches, dizziness, or changes in your health?",
+      "patient": "No, I haven't noticed any other symptoms like headaches or dizziness. I feel pretty much the same otherwise, just dealing with this joint pain. It’s really just the discomfort in my hips and knees that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any fever, weight loss, or chills recently?",
+      "patient": "No, I haven't noticed any fever, weight loss, or chills recently. I feel pretty much the same, just dealing with this joint pain. It's really just the discomfort in my hips and knees that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any other symptoms like rashes, changes in bowel or urinary habits, or any cognitive changes?",
+      "patient": "No, I haven't experienced any rashes, changes in bowel or urinary habits, or any cognitive changes. It's really just the joint pain that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

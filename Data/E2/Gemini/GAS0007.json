@@ -1,0 +1,405 @@
+{
+  "filename": "GAS0007",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 44,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see us today?",
+      "patient": "I've been having this pain in my right lower belly for about three days now, and it's just getting worse. It started out like cramps with constipation and feeling bloated, but now it's pretty constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this pain?",
+      "patient": "Yeah, it's mainly right here, uh, below my belly button, but sometimes it kind of goes up a little bit. It's been pretty much hurting all the time for the last three days. Lying down flat helps a little, but when you press on it or if I throw up, it really gets bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you had any nausea or vomiting with this pain?",
+      "patient": "Yes, I had some nausea and then I threw up just once yesterday. It definitely made the pain worse when that happened.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has the pain spread anywhere else in your abdomen?",
+      "patient": "No, it's just …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What does the pain feel like?",
+      "patient": "Well, at first it was more like cramps. when I was feeling all constipated and bloated. But now it's just a constant ache, mostly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "Um, yeah, my appetite hasn't been great. I haven't really felt like eating much since this started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any changes in your bowel movements?",
+      "patient": "Yes, my bowels have been really off. I usually go every day, but I've been constipated for about five days now, and I haven't had a bowel movement in two days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any blood in your stools?",
+      "patient": "No, I haven't seen any blood in my stool.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever or felt warm recently?",
+      "patient": "I haven't really had a fever, but I have felt a bit warm lately. I didn't check my temperature though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any other symptoms besides the pain and bowel changes?",
+      "patient": "Well, I haven't been eating much because of my stomach. That's about it, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any similar pain before?",
+      "patient": "No, I haven't. This is the first time I've ever had pain like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you traveled recently or been around anyone who has been sick?",
+      "patient": "No, I haven't traveled anywhere, and I haven't been around anyone who's been sick that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "What do you typically eat and drink in a day?",
+      "patient": "Well, for breakfast, I usually have oatmeal with some berries, or sometimes scrambled eggs with toast if I'm in a hurry, but lately, I haven't had much of an appetite, so maybe just a piece of toast if anything. For lunch, it depends on what I'm doing, but I often grab a sandwich or a salad if I can. Dinner is usually something cooked at home, like chicken with vegetables or pasta, but I've been skipping meals or just having a little bit of soup when I'm not feeling well. I drink water throughout the day, and sometimes I'll have a cup of coffee in the morning, and maybe a glass of milk with dinner, but I'm trying to cut back on sugary drinks.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you drink alcohol, and if so, how much?",
+      "patient": "I do drink alcohol sometimes, like on special occasions or if it's a hot day, but not very often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 15,
+      "doctor": "How many drinks would you have on those occasions?",
+      "patient": "Oh, usually just one or two, maybe three at most if it's a really big celebration. It's not very often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you smoke cigarettes or use any other tobacco products?",
+      "patient": "No, I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you use any recreational drugs?",
+      "patient": "No, I don't use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Just dental extractions, nothing major.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any medical conditions we should know about?",
+      "patient": "Yes, I have type 2 diabetes. I take metformin for it, and it's usually pretty well controlled. No recent changes to my medication or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any family history of stomach or bowel problems?",
+      "patient": "No, I don't think so. My family history isn't really anything major for stomach or bowel issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Is there any family history of other medical problems?",
+      "patient": "Well, my grandmother did die young from breast cancer, but I don't think that's related to this. Other than that, I can't really think of any other major family medical issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any other gastrointestinal issues before this?",
+      "patient": "No, I haven't. This is the first time I've had any stomach or bowel problems like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Is there anything else you think might be important for me to know?",
+      "patient": "No, I don't think so. I've told you everything that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Is there anything else at all that you'd like to add?",
+      "patient": "No, I don't think so. I've told you everything that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Thank you. Is there anything else I can help you with today?",
+      "patient": "No, I don't think so. I've told you everything that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Thank you for sharing all that. Is there anything else you'd like to tell me about your symptoms?",
+      "patient": "No, I think I've covered everything that's been going on. It's just this pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Thank you. Just to clarify, when you lie down flat, does that completely ease the pain?",
+      "patient": "No, it just helps a little. The pain is still there, just not as bad when I'm lying down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "What makes the pain worse for you?",
+      "patient": "Pressing on it or vomiting makes it much worse. Lying down flat helps a little, but it doesn't make it go away completely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any change in your temperature?",
+      "patient": "I haven't really had a fever, but I have felt a bit warm lately. I didn't check my temperature though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your diet?",
+      "patient": "Well, I haven't really had much of an appetite, so I haven't been eating as much as usual. I've mostly just been able to manage toast or some soup.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any changes in your fluid intake lately?",
+      "patient": "No, I don't think my fluid intake has changed much. I'm still drinking water throughout the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your bowel habits recently?",
+      "patient": "Yes, my bowels have been really off. I usually go every day, but I've been constipated for about five days now, and I haven't had a bowel movement in two days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any diarrhea alongside the constipation?",
+      "patient": "No, it's just been constipation. I haven't had any diarrhea at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your pain since your last bowel movement?",
+      "patient": "No, not really. The pain has been pretty constant even after I haven't had a bowel movement.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "When you say \"constant,\" does the pain ever let up at all?",
+      "patient": "Well, it's mostly constant, but like I said, lying down flat helps a little. It doesn't completely go away, but it's not as bad then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Does anything else make the pain better or worse?",
+      "patient": "Pressing on it really makes it worse, and like I said, lying down flat helps a little, but it's still there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any changes in your energy levels?",
+      "patient": "Um, yeah, I haven't been feeling all that energetic lately. I've been pretty tired. probably because I haven't been eating much and I'm in pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any problems with your breathing?",
+      "patient": "No, my breathing has been fine. It's just this pain that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any changes in your skin color recently?",
+      "patient": "No, I haven't noticed any changes in my skin color. It looks the same to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any dizziness or lightheadedness?",
+      "patient": "No, I haven't had any dizziness or felt lightheaded at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any pain in your chest or back?",
+      "patient": "No, the pain is just in my right lower belly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you had any changes in your urination?",
+      "patient": "No, my urination has been normal, no changes there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 44,
+      "doctor": "Have you experienced any heartburn or indigestion?",
+      "patient": "No, I haven't had any heartburn or indigestion. It's just this pain in my belly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

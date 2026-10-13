@@ -1,0 +1,369 @@
+{
+  "filename": "RES0028",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this really bad left-sided chest pain for about six hours now. It feels stabbing and tight, and it gets worse when I breathe in. I also have some shortness of breath and a dry cough that's been getting worse this past week. It really worries me, especially with my family history.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the shortness of breath started?",
+      "patient": "The shortness of breath started this morning and is completely new, but at the same time it has been a long-standing constant problem for years and also never happened at all until now.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has your shortness of breath changed since it started this morning?",
+      "patient": "Uh, since this morning, it's gotten a bit worse, especially when I try to take a deep breath. Like, it feels really tight in my chest, and I notice I have to pause sometimes just to catch my breath. It's really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your breathing feel better or worse?",
+      "patient": "Yeah, sitting up seems to help a bit, like it eases the tightness, but when I lie down or try to take a deep breath, it definitely gets worse. I guess moving around doesn't help either; it just feels more constricting. It’s kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any cough or sputum production along with your breathing difficulties?",
+      "patient": "Um, I have a dry cough that's been getting worse over the past week, but there's no sputum or anything like that. It's just really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like fever, chills, or fatigue?",
+      "patient": "Uh, yeah, I’ve been having chills for the past several days, and I feel a bit fatigued too. It’s like I’m just not my usual self. But no fever or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any recent travel or exposure to illnesses?",
+      "patient": "Yeah, I actually just got back from a three-week trip to Italy last night. I don't think I was exposed to anything unusual while I was there, but I did have an upper respiratory infection a couple of weeks ago that’s since cleared up. Other than that, I haven't been around anyone who's sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any swelling or pain in your legs recently?",
+      "patient": "Yeah, I’ve noticed some swelling in my left leg, and it’s been a bit painful too, especially after my long flight back from Italy. It’s not like anything I’ve felt before, and it kind of worries me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How has this leg swelling affected your daily activities or routine?",
+      "patient": "Um, it’s definitely made things a bit tricky. I usually walk a lot for my job as a retail manager, but with the swelling and pain, I’ve been trying to take it easy. I feel like I can't move around as much, and it's just really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever smoked, and if so, how much and for how long?",
+      "patient": "Yeah, I've been smoking for a long time, like since I was 12. I smoke about two packs a day, so it’s pretty significant. I'm not proud of it, but it’s just been a part of my life for so long.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your smoking affected your daily life and activities?",
+      "patient": "Oh, well, smoking definitely impacts my life a lot, like sometimes I get really …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you experienced any changes in your appetite or weight recently?",
+      "patient": "Um, I haven't really noticed any big changes in my appetite or weight lately. I've been eating a lot of fast food, so it's hard to tell if I've gained or lost any weight. But, I still eat when I'm hungry and try to stick to my usual routine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your energy levels or how tired you feel?",
+      "patient": "Uh, yeah, I’ve definitely felt more tired than usual lately. I guess the fatigue has been creeping in, especially with the chills and everything. It’s just like I don’t have the same energy I normally do, and it’s really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent stress or changes in your routine that might be affecting you?",
+      "patient": "Um, not really, I mean, I just got back from my trip to Italy, which was a bit hectic, but overall, I guess things have been pretty normal for me. I’ve been managing my job as a retail manager, so that can be stressful at times, but nothing out of the ordinary lately. It’s more this chest pain and the leg issues that have me feeling stressed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How do you feel your symptoms are impacting your overall quality of life?",
+      "patient": "Um, I feel like my symptoms are really affecting my quality of life. The chest pain and shortness of breath make it hard to do everyday things, like walking around at work or even just relaxing at home. Plus, with the leg swelling and pain, I'm not able to be as active as I want to be, and it's honestly pretty frustrating. I just feel a bit off and worried about everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any changes in your sleep patterns recently?",
+      "patient": "Um, I haven't really noticed any major changes in my sleep patterns. I've been a bit restless lately, especially with all this pain and discomfort, but I still manage to get some sleep. It's just not as good as it used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any recent changes in your breathing while lying down?",
+      "patient": "Um, yeah, actually, I've noticed that my breathing gets worse when I lie down. It feels really tight in my chest, and it's like I can't catch my breath as easily. It makes it really uncomfortable and, it's kind of scary.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any specific triggers for your chest pain or shortness of breath?",
+      "patient": "Um, I haven't really noticed any specific triggers, like it seems to come on suddenly, especially when I wake up or try to take a deep breath. But I guess moving around or lying down definitely makes it worse, and that just adds to my worries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your environment, like new allergens or irritants?",
+      "patient": "Um, no, I haven't really had any recent changes in my environment. Everything feels pretty normal at home, and I haven't been around anything new that I can think of. It's just this pain and the cough that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any recent changes in your work environment or job responsibilities?",
+      "patient": "Um, not really, my job responsibilities have been pretty much the same. I’ve been managing the retail store like usual, but it can get stressful during busy periods. Overall, I guess things have been pretty consistent for me at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your mood or feelings lately?",
+      "patient": "Um, I've been feeling a bit more anxious and worried lately, especially with all these symptoms going on. It's just hard not to think about the chest pain and shortness of breath. I wouldn’t say I’m really depressed or anything, but it definitely weighs on my mind more than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any recent changes in your social life or support system?",
+      "patient": "Um, not really, I mean, my social life has been pretty much the same. I live alone, and I usually hang out with friends on weekends when I can, but these symptoms have made me a bit less social lately. I just feel like I want to take it easy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks?",
+      "patient": "Um, yeah, definitely. I feel like my symptoms are really making it harder to do everyday tasks, like walking around at work or even just taking care of things at home. I'm trying to manage, but with the chest pain and leg swelling, it’s just not as easy as it used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your breathing during physical activity?",
+      "patient": "Um, yeah, I've definitely noticed that my breathing gets worse during physical activity. Even just walking around the store or doing simple tasks really leaves me feeling out of breath. It’s kind of frustrating because I used to be more active without any issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing when you are at rest?",
+      "patient": "Um, yeah, I've noticed that my breathing isn't quite right at rest either. It feels tight, and sometimes I have to take deeper breaths just to feel like I'm getting enough air. It's really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing when you are sleeping?",
+      "patient": "Um, yeah, I think my breathing feels a bit off when I'm sleeping too. Sometimes I wake up feeling like I can't catch my breath very well, and it makes it hard to get back to sleep. It’s just really unsettling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing after eating or when lying down?",
+      "patient": "Um, yeah, I’ve noticed that my breathing feels worse after eating, like I get really tight in my chest. And when I lie down, it definitely seems to get more difficult to breathe too. It’s just really uncomfortable and, adds to my worries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling anxious or stressed?",
+      "patient": "Um, yeah, I think I do notice my breathing getting a bit worse when I feel anxious or stressed. It’s like the tightness in my chest just gets more intense, and I have to take deeper breaths to try to calm down. It’s really frustrating because then I just start worrying more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing after physical exertion or exercise?",
+      "patient": "Um, yeah, I’ve definitely noticed that my breathing gets worse after any physical exertion or exercise. Even just walking around the store leaves me feeling really out of breath, and it's just really discouraging since I used to be more active without any issues. It’s like I have to catch my breath for a while after doing anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling unwell or sick?",
+      "patient": "Um, yeah, I think when I feel unwell or sick, my breathing definitely feels more labored. It's like I have to work harder to get enough air, and it just adds to my discomfort. So, yeah, I definitely notice a difference then too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing during weather changes or temperature shifts?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing with weather changes or temperature shifts. It seems more related to my chest pain and those other symptoms I've been experiencing. I guess the weather doesn't seem to affect me much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any recent changes in your heart rate or palpitations?",
+      "patient": "Um, no, I haven't really experienced any changes in my heart rate or palpitations before this morning. I was feeling fine in that regard, so it’s just this chest pain and shortness of breath that are worrying me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your skin, like rashes or discoloration?",
+      "patient": "Um, no, I haven't noticed any changes in my skin, like rashes or discoloration. Everything seems normal with that, so it’s just really the chest pain and other symptoms that are bothering me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling excited or exerted?",
+      "patient": "Um, yeah, I definitely notice that my breathing gets worse when I’m feeling excited or exerted. Even just feeling a rush of excitement can make it feel tight in my chest, and I have to take deeper breaths. It’s really frustrating because I used to handle those feelings better without any issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you experienced any recent changes in your breathing during cold or dry weather?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing during cold or dry weather. It seems more tied to the chest pain and those other symptoms rather than the weather.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any dizziness along with your chest pain?",
+      "patient": "Um, yeah, I've definitely felt some dizziness during the severe pain episodes. It’s really unsettling, and it just adds to my worries about everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you tell me more about your upper respiratory infection from two weeks ago? What symptoms did you have?",
+      "patient": "Uh, yeah, about two weeks ago, I had a runny nose, a sore throat, and a headache. It was pretty annoying, but it cleared up on its own after a few days, so I thought I was all better. I didn't think it was anything serious at the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me more about the left calf pain you've been experiencing?",
+      "patient": "Um, the left calf pain started after my long flight back from Italy. It's been a bit painful, especially when I try to walk or move around. It feels like a dull ache, and the swelling in my leg makes it even more uncomfortable. It's really not something I'm used to feeling, and it kind of worries me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any recent hospitalizations or surgeries that we should know about?",
+      "patient": "Um, no, I haven't had any recent hospitalizations or surgeries. I’ve been pretty healthy otherwise, so nothing like that to mention.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me more about the dizziness you experience during pain episodes?",
+      "patient": "Um, the dizziness I feel during those pain episodes is pretty unsettling. It hits me when the chest pain gets really intense, and I just feel lightheaded and a bit out of it. It’s like everything starts to spin for a moment, and I have to sit down to catch my breath. It’s honestly pretty scary.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

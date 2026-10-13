@@ -1,0 +1,315 @@
+{
+  "filename": "RES0110",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 34,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having this dry cough for about a week, and it’s gotten worse. Now it's productive with, like, yellow phlegm. I’m also feeling really short of breath, and I have this chest pain that hurts more when I breathe. I've had a fever and chills too, and I just started feeling confused and having trouble concentrating. It’s really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the shortness of breath? Is it constant or does it come and go?",
+      "patient": "It’s a bit hard to describe precisely. It doesn’t feel entirely constant, but it seems to come and go, and may be more noticeable during activity, though I can’t clearly define a consistent pattern.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about when the shortness of breath happens?",
+      "patient": "Um, it seems to get worse when I, like, try to do anything active. Like walking around the house or even just getting up from the couch. But sometimes, like, I just feel it sitting still too, which is kinda scary.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you rate the severity of your shortness of breath on a scale of 1 to 10?",
+      "patient": "I’d say it’s around a 7. It really makes it hard to do much of anything, and I feel like I can’t catch my breath sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes your shortness of breath better or worse?",
+      "patient": "Um, I’ve noticed it gets worse when I’m active, like when I try to walk or do something around the house. I haven’t really found anything that makes it better, though. Just sitting still sometimes helps a little, but not a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any other symptoms, like a cough or fever, along with the shortness of breath?",
+      "patient": "Yeah, I've had this cough for about a week, and it's gotten worse. I also had a fever once, like 38.5°C, and I've been feeling chills too. It's just a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your cough, like color or amount of sputum?",
+      "patient": "Yeah, definitely. At first, it was just a dry cough, but now it's productive and there’s this yellow phlegm. It feels like I'm coughing up more than I was before, and the color seems pretty different too. It’s kind of alarming, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any triggers for your cough, like allergens or certain activities?",
+      "patient": "Um, not really. I don’t think there’s anything specific that triggers it. I haven’t been around pets or anything, and I haven’t changed anything I do. It just started out of nowhere, which is really strange for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any wheezing or tightness in your chest?",
+      "patient": "Yeah, I’ve noticed some mild wheezing, especially when I’m trying to breathe deeper or when I’m coughing. It feels a bit tight in my chest too, which isn’t a great feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any chest pain along with the wheezing or tightness?",
+      "patient": "Yeah, I have. I've got this central chest pain that really hurts more when I breathe in or cough. It’s not constant, but it definitely makes things feel worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent fevers or chills besides the one you mentioned?",
+      "patient": "I was just thinking about how I used to love going to the beach when I was a kid. The sand was always so warm, and the ice cream truck would come by, too. But yeah, I haven't had any other fevers or chills, just that one time.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I’m sorry, could you repeat what you were saying about your fevers or chills?",
+      "patient": "Oh, uh, yeah, I haven’t had any other fevers or chills besides that one time when I measured it at 38.5°C. It just really stuck out to me because it felt like I was freezing even after that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any fatigue or weakness along with your other symptoms?",
+      "patient": "Um, yeah, I’ve definitely been feeling more tired than usual. I feel kinda weak, like I don’t have the energy to do much, which is really frustrating. It’s just hard to keep up with my usual routine right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How has this fatigue affected your daily activities or routine?",
+      "patient": "Um, it’s really thrown me off. I usually keep up with everything around the house, but now I struggle just to do simple things like cooking or cleaning. I feel like I need to take breaks a lot more, and it’s a bit worrying since I’m not used to feeling this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent changes in your sleep patterns or quality?",
+      "patient": "Um, actually, yeah. I’ve been having a bit of trouble sleeping lately. I find it hard to fall asleep because I’m just feeling so off, and sometimes I wake up in the middle of the night and can’t get back to sleep. It’s just not like me at all, and I’m a bit concerned about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your appetite or weight?",
+      "patient": "Um, no, I haven't really noticed any changes in my appetite or weight. I’m eating about the same, but I just feel so exhausted that I’m not really thinking about food as much. It’s kind of hard to focus on eating when I’m feeling this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent exposures to illness or anyone sick around you?",
+      "patient": "Um, not really. I haven’t been around anyone who's sick, and I haven’t traveled anywhere recently either. The only place I go is the laundromat, but that’s about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever smoked or been exposed to smoke in your environment?",
+      "patient": "Um, no, I’ve never smoked, and I don’t think I’ve been exposed to smoke in my environment either. I mean, I don’t have any history of that, so it’s not really something I worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your environment or activities that might affect your health?",
+      "patient": "Um, not really. I haven’t changed much in my environment or activities. I’ve just been going about my usual routine, which makes all these symptoms feel even more out of the blue for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent changes in your emotional well-being or stress levels?",
+      "patient": "Um, I don’t think there have been any big changes in my emotional well-being or stress levels. I mean, I’ve been a bit worried about how I’m feeling physically, but nothing really stands out as different in my life. It’s just, the whole situation feels a bit overwhelming.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any recent changes in your social life or support system?",
+      "patient": "Um, not really. My husband and I are still spending time together like usual, and I haven’t had any big changes in my social life. I just haven’t felt up to seeing friends or doing much outside of the house lately because of how I’ve been feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your cognitive function or memory?",
+      "patient": "Oh, um, yeah. Just yesterday, I started feeling really confused and had a hard time concentrating, which is totally new for me. It’s really unsettling. I haven’t experienced anything like this before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your vision or hearing recently?",
+      "patient": "Um, no, I haven't noticed any changes in my vision or hearing. It's mainly just the confusion and trouble concentrating that I've been dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent changes in your bowel or urinary habits?",
+      "patient": "Um, no, I haven't had any changes in my bowel or urinary habits. Everything seems pretty normal in that area, thankfully. It's just the other symptoms that are really concerning me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your skin, such as rashes or discoloration?",
+      "patient": "Um, no, I haven’t had any changes in my skin. No rashes or discoloration or anything like that. It's just been those other symptoms that are really worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your energy levels or motivation?",
+      "patient": "Um, yeah, my energy levels have definitely dropped. I just feel really tired and unmotivated to do anything, which is really frustrating because I usually keep quite busy. It’s like I just want to rest all the time, and that’s so unlike me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your ability to perform daily activities?",
+      "patient": "Um, yeah, definitely. I've been struggling a lot more with my daily activities, like cooking and cleaning, which I usually handle just fine. Now, I feel like I need to take breaks all the time, and it's really frustrating since I'm not used to being this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your ability to breathe while lying down?",
+      "patient": "Um, yeah, I think it’s a bit harder to breathe when I’m lying down. Sometimes I feel like I need to prop myself up with pillows to feel more comfortable, which is really annoying. It's just another thing that makes me feel uneasy about everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any recent changes in your heart rate or palpitations?",
+      "patient": "Um, no, I haven’t noticed any changes in my heart rate or palpitations. I mean, everything seems pretty normal in that area for me. It's just all the other symptoms that are really concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you ever had any blood clots, like deep vein thrombosis, in the past?",
+      "patient": "Um, yeah, I had deep vein thrombosis about two years ago, and it was related to air travel. It was a pretty scary experience for me, but I’ve been okay since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you ever been diagnosed with diabetes or any other chronic conditions?",
+      "patient": "Um, yeah, I have diabetes that I manage with insulin, and I also have hypothyroidism that I treat with Synthroid. So, those are my chronic conditions.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any other symptoms like headaches, nausea, or swelling?",
+      "patient": "Um, no, I haven’t had any headaches, nausea, or swelling. It’s really just the cough, shortness of breath, and that confusion that’s been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any other symptoms like chest pain at rest, palpitations, or night sweats?",
+      "patient": "Um, no, I haven’t had any chest pain at rest, palpitations, or night sweats. It's really just the cough, shortness of breath, and that confusion that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you ever been diagnosed with any lung conditions like COPD or asthma?",
+      "patient": "Um, no, I’ve never been diagnosed with COPD or asthma. I don't have any history of lung conditions, so this is all pretty new and concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

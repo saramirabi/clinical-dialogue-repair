@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0029",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I was in a minor car accident yesterday, and now I have this really sharp neck pain. It started off mild, but it got worse overnight and it's pretty uncomfortable. It feels like a stabbing pain, especially when I move my neck.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you rate your neck pain on a scale from 1 to 10?",
+      "patient": "I’d say it’s around a 6 or 7 out of 10, especially when I try to turn my head or look up. It's pretty intense and really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did you first notice the neck pain after the accident?",
+      "patient": "I first noticed it right after the accident, but it was only mild at that time. It wasn't until later that night that it really started to hurt a lot more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain in your neck? Is it sharp, dull, or something else?",
+      "patient": "Oh, it’s kind of hard to describe. It just feels... off, I guess. It changes a bit depending on the situation, but I’m not really sure how to put it into words.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you tell me more about when the pain feels sharp versus when it feels dull?",
+      "patient": "It’s sharp when I’m sitting still, but it’s not sharp at all in any position and I never feel the pain.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "What movements or activities make your neck pain feel worse?",
+      "patient": "Um, definitely turning my head or looking up makes it worse. Also, bending down to pick up things, like my son's toys, really aggravates it. I try to be careful, but it just hurts more with those movements.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you found anything that helps relieve your neck pain?",
+      "patient": "Um, not really. I’ve tried resting and using a warm compress, which feels nice for a bit, but it doesn't completely take the pain away. I’m just trying to take it easy for now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any swelling, redness, or stiffness in your neck?",
+      "patient": "Not really, I haven't noticed any swelling or redness. It does feel stiff, though, especially when I try to move it, but no bruising or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any numbness, tingling, or weakness in your arms or hands?",
+      "patient": "No, I haven't experienced any numbness, tingling, or weakness in my arms or hands. It's just the neck pain that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any impact on your daily activities because of the neck pain?",
+      "patient": "Yeah, I have noticed an impact. It's a bit tough to do things like play with my son or even just get things done around the house. I have to be careful when I move, and it really slows me down. Sometimes I just feel like I need to take a break, which is frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any previous neck injuries or joint problems before this accident?",
+      "patient": "No, I haven't had any previous neck injuries or joint problems before this accident. I've been pretty healthy, so this is all new to me. It’s just really frustrating to deal with now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Is there a family history of neck or joint problems that you know of?",
+      "patient": "Um, not really. My family history includes my dad having hypertension and diabetes, and my grandparents had osteoarthritis, but no neck or joint problems that I know of. So, It’s nothing like that for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent changes in your routine or stress levels?",
+      "patient": "... but I can’t really tell if it’s stress or just the usual stuff. And then there’s the weather, which has been kind of wonky lately too.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Can you specify what changes in your routine have made you busier lately?",
+      "patient": "Um, well, I’ve been working more hours at the bank because we’re short-staffed, and it feels like I’m juggling a lot with my son’s activities too. He’s got school stuff and playdates, so it's been a bit hectic. Plus, I’ve just been trying to keep up with everything around the house, which can be a lot sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "How has your neck pain affected your ability to work or take care of your son?",
+      "patient": "It's definitely affected my ability to work and take care of my son. At work, I have to be careful with how I move, and it's hard to concentrate sometimes because of the pain. With my son, I just can't play with him like I used to, and I feel really guilty about that. It's frustrating not being able to keep up with all the activities and chores.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any changes in your sleep patterns since the accident?",
+      "patient": "Um, my sleep has been mildly affected since the accident. I mean, it's not terrible, but I do wake up a bit more because of the discomfort. Overall, I've managed to get enough sleep, but it’s definitely not as restful as it used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being since the accident?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I’ve been feeling a bit more irritable and stressed. It’s just really frustrating not being able to do the things I normally do, and that’s been weighing on me a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any physical symptoms like headaches or fatigue since the accident?",
+      "patient": "No, I haven't noticed any headaches or fatigue since the accident. It's really just the neck pain that's been bothering me, but thankfully, I haven't had any other symptoms like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any previous treatments or medications for neck pain before this accident?",
+      "patient": "No, I haven't had any previous treatments or medications for neck pain before this accident. I've been pretty healthy, so this is all new to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent falls or accidents aside from the car accident?",
+      "patient": "No, I haven't had any recent falls or accidents aside from the car accident. This is the only thing that's happened to me lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your appetite or weight since the accident?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or weight since the accident. I guess everything's pretty much the same for me in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your ability to perform household chores since the accident?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to do household chores. It’s been tough because I have to be careful with my movements, and I can’t do things as quickly or easily as I used to. Sometimes I just have to take breaks, which really slows me down and makes it frustrating to keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any support from family or friends since the accident?",
+      "patient": "Um, yeah, I’ve had some support from my husband. He’s been really understanding and helps out more with our son and around the house. I’m just trying to manage as best as I can, but it’s nice having him around to help when I need it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been able to continue any hobbies or activities since the accident?",
+      "patient": "Um, not really. I haven't been able to keep up with my usual hobbies, like, playing sports or even just going for walks. It's been tough because the neck pain makes it hard to do those things, and I’ve been focusing more on resting and managing the pain instead.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your social activities since the accident?",
+      "patient": "Um, yeah, I've definitely noticed changes in my social activities since the accident. I haven't been able to hang out with friends or go out like I used to, and it's kind of isolating. I just feel like I need to take it easy and rest, so I've missed out on some gatherings and playdates, which is pretty disappointing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your energy levels since the accident?",
+      "patient": "Um, I haven't really noticed any big changes in my energy levels since the accident. I mean, I feel a bit more tired because of the discomfort and not sleeping as well, but nothing too drastic. I'm just trying to manage everything as best as I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you experienced any changes in your concentration or focus since the accident?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my concentration and focus. It's been harder to stay on task at work because the pain is kind of distracting. I find myself getting a bit foggy sometimes, especially when I'm trying to concentrate on something important.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your memory since the accident?",
+      "patient": "Um, I haven’t really noticed any big changes in my memory since the accident. I mean, I feel a bit more foggy sometimes, but it's mostly just that I'm distracted by the pain. So, my memory is pretty much the same as it was before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your ability to manage stress since the accident?",
+      "patient": "Um, yeah, I have noticed some changes in my ability to manage stress since the accident. I feel a bit more overwhelmed with everything, and the neck pain just adds to that stress. It’s like I’m juggling too much, and it’s harder to stay calm and focused.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your relationships with family or friends since the accident?",
+      "patient": "Um, yeah, I have noticed some changes in my relationships since the accident. I feel like I haven’t been able to connect with friends as much, and it's kind of isolating. I mean, I appreciate my husband’s support, but I miss being able to hang out and do things with others like I used to. It’s just been tough all around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks since the accident?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to perform daily tasks since the accident. Simple things like cooking or cleaning take longer, and I have to be more careful with how I move. It’s frustrating because I want to keep everything running smoothly at home, but the neck pain just slows me down a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to exercise or stay active since the accident?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to exercise and stay active since the accident. I used to go for walks and play sports, but now I just can’t do those things because the neck pain makes it really hard. It’s been tough not being able to stay active like I used to, and I really miss it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to care for your son since the accident?",
+      "patient": "Um, yeah, I have noticed changes in my ability to care for my son since the accident. It's been tough because I can't play with him like I used to, and I have to be more careful with how I move when I'm helping him. I feel guilty sometimes because I want to be there for him, but the pain just makes it hard to keep up with everything he needs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to manage your household finances since the accident?",
+      "patient": "Um, I haven’t really noticed any big changes in my ability to manage our household finances since the accident. I mean, I’m still keeping up with everything, but sometimes I feel a bit more overwhelmed with trying to juggle everything else. It's just one more thing to think about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to relax or take breaks since the accident?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to relax since the accident. It’s like I can’t fully unwind because I’m constantly aware of the neck pain. I find it harder to just take a break and let my mind rest, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any allergies, like environmental or drug allergies?",
+      "patient": "Um, I have environmental allergies, but I don’t have any drug allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever experienced any similar neck issues or pain in the past?",
+      "patient": "No, I haven't experienced any similar neck issues or pain in the past. This is all new to me, and it's really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Are you currently taking any medications or supplements besides oral contraceptives and a multivitamin?",
+      "patient": "No, I'm not taking any other medications or supplements besides my oral contraceptives and a multivitamin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any surgeries or hospitalizations in the past?",
+      "patient": "No, I haven't had any surgeries or hospitalizations in the past. I've been pretty healthy overall, so this is really the first time I'm dealing with something like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Do you have any environmental allergies or other sensitivities I should know about?",
+      "patient": "Um, I have environmental allergies, but I don’t have any drug allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

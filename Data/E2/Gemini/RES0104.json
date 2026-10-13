@@ -1,0 +1,360 @@
+{
+  "filename": "RES0104",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, doctor, I've been having this cough for about two days now, and it's getting worse. The sputum is kind of an orange color, which is strange, and I'm finding it harder to breathe, even when I'm just sitting here.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Tell me more about this cough.",
+      "patient": "It's a pretty constant cough. It seems to get worse when I move around or do anything that requires a bit of effort. And this rust-colored stuff, it's just really unusual for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how has your breathing been?",
+      "patient": "It's gotten harder to breathe, even when I'm just resting. I feel like I can't quite get a full breath in, and I notice I'm breathing faster, too. It's a bit worrying, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any fevers or chills with this?",
+      "patient": "Yes, I have had fevers and chills. I checked my temperature, and it was 38.2 degrees Celsius. I've also been feeling quite fatigued and haven't had much of an appetite.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any wheezing or chest tightness?",
+      "patient": "You know, my sister-in-law just got a new set of garden gnomes, and they're absolutely adorable. They have little pointed hats and tiny fishing rods. I'm thinking of getting some for my own small patio area, even though it's not really big enough for a proper garden.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "I'm sorry, could you please tell me about any wheezing or chest tightness?",
+      "patient": "No, no wheezing or tightness, but I did notice the other day that my neighbor's cat, a fluffy ginger one, seems to have a permanent resident in his ear. It's quite alarming, really, and I wonder if it's some kind of tick or something more sinister. He's a very independent cat, always out exploring, so who knows what he gets into.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "I'm sorry, could you tell me again about any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing or chest tightness, doctor.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any chest pain at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any swelling in your legs or ankles?",
+      "patient": "No, I haven't noticed any swelling in my legs or ankles.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any trouble sleeping lately?",
+      "patient": "No, I haven't had any trouble sleeping. I've been pretty tired, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How does your tiredness affect your daily activities?",
+      "patient": "Well, I've been feeling pretty wiped out. It makes it harder to do things around the apartment, even simple stuff. I'm just not as energetic as I used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "Yes, doctor, it definitely gets worse when I exert myself. Like I mentioned, even just moving around makes the cough worse and my breathing harder. It's like I can't catch my breath properly then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "What makes your breathing feel better?",
+      "patient": "Honestly, nothing seems to make it feel better, doctor. It's just… there, and it's hard to catch my breath. Resting helps a little, I suppose, but it doesn't really go away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any difficulty breathing at night?",
+      "patient": "No, I haven't had any difficulty breathing at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any history of smoking?",
+      "patient": "Yes, doctor. I've smoked about half a pack a day for the last 45 years. I have thought about quitting, but I haven't really tried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever been exposed to dust or fumes at work?",
+      "patient": "No, I haven't been exposed to dust or fumes at work. I'm retired now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "Well, my granddaughter had a bit of a cold a few weeks ago, so maybe it was from her, but it seemed to clear up then. I don't think anyone else has been sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently. We just moved into a new apartment, so I've been busy with that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any other symptoms besides the cough and breathing issues?",
+      "patient": "Yes, I've had fevers and chills, and I'm not very hungry. I've also been feeling quite tired lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any muscle aches or headaches?",
+      "patient": "No, I haven't had any muscle aches or headaches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any loss of taste or smell?",
+      "patient": "No, I haven't noticed any loss of taste or smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent weight changes?",
+      "patient": "No, I haven't noticed any recent weight changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any other concerns you'd like to discuss?",
+      "patient": "Well, doctor, I'm just a bit worried about this cough and the breathing. It's not like me to feel this way, and I'm hoping it's nothing too serious, but it's certainly bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Can you tell me about your past medical history?",
+      "patient": "I have type 2 diabetes, GERD, and I had a stroke about six years ago. I also get these botulinum toxin injections for spasticity in my hand after the stroke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any allergies to medications or things in the environment?",
+      "patient": "No, I don't have any allergies to medications or anything in the environment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any family history of lung problems?",
+      "patient": "No, I don't think so. My father had a heart attack when he was in his 80s, but I don't recall any family history of lung problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any history of asthma or COPD?",
+      "patient": "No, I don't have any history of asthma or COPD. My lung function tests were normal a couple of years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yes, I had a cesarean section a long time ago. Other than that, no surgeries recently, and no hospitalizations since my stroke rehabilitation.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you take any regular medications?",
+      "patient": "Yes, doctor. I take metformin, empagliflozin, and insulin for my diabetes. I also take aspirin, a multivitamin, and vitamin D. And I get those botulinum toxin injections for my hand spasticity.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How often do you take these medications?",
+      "patient": "They're all daily medications, doctor.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How have your breathing difficulties impacted your daily life?",
+      "patient": "Well, it's definitely making things harder. I'm feeling so tired. Even just doing simple things around the apartment feels like a lot. It’s just not like me to be this out of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "What are you able to do now that you couldn't before?",
+      "patient": "I'm not sure I understand what you mean by that. I'm just not able to do as much as I used to because I get so tired and out of breath so easily.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "What specific things are harder for you to do now?",
+      "patient": "Oh. just everyday things. Like, getting dressed can be a bit of a struggle sometimes because I get winded so easily, and even walking across the apartment feels like a big effort now. It’s frustrating because I like to stay active around the house.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your cough since it started?",
+      "patient": "Yes, doctor, it's definitely changed. It's gotten more productive with that rust-colored sputum, and it seems to happen more throughout the day now. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "How has your shortness of breath been progressing?",
+      "patient": "It's been getting worse, doctor. It's been present even when I'm just resting, and I feel like I can't get a full breath. It's definitely progressing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 37,
+      "doctor": "What kind of work did you do before you retired?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Could you tell me more about what you did before you retired?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me about any jobs you've had in the past?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

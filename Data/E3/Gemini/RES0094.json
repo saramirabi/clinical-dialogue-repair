@@ -1,0 +1,438 @@
+{
+  "filename": "RES0094",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Hi. So, for about five days now, I've had a runny nose, it's clear and watery, and my throat's been sore. It was a bit worse at first, but it's kind of settled down now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How has your breathing been?",
+      "patient": "My breathing's been fine, no problems there. I haven't had any trouble with my chest or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has your throat been sore all the time?",
+      "patient": "Yes, my throat has been sore constantly, but I haven't really had a sore throat at all, just a little tickle.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has your nose been stuffy?",
+      "patient": "Yeah, my nose has been pretty congested, actually. It's part of why I think it's just a bad cold.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any cough?",
+      "patient": "No, I haven't had any cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, my voice hasn't changed at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, I haven't had any chest pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "Yeah, actually, I have felt more tired than usual. I've been a lot more drowsy the past few days.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any headaches or body aches?",
+      "patient": "Yeah, I've had some mild headaches and muscle aches, too. It's nothing too bad, but it's definitely there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any trouble swallowing food?",
+      "patient": "No, I haven't had any trouble swallowing food; it's just a mild discomfort when I swallow, like a scratchy feeling, but I can still eat my favorite pasta dishes and even that spicy curry I made last week without any issue, which is pretty good considering.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Pretty good considering?",
+      "patient": "Yeah, I mean considering how sore my throat has been, the fact that I can still eat normally without too much trouble is a relief. It's just that scratchy feeling when I swallow that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any other symptoms?",
+      "patient": "No, I don't think so. Nothing else comes to mind right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any issues with your stomach or with going to the bathroom?",
+      "patient": "No, I haven't had any problems with my stomach or with going to the bathroom.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any wheezing when you breathe?",
+      "patient": "No, I haven't had any wheezing. My breathing's been clear.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any known allergies?",
+      "patient": "Yeah, I do have some allergies, you know, to dust, pollen, and ragweed. I usually take Reactine or Claritin for them when they act up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever smoked cigarettes?",
+      "patient": "No, I haven't smoked cigarettes. I tried vaping once or twice, but I really didn't like it, so I stopped.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, I haven't been around anyone who's been sick lately. I've been pretty careful about that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How do these symptoms affect your daily activities?",
+      "patient": "Well, the drowsiness makes it a bit hard to focus, and the general aches are just uncomfortable. It's not stopping me from doing things, but I'm definitely feeling a bit run down.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any regular medications you take?",
+      "patient": "No, I don't take any regular medications. I just use those allergy ones sometimes when I need them.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any family members with breathing problems?",
+      "patient": "No, not that I know of. My dad has high blood pressure, but no breathing problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has your sore throat or runny nose gotten worse in the last day?",
+      "patient": "No, actually. It's pretty much stayed the same as yesterday.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any trouble breathing deeply?",
+      "patient": "No, my breathing has been fine. I can take deep breaths without any issue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any discharge from your nose?",
+      "patient": "Yeah, my nose has been running, but it's clear and watery, like I said.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Is there anything else about how you're feeling that we haven't talked about?",
+      "patient": "Um, I guess the drowsiness is really the main thing, besides the runny nose and sore throat. It's making me feel really sluggish.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your skin?",
+      "patient": "No, I haven't noticed any changes in my skin. It seems pretty normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any pain in your ears?",
+      "patient": "No, I haven't had any ear pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "How long have you had the runny nose and sore throat?",
+      "patient": "It's been about five days now since the runny nose and sore throat started.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you experienced any dizziness?",
+      "patient": "No, I haven't had any dizziness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any history of asthma or lung disease?",
+      "patient": "No, I don't have any history of asthma or lung disease.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has your sore throat been getting better or worse?",
+      "patient": "It's pretty much stabilized, I think. It was a bit worse at the beginning, but it hasn't really changed much in the last day or two.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Does anyone else in your home have similar symptoms?",
+      "patient": "No, not that I'm aware of. My parents and sister seem to be doing fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has your sore throat been affecting your ability to eat or drink?",
+      "patient": "No, it's just a mild discomfort when I swallow, but I can still eat and drink without any real problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any eye irritation?",
+      "patient": "No, I haven't had any eye irritation. My eyes feel fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any serious illnesses or surgeries before?",
+      "patient": "No, I haven't had any serious illnesses or surgeries before. My medical history is pretty clear.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any concerns related to your monthly cycle?",
+      "patient": "No, I haven't had any concerns related to my monthly cycle.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Are there any other health concerns you'd like to discuss today?",
+      "patient": "Um, no, I don't think so. I think we've covered everything. The main things are just this runny nose, sore throat, and feeling really tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Is there anything else about your health I should know?",
+      "patient": "No, I don't think so. I've told you about the runny nose, sore throat, and feeling drowsy. That's pretty much it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

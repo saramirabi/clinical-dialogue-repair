@@ -1,0 +1,697 @@
+{
+  "filename": "RES0126",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 43,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, I’m Dr. Lee. What brought you in today?",
+      "patient": "Uh, hi, Dr. Lee. Well, I’ve been having, this progressive shortness of breath for the past couple of months, and my chronic cough has gotten worse too. It’s been really tough, honestly. I’m kinda worried about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice the shortness of breath and cough getting worse?",
+      "patient": "It started getting worse about two months ago… but, I’ve had this cough for several years now. It’s just been more persistent lately, and I’m not sure why.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe where the shortness of breath and cough feel the worst?",
+      "patient": "Well, it’s kind of everywhere. I mean, I feel it in my chest, but also sometimes my throat feels tight, and then there's this weird sensation in my back. Oh, and the cough has been persistent for a while, like I mentioned before, and sometimes  about how I used to work on cars all day, which probably didn’t help my lungs at all. Plus, I was just talking to my neighbor about how the weather has been changing a lot lately, which might be affecting me too.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information",
+        "BERT": "Too Much Information",
+        "DistilBERT": "Too Much Information",
+        "LSTM": "Too Much Information",
+        "GPT-4o": "Too Much Information",
+        "Gemini-2.5-Flash": "Too Much Information",
+        "Mixtral-8x7B": "Too Much Information",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "What does the cough feel like when it happens? Is it dry or productive?",
+      "patient": "it’s mostly productive. Sometimes I cough up this pink-tinged sput and there are, like, occasional streaks of blood, but no big amounts of blood. It’s just really concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "What makes your shortness of breath and cough feel better or worse?",
+      "patient": "Well, the shortness of breath definitely gets worse with exertion, like when I try to do anything physical. But it’s, uh, partially relieved when I rest, which is good. The cough, it just seems to come and go, but I haven’t really found anything that makes it feel better.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like feeling dizzy, having palpitations, or feeling nauseous?",
+      "patient": "Uh, no, not really. I mean, I’ve had some mild headaches, but that’s probably just from stress. I haven’t felt dizzy or had palpitations or anything like that. Just, occasional mild fever and night sweats, but nothing too serious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you tell me about your daily habits, like smoking, exercise, or alcohol use?",
+      "patient": "Sure, I’ve been smoking for about 60 years, one pack a day, but I’ve tried to quit a few times without much luck. I don’t really exercise much anymore because of the shortness of breath, and, uh, I don’t drink alcohol or use recreational drugs. I mostly just stay at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any past medical problems or are you taking any medications?",
+      "patient": "Well, I’ve had COPD for about 15 years, and I’ve had four hospitalizations for exacerbations in the past year. I use two inhalers, a blue rescue inhaler and an orange controller inhaler, but they don’t seem to be working as well lately. Oh, and I had a right knee replacement about ten years ago, but that’s about it, really. No other medications besides the inhalers.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information",
+        "BERT": "Too Much Information",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any worrying symptoms, like fainting, sudden breathlessness, or extreme fatigue?",
+      "patient": "not really fainting or anything like that, but I do feel, like, really tired sometimes, especially with the shortness of breath. It’s just, uh, exhausting. I’m kinda worried about how it’s affecting my daily life.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "Can you tell me more about your shortness of breath? When did it start, and how has it changed?",
+      "patient": "Well, I really need to get my car washed, it's so dirty, and I keep thinking about the beach.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant",
+        "BERT": "Irrelevant",
+        "DistilBERT": "Irrelevant",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Irrelevant",
+        "Gemini-2.5-Flash": "Incomplete",
+        "Mixtral-8x7B": "Irrelevant",
+        "Llama-2-7B": "Incomplete"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "How would you describe the location of your shortness of breath? Does it feel like it's in your chest or elsewhere?",
+      "patient": "it mostly feels like it’s in my chest. Sometimes it feels tight, and, uh, I can feel it in my throat too. It’s just really uncomfortable. I wish I could breathe easier.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "What activities or situations make your shortness of breath worse?",
+      "patient": "Well, pretty much any physical activity makes it worse, like walking or even just doing simple things around the house. I mean, I try to take it easy, but sometimes I just need to get up and do stuff, and then I really feel it. It’s frustrating, honestly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Incomplete"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any other symptoms along with your shortness of breath, like a cough or fever?",
+      "patient": "Uh, well, I think there have been some other symptoms, maybe like a cough or something. I’m not totally sure about the fever part, but I guess it could have happened? It's all kind of fuzzy in my mind right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Vague",
+        "DistilBERT": "Vague",
+        "LSTM": "Too Much Information",
+        "GPT-4o": "Vague",
+        "Gemini-2.5-Flash": "Vague",
+        "Mixtral-8x7B": "Vague",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "Can you describe the cough you’ve been experiencing?",
+      "patient": "Yeah, the cough is mostly persistent and, like, productive. Sometimes I cough up this pink-tinged sput and there are, uh, occasional streaks of blood, but it’s not a lot. It’s just really concerning for me, and I wish it would go away.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "When did you first notice the shortness of breath and cough getting worse?",
+      "patient": "It started getting worse about two months ago… but, I’ve had this cough for several years now. It’s just been more persistent lately, and I’m not sure why.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any significant weight loss recently?",
+      "patient": "Uh, no, I haven’t noticed any significant weight loss. I mean, I’ve been isolating at home, so I’m not really sure about my weight, but I don’t think I’ve lost much, if anything at all. Just, feeling more tired and worried about my breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Vague",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any dizziness or fainting spells recently?",
+      "patient": "No, I haven’t experienced any dizziness or fainting spells. I mean, I feel tired a lot, but, nothing like fainting. It’s mostly just the shortness of breath that’s been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any swelling in your legs or feet?",
+      "patient": "Uh, no, I haven’t noticed any swelling in my legs or feet. I mean, I’ve been mostly just sitting around at home, so I’m not really moving much, but no swelling that I can see. Just, the breathing issues are really what’s on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any chest pain at all, aside from the cough?",
+      "patient": "Well, I’ve had some occasional pleuritic pain when I take a deep breath, but, it’s not really like chest pain. It’s more of a sharp feeling, but it doesn’t happen all the time. Other than that, I haven’t had any significant chest pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any nausea or stomach problems recently?",
+      "patient": "Uh, no, I haven’t had any nausea or stomach problems. I mean, everything’s been pretty much okay in that area. It’s just really the breathing and the cough that are, concerning me right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent infections or been in contact with anyone who is sick?",
+      "patient": "No, I haven’t had any recent infections, and I’ve been isolating at home, so I haven’t been in contact with anyone who is sick. I’ve just been trying to stay away from, any germs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever worked in jobs where you were exposed to chemicals or dust?",
+      "patient": "not really. I’ve been a mechanic for a long time, so I guess there was some exposure to, like, dust and maybe some fumes, but I don’t think I had any significant exposure to chemicals or asbestos. Just. the usual stuff from working on cars.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you talked to your doctor about the possibility of using home oxygen?",
+      "patient": "Yeah, we’ve talked about it before, but I wasn’t discharged on home oxygen after my last hospitalization. They mentioned it as a possibility, but, I guess we didn’t really decide on it then. I’m just feeling more worried about my breathing lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed yourself needing to use your rescue inhaler more often lately?",
+      "patient": "Yeah, definitely. I’ve been reaching for the blue inhaler a lot more than I used to. It still helps a little, but not nearly as much as it did before, which is pretty worrying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "How far can you walk now before you become short of breath?",
+      "patient": "Uh, not very far anymore. I used to be able to walk around the block, but now I have to stop and catch my breath after just a short distance. It’s really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you been waking up at night because of your breathing or cough?",
+      "patient": "sometimes the cough wakes me up, but I wouldn’t say it happens every night. Mostly it’s just harder to get comfortable because I keep coughing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you sleep with extra pillows to help your breathing?",
+      "patient": "No, not really. I usually sleep with one pillow like I always have. I don’t think lying flat makes the breathing much worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any change in the color or amount of your sputum recently?",
+      "patient": "Yeah,  there’s been a bit more sputum lately. It’s still mostly pink-tinged with those little streaks of blood sometimes, but it does seem like I’m coughing up more than I used to.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever coughed up large amounts of blood?",
+      "patient": "No, never anything like that. It’s only been small streaks mixed in with the sput not a lot of blood.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent COVID-19 tests?",
+      "patient": "No, I haven’t had one recently. Since I’ve mostly been staying at home, I didn’t really think I needed one until now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "Have your inhalers ever completely relieved your symptoms?",
+      "patient": "They used to help quite a bit, especially the rescue inhaler. But over the last couple of months, they just don’t seem to work as well anymore.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you ever participated in pulmonary rehabilitation?",
+      "patient": "no, I haven’t. My doctor mentioned it once before, but I never ended up going. I’m wondering if it might help now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 33,
+      "doctor": "Are you able to manage your daily activities like dressing and showering?",
+      "patient": "Uh, I can still do them myself, but they take a lot longer now. Sometimes I have to stop and catch my breath halfway through getting dressed.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 34,
+      "doctor": "Has your appetite changed over the past few months?",
+      "patient": "No, not really. My appetite’s been about the same. I’m eating normally, even though I’ve been feeling more tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you received your influenza and pneumococcal vaccinations?",
+      "patient": "Yeah, I’m pretty sure I’m up to date with both of those. My family doctor usually reminds me every year because of my COPD.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any pets or other exposures at home?",
+      "patient": "No, I don’t have any pets. I’m allergic to cats anyway, so I avoid them. I mostly just stay at home by myself.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 37,
+      "doctor": "Has anyone in your family ever had lung cancer or tuberculosis?",
+      "patient": "No, not that I know of. My dad had COPD too, but there’s no history of lung cancer or tuberculosis in the family.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed your lips or fingertips turning blue when you're short of breath?",
+      "patient": "No, I haven’t noticed anything like that. I mostly just feel out of breath, but I haven’t seen my lips or fingers change color.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 39,
+      "doctor": "What concerns you the most about your breathing today?",
+      "patient": "Honestly, I’m worried that my lungs are getting worse. Since the inhalers aren’t helping like they used to, I’m scared I might need to be back in the hospital again.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 40,
+      "doctor": "Is there anything else about your symptoms that we haven't discussed?",
+      "patient": "that’s everything. It’s really just the worsening breathlessness, the cough with the pink sput and feeling so much more limited than I used to be. I just want to find out what’s causing it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you ever needed oxygen, nebulizers, or hospital care for breathing?",
+      "patient": "No, I've never needed oxygen or hospital care for breathing problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you been exposed to dust, smoke, chemicals, or allergens at work or home?",
+      "patient": "Some dust and smoke exposure now and then, but nothing unusual lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 43,
+      "doctor": "Do your symptoms get worse at night or when you lie flat?",
+      "patient": "They can be a bit worse at night, especially if I lie completely flat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    }
+  ]
+}

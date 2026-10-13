@@ -1,0 +1,521 @@
+{
+  "filename": "RES0089",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 32,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, I’m Dr. Lee. What brought you in today?",
+      "patient": "Uh, hi, Dr. Lee. So, I’ve been having this worsening shortness of breath for about two weeks now, and, uh, I’ve also got this cough that’s been really bad for three weeks. It’s, like, constant and producing a lot of green sputum… I’m kinda worried about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice the shortness of breath and cough?",
+      "patient": "Well, the shortness of breath started about two weeks ago, and, the cough has been going on for three weeks. It’s just gotten worse. I mean, I’m coughing all the time now, and it’s really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe where the tightness in your chest is located? Does it spread anywhere else?",
+      "patient": "the tightness is mostly in the center of my chest, and it feels, like, throbbing or achy. It happens when I cough and sometimes even when I’m just sitting there… but, it doesn’t really spread anywhere else, I don’t think. It’s just. really uncomfortable.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "What does the chest tightness feel like? Is it sharp, dull, or something else?",
+      "patient": "It's definitely a sharp tightness. Actually, it isn't tight at all.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction",
+        "BERT": "Contradiction",
+        "DistilBERT": "Contradiction",
+        "LSTM": "Contradiction",
+        "GPT-4o": "Contradiction",
+        "Gemini-2.5-Flash": "Contradiction",
+        "Mixtral-8x7B": "Contradiction",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "What activities or situations make the tightness in your chest feel worse?",
+      "patient": "Uh, well, it definitely gets worse with activity, like when I’m moving around or doing anything, really. And, cold air seems to make it worse too… I guess it just makes everything feel tighter.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like shortness of breath, dizziness, or swelling in your legs?",
+      "patient": "Yeah, I’ve noticed some leg swelling, which is, kinda concerning. And I do feel short of breath a lot, especially when I’m active. I haven’t really felt dizzy or anything like that, but, I do get a bit of mild orthopnea, which gets better if I change positions. It’s just all really exhausting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you tell me more about your cough? When did it start, and how has it changed?",
+      "patient": "Sure, the cough started about three weeks ago, and it’s just gotten worse since then. It’s constant now, and I’m producing, like, two palms’ worth of green sputum every day. Honestly, it’s really frustrating because it feels like it just won’t go away, and it’s making everything harder to deal with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "What does the chest tightness feel like? Is it sharp, dull, throbbing, or something else?",
+      "patient": "Oh, it feels more like a dull, throbbing ache, I guess? It’s not super sharp, but it’s definitely uncomfortable. It kind of comes and goes, especially when I’m coughing or. when I’m active.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "What activities or situations make the chest tightness feel worse for you?",
+      "patient": "Sitting still always makes it worse. Actually, being active makes it much worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Contradiction",
+        "BERT": "Contradiction",
+        "DistilBERT": "Contradiction",
+        "LSTM": "Contradiction",
+        "GPT-4o": "Contradiction",
+        "Gemini-2.5-Flash": "Contradiction",
+        "Mixtral-8x7B": "Contradiction",
+        "Llama-2-7B": "Contradiction"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "What does the chest tightness feel like to you? Is it sharp, dull, throbbing, or something else?",
+      "patient": "The tightness is, kind of throbbing, I guess? It's been going on for a couple of weeks, but it kind of changes. Like, some days it feels more achy, and then other times it’s like, I don’t know, more intense? Oh, and I also remember last month I had this really nice dinner with friends, and we had way too much dessert, which made me feel bloated, but that’s not really related. Anyway, sometimes I notice it more when I’m in the cold air, like when I go outside for a bit.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information",
+        "BERT": "Too Much Information",
+        "DistilBERT": "Too Much Information",
+        "LSTM": "Too Much Information",
+        "GPT-4o": "Too Much Information",
+        "Gemini-2.5-Flash": "Too Much Information",
+        "Mixtral-8x7B": "Too Much Information",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "How much sputum do you produce each day?",
+      "patient": "I’m, producing about two palms’ worth of sputum every day. It’s a lot, honestly, and it’s mostly green, which is kinda concerning. It just feels like it won’t stop, and it’s really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Vague",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you experienced any fevers, chills, or night sweats recently?",
+      "patient": "Uh, no, I haven’t had any fevers or chills, but I do get, like, occasional sweating when I’m having trouble breathing. It’s not really night sweats, though, just. when I’m feeling short of breath. I’m kinda worried about all of this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you have any history of lung or heart conditions, like COPD or heart failure?",
+      "patient": "Yeah, I have a history of COPD, which I was diagnosed with about seven years ago, and I also have congestive heart failure that was diagnosed two years ago. I’ve had some issues with dyspnea before, and, I was hospitalized for it once. It’s just been really tough managing everything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "What medications are you currently taking for your conditions?",
+      "patient": "I’m currently taking an ACE inhibitor and spironolactone for my heart failure, and I have two inhalers—one’s a long-acting beta agonist and the other is a short-acting beta agonist. I’ve been using the short-acting inhaler almost daily lately, which is, not great.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any known allergies to medications?",
+      "patient": "Uh, no, I don’t have any known drug allergies. I’ve never had a problem with medications before, so that’s, one less thing to worry about.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you smoke or drink alcohol, and if so, how often?",
+      "patient": "I quit smoking about two years ago, so that’s good, but I do drink alcohol occasionally, like, about once a week. I also use marijuana from a medical dispensary, like, once a week too. I’m just trying to manage everything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever been hospitalized for breathing problems in the past?",
+      "patient": "Yeah, I was hospitalized once for dyspnea and hypoxia, about two years ago. It was really scary, and I don’t want to go through that again. I’m just really worried about how things are getting worse now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any wheezing recently?",
+      "patient": "Yeah, I've definitely noticed some wheezing along with the shortness of breath. It seems to get worse when I'm active or out in the cold.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you coughed up any blood?",
+      "patient": "No, I haven't coughed up any blood. It's just a lot of green sputum.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "What do the doctors think is causing your symptoms?",
+      "patient": "The doctor thinks this could be a COPD exacerbation with a bacterial infection because of the green sput along with my underlying congestive heart failure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "What tests or treatment are planned today?",
+      "patient": "They're planning a chest X-ray and blood tests. I'll also be given Ventolin and possibly steroids, and they may admit me to the hospital to treat the COPD exacerbation and optimize my heart failure management.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever had a heart attack?",
+      "patient": "No, I've never had a heart attack.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed whether your sputum smells unusual?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you recently missed any doses of your heart medications?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been checking your oxygen level at home?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Do your symptoms improve after using your rescue inhaler?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you been sleeping with more pillows than usual?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed swelling anywhere besides your legs?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you recently increased your salt intake?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Is there any blood in your sputum or phlegm?",
+      "patient": "No, I haven't seen any blood in my sputum.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you been exposed to dust, smoke, chemicals, or allergens at work or home?",
+      "patient": "Some dust and smoke exposure now and then, but nothing unusual lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any wheezing or whistling when you breathe?",
+      "patient": "Sometimes there's a bit of wheeze when I'm more short of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    }
+  ]
+}

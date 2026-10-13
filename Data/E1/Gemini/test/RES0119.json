@@ -1,0 +1,649 @@
+{
+  "filename": "RES0119",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello there, can you tell me what's been bothering you lately?",
+      "patient": "Oh, you know, just... a little bit of a cough, I think. And maybe some noises when I breathe sometimes. It's been going on for a bit, not sure exactly.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Vague",
+        "DistilBERT": "Vague",
+        "LSTM": "Vague",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Vague",
+        "Mixtral-8x7B": "Vague"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "How long has this cough and those noises been happening?",
+      "patient": "It's been a couple of weeks now, I'm pretty sure. But actually, it's been longer than that, like the whole winter, really.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Contradiction",
+        "DistilBERT": "Contradiction",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Contradiction",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Contradiction",
+        "Mixtral-8x7B": "Contradiction"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the cough for me?",
+      "patient": "It's a dry cough, you know, not one where I cough anything up. It's been around for about two weeks now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "And what about the noises you mentioned when you breathe?",
+      "patient": "Uh, yeah, those noises. They're kind of like a whistling sound, I guess. It happens more when I'm running around or playing, and sometimes at night when I lie down. It's been going on for a while, not just these past two weeks.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "How bad has the whistling been when you're playing?",
+      "patient": "It gets pretty bad, you know? Like, I can't run as fast as I used to, and it makes it hard to play with my friends sometimes. It really bothers me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "When did you first notice the whistling sound when you lie down?",
+      "patient": "It's been happening for a while, not just these past two weeks. It makes it a bit harder to breathe when I lie down.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "When is the whistling sound worse, during the day or at night?",
+      "patient": "It's worse when I lie down, definitely. And also when I'm running around, like playing outside. It's better when I'm just sitting still, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "Has the whistling been worse during the day or at night?",
+      "patient": "Well, it's definitely worse when I lie down, and also when I'm running around and playing. It seems to happen more during the day when I'm active, but lying down at night makes it worse too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "How long have you been feeling tired lately?",
+      "patient": "I've been feeling tired for a while now, maybe a couple of weeks. I'm not as active as I used to be.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "How much have you been able to do your usual activities?",
+      "patient": "I haven't been able to do as much as I usually do, you know? I'm not as active and it's harder to keep up when I'm playing with my friends.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in how much you sleep at night?",
+      "patient": "I sleep …",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete",
+        "BERT": "Incomplete",
+        "DistilBERT": "Incomplete",
+        "LSTM": "Incomplete",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Incomplete",
+        "Llama-2-7B": "Vague",
+        "Mixtral-8x7B": "Incomplete"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fevers or chills recently?",
+      "patient": "No, I haven't had any fevers or chills at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had a sore throat or a runny nose lately?",
+      "patient": "No, I haven't had a sore throat or a runny nose.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you coughed up any phlegm or mucus?",
+      "patient": "No, it's a dry cough, so I don't cough anything up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you coughed up any blood?",
+      "patient": "No, I haven't coughed up any blood.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any shortness of breath?",
+      "patient": "No, I haven't had any shortness of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you felt dizzy or fainted recently?",
+      "patient": "No, I haven't felt dizzy or fainted.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Has anything made the whistling sound better?",
+      "patient": "Um, it's better when I'm just sitting still, I guess. When I'm not running around or playing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any chest tightness?",
+      "patient": "No, I haven't felt any tightness in my chest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your appetite or weight?",
+      "patient": "No, my appetite is the same, and I haven't noticed any changes in my weight.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Has anything made the whistling sound worse?",
+      "patient": "Yeah, it definitely gets worse when I'm running around or playing. And, um, when I lie down too, it's worse then. It's been happening like that for a while.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Has the whistling been worse during the colder months?",
+      "patient": "Yeah, I think it's worse in the winter. It seems to come and go, but it's definitely more noticeable when it's cold.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever been told you had breathing problems when you were very young?",
+      "patient": "Yeah, I was born a bit early, and they said my lungs weren't all the way developed. I had to stay in the hospital for a little bit then.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Has anyone in your family had similar breathing problems?",
+      "patient": "No, no one in my family has had anything like this that I know of. My mom and dad are healthy, and my little brother is too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "No, I haven't been around anyone who's been sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed anything in your home that might be making this worse?",
+      "patient": "Well, we did just finish renovating the house, but I don't know if that's it. We don't have any pets, and my dad quit smoking a long time ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "How has this affected your schoolwork?",
+      "patient": "It's made it hard to go to school, you know? I've missed almost two weeks because of this cough and the wheezing. I guess I'm just too tired to go.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you ever had a rash or itchy skin?",
+      "patient": "No, I haven't had any rashes or itchy skin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any wheezing when you're not active?",
+      "patient": "Sometimes, yeah. Even when I'm not running around, I can still hear it, especially when I lie down. It seems to come and go, but it's definitely there without me being active sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "Does the whistling sound happen when you are around certain things?",
+      "patient": "Um, not that I've really noticed. I mean, it's worse when I'm outside playing, but I don't know if it's like, specific things.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "What happens when you are exposed to dust or strong smells?",
+      "patient": "I don't know. I haven't really noticed if dust or strong smells make it worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 33,
+      "doctor": "Has the whistling sound changed at all over the past two years?",
+      "patient": "Yeah, it used to go away faster, like after a few days. This time it's just stuck around for way longer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you ever tried any medicines for this whistling sound?",
+      "patient": "No, I haven't tried any medicine for it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 35,
+      "doctor": "How many hours do you usually sleep at night?",
+      "patient": "Usually, I sleep about eight hours a night.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 36,
+      "doctor": "How has this cough and whistling affected your school?",
+      "patient": "It's made it hard to go to school, you know? I've missed almost two weeks because of this cough and the wheezing. I guess I'm just too tired to go.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you remember when these whistling sounds first started happening in the past?",
+      "patient": "It's been happening for a while, like over the past two years, but this time it's been much longer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 38,
+      "doctor": "How is this episode different from the ones before?",
+      "patient": "Well, it's been going on for much longer this time, like almost two weeks now. Usually, it only lasts a few days and then goes away on its own.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 39,
+      "doctor": "How long have the whistling sounds been happening in the past, before this longer episode?",
+      "patient": "It's been happening for a while, like over the past two years, but this time it's been much longer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 40,
+      "doctor": "How long did the whistling sounds usually last before this time?",
+      "patient": "Usually, they would go away after just a few days. This time it's been around for much longer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    }
+  ]
+}

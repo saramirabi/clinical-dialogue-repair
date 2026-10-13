@@ -1,0 +1,449 @@
+{
+  "filename": "RES0112",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello there. Can you tell me what's been bothering you today?",
+      "patient": "Well, he's just been so clingy, wouldn't let me put him down all morning, and kept pointing at his throat, you know, like he really can't get anything down. And honestly, the whole house feels a bit off, the cat's been acting weird too, just staring at the wall, which is unusual for him, and I swear the curtains are a different color than yesterday.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 2,
+      "doctor": "When did he start having trouble swallowing?",
+      "patient": "It started just yesterday, he kept pointing at his throat and spitting out his food. He's only managed about one bottle of milk all day, which is really unlike him.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has the drooling been happening all day?",
+      "patient": "Yes, the drooling has been constant since yesterday morning. Actually, he hasn't been drooling at all.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "When did the drooling start?",
+      "patient": "It started yesterday morning along with everything else, and it's been pretty constant since then. He just can't seem to swallow properly, which is why the drool keeps coming.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe how his breathing sounds when he is short of breath?",
+      "patient": "It's like... it's a bit noisy, I guess? And his voice sounds a little thick, not clear like usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "How long has his voice sounded different?",
+      "patient": "It's been since yesterday, around the same time all his other symptoms started. It just sounds muffled and thick, not like his normal voice at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How has his energy levels been recently?",
+      "patient": "He's been really lethargic, not playing like he usually does. He's just been very quiet and irritable, and not sleeping well at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has he had a fever?",
+      "patient": "Yes, he's had a fever. It was 38.5 degrees Celsius yesterday.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has he been coughing at all?",
+      "patient": "Uh, not really. He had a bit of a cough about a week ago with that runny nose, but it's gone now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has he had any chest pain?",
+      "patient": "No, he hasn't complained of any chest pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How much has he been drinking?",
+      "patient": "He's barely drinking anything. He's only managed about one bottle of milk yesterday, and he keeps spitting out food.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How have his wet diapers been compared to usual?",
+      "patient": "He's definitely not peeing as much. Usually, he'll go through five or six wet diapers, but yesterday it was only about two.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has he had any wheezing?",
+      "patient": "No, I haven't heard any wheezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has he seemed more irritable than usual?",
+      "patient": "Yes, he's been very fussy and irritable, and it's been hard to get him to sleep.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has he had any difficulty swallowing his own saliva?",
+      "patient": "Yes, he's also having trouble swallowing his spit. It's like he can't quite keep it down, which is why he's drooling so much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has he had any vomiting?",
+      "patient": "No, he hasn't vomited at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has he had any recent falls or injuries?",
+      "patient": "No, he hasn't had any falls or injuries that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has he had any rash?",
+      "patient": "No, I haven't seen any rash on him.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he had any runny nose or cough recently?",
+      "patient": "Uh, not really. He had a bit of a runny nose and cough about a week ago, but that's all cleared up now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Did he have any trouble breathing when he had that runny nose and cough?",
+      "patient": "No, not really. That was just a normal cold, and his breathing seemed fine then. This shortness of breath and muffled voice is new.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has he been exposed to anyone unwell recently?",
+      "patient": "Um, not that I know of. He had that little cold last week, but I don't think he was around anyone else who was sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has he been around anyone with a sore throat?",
+      "patient": "No, not that I'm aware of. He had that cold last week, but no one else in the house was sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has he been tired or sleepy more than usual?",
+      "patient": "Yes, he's been really lethargic, not playing like he usually does. He's just been very quiet and irritable, and not sleeping well at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has he been around anyone with a cough?",
+      "patient": "Um, not that I know of. He had that cold last week, but I don't think he was around anyone else who was sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has he had any trouble breathing when he eats or drinks?",
+      "patient": "Yes, that's part of the problem. He really struggles to swallow when he tries to eat or drink anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has anything made his breathing worse?",
+      "patient": "Not that I've noticed. It seems to be consistently difficult for him, especially when he tries to swallow anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has he had any difficulty breathing when he lies down?",
+      "patient": "I haven't noticed any specific difference in his breathing when he lies down. It just seems difficult for him overall.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has he had any difficulty breathing when he is upset?",
+      "patient": "Um, I don't think so. He's been irritable, but I haven't noticed his breathing getting worse specifically when he's upset.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has his voice sounded hoarse?",
+      "patient": "Yes, his voice sounds a bit hoarse and muffled, like I mentioned. It's not clear like it usually is.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has he been around anyone with a fever?",
+      "patient": "Um, not that I'm aware of. He had that cold last week, but no one else in the house was sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has he been around anyone with a muffled voice?",
+      "patient": "No, I haven't noticed anyone with a muffled voice around him recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has his breathing changed when he cries?",
+      "patient": "Um, I don't think so. He's been irritable, but I haven't noticed his breathing getting worse specifically when he cries.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has he ever had trouble breathing like this before?",
+      "patient": "No, he's never had trouble breathing like this before. This is all new and quite worrying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has he had any difficulty breathing when he is active?",
+      "patient": "No, I haven't noticed his breathing getting worse specifically when he's active. He's been too lethargic to be very active anyway.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has anyone in your family had breathing problems?",
+      "patient": "Uh, yes, there are some heart issues in the family, but I don't think anyone's had breathing problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has he had any other health problems in the past?",
+      "patient": "No, he's been a very healthy boy up until now. No hospital visits or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has he ever been admitted to hospital or had any operations?",
+      "patient": "No, he's never been in the hospital before, and he hasn't had any operations. He's always been a really healthy kid.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has he ever been admitted to hospital before?",
+      "patient": "No, he's never been in the hospital before. He's always been a really healthy kid.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Has he had any operations?",
+      "patient": "No, he hasn't had any operations.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Has he ever been in the hospital before?",
+      "patient": "No, he's never been in the hospital before. He's always been a really healthy kid.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

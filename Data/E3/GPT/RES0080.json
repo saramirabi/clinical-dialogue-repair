@@ -1,0 +1,449 @@
+{
+  "filename": "RES0080",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Uh, I've been having a lot of trouble breathing lately, like, really bad shortness of breath even when I'm just walking to the bathroom. And I’ve noticed my sputum has changed color to this yellow-green and there’s just a lot more of it than usual. It's been going on for about three to four days, and I'm a bit worried.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe your shortness of breath? Is it constant or does it come and go?",
+      "patient": "It's pretty much constant, honestly. I feel like I’m struggling to catch my breath all the time, especially with even minimal activities. It’s really frustrating and, uh, kind of scary too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What activities make your breathing feel worse?",
+      "patient": "Well, um, just simple things like walking to the bathroom or even getting up from the couch makes it really hard to breathe. Sometimes, even talking for a little while can leave me feeling winded. It's just, like, everything feels like a struggle right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your breathing feel better?",
+      "patient": "Um, not really, to be honest. I mean, I use my inhalers, and sometimes they help a bit, but it feels like they're not working as well as they used to. I guess resting helps a little, but it’s not like I can just sit around all day, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any changes in your cough recently?",
+      "patient": "Uh, not really. I’ve had this chronic cough for about 20 years, and it's usually worse when I smoke, but the frequency and severity haven't really changed lately. What’s different now is just the sputum and the shortness of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any fever, chills, or night sweats during this time?",
+      "patient": "Yes, I have experienced fever, chills, and night sweats during this time. However, I have not had any fever, chills, or night sweats at all.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any wheezing or tightness in your chest?",
+      "patient": "Um, no, I haven't really noticed any wheezing or tightness in my chest. It’s mostly just the shortness of breath and the sputum that's bothering me right now. I feel like it’s more about struggling to breathe rather than any tightness, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you seen any changes in the amount or color of your sputum recently?",
+      "patient": "Yeah, definitely. The amount of sputum has really increased, and it’s changed from my usual white and foamy to this yellow-green color. It's a lot more than what I'm used to, and it's really concerning me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any particular triggers that make your symptoms worse, like allergens or smoke?",
+      "patient": "Um, well, I guess smoking definitely makes my symptoms worse. I've been smoking for so long, and I know it doesn’t help with my breathing. But aside from that, I haven't really noticed any specific allergens or other triggers that seem to make things worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any changes in your daily activities or how you feel overall during this time?",
+      "patient": "Yeah, definitely. I've had to cut back on a lot of my daily activities because I just can't catch my breath like I used to. I feel more tired and, um, a bit anxious about it all, you know? It’s frustrating because I used to be able to do more without feeling like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has this breathing difficulty affected your mood or emotional well-being?",
+      "patient": "It's made me feel a bit…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "Candidature Understanding",
+      "repair_strategy_annotated": "Candidature Understanding"
+    },
+    {
+      "turn": 12,
+      "doctor": "So you're saying the breathing difficulty has been affecting you emotionally?",
+      "patient": "Um, yeah, my energy levels have definitely dropped. I feel more tired during the day, and it's been harder to get a good night's sleep because I'm, like, waking up feeling breathless sometimes. I guess I'm just not sleeping as well as I used to, which isn't helping with how I feel overall.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any swelling in your legs or feet?",
+      "patient": "Um, no, I haven’t noticed any swelling in my legs or feet at all. That's not been an issue for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have any history of smoking, and if so, how much do you smoke?",
+      "patient": "Yeah, I’ve been smoking for about 45 years, like, a pack a day. It’s definitely affected my breathing, and I know I should really quit, but it’s been tough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you been exposed to any harmful substances or pollutants at work or home?",
+      "patient": "Um, not really. I’ve been retired for a while now, and I live in an apartment with my wife. I don’t think there’s been anything harmful around me at home, just the smoking, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "What medications are you currently taking for your respiratory condition?",
+      "patient": "Um, I use inhalers for my COPD, but I can’t remember exactly what they are. I also take some daily medications for my hypertension and cholesterol, but I don’t know all the names.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Can you tell me about your family medical history, particularly any lung conditions?",
+      "patient": "Um, my family history has a lot of hypertension, but as for lung conditions, there’s no lung cancer or anything like that that I know of. I guess my family hasn't had any major lung issues that I'm aware of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your appetite or weight?",
+      "patient": "Um, no, I haven't really noticed any changes in my appetite or weight. I pretty much eat the same as I always have, so that's not been an issue for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How often do you use your inhalers, and do you feel they help you?",
+      "patient": "Um, I usually use my inhalers a couple of times a day, but lately, it feels like they don’t help as much as they used to. I mean, sometimes they do a little, but I just wish they worked better because I’ve been really struggling to breathe.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How do you usually manage your COPD symptoms on a daily basis?",
+      "patient": "Um, usually I try to stay on top of my inhalers and use them a couple of times a day. I also, like, take breaks when I’m doing things, and I try to avoid activities that are too strenuous. I guess I just do my best to manage it day by day, but lately it feels like it’s been harder to keep things under control, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent travel or contact with sick individuals?",
+      "patient": "Um, no, I haven't had any recent travel, and I don’t know of any sick people I've been in contact with. I’ve mostly just been at home with my wife.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent vaccinations, like for the flu or pneumonia?",
+      "patient": "Um, I don’t really remember the last time I had a vaccination for flu or pneumonia. I think it’s been a while, but I’m not sure exactly when.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you have any other health conditions or medical issues we haven't discussed?",
+      "patient": "Um, not really. I think we've covered everything. I just have the COPD, hypertension, and high cholesterol, and that's about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your ability to perform activities you used to enjoy?",
+      "patient": "Yeah, definitely. I’ve had to cut back on a lot of the things I used to enjoy, like going for walks or even just hanging out with friends for a drink. It’s really frustrating because I used to love being active, and now it feels like I can’t do much without getting out of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "How do you feel about your current treatment plan for your COPD?",
+      "patient": "Um, I guess I’m a bit worried about my current treatment plan. I’ve been using my inhalers, but it feels like they’re not working as well as they used to, and I’m struggling more with my breathing lately. I think I could really use some adjustments or maybe additional treatments because it’s just hard to manage right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you experienced any chest pain or discomfort during this time?",
+      "patient": "Um, no, I haven't experienced any chest pain or discomfort at all during this time. It’s really just the shortness of breath and the sputum that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your breathing that required you to seek urgent care or hospitalization?",
+      "patient": "Um, no, I haven't had to go to urgent care or the hospital recently, but I guess with how I'm feeling now, I’m a bit worried it might come to that if things don’t get better. I just really hope I can manage this at home for now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your medication regimen or dosage?",
+      "patient": "Um, no, I haven’t had any recent changes in my medication regimen or dosage. I’m still taking the same inhalers and daily medications for hypertension and cholesterol that I’ve been using.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your ability to take deep breaths?",
+      "patient": "Um, yeah, I have noticed some changes. It feels like I can’t take a deep breath like I used to, and it’s just really hard to fill my lungs completely. I guess it’s another thing that’s adding to my worries, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your skin color or lips, like a bluish tint?",
+      "patient": "Um, no, I haven't noticed any changes in my skin color or lips, like a bluish tint. They look the same to me, but I guess I’m mostly focused on the breathing issues right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you experienced any recent heart palpitations or irregular heartbeats?",
+      "patient": "Um, no, I haven't experienced any heart palpitations or irregular heartbeats at all. It's really just the breathing issues that I'm dealing with right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent dental work or respiratory infections?",
+      "patient": "Um, no, I haven't had any recent dental work or respiratory infections that I’m aware of. I’ve just been dealing with this breathing issue lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your living environment, like moving or renovations?",
+      "patient": "Um, no, I haven't had any recent changes in my living environment. I’m still living in the same apartment with my wife, and there haven't been any renovations or anything like that. Everything has been pretty much the same at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any recent stress or significant life changes?",
+      "patient": "Um, not really, I haven't had any major stress or significant life changes lately. I mean, things have been pretty steady at home with my wife, but I guess the breathing issues have been stressing me out a bit. It’s just been tough managing my COPD with how I'm feeling right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to speak or hold conversations without getting breathless?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to speak. I find that I get breathless pretty quickly when I’m talking, and it feels like I have to pause more often just to catch my breath. It’s really frustrating because I like to chat, but now even conversations feel like a struggle.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any surgeries in the past, like knee replacement?",
+      "patient": "Um, yeah, I’ve had a knee replacement in the past, but that’s about it for surgeries.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "How often do you drink alcohol, and has it changed recently?",
+      "patient": "Um, I drink alcohol socially on weekends, like, just a few drinks here and there. It hasn’t really changed recently; I pretty much stick to that routine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you use any inhaled steroids as part of your treatment?",
+      "patient": "Um, I don’t think I’m using any inhaled steroids right now. I just use my inhalers for COPD, but I guess I could really use something to help with my breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever been prescribed inhaled steroids for your COPD treatment?",
+      "patient": "Um, I don’t think I’ve ever been prescribed inhaled steroids for my COPD treatment. I just use my inhalers, but I could really use something to help with my breathing right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever discussed inhaled steroids with your doctor before?",
+      "patient": "Um, not really. I don’t think we’ve ever talked about inhaled steroids before. It's something I’ve been wondering about, though, especially with how I'm feeling lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

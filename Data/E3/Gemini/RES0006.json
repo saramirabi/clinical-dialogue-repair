@@ -1,0 +1,416 @@
+{
+  "filename": "RES0006",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 37,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Thank you for coming in. Can you tell me in your own words what's been bothering you most?",
+      "patient": "Well, doctor, it's mostly this cough I've been having. It's been going on for about two months now, and it's just gotten worse. And I'm finding it harder to breathe, you know? Especially when I do anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this breathing difficulty?",
+      "patient": "Yeah, it's like, even when I'm just sitting around, I sometimes feel a bit breathless. But when I try to walk or do anything that requires a bit of effort, it gets much worse. It's really starting to bother me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And when did this breathing difficulty first start?",
+      "patient": "Um, I'd say the breathing difficulty really started around the same time as the cough, so about two months ago. It's been a gradual thing, though, getting progressively worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe the cough for me?",
+      "patient": "It's a productive cough, you know, I cough up stuff. It's usually white or yellowish, and I'd say I'm producing maybe, uh, 5 to 10 teaspoons of it a day. It's sometimes worse in the mornings, but it's pretty much there all day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make your breathing difficulty worse?",
+      "patient": "I'm not really sure what brings it on. Sometimes it seems like exertion might make it worse, but I can't say for certain. It's hard to tell what actually triggers it.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "What do you mean by exertion?",
+      "patient": "Things like walking up the stairs or even just moving around the apartment. By the time I get to the top of the stairs I'm really struggling to catch my breath, much more than I used to.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make your breathing difficulty better?",
+      "patient": "Not really, no. It's just there, you know? I try to take it easy, but even then, I still get out of breath sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "Yeah, I have noticed some wheezing, actually. It feels a bit like when I've had asthma flare-ups before, you know? It's been happening occasionally.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "Um, not really chest tightness, no. I get a bit of discomfort when I cough really hard, but it's not like a constant tightness or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, no fever or chills. I did feel a bit warmer than usual last Tuesday when I was trying to carry the shopping bags up the stairs, and my wife mentioned I looked a bit flushed, but I think that was just from the exertion. And I did shiver a bit last night, but it was quite chilly in the flat, the heating isn't as good as it used to be.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "I have been feeling more tired, yes. It's probably linked to the shortness of breath, you know? It's just harder to get around.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you coughed up any blood?",
+      "patient": "No, I haven't coughed up any blood.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent chest infections?",
+      "patient": "Yeah, I've had a few over the past year, I think. They usually treated them with antibiotics, but I'm not sick with anything like that right now, no fever or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have any pain in your chest?",
+      "patient": "No, not really pain. I mean, I get a bit of discomfort when I cough really hard, but it's not a constant pain or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any trouble with your voice?",
+      "patient": "No, my voice has been fine, no changes there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any runny nose or sore throat?",
+      "patient": "No, I haven't had any of that. My nose is fine, and my throat feels normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any headaches or dizziness?",
+      "patient": "No, I haven't had any headaches or felt dizzy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any other symptoms?",
+      "patient": "No, I don't think so. I haven't had any stomach issues or problems with my bladder or bowels. No rashes or aches in my joints or muscles either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do. I smoke about 30 cigarettes a day, and I've been doing that for about 25 years now. I've tried to quit a few times, but it's been tough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "What kind of work do you do?",
+      "patient": "I work a desk job. There's no dust or anything like that at my workplace.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How much alcohol do you usually drink?",
+      "patient": "I drink very little, usually just a beer or two on the weekends.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any pets at home?",
+      "patient": "No, we don't have any pets at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "It's really making things difficult, you know? Even just getting up and walking around the flat can leave me feeling winded. I've had to slow down a lot, and it's frustrating because I used to be able to manage quite a bit more.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have a history of asthma?",
+      "patient": "Yes, I do have asthma. I use a steroid inhaler every day and a salbutamol inhaler when I need it. Lately, I've been using the salbutamol one more often, like 6 to 10 times a week.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any family members with breathing problems?",
+      "patient": "Yes, my sister has COPD.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent hospital stays or operations?",
+      "patient": "No, I haven't been in the hospital or had any surgeries recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had your flu jab this year?",
+      "patient": "Yes, I did get my flu jab this year.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Can you tell me more about the heating in your flat?",
+      "patient": "Oh, the heating? It's not great, to be honest. It seems to be on the blink a bit lately, not keeping things as warm as it used to. That's why I shivered a bit last night, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has your cough changed in character recently?",
+      "patient": "No, I don't think so. It's pretty much the same cough I've had for the last couple of months, just more of it and I'm more breathless.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "When do you usually use your salbutamol inhaler?",
+      "patient": "Lately, I've been using it a lot more, you know, like 6 to 10 times a week. It's when I feel like I'm really struggling to breathe.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in the colour of your sputum?",
+      "patient": "No, it's pretty much the same color, white to yellowish, like I mentioned.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has your breathing difficulty changed in severity recently?",
+      "patient": "Yes, it has. It started about two months ago and has just been getting worse, progressively. It's really noticeable now, even when I'm just resting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you tried to quit smoking recently?",
+      "patient": "I've tried to quit a few times over the years, yeah. It's just very difficult, you know? I haven't made a serious attempt very recently, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in the amount of sputum you produce?",
+      "patient": "No, the amount hasn't really changed much. It's still around 5 to 10 teaspoons a day, like I said before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Is there any history of cancer in your family?",
+      "patient": "No, not that I'm aware of. No family history of cancer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any allergies to medicines?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "filename": "RES0120",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having trouble breathing for the past four days. It started off as shortness of breath, and then I got chills for a few days. Plus, I've developed this sharp chest pain that really hurts when I take a deep breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the shortness of breath? When did it first start?",
+      "patient": "Yeah, it started about four days ago. At first, it was just a little hard to catch my breath, but then it got worse over the next few days. Now, it feels like I can't get enough air sometimes, and that's when the chest pain started too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the chest pain? Is it constant, or does it come and go?",
+      "patient": "I'm not really sure. I can't tell whether it's one way or the other.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI",
+      "repair_strategy_annotated": "CPI"
+    },
+    {
+      "turn": 4,
+      "doctor": "What do you mean by not sure?",
+      "patient": "Well, it's more of a sharp pain that comes and goes, especially when I take a deep breath in. It feels better when I breathe out or lean forward a bit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any other symptoms, like a cough or fever?",
+      "patient": "Um, no, I haven't had a cough or fever. I mean, I’ve had a bit of a runny nose for about a week, but that's it. I’m a bit worried since things seem to be getting worse, but no other symptoms like fever or anything serious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed if anything makes the shortness of breath or chest pain worse?",
+      "patient": "Yes, physical movement consistently makes the shortness of breath and chest pain worse. However, movement has no effect on either symptom.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you found anything that helps improve your breathing or chest pain?",
+      "patient": "Um, well, sitting forward seems to help a bit, and taking slow, shallow breaths makes it feel a little easier. I also try to stay calm and relax as much as I can, but honestly, it’s still pretty uncomfortable most of the time. I guess I’m just hoping this will pass soon.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any fatigue or weakness during this time?",
+      "patient": "Um, yeah, I’ve felt a bit more tired than usual, but I wasn't sure if it was just from feeling unwell overall. I mean, I wouldn’t say it’s extreme weakness or anything, but I definitely don’t have as much energy as I normally do. It’s just, you know, kind of draining with all this shortness of breath and pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent illnesses or exposures to sick individuals?",
+      "patient": "Well, I did have some recent exposure to people coughing in a grocery store, but we were all wearing masks. I haven't been sick or anything recently, but I guess that makes me a bit more concerned with how I'm feeling now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any changes in your appetite or noticed any weight loss recently?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or any weight loss. I’ve been eating normally, so that's one thing that's been consistent, I guess. It's just the breathing and chest pain that's really bothering me right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you have any history of smoking or exposure to smoke?",
+      "patient": "Um, I quit smoking about 20 years ago after smoking for 25 years, a pack a day. I don’t have any exposure to smoke now, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any occupational exposures or work-related hazards in the past?",
+      "patient": "Um, I don't know. I’ve been retired for a while now, and I haven’t had any specific work-related hazards that I can think of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you have any history of respiratory conditions, like asthma or COPD?",
+      "patient": "Um, no, I don't have any history of respiratory conditions like asthma or COPD. I've always been pretty healthy in that regard, so this is all new to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any swelling in your legs or feet during this time?",
+      "patient": "Um, no, I haven't noticed any swelling in my legs or feet. They seem normal, so that's one less thing to worry about, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any palpitations or changes in your heart rate?",
+      "patient": "Um, no, I haven't experienced any palpitations or noticed any changes in my heart rate. My heart feels pretty normal, so that’s not something I’m really worried about right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent travel or changes in your living environment?",
+      "patient": "Um, no, I haven’t traveled anywhere recently, and my living environment hasn’t changed either. I’ve been at home most of the time, just with my husband. So, I don’t think that’s a factor in how I’m feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent vaccinations, like for flu or COVID-19?",
+      "patient": "Um, I don't know. I can't remember if I got any recent vaccinations, to be honest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your sleep patterns or experience any nocturnal symptoms?",
+      "patient": "Um, no, I haven't noticed any changes in my sleep patterns. I mean, I sleep pretty well overall, and I haven't had any issues like waking up at night or anything. So, I guess that's one thing that's been okay.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent hospitalizations or been immobile for an extended period?",
+      "patient": "Um, no, I haven't had any recent hospitalizations, and I haven't been immobile for an extended period either. I've been pretty active around the house, just doing my usual things. So, I don’t think that’s affecting how I’m feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any family history of respiratory issues or diseases?",
+      "patient": "Um, no, I don't have any family history of lung or respiratory issues. My family hasn't really dealt with those kinds of diseases, so I guess that's one less thing to worry about.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you been feeling more anxious or stressed than usual during this time?",
+      "patient": "Um, I don't know if it's more than usual, but with all this shortness of breath and pain, I have been feeling a bit anxious. It's just kind of worrying not knowing what's going on, you know? So, yeah, I guess I've been a little more stressed lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your ability to perform daily activities?",
+      "patient": "Um, yeah, I have noticed some changes. I find it a bit harder to do things like walking around the house or even just getting up from the couch without feeling really short of breath. It’s frustrating because I used to be pretty active, and now I feel like I have to take it easy more than I'd like.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your skin color, like blueness or paleness?",
+      "patient": "Um, no, I haven't noticed any changes in my skin color. My skin looks normal to me, so that's not something I’m worried about right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you experienced any changes in your sense of taste or smell recently?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of taste or smell. That's been pretty normal for me, so I guess that's a good sign.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your fluid intake or urination?",
+      "patient": "Um, no, I haven't had any recent changes in my fluid intake or urination. It's been pretty normal for me in that regard, so I don't think that's an issue right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your level of exercise or physical activity?",
+      "patient": "Um, yeah, there have definitely been some changes. I've been feeling so short of breath that I've had to cut back on my usual activities, like walking around the house or doing things I used to enjoy. It's frustrating because I used to be pretty active, and now I'm having to take it easy a lot more than I’d like.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent dental work or infections?",
+      "patient": "Um, no, I haven't had any recent dental work or infections that I know of. My teeth and gums have been feeling fine, so I don’t think that’s a factor in how I’m feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you experienced any heartburn or gastrointestinal symptoms recently?",
+      "patient": "Um, no, I haven't experienced any heartburn or gastrointestinal symptoms recently. Everything in that department has been pretty normal for me, so I don’t think that's an issue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent exposure to anyone diagnosed with COVID-19 or other infections?",
+      "patient": "Um, no, I haven't had any recent exposure to anyone diagnosed with COVID-19 or any other infections that I know of. Just that one time in the grocery store with people coughing, but we were all wearing masks. So, I guess I don’t really think that’s a direct concern for me right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any unusual sounds when you breathe, like wheezing or stridor?",
+      "patient": "Um, no, I haven't noticed any unusual sounds when I breathe, like wheezing or stridor. It feels more like I'm just having trouble getting enough air, but no weird noises or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your temperature or chills since this started?",
+      "patient": "Um, yeah, I've had chills for about three days now. They just come and go, but they definitely started after the shortness of breath got worse. It's kind of uncomfortable, and I'm not really sure what's causing it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent changes in your mood or feelings of depression?",
+      "patient": "Um, I don't think I've had any major changes in my mood or feelings of depression. I mean, with everything going on, I do feel a bit anxious and worried, but I wouldn't say it's anything like feeling really down or depressed. It’s just more about the stress of not knowing what's happening with my breathing and chest pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you experienced any night sweats or changes in your body temperature?",
+      "patient": "Um, no, I haven't experienced any night sweats or noticed any significant changes in my body temperature. It’s just the chills that I've been having during the day, but nothing like night sweats. So, I guess that’s another thing that seems okay.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any changes in your skin, like rashes or unusual marks?",
+      "patient": "Um, no, I haven't experienced any changes in my skin, like rashes or unusual marks. My skin looks normal to me, so I haven't noticed anything concerning in that area.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, no, I haven't had any recent changes in my hydration or fluid intake. It's been pretty normal for me, so I don’t think that’s an issue right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any dizziness, fainting, leg swelling, or heart palpitations during this time?",
+      "patient": "Um, no, I haven't experienced any dizziness, fainting, or leg swelling. My heart feels pretty normal too, so I haven't had any palpitations or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any fever or felt unusually warm at any time?",
+      "patient": "Um, no, I haven't noticed any fever or felt unusually warm at any time. I mean, I haven't measured my temperature, but I don't feel hot or anything like that. It's just the chills that have been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you feel any chest pain when you exert yourself, like walking or climbing stairs?",
+      "patient": "Um, no, I haven't really felt chest pain specifically when I'm exerting myself, like walking or climbing stairs. It's more like I just get really short of breath, and that can be uncomfortable, but the sharp pain usually happens when I take a deep breath or move a certain way. So, I guess exertion affects my breathing more than causing pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any night sweats during this time?",
+      "patient": "Um, no, I haven't experienced any night sweats or noticed any significant changes in my body temperature. It's just the chills that I've been having during the day, but nothing like night sweats. So, I guess that’s another thing that seems okay.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you measured your temperature during this time, or felt feverish?",
+      "patient": "Um, no, I haven't measured my temperature, but I don't feel feverish or anything like that. It's just the chills that have been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "filename": "RES0132",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 33,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me what's been bothering you.",
+      "patient": "Well, I've had this cough for about three days now, and it's gotten worse. It's producing yellow stuff, and I'm having trouble breathing, especially since this morning. I've also noticed a bit of wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this breathing trouble?",
+      "patient": "It's like, I just can't seem to catch my breath easily, especially when I try to do anything. It's really new and quite concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When you try to do things, how much does this breathing trouble slow you down?",
+      "patient": "It doesn’t really slow me down at all and I can still get around just fine, but at the same time it completely stops me from doing anything and I can’t move around without getting extremely short of breath.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What do you mean by not slowing you down?",
+      "patient": "...I can still manage to do my daily activities without a big problem.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "What daily activities are you able to manage?",
+      "patient": "Oh. I can still get up and make myself something to eat, get dressed, and move around the apartment. It's just that breathing feeling that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Has this breathing feeling changed at all since it started?",
+      "patient": "It's gotten a bit worse, especially this morning. It feels harder to take a full breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make your breathing feel worse?",
+      "patient": "Um, when I exert myself a bit, like walking from the kitchen to the living room, it feels a bit harder to breathe. But it's not like I can't do it, just a bit more effort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "You know, I've always loved gardening, even though I don't have much of a garden here in the apartment. I used to have this amazing rose bush outside my old house, the blooms were a deep crimson, absolutely stunning.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "What helps your breathing feel better?",
+      "patient": "Uh, not really, no. Nothing specific seems to make it better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Do you have any cough or bring up any phlegm?",
+      "patient": "Yes, I've had this cough for about three days, and it's producing yellow phlegm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Does this cough keep you awake at night?",
+      "patient": "No, it hasn't been keeping me awake. I've been able to sleep okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have any chest tightness or pain?",
+      "patient": "No, I haven't had any chest pain or tightness. It's just the breathing that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "Yes, I have noticed a bit of wheezing, but it's mild. It's not like a constant loud sound or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "No, I haven't felt more tired than usual. Just this shortness of breath is the main thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other symptoms like a runny nose or sore throat?",
+      "patient": "No, I haven't had any of those. Just the cough, the yellow stuff, and the shortness of breath with a little wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes at home or work?",
+      "patient": "No, not really. Everything's pretty much the same at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Now, thinking about your home, are there any particular smells or dust that bother your breathing?",
+      "patient": "Well, I do live in an old building, so there can be a bit of dust. And. I used to work in a factory with smoke and fumes, so that might be something.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "Yes, I did smoke for a very long time, but I quit two years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How much did you smoke each day?",
+      "patient": "I smoked about a pack a day for over 40 years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Thinking about your past work, were there any exposures?",
+      "patient": "Yes, like I mentioned, I worked in a factory for a while. There was a lot of smoke and fumes there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How has this breathing difficulty affected your daily life?",
+      "patient": "It hasn't really stopped me from doing my usual things, like getting up and around the apartment. It's just. a bit harder to catch my breath sometimes, especially when I move around a little.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing when you lie down?",
+      "patient": "No, I haven't noticed any change in my breathing when I lie down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent travel outside the city?",
+      "patient": "No, I haven't traveled anywhere outside the city recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, I haven't been around anyone who's been sick lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Are you taking any regular medications for your breathing?",
+      "patient": "No, I don't take any regular medications specifically for my breathing. I have my other medications for diabetes, high blood pressure, and cholesterol, but nothing for breathing issues daily.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever used inhalers or breathing treatments before?",
+      "patient": "No, I haven't used inhalers or breathing treatments before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any similar breathing problems in the past?",
+      "patient": "Yes, I did have a similar episode about one to two years ago. It was a bit less severe than this one, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Are you up to date with your vaccinations?",
+      "patient": "I believe so, yes. I think my immunizations are all up to date.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any known allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you ever been told you have a lung condition like COPD?",
+      "patient": "Yes, I was diagnosed with COPD about five years ago. They did some tests to confirm it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How do you manage your diabetes?",
+      "patient": "I take insulin for my diabetes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "How do you manage your high blood pressure and cholesterol?",
+      "patient": "I take ramipril for my high blood pressure and rosuvastatin for my cholesterol.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

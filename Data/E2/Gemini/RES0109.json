@@ -1,0 +1,405 @@
+{
+  "filename": "RES0109",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 44,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me in your own words what's been bothering you.",
+      "patient": "Well, I've had this dry cough for about a week now, and it's been kind of on and off. Before that, I started getting a stuffy and runny nose with clear stuff coming out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Has anything made your cough worse?",
+      "patient": "Yeah, it seems to get worse when I go out in the cold air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has anything helped your cough get better?",
+      "patient": "Um, yes, I've been taking some over-the-counter cough medicine, and that seems to help it a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Beyond the cough medicine, have you noticed anything else that helps?",
+      "patient": "Uh, not really, no. The cough medicine is the main thing that seems to make a difference, though it doesn't completely get rid of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any wheezing or tightness in your chest?",
+      "patient": "> No, there’s no wheezing or chest tightness at all, and my chest feels perfectly fine and even better than before, but at the same time I do have frequent wheezing and constant chest tightness that never goes away.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any fever or felt unusually tired?",
+      "patient": "I haven't had a fever, but I have been feeling a bit tired lately, and some mild body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any trouble breathing at all?",
+      "patient": "No, no trouble breathing…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any chest pain. My chest actually feels fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any cough with phlegm?",
+      "patient": "No, it's been a dry cough, no phlegm at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Yeah, I have noticed my sense of smell is a bit off, like things just don't smell as strong as they usually do. I think it's probably because my nose is so stuffy, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any headaches or felt dizzy?",
+      "patient": "No, I haven't had any headaches, and I haven't felt dizzy either. Everything seems pretty normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any cough when you lie down?",
+      "patient": "No, I haven't noticed my cough getting worse when I lie down. It seems to be more about the cold air, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you been around anyone else who has been unwell?",
+      "patient": "I was briefly near someone coughing at the grocery store a little while ago, but that's about it. I haven't really been around anyone else who's been sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you smoke or use any recreational drugs?",
+      "patient": "Oh, speaking of things that are relaxing, I saw this really funny meme yesterday about a cat wearing a tiny hat. It was so random, I couldn't stop laughing.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you smoke cigarettes, or use any recreational drugs?",
+      "patient": "Oh, uh, no, I don't smoke cigarettes. I do use marijuana recreationally, like, a few times a week, just to relax.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever smoked tobacco before?",
+      "patient": "No, I've never smoked tobacco.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How often do you use marijuana?",
+      "patient": "Like, two or three times a week, usually.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How long have you been using marijuana?",
+      "patient": "Uh, I've been using it for a while now, probably on and off for a few years, but I've been pretty consistent with it the last year or so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How have these symptoms affected your daily activities?",
+      "patient": "Well, it's been a bit of a nuisance. The cough is annoying, and the stuffy nose makes it hard to smell things, which is weird. I'm just a little more tired than usual, so I'm taking it a bit easier.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any trouble sleeping because of your symptoms?",
+      "patient": "Not really, no. I mean, I'm a bit more tired, but it hasn't really kept me up at night or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes at work or home because of this?",
+      "patient": "Not really, no. I'm mostly just taking it easy at home. It's not really impacting my work, since I can still do my job fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any exposure to dust or fumes at work?",
+      "patient": "No, I haven't had any exposure to dust or fumes at work. My job is pretty standard. mostly computer-based.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any trouble breathing when you exert yourself?",
+      "patient": "No, I haven't had any trouble breathing, even when I'm doing things. My breathing feels fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any other symptoms recently?",
+      "patient": "Uh, not really. I mean, I've been a bit fatigued and have some mild body aches, but nothing else significant comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any issues with your throat?",
+      "patient": "No, my throat feels fine. It's just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any other symptoms besides the cough?",
+      "patient": "Uh, not really. I mean, I've been a bit fatigued and have some mild body aches, but nothing else significant comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any problems with your eyes or ears?",
+      "patient": "No, my eyes and ears seem to be fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any other breathing symptoms recently?",
+      "patient": "No, I don't think so. It's just the dry cough and the stuffy nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any other symptoms besides the cough and stuffy nose?",
+      "patient": "Uh, not really. I mean, I've been a bit fatigued and have some mild body aches, but nothing else significant comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any vomiting or diarrhea?",
+      "patient": "No, I haven't had any vomiting or diarrhea.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any other symptoms at all?",
+      "patient": "Uh, not really. I mean, I've been a bit fatigued and have some mild body aches, but nothing else significant comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Can you tell me more about your fatigue and body aches?",
+      "patient": "Oh, it's just like, a general tiredness, and the aches are mild, not like sharp pains or anything. It's just enough to make me want to take it a bit easier.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any trouble swallowing?",
+      "patient": "No, I haven't had any trouble swallowing. Everything seems to go down just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any other symptoms recently?",
+      "patient": "Uh, not really. I mean, I've been a bit fatigued and have some mild body aches, but nothing else significant comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Can you tell me more about this fatigue and body aches?",
+      "patient": "Oh, it's just like, a general tiredness, and the aches are mild, not like sharp pains or anything. It's just enough to make me want to take it a bit easier.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, I haven't noticed any changes in my appetite. Everything seems pretty normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any joint pain?",
+      "patient": "No, I haven't had any joint pain specifically, just those mild body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any other symptoms you haven't mentioned?",
+      "patient": "Uh, not really. I mean, I've been a bit fatigued and have some mild body aches, but nothing else significant comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any skin rashes or changes?",
+      "patient": "No, I haven't had any skin rashes or changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any recent weight changes?",
+      "patient": "No, I haven't noticed any weight changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any issues with your heart?",
+      "patient": "No, no issues with my heart. Everything feels normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any swelling in your legs or ankles?",
+      "patient": "No, I haven't had any swelling in my legs or ankles.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you had any changes in your mood or feelings?",
+      "patient": "No, I haven't had any changes in my mood or feelings. I'm doing okay, just dealing with this cough and congestion.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 44,
+      "doctor": "Have you had any problems with your stomach?",
+      "patient": "No, I haven't had any stomach problems. Everything seems fine there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "filename": "RES0078",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 32,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, I’m Dr. Lee. What brought you in today?",
+      "patient": "Hi, I’ve been having some trouble breathing for the past few days, and I’ve got this cough that’s, like, productive. It’s mostly whitish or clear sput and I’ve been feeling kinda feverish too, but I haven’t actually measured my temperature. I’m just… I’m kinda worried about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice the trouble breathing and cough?",
+      "patient": "Uh, it started about three or four days ago. The cough just sort of got worse, and the breathing… it feels like it’s getting harder. It’s been pretty uncomfortable.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe where the chest pain is located?",
+      "patient": "Yeah, it’s like a sharp pain right around my right side, near the middle of my chest. It’s rated about a 6 out of 10, and it gets worse when I take a deep breath or cough. It’s really localized, though, not spreading anywhere else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "What were you doing when the pain first started?",
+      "patient": "Well, my younger sibling got a new video game and the yelling during matches is driving me crazy.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant",
+        "BERT": "Correct",
+        "DistilBERT": "Irrelevant",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Irrelevant",
+        "Gemini-2.5-Flash": "Irrelevant",
+        "Mixtral-8x7B": "Irrelevant",
+        "Llama-2-7B": "Irrelevant"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "What does the pain feel like—sharp, dull, pressure, or something else?",
+      "patient": "Well, the pain is kind of sharp, maybe a 6 out of 10. But, you know, I was just sitting on the couch watching TV when it started, and I had some popcorn earlier, which was a bit salty. Plus, my daughter was playing video games really loudly, and I was wondering if I should tell her to turn it down. Anyway, the pain is mostly on the right side.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information",
+        "BERT": "Too Much Information",
+        "DistilBERT": "Too Much Information",
+        "LSTM": "Correct",
+        "GPT-4o": "Too Much Information",
+        "Gemini-2.5-Flash": "Too Much Information",
+        "Mixtral-8x7B": "Too Much Information",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "What does the pain feel like to you? Is it sharp, dull, or something else?",
+      "patient": "Oh, I really need to clean out my garage, it's been a mess for ages and I keep putting it off.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant",
+        "BERT": "Irrelevant",
+        "DistilBERT": "Irrelevant",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Irrelevant",
+        "Gemini-2.5-Flash": "Incomplete",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you ever been diagnosed with lung disease, asthma, or COPD?",
+      "patient": "No, I haven’t been diagnosed with any lung disease, asthma, or COPD. I’ve never had any issues like that before, honestly. I just have hypertension that I manage with amlodipine, but that’s it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don’t have any medication allergies. I’ve never had a problem with any medications, so, that’s good.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yeah, I had a hernia repair about seven years ago, but it went smoothly, no complications or anything. That’s the only surgery I’ve had, really.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "Does anyone in your family have a history of heart disease?",
+      "patient": "yeah, my grandfather had a myocardial infarction in his seventies, and my dad has hypertension. So, I guess there’s some history of heart issues in the family, which makes me a bit anxious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "Does anyone else in your family have high blood pressure?",
+      "patient": "Yeah, my dad has high blood pressure. He’s been managing it for a while. It’s, something I worry about a bit since I have hypertension too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you ever had chest pain like this before?",
+      "patient": "No, I haven’t had chest pain like this before. This is the first time I’ve experienced something like this, and it’s honestly pretty concerning for me. I’ve never had any similar episodes, so it’s all a bit new and, scary.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever experienced chest pain that wasn’t related to breathing or coughing?",
+      "patient": "No, I haven’t experienced chest pain that wasn’t related to breathing or coughing. This pain is definitely tied to those actions, and it’s, really uncomfortable. I’ve never had anything like this before, so it’s kind of worrying me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any other symptoms like breathlessness, dizziness, or nausea?",
+      "patient": "Well, I’ve definitely been feeling breathless, especially with the cough and everything. But I haven’t noticed any dizziness or nausea, so it’s mostly just the breathing issues and the chest pain that are bothering me. I’m just feeling a bit off overall.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you coughed up any blood?",
+      "patient": "No, I haven't coughed up any blood. It's just whitish or clear sputum.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any chills, nasal congestion, sore throat, headache, muscle aches, abdominal pain, diarrhea, constipation, urinary symptoms, rash, or changes in your sense of taste or smell?",
+      "patient": "No, I haven't had any of those symptoms. I've just been feeling feverish, with the cough, shortness of breath, and chest pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Is the chest pain tender when you press on it?",
+      "patient": "No, it isn't tender when I press on it. It only gets worse when I cough or take a deep breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Who do you live with, and has anyone at home been unwell?",
+      "patient": "I live with my wife and daughter. My daughter recently went back to high school and has had a runny nose and sore throat, but my wife is well.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke, drink alcohol, or use recreational drugs?",
+      "patient": "I don't smoke cigarettes or use illicit drugs. I occasionally use marijuana socially about once a month, and I drink beer a few times a week.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "What do you do for work?",
+      "patient": "I work from home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "What is the plan moving forward?",
+      "patient": "The doctor explained that further assessment is needed to determine the cause of my symptoms and recommended additional investigations.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you checked your oxygen level at home?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed if the chest pain changes when you lean forward?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any swelling or pain in your legs recently?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you recently been around anyone diagnosed with pneumonia?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed your heart beating faster than usual?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you measured how much sputum you produce in a day?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Incomplete",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent dental procedures or infections?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Do your symptoms get worse at night or when you lie flat?",
+      "patient": "They can be a bit worse at night, especially if I lie completely flat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you been exposed to dust, smoke, chemicals, or allergens at work or home?",
+      "patient": "Some dust and smoke exposure now and then, but nothing unusual lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any wheezing or whistling when you breathe?",
+      "patient": "Sometimes there's a bit of wheeze when I'm more short of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    }
+  ]
+}

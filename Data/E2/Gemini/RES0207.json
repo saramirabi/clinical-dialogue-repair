@@ -1,0 +1,360 @@
+{
+  "filename": "RES0207",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you.",
+      "patient": "Well, I woke up this morning and I've been having some trouble breathing, and a dry cough too. It just came on pretty suddenly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this breathing trouble?",
+      "patient": "It’s like I can’t get enough air in, but actually I have no trouble breathing in or out at all and my breathing has been completely normal, even though I also clearly struggle both inhaling and exhaling and can’t get proper airflow.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What does \"trouble exhaling\" feel like to you?",
+      "patient": "Um, it's like there's a tightness in my chest, and it feels like I have to push the air out. It's just not coming out as easily as it should.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "When did this chest tightness start?",
+      "patient": "It started right around when I noticed the breathing trouble …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How severe is this chest tightness for you?",
+      "patient": "It's not, like, agonizing or anything, but it's definitely noticeable and it's making me a bit worried, especially with the breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "On a scale of one to ten, how bad is the tightness?",
+      "patient": "I'd say it's about a 4 out of 10. It's not terrible, but it's definitely there and kind of concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Has anything made the tightness better or worse?",
+      "patient": "I haven't really noticed anything that makes it better or worse, honestly. It's just been pretty consistent since this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing, no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever today?",
+      "patient": "Yes, I've had a mild fever. It was 37.4 degrees Celsius earlier.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any cough with this?",
+      "patient": "Yes, I have a dry cough that started this morning too. It's not bringing anything up, just a tickle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "No, I haven't felt unusually tired. I mean, a little bit, maybe, because I didn't sleep great last night, but nothing out of the ordinary for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Did you have any other symptoms after the seizure?",
+      "patient": "No, not really. Just the trouble breathing and the cough started this morning after I woke up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed anything that makes your breathing worse?",
+      "patient": "The weather's been so strange lately, hasn't it? One minute it's sunny, and the next it's pouring rain. Makes it hard to plan anything, really.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has anything made your breathing feel worse?",
+      "patient": "No, I haven't noticed anything specific that makes my breathing feel worse. It's just been there since this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Can you describe the trouble exhaling more clearly?",
+      "patient": "Uh, it's like, um, there's a tightness in my chest, and it feels like I have to really push the air out. It's just not flowing out easily like it normally does.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other breathing symptoms?",
+      "patient": "No, I don't think so. Just the shortness of breath and the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever had these breathing problems before?",
+      "patient": "No, never. This is the first time I've experienced anything like this with my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "No, I haven't. I work from home, so I haven't been around many people at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any allergies that you know of?",
+      "patient": "No, I don't have any allergies that I'm aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you smoke tobacco or use any other inhaled substances?",
+      "patient": "No, I don't smoke at all. And I don't use any other inhaled substances either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "What kind of work do you do?",
+      "patient": "I'm an accountant, and I work from home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any exposure to dust or chemicals at work?",
+      "patient": "No, not really. Since I work from home as an accountant, I don't have any exposure to dust or chemicals at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How has this been affecting your daily life?",
+      "patient": "It's definitely making things a bit difficult. I'm finding it hard to concentrate on my work, and just doing simple things around the house feels more tiring than usual. I'm a bit worried about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has this stopped you from doing any of your usual activities?",
+      "patient": "Well, I've had to take breaks from work because of the breathing, and I haven't felt up to doing much else, like going for my usual walk. It's just been hard to do anything really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any other symptoms accompanying this?",
+      "patient": "No, not really. Just the shortness of breath and the dry cough that started this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any chest pain with this?",
+      "patient": "No, I haven't had any chest pain at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any fever with this?",
+      "patient": "Yes, I've had a mild fever. It was 37.4 degrees Celsius earlier today.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any chills with this fever?",
+      "patient": "No, I haven't had any chills. Just the fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any nausea or vomiting with this?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any difficulty swallowing?",
+      "patient": "No, I haven't had any trouble swallowing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any pain in your throat?",
+      "patient": "No, I haven't had any pain in my throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any runny nose or congestion?",
+      "patient": "No, I haven't had any runny nose or congestion.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any loss of your sense of smell or taste?",
+      "patient": "No, I haven't noticed any loss of my sense of smell or taste.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any leg swelling?",
+      "patient": "No, I haven't noticed any swelling in my legs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any dizziness or lightheadedness?",
+      "patient": "No, I haven't felt dizzy or lightheaded at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any pain in your abdomen?",
+      "patient": "No, I haven't had any pain in my abdomen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any issues with your heart?",
+      "patient": "No, I haven't had any issues with my heart that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any issues with your lungs before?",
+      "patient": "No, I haven't had any lung issues before. This is the first time I've had anything like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't had any recent travel.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

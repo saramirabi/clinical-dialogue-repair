@@ -1,0 +1,360 @@
+{
+  "filename": "RES0015",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, um, I've been having some trouble breathing for the past six weeks. It’s gotten worse, and I’ve also been coughing a lot, sometimes producing this weird sputum. Plus, I've been having night sweats and feeling feverish, which is really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe how your breathing difficulty feels? Is it constant or does it come and go?",
+      "patient": "I really love ice cream, especially in summer. But the breathing is kind of like when you eat too much and feel bloated—it's there all the time but sometimes it feels like I can't take a deep breath, like after running up stairs or if I see a really cute dog.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I'm sorry, could you focus on how your breathing feels?",
+      "patient": "Oh, right, sorry about that! So, um, it feels like I can’t take a deep breath. It’s like there’s a weight on my chest sometimes, and it gets worse when I try to do anything active. It’s really uncomfortable and makes me a bit anxious, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you rate the severity of your breathlessness on a scale from 1 to 10?",
+      "patient": "I’d say it’s around a 7 most of the time. It really gets tough when I try to do even simple things, like going up the stairs or just walking around a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make your breathlessness better or worse, like resting or being around certain things?",
+      "patient": "Um, resting definitely helps a bit, like I can catch my breath when I sit down. But, any kind of activity makes it worse, especially going up stairs or even just walking quickly. I’ve also noticed that being around smoke or strong odors can make it feel harder to breathe, which is pretty uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like a cough or changes in your sputum?",
+      "patient": "Yeah, I've definitely been coughing a lot. The cough brings up this sputum that’s, um, kind of weird—it can be pink-tinged, brown, or green, but it’s not like I’m coughing up blood or anything. It's just, pretty concerning, especially with everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any chest tightness, fever, or fatigue along with your symptoms?",
+      "patient": "Yeah, I’ve been feeling feverish, mostly with chills, and I’ve been pretty tired too. The fever can go up to about 102°F, and the night sweats are really annoying. It all just makes me feel worn out and, um, a bit worried, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has this affected your daily activities or routine?",
+      "patient": "It's really affected my daily life a lot. I used to be pretty active, but now I struggle just to do simple things like going to class or even hanging out with friends. I feel tired all the time, and the breathlessness makes it hard to concentrate, so I’ve been missing out on a lot of stuff I used to enjoy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you ever smoked or been exposed to smoke in your life?",
+      "patient": "Yeah, I’ve been smoking for about ten years. I started when I was in India, and I know it’s not great for my lungs. I also live with a few housemates who have respiratory issues, so, um, I've definitely been exposed to a lot of smoke around me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any occupational exposures that might affect your breathing?",
+      "patient": "Um, I don't know. I haven't really worked in any jobs that would expose me to anything like that. I've mostly been a student since I got here, so I haven't had any specific occupational exposures that I can think of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any patterns or triggers for your cough or sputum production?",
+      "patient": "Oh, yeah, definitely! Sometimes when I watch those really intense action movies, I’ll find myself coughing a lot, especially during the loud parts. And then there are those days when I eat spicy food, like this fantastic curry I had last week—it was delicious! But then my cough just seems to go crazy. It's really strange how everything connects, you know?",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about what triggers your cough or affects your sputum?",
+      "patient": "Um, sure! I’ve noticed that when I’m around smoke or strong smells, like from cooking or even perfumes, it definitely triggers my cough. Also, like I mentioned, watching action movies gets me coughing a lot, especially during the loud scenes. And spicy food, sometimes it feels like it sets off my throat or something, making me cough more. It's all really frustrating!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your weight recently?",
+      "patient": "Yeah, actually, I have noticed some changes. I've lost a bit of weight recently, which is kind of concerning. I think it might be because I've not been eating as much with how I've been feeling. It's just been tough to focus on food when I'm feeling so off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any night sweats or chills recently?",
+      "patient": "Yeah, I've been having night sweats every other night, which is really annoying. I also get chills along with the fever, so it’s like I can't really get comfortable at night. It’s been bothering me a lot, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your sleep patterns or how rested you feel?",
+      "patient": "Um, yeah, my sleep has definitely been affected. I wake up a lot during the night because of the night sweats and feeling uncomfortable, so I don’t really feel rested in the morning. It’s like I’m always tired, which just adds to everything else I’m dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any recent changes in your appetite or eating habits?",
+      "patient": "Yeah, I’ve definitely noticed some changes in my appetite. I haven't been eating as much lately because I just don’t feel like it with everything going on. It’s really tough to think about food when I’m feeling so off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your mood or feelings of anxiety during this time?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I’ve been feeling a bit more anxious and down lately because of everything—like, the breathing issues and the cough really worry me. It’s hard not to think about it, and I just feel overwhelmed sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent respiratory infections or illnesses before this started?",
+      "patient": "Um, not really. I did have, like, a pneumonia a few years ago in India that wasn't completely treated, but I haven't had any recent infections or illnesses before this all started. It just kind of came on suddenly, and it's been really worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any contact with anyone who was sick recently?",
+      "patient": "Um, yeah, actually, I live with a few housemates, and three of them have been showing some respiratory symptoms lately. I’m not sure what exactly they have, but it’s been a bit concerning given how I’ve been feeling. So, yeah, I guess that might be a factor.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your skin or any rashes during this time?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin or any rashes. It’s mostly just been the breathing issues and the cough that I've been dealing with. So, uh, nothing on the skin front that I can think of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your energy levels or how easily you get tired?",
+      "patient": "Yeah, my energy levels have definitely changed. I feel really tired all the time, like even just walking around or doing simple tasks wears me out. It’s frustrating because I used to have more energy, and now I just feel drained all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your social life or relationships during this time?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my social life. I used to hang out with friends a lot, but now I’m kind of avoiding it because I feel so tired and worried about my breathing. It’s hard to enjoy things when I'm not feeling well, so I've missed out on a lot of gatherings and activities, which makes me feel a bit lonely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your ability to perform physical activities?",
+      "patient": "Yeah, definitely. My ability to do physical activities has really decreased. I used to be pretty active, but now even simple things like walking or going up the stairs make me feel really breathless and exhausted. It's frustrating because I miss being active and just feeling normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your breathing when lying down or at night?",
+      "patient": "Um, yeah, I've noticed that my breathing can feel a bit more difficult when I'm lying down, especially at night. It’s like there’s more pressure on my chest or something, which makes it hard to get comfortable. Sometimes I have to adjust my position to try and breathe easier, and it can really disrupt my sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing during physical activity or exercise?",
+      "patient": "Oh, for sure! During physical activities, even just walking or going up stairs, my breathing gets a lot worse. It feels like I can’t catch my breath at all, and I get really tired quickly, which is just so frustrating because I used to be more active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing when you are at rest?",
+      "patient": "Um, when I'm at rest, my breathing is usually a bit better, but it still feels like I can’t take a deep breath comfortably. It’s not as bad as when I’m active, but there’s still this uneasy feeling in my chest. It’s really frustrating because I want to feel normal when I’m just sitting or relaxing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing during temperature changes, like cold air or heat?",
+      "patient": "Um, I haven't really paid much attention to that, but I think I might feel it gets a bit tougher with cold air. You know, like when I go outside and it’s chilly, sometimes it feels harder to breathe. But I’m not sure about heat—I haven’t really noticed any big changes with that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing after eating or drinking?",
+      "patient": "Um, not really. I haven't noticed any changes in my breathing after eating or drinking. It mostly just feels the same. It’s more about those other activities that really get me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling stressed or anxious?",
+      "patient": "Um, yeah, I have noticed that when I feel stressed or anxious, my breathing can get a bit worse. It’s like the anxiety just makes everything feel tighter in my chest, and I start to worry more about not being able to take a deep breath. It's really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you are laughing or talking?",
+      "patient": "Um, yeah, I've noticed that when I'm laughing or talking a lot, my breathing can get a bit worse. It feels like I struggle to catch my breath, especially if I’m laughing hard. It’s kind of frustrating because I want to enjoy those moments, but the breathlessness makes it tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when you are around pets or animals?",
+      "patient": "Um, I don't really have any pets myself, but when I'm around animals, like at a friend's place, I haven't noticed any big changes in my breathing. It’s mostly just been the other triggers that really affect me. So, no significant issues with that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing during weather changes, like humidity or rain?",
+      "patient": "Um, I haven't really noticed any specific changes in my breathing during weather changes, like humidity or rain. It’s more about other things that trigger it. So, I haven't paid much attention to that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling unwell or sick?",
+      "patient": "Um, yeah, I’ve noticed that when I’m feeling unwell or sick, my breathing seems to get worse. It’s like everything just feels tighter in my chest, and I struggle even more to catch my breath. It’s really tough, especially with how I've been feeling lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing during specific activities, like talking or exercising?",
+      "patient": "Um, yeah, definitely! When I'm talking a lot or exercising, my breathing can get a lot worse. Like, during exercise, I really struggle to catch my breath, and even talking for a while makes it feel tighter in my chest. It's really frustrating because I want to be able to do those things without feeling breathless.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Can you tell me about where you live and if anyone around you is unwell?",
+      "patient": "Um, I live in a shared student house with six other people. Three of my housemates have been showing some respiratory symptoms, which is a bit concerning given how I’ve been feeling. It just feels like there’s a lot going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 36,
+      "doctor": "Are you up to date on your immunizations?",
+      "patient": "Yeah, I'm up to date on my immunizations. I've made sure to keep them current since I got here to Canada.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you drink alcohol or use any recreational substances?",
+      "patient": "Um, no, I don't drink alcohol or use any recreational substances. I’ve been pretty focused on my studies and just trying to stay healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any recent high fevers or the highest temperature you've recorded?",
+      "patient": "Yeah, I’ve had some high fevers recently, with the highest being around 102°F. It’s been pretty uncomfortable, especially with the chills that come with it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you have any known allergies or chronic medical conditions?",
+      "patient": "Um, no, I don’t have any known allergies or chronic medical conditions. I’ve been pretty healthy aside from this recent stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

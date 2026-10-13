@@ -1,0 +1,489 @@
+{
+  "filename": "MSK0024",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 30,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me about what's been bothering you.",
+      "patient": "Oh, you know, just this back thing. It's been going on for a bit, kind of a dull ache mostly, sometimes it feels a little tight. It’s definitely there.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Vague",
+        "DistilBERT": "Vague",
+        "LSTM": "Vague",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "When did this back pain first start?",
+      "patient": "You know, it's funny, my son was telling me about this new video game he's playing, it sounds pretty wild, all these characters and stuff. I used to play video games back in the day, but nothing like what they have now.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant",
+        "BERT": "Irrelevant",
+        "DistilBERT": "Irrelevant",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Irrelevant",
+        "Gemini-2.5-Flash": "Irrelevant",
+        "Llama-2-7B": "Too Much Information",
+        "Mixtral-8x7B": "Too Much Information"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about when this back pain began?",
+      "patient": "Oh, right, the back pain. Yeah, it started about a month ago. It was actually right after I was lifting a really heavy box at work.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "What kind of pain is it, would you say?",
+      "patient": "It's a constant dull, achy kind of pain, you know? And then sometimes, especially when I try to bend over, it feels like it seizes up, like a spasm. It's really bothersome.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "How often do these spasms happen?",
+      "patient": "They happen about two or three times a week, I'd say. It's not all the time, but often enough to be a real pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "Where exactly in your back do you feel this pain?",
+      "patient": "It's mainly in my lower back, you know, down near my tailbone area. It feels a bit worse on the right side when I bend.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "Does the pain spread anywhere else?",
+      "patient": "No, it doesn't spread anywhere else. It just stays in my lower back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "What makes the pain worse?",
+      "patient": "Well, bending forward, especially when I'm trying to pick something up or just reach down, really makes it worse. It's like the more I flex, the more it protests.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "What makes the pain better?",
+      "patient": "I've tried rubbing some of those over-the-counter creams on it, and they help for a little while, but the relief doesn't last very long. It's just temporary, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "How long has the pain been there each day?",
+      "patient": "It's there pretty much all the time, constantly, you know? Like a dull ache that never really goes away completely.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any swelling or redness in your back?",
+      "patient": "No, no swelling or redness at all. My wife, she’s always telling me to keep an eye on things, you know, make sure nothing looks too strange, especially with my work. She’s a good egg, really. And speaking of things that look strange, my son got this new haircut the other day that’s pretty out there, all spiky on top. It reminds me of that movie character, what's his name… anyway, no redness or swelling here.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information",
+        "BERT": "Irrelevant",
+        "DistilBERT": "Too Much Information",
+        "LSTM": "Too Much Information",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Vague",
+        "Mixtral-8x7B": "Vague"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any numbness or tingling?",
+      "patient": "No, I haven't felt any numbness or tingling at all. My legs feel fine, no weird sensations or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "How does this pain affect your daily activities?",
+      "patient": "It makes bending over really difficult, especially when I'm trying to do things around the house or even at work. It just aches and sometimes those spasms kick in, which is pretty uncomfortable. You know, just simple things can be a struggle.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "Does the pain affect your ability to walk or stand for long periods?",
+      "patient": "Well, walking itself is okay, I can do that without a limp, you know. But standing for a really long time, or if I have to bend a lot, that's when it really starts to ache and feel stiff. It’s a bit of a bother.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Has this happened before?",
+      "patient": "No, this is the first time I've had back pain like this. It's all new to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other joint problems?",
+      "patient": "No, I haven't had any other joint problems. This is the first time I've had anything like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Is there any weakness in your legs?",
+      "patient": "No, I haven't noticed any weakness in my legs at all. They feel fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Has anyone in your family had similar back problems?",
+      "patient": "No, not that I know of. My parents were always pretty healthy, and my siblings haven't mentioned anything like this either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent illnesses or fevers?",
+      "patient": "No, I haven't had any recent illnesses or fevers. I feel fine in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent unexplained weight changes?",
+      "patient": "No, no weight changes at all. I've been pretty much the same weight, you know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any problems with your bladder or bowels?",
+      "patient": "No, no problems with my bladder or bowels at all. Everything seems to be working normally down there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "Well, I do have high blood pressure, but it's managed with a medication called Ramipril. Other than that, I can't think of anything else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Are you taking anything else for your pain?",
+      "patient": "No, I'm not taking anything else for the pain besides those topical creams I mentioned. They only help for a little bit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "How long have you been taking Ramipril?",
+      "patient": "Oh, um, I've been on Ramipril for my blood pressure for, I guess, a few years now. It’s been a while.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever injured your back before?",
+      "patient": "No, this is the first time I've had back pain like this. It's all new to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any operations in the past?",
+      "patient": "No, I haven't had any operations before. This is all pretty new to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any other concerns you'd like to discuss today?",
+      "patient": "I guess I'm just a bit worried about how long this is going to take to get better, you know? It really bothers me being in constant pain like this, and I need to be able to do my job.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any problems with nighttime pain?",
+      "patient": "No, I haven't had any problems with nighttime pain. It's mainly during the day when I'm moving around or trying to bend.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Does anything else make the pain worse?",
+      "patient": "No, I don't think so. It's mainly when I try to bend forward, especially to the right side. That's the main thing that seems to aggravate it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    }
+  ]
+}

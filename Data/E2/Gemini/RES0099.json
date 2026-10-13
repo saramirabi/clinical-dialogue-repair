@@ -1,0 +1,387 @@
+{
+  "filename": "RES0099",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 42,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you most.",
+      "patient": "Well, it's mostly this headache I've been having. It's a constant pressure right here in the front of my head, and it's been going on for a couple of days now. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Have you noticed any other problems along with the headache?",
+      "patient": "Yeah, I've also been feeling really achy all over, like in my muscles, and just generally tired. And I've got this dry cough that started yesterday and seems to be getting worse. I felt feverish last night too, with some chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about the cough?",
+      "patient": "It's a dry cough, not like anything's in my chest. It just started the morning after the headache. and it's just been getting more and more frequent since then. it's nothing serious, but it's just annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any trouble breathing with this cough?",
+      "patient": "No, not really. I don't feel like I'm having trouble breathing or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you felt any tightness in your chest?",
+      "patient": "No, I haven't felt any tightness in my chest at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just this dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fever since feeling feverish last night?",
+      "patient": "No, I haven't had a fever since last night. I felt feverish and had chills, but I don't think my temperature actually went up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "What makes your breathing feel worse?",
+      "patient": "Nothing makes my breathing feel worse, it’s perfectly fine, and at the same time everything seems to make it worse, with constant shortness of breath throughout the day.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does anything make your cough worse?",
+      "patient": "No, not really. It's just a dry cough, and nothing seems to make it worse or better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 10,
+      "doctor": "Thinking about when you cough, does anything seem to bring it on?",
+      "patient": "Um, not really. It just sort of comes and goes. It's just a dry cough, like I said, and nothing specific seems to make it happen more often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Does activity or lying down affect your cough at all?",
+      "patient": "It doesn't seem to matter if I'm moving around or resting, the cough is still there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any phlegm with your cough?",
+      "patient": "No, it's just a dry cough. There's no phlegm or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any other breathing issues apart from the cough?",
+      "patient": "No, other than the dry cough, I haven't had any other breathing issues. I don't feel short of breath or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Thinking about your cough, have you noticed any other symptoms with it?",
+      "patient": "I've got these really bad muscle aches all over, especially in my back and my thighs …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "My son just got diagnosed with asthma, it's on his mom's side of the family, which is interesting because I've never had any breathing problems myself. He's been wheezing a bit, I think.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any chest pain or tightness yourself?",
+      "patient": "It's just the headache and the muscle aches that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any fever since last night?",
+      "patient": "No, I haven't had a fever since last night. I felt feverish and had chills, but I don't think my temperature actually went up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any other symptoms with your cough?",
+      "patient": "Like I mentioned, I've got these really bad muscle aches all over, especially in my upper back, upper arms, thighs, and glutes. And I'm just so tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Besides the cough, have you noticed any other breathing changes?",
+      "patient": "No, other than the dry cough, I haven't had any other breathing issues. I don't feel short of breath or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any trouble breathing when you exert yourself?",
+      "patient": "No, I haven't noticed any trouble breathing when I exert myself. I feel fine in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any other breathing changes?",
+      "patient": "No, other than the dry cough, I haven't had any other breathing issues. I don't feel short of breath or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any pain when you breathe?",
+      "patient": "No, I haven't had any pain when I breathe. It's just this dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing pattern?",
+      "patient": "No, I haven't noticed any changes in my breathing pattern. It's just this dry cough that started yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any history of lung problems yourself?",
+      "patient": "No, I haven't. My son just got diagnosed with asthma, but that's on his mom's side of the family. I've never had any respiratory issues myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you ever been around smoke or fumes at work?",
+      "patient": "No, I haven't. I work in an office, and we have to go in person, but there's no smoke or fumes where I work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "How has this cough been affecting your daily life?",
+      "patient": "It's just been a bit of a nuisance. It happens at random times, and since it's dry, it doesn't feel like I can clear anything. It's not stopping me from doing things, but it's definitely noticeable and a bit irritating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any other concerns you'd like to share?",
+      "patient": "Well, I am a bit worried about COVID-19, with the headache and the cough and feeling feverish and all. And I'm also concerned about these muscle aches, they're really quite widespread.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, not that I know of. I haven't been around anyone who's been sick, and nobody at home is unwell either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "No, I don't smoke. I've never smoked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How much alcohol do you typically drink?",
+      "patient": "Oh, I don't drink a lot. Just a glass of wine every few days, and maybe a beer on the weekends.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you been around smoke or fumes at work?",
+      "patient": "No, I haven't. I work in an office, and we have to go in person, but there's no smoke or fumes where I work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any other symptoms apart from the cough and aches?",
+      "patient": "I've also been feeling this pressure headache in the front of my head, and I've been really tired. It started a couple of days ago, the headache did.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Can you tell me more about feeling tired?",
+      "patient": "I've just been feeling so drained, like I have no energy. It's been making it hard to get through the day, even with the headache and the aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has this tiredness been getting worse?",
+      "patient": "Yeah, I'd say it has. It's been getting progressively worse since it started, and now I just feel completely wiped out most of the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Thinking about your tiredness, how has it been affecting your daily activities?",
+      "patient": "It's definitely making things harder. I just don't have the energy to do much, and even simple tasks feel like a big effort. It's really impacting my day-to-day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any trouble sleeping because of this tiredness?",
+      "patient": "No, not really. The tiredness is there, but it hasn't actually kept me from sleeping. I just feel drained when I wake up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, I haven't noticed any changes in my appetite. Everything else seems to be normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any chills or sweating since the feverish feeling?",
+      "patient": "I had chills last night when I was feeling feverish, but I haven't had any sweating since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you experienced any other symptoms with your cough?",
+      "patient": "I've already mentioned the headache and the muscle aches, especially in my upper back, arms, and thighs. And I'm just really tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any trouble breathing when you walk or climb stairs?",
+      "patient": "No, I haven't noticed any trouble breathing when I walk or climb stairs. I feel fine in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any other breathing changes at all?",
+      "patient": "No, other than the dry cough, I haven't had any other breathing issues. I don't feel short of breath or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

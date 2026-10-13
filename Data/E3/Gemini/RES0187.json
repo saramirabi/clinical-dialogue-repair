@@ -1,0 +1,449 @@
+{
+  "filename": "RES0187",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you most lately.",
+      "patient": "Well, I've just been feeling really achy all over, like my muscles are really sore, especially in my back and legs. And I've had this dry cough that started a couple of days ago too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "And when did this achiness first start?",
+      "patient": "It started about four days ago, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And when did the cough begin?",
+      "patient": "The cough started about three days ago, so it's been going on for a little while now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any chills or felt feverish?",
+      "patient": "… I think. It's been a bit up and down.",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 5,
+      "doctor": "A bit up and down?",
+      "patient": "Yes, I've had chills since yesterday and I've felt feverish with them, but I haven't actually taken my temperature.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Can you describe the cough a little more for me?",
+      "patient": "It's a dry cough, no phlegm or anything. It's just... a cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has the cough been getting worse?",
+      "patient": "It's pretty much stayed the same, I'd say. Not really getting better or worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has the achiness changed since it started?",
+      "patient": "No, it feels pretty much the same, still all over my muscles.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does anything seem to make the cough worse?",
+      "patient": "No, not really. It's just there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Does anything make your achiness feel worse?",
+      "patient": "No, not really. It just feels like a general soreness everywhere.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any trouble breathing or felt short of breath?",
+      "patient": "No, I haven't had any trouble breathing or felt short of breath at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any tightness in your chest?",
+      "patient": "No, I haven't had any tightness in my chest. It's just the aches and the cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, no chest pain. Just the muscle aches and the cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had a runny or blocked nose?",
+      "patient": "No, I haven't had any of that. My nose feels fine, actually.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had a sore throat?",
+      "patient": "No, my throat feels fine. It's just the aches and the cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your sense of taste or smell?",
+      "patient": "Yeah, I have noticed a mild change in my taste, it's a bit... off, I guess. But my smell seems okay.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any fever that you've measured?",
+      "patient": "No, I haven't actually measured my temperature. I've just had those subjective chills, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any headaches?",
+      "patient": "No, I haven't had any headaches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't felt sick to my stomach or thrown up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any dizziness?",
+      "patient": "No, I haven't felt dizzy or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any pain in your arms or legs?",
+      "patient": "I've had muscle aches in my arms and thighs, but no actual joint pain or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any changes in your appetite?",
+      "patient": "No, my appetite seems pretty normal, actually.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any changes in your memory or confusion?",
+      "patient": "No, I haven't had any changes in my memory or felt confused. Everything seems to be as usual in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any cough that brings up phlegm?",
+      "patient": "No, it's a dry cough, so nothing comes up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any pain in your calves?",
+      "patient": "No, I haven't had any pain in my calves.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any other symptoms you haven't mentioned?",
+      "patient": "Um, no, I don't think so. Just the aches, the cough, and that weird taste thing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any contact with anyone who has been unwell?",
+      "patient": "No, I haven't had any contact with anyone who's been sick, as far as I know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you smoke tobacco or marijuana?",
+      "patient": "Yeah, I do smoke a bit, but only socially. Like, a few cigarettes on the weekends, and I'll smoke marijuana then too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I do drink alcohol. I usually have about 3 or 4 beers, and maybe a couple of glasses of whiskey, but that's weekly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you travelled recently?",
+      "patient": "No, I haven't travelled recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How long have you lived in your current home?",
+      "patient": "Uh, I've been living here for a few years now. It's an apartment near London.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any occupational exposures to dust or chemicals?",
+      "patient": "No, I haven't had any occupational exposures to dust or chemicals.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent vaccinations?",
+      "patient": "My immunizations are all up to date.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Well, it's made me feel pretty wiped out, you know? I haven't had the energy to do much, just mostly resting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "How has this fatigue been affecting your ability to do things?",
+      "patient": "It's made me feel pretty wiped out, you know? I haven't had the energy to do much, just mostly resting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you tell me more about where the muscle aches are located?",
+      "patient": "The muscle pain is all over, really. It's mostly in my upper back, and then my thighs and my arms feel really sore too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any pain in your joints?",
+      "patient": "No, I haven't had any joint pain. It's more like deep muscle aches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "So it's definitely muscle aches and not joint pain?",
+      "patient": "Yeah, it's definitely more like deep muscle aches, not pain in my actual joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any numbness or tingling anywhere?",
+      "patient": "No, I haven't had any numbness or tingling anywhere.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

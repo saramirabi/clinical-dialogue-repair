@@ -1,0 +1,449 @@
+{
+  "filename": "RES0076",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you most lately?",
+      "patient": "Well, doc, it's this cough. It's been going on for months, and lately, it's gotten worse, you know? And I've been coughing up a bit of blood, which really worries me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's mostly dry, but it's pretty constant, like it's always there. It's been going on for about six months now, I'd say.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And when did you start coughing up blood?",
+      "patient": "It’s only started recently, like in the last little while. It’s happening every day now, which is what’s making me so concerned.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How much blood do you cough up each time?",
+      "patient": "You know, I was thinking the other day about how much I miss going to the arcade when I was a kid. They had this one game, \"Galaxian,\" that I used to play for hours. You had to shoot down waves of alien ships. It was the best.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Used to play for hours?",
+      "patient": "Oh sorry, I got distracted. What I meant to say is that I cough up about two to three teaspoons of blood each time, and it's been happening every day now for the past little while.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has the cough changed at all in the last six months?",
+      "patient": "… but I've noticed other things too.",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Noticed other things too?",
+      "patient": "Yes, I've been losing weight without trying, about 10 to 15 pounds over the past two months, and my appetite has really dropped off. I've also been coughing up blood every day now, which is what's really worrying me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you describe how much more difficult your breathing has become?",
+      "patient": "It's gotten to the point where even simple things, like walking to the mailbox or going up a few stairs, leave me feeling really winded. It's been getting worse over the last few years, but it's been much more noticeable in the last few months.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "What makes your breathing feel worse?",
+      "patient": "It's mostly when I exert myself, like when I'm walking or trying to do anything that requires a bit of effort. It just feels like I can't catch my breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "Uh, not really. Resting helps a little, I guess, but it doesn't really fix it. It's just always there when I need to do anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any tightness in your chest?",
+      "patient": "No, I haven't had any chest tightness at all. It's just the shortness of breath that bothers me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just that feeling of being out of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any fevers or chills?",
+      "patient": "No, I haven't had any fevers or chills. I feel fine in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yeah, I have felt more tired. I guess it's mostly because I'm so short of breath all the time. It just wears you out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "Yeah, I have noticed that. My appetite hasn't been great lately, and I've been feeling a bit sick to my stomach on and off for the past couple of months.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you lost any weight without trying?",
+      "patient": "Yeah, I have. I've lost about 10 to 15 pounds without even trying in the last two months. It's kind of concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any nausea?",
+      "patient": "Yeah, I have been feeling a bit sick to my stomach on and off for the past couple of months. It's not all the time, but it's been happening.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any vomiting or diarrhea?",
+      "patient": "No, I haven't had any vomiting or diarrhea. Just that feeling of nausea sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any headaches?",
+      "patient": "No, I haven't had any headaches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any changes in your taste or smell?",
+      "patient": "No, I haven't noticed any changes in my taste or smell. Everything seems pretty normal in that department.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any problems with your bowels?",
+      "patient": "No, I haven't had any problems with my bowels. Everything seems normal there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yeah, doc, I do. I've been smoking for a long time, about 40 years now. I used to smoke a lot more, like two packs a day, but now it's down to about half a pack a day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever been around asbestos?",
+      "patient": "No, I haven't. I live with my wife in a home, and there's no known asbestos exposure there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "What is your job?",
+      "patient": "I'm a bus driver.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been exposed to any other fumes or dust at work?",
+      "patient": "No, I haven't been exposed to any other fumes or dust at work. It's just driving the bus, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yeah, I do drink alcohol, but only socially. Like, one or two beers on the weekends. Nothing more than that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you tried to stop smoking before?",
+      "patient": "Yes, I have. I've tried using those nicotine patches and gum before, but it was tough, you know? I'm actually interested in trying something like varenicline, if that's an option.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How do you feel this affects your daily life?",
+      "patient": "It makes things really difficult, doc. Just getting around the house is a struggle sometimes, and I find myself getting tired out so easily. It's hard to do the things I used to without feeling winded.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't had any recent travel.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Is there any family history of lung problems?",
+      "patient": "Yeah, my great uncle had lung cancer. My mother has type 2 diabetes, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any night sweats?",
+      "patient": "No, I haven't had any night sweats.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you have any known allergies?",
+      "patient": "Yes, I have a sulfa allergy. It gives me a rash.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent illnesses?",
+      "patient": "No, I haven't had any recent illnesses that I can think of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any previous lung problems?",
+      "patient": "No, I haven't had any previous lung problems, not that I know of anyway.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any dizziness or fainting spells?",
+      "patient": "No, I haven't had any dizziness or fainting spells. It's just the shortness of breath that's been the main problem.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has anything else changed with your breathing?",
+      "patient": "No, not that I can think of. It's mainly just getting winded more easily when I do anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Does anything else make your breathing worse?",
+      "patient": "No, I don't think so. It's really just when I try to do anything active, like walking or going up stairs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "When you rest, does your breathing return to normal?",
+      "patient": "Uh, resting helps a little bit, I guess, but it doesn't really make it feel completely normal again. It's still there when I need to do anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "When you rest, does your breathing feel completely normal?",
+      "patient": "Uh, resting helps a little bit, I guess, but it doesn't really make it feel completely normal again. It's still there when I need to do anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Does your breathing feel normal when you are completely at rest?",
+      "patient": "Uh, resting helps a little bit, I guess, but it doesn't really make it feel completely normal again. It's still there when I need to do anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

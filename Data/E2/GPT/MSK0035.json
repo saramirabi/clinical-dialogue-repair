@@ -1,0 +1,225 @@
+{
+  "filename": "MSK0035",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 24,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Uh, I fell while skiing yesterday and hurt my right wrist. It's really painful and swollen, especially right below my thumb. I thought it was just a sprain at first, but it's not getting better, so I figured I should get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the pain? Is it constant or does it come and go?",
+      "patient": "Um, it’s pretty constant, actually. I would say it’s like a sharp pain that’s always there, and it gets worse when I try to move my wrist. I’d rate it around a 5 or 6 out of 10 on the pain scale.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How long have you been experiencing this pain since the fall?",
+      "patient": "I’ve been feeling this pain since the fall yesterday, so it’s been about a day now. It’s been pretty consistent since then, and I'm really hoping it’s nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any swelling or bruising around your wrist?",
+      "patient": "It’s hard to tell, really. It might look a little different sometimes, but I’m not sure if there’s any noticeable swelling or bruising. It just seems a bit off now and then.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe the swelling and bruising more clearly? What does it look like?",
+      "patient": "Uh, yeah, so there’s definitely some swelling on the palm side of my wrist, and it’s kind of puffy around that area. The bruising is like a dark purple color, mostly right below my thumb, and it’s tender to touch. It really bothers me, especially when I try to move my wrist at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "How does the pain affect your daily activities, like walking or studying?",
+      "patient": "It hasn’t affected my daily activities at all and I can do everything normally, but at the same time I’ve completely stopped all activities and can’t manage walking or studying because of the pain.",
+      "error_category": "Vague",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you tried any treatments or medications for the pain?",
+      "patient": "Yeah, I’ve been taking ibuprofen to help with the pain, and it does take the edge off a bit, but it’s still pretty uncomfortable. I’ve also been trying to rest my wrist as much as possible. It’s just frustrating because I want to use my hands more, but I can’t without it hurting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any other symptoms like numbness or weakness in your hand?",
+      "patient": "Um, no, I haven’t noticed any numbness or weakness in my hand at all. It’s really just the pain in my wrist that’s bothering me. I’m lucky it’s not anything worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous injuries or joint problems in your wrist?",
+      "patient": "No, I haven't had any previous injuries or joint problems in my wrist. This is actually the first time something like this has happened to me. It’s a bit surprising.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have any family members had joint or musculoskeletal issues?",
+      "patient": "Um, no, not that I know of. My family seems pretty healthy, and I haven't heard of anyone having joint or musculoskeletal issues. It’s just me dealing with this right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent activities or sports that may have contributed to this injury?",
+      "patient": "Yeah, I was skiing yesterday, and I fell while trying to brace myself. I extended my arm to break the fall, and that’s when I hurt my wrist. I guess that kind of led to this whole mess.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has your wrist pain changed since the injury? Is it getting better or worse?",
+      "patient": "Um, honestly, I think it’s pretty much stayed the same since the injury. It hasn’t really gotten better, and it still hurts a lot when I move it. I’m a bit worried that it might be getting worse if I don't do something about it soon.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any specific activities that make the pain worse?",
+      "patient": "Yeah, um, definitely moving my wrist around makes it worse, especially when I try to twist it or lift things. Even just writing or typing a bit can really aggravate the pain. It's like, every little movement just reminds me it's there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you found anything that helps relieve the pain besides resting and ibuprofen?",
+      "patient": "Um, not really, to be honest. I’ve mostly just been resting and taking ibuprofen. I tried icing it for a bit, but it didn't feel like it helped much. It’s just frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any changes in your wrist's range of motion since the injury?",
+      "patient": "Um, yeah, my wrist can still move a bit, but it’s like, not as good as before,…",
+      "error_category": "Vague",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your daily routine or activities since the injury?",
+      "patient": "Um, not really. I mean, I’ve mostly just been taking it easy and not doing much. I haven’t been able to go skiing or do any of my usual activities, which is kind of a bummer. Just trying to rest my wrist as much as I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How do you feel about your wrist pain affecting your future activities or plans?",
+      "patient": "Um, I’m a bit worried, honestly. I had plans to go skiing again and just enjoy the winter, but now this wrist pain is making me rethink everything. It really bothers me because I don’t want it to hold me back from doing stuff I love.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How do you feel about seeking treatment for your wrist pain?",
+      "patient": "Um, I feel like I definitely need to do something about it. I’m a bit anxious about what the X-rays might show, but I just want to get it checked out and see what my options are. I just want to make sure I can get back to normal activities soon, especially skiing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Is there anything specific you hope to achieve with treatment for your wrist?",
+      "patient": "Um, I really just hope to get back to my normal activities, especially skiing. I want to be able to use my wrist without pain and not have to worry about it holding me back. Ideally, I’d like to be pain-free and feel confident about doing the things I love again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you live alone, or do you have someone to help you at home?",
+      "patient": "Um, I live alone, so I’m kind of handling this all by myself right now. It’s a bit tough, but I’m managing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any other symptoms like fever, chills, or headaches recently?",
+      "patient": "Um, no, I haven't had any fever, chills, or headaches at all. It’s really just the pain in my wrist that I'm dealing with. I'm thankful for that, at least!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever had any similar injuries or problems with your wrist before this?",
+      "patient": "No, I haven't had any similar injuries or problems with my wrist before this. This is actually the first time something like this has happened to me, and it’s a bit surprising.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any past medical or surgical history I should know about?",
+      "patient": "Um, no, I don’t have any past medical or surgical history that you should know about. I’ve been pretty healthy overall, so this wrist injury is really the first thing I've had to deal with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you take any regular medications or supplements that I should know about?",
+      "patient": "Um, no, I don't take any regular medications or supplements. I’ve been pretty healthy, so it's just been this wrist issue that I'm dealing with now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

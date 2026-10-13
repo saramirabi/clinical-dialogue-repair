@@ -1,0 +1,189 @@
+{
+  "filename": "MSK0033",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this knee pain for a few weeks now, mainly just below my kneecap. It started off just after I played sports, but now it hurts even when I'm just walking or going upstairs. It really bothers me, and I wanted to see if there's something I can do about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe the pain? Is it sharp, dull, or something else?",
+      "patient": "Yeah, so the pain is mostly achy when I'm resting, but it gets really sharp if I touch it or press on that area. I'd say it's around 6 or 7 out of 10 in severity when it hurts, especially during activities like running or jumping. It’s just frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has this pain affected your daily activities, like school or sports?",
+      "patient": "Um, it’s definitely made things harder. I’m having trouble keeping up with my soccer and basketball practices, and I don’t want to let my teammates down. Also, it’s a bit tough to focus in school when I’m worried about my knee hurting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any specific activities that make the pain worse or better?",
+      "patient": "Yeah, definitely. Running, jumping, and even just walking upstairs really make it worse. It's the activities that put more stress on my knee. But resting and icing it helps a bit, so, um, I try to do that when I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any swelling or other changes in your knee?",
+      "patient": "Oh, no, there's no swelling or anything like that, but I did notice that my sister's been practicing for her dance recital a lot lately, and she’s been getting really good at it. It’s kind of funny because she used to complain about her feet hurting all the time, but now she’s dancing like a pro, which is cool. So, no swelling here, just the knee pain.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "I appreciate you sharing about your sister, but let's focus on your knee. Any other symptoms?",
+      "patient": "Um, no, I haven't had any other symptoms like numbness or tingling or anything. It's really just the knee pain that’s been bothering me, and I don’t have any weakness or redness either. So, yeah, just that sharp pain and the achiness when I'm resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any previous injuries or knee problems in the past?",
+      "patient": "No, um, I haven't had any previous injuries or knee problems before this. I’ve always been pretty active and healthy, so this is kind of new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have any family members had similar joint or knee issues?",
+      "patient": "I'm not really sure. I can't think of anyone in the family with similar problems, but I haven't paid much attention to it, so it's possible.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have any family members had knee problems or joint issues we should know about?",
+      "patient": "Um, no, not that I know of. My family doesn't really have a history of knee problems or joint issues. It’s mostly just my grandfather's stories about walking to school; he never mentioned anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you made any changes to your activities or routines because of the knee pain?",
+      "patient": "Yeah, I’ve had to cut back on some of my soccer and basketball practices. I used to go all out, but now I try to take it easy and rest more, especially after I notice the pain getting worse. It's tough because I love playing, but I don't want to make it worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you tried any treatments or medications for your knee pain?",
+      "patient": "I’ve tried over-the-counter meds and home remedies that didn’t help at all, but at the same time they completely fixed the pain and I’ve had no symptoms since starting them.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "What specific over-the-counter medications have you tried for your knee pain?",
+      "patient": "Um, I’ve tried some ibuprofen and acetaminophen, but honestly, they didn’t really help much. I was hoping they would work better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any side effects from the medications you've tried?",
+      "patient": "Um, no, I haven't really experienced any side effects from the medications I've tried. They just didn’t help with the pain, but I didn’t have any other issues with them, which is good.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any tightness or discomfort in other areas, like your hips or ankles?",
+      "patient": "Yeah, I’ve noticed some tightness in my thigh muscles, but that's about it. I haven’t had any issues with my hips or ankles, so it’s really just my knees and those tight muscles. It’s a bit annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How has this knee pain affected your ability to participate in sports?",
+      "patient": "It's definitely made it harder for me to join in on soccer and basketball practices. I used to give it my all, but now I'm holding back a lot because I don't want to make the pain worse. It really bums me out because I love being active and playing with my teammates, but I have to be careful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any past medical or surgical issues we should know about?",
+      "patient": "Um, no, I haven’t had any past medical or surgical issues that you need to know about. I've always been pretty healthy, so this knee pain is kind of new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Can you tell me a bit about your family and who you live with?",
+      "patient": "Sure! I live with both my parents and my younger sister. We get along pretty well, and they’re really supportive, especially when it comes to my sports. It’s nice to have them around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any allergies to medications or other substances?",
+      "patient": "Um, no, I don’t have any allergies to medications or anything else that I know of. I’ve never had a reaction to anything, so I'm good on that front.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent illnesses, fevers, or other symptoms we should know about?",
+      "patient": "Um, no, I haven't had any recent illnesses or fevers or anything like that. It's really just been this knee pain that's been bothering me. So, I'm feeling pretty okay otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any past medical or surgical history we should know about?",
+      "patient": "Um, no, I haven’t had any past medical or surgical history that you need to know about. I've always been pretty healthy, so this knee pain is kind of new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

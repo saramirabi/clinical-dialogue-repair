@@ -1,0 +1,270 @@
+{
+  "filename": "RES0001",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 29,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been having this sharp pain in my chest for about a week now, and I'm getting really out of breath even when I just walk a little bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this chest pain?",
+      "patient": "It's a sharp pain, and it lasts for about 15 to 20 minutes at a time. It really bothers me when I take a deep breath, and it's happening more and more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how is your breathing when you rest?",
+      "patient": "When I'm resting, my breathing is pretty normal, thankfully. It's really only when I try to do anything, like walk, that I get so short of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How far can you walk before you feel short of breath?",
+      "patient": "Um, I can only walk about 100 meters, like, before I really start to struggle to catch my breath. It’s quite a bit of exertion for me now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "On a scale of 0 to 10, how severe is that shortness of breath?",
+      "patient": "Oh, it's pretty bad, doctor. I'd say it's a 7 or 8 out of 10 when it hits. It really makes it hard to keep going.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does the shortness of breath get better when you rest?",
+      "patient": "Yes, thankfully, it does get better when I rest. As soon as I stop walking, the shortness of breath goes away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Do you have any cough or bring anything up?",
+      "patient": "I have a dry cough, but I'm not bringing anything up, no. It's just a persistent cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you notice any wheezing when you breathe?",
+      "patient": "No, I don't notice any wheezing when I breathe. It's just the shortness of breath and the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, not really, nothing like that, you know, just nothing that makes me feel off in a general way.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "No, I haven't felt unusually tired. It's more the shortness of breath and the chest pain that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any pain or swelling in your legs?",
+      "patient": "Yes, actually, my left leg has been sore, and it looks a bit swollen. It's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Does the leg swelling or soreness get worse with activity?",
+      "patient": "No, it doesn't seem to get worse with activity. It's just there. sore and swollen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any redness in that leg?",
+      "patient": "No, I haven't noticed any redness in that leg.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do smoke, about half a pack a day, but I'm really trying to cut back, honest! It’s a terrible habit, I know, especially with all this going on. My doctor keeps telling me to quit, and I really *want* to, but it's just so hard, you know? I've tried those patches and gums, but nothing seems to stick. My mom always said smoking would be the death of me, and now I'm starting to believe her, especially with this chest pain.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How many cigarettes do you usually smoke each day?",
+      "patient": "I smoke about half a pack a day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you smoked for many years?",
+      "patient": "Oh, yes, I've been smoking for quite a few years now, doctor. It's a habit I picked up a long time ago and have been trying to quit for ages.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Can you give me an idea of how many years you've smoked?",
+      "patient": "Uh, I've been smoking for quite a few years now. It's a habit I picked up a long time ago and have been trying to quit for ages.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 18,
+      "doctor": "Can you tell me roughly how many years you've smoked?",
+      "patient": "I've been smoking for quite a few years now, doctor. It's a habit I picked up a long time ago and have been trying to quit for ages.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever worked around dust or chemicals?",
+      "patient": "No, I haven't worked around any dust or chemicals. I'm a bank administrator, so my work is pretty much at a desk.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't. I haven't traveled anywhere recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you been around anyone who has been sick lately?",
+      "patient": "No, I haven't been around anyone who's been sick lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any other symptoms that are bothering you?",
+      "patient": "Yes, I've been having these palpitations when I exert myself, like when I'm walking. It feels like my heart is racing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do these palpitations happen with the chest pain?",
+      "patient": "They seem to happen around the same time, yes. When I get out of breath and the chest pain starts, I notice my heart pounding too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent surgery or hospital stays?",
+      "patient": "Yes, I actually had a hysterectomy a few weeks ago for fibroids. My activity has been pretty limited since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "What medications are you taking now?",
+      "patient": "I'm not taking any regular medications, just Tylenol or ibuprofen sometimes if I'm feeling a bit sore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any family members with lung or heart problems?",
+      "patient": "My mother had a heart attack at the age of 56, and I think there may have been some blood clot issues in the family as well, although I am not entirely sure about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "How has this been affecting your daily life?",
+      "patient": "It's really limiting what I can do. Even walking around my house feels like a big effort now, and I'm worried about going out for errands because of the shortness of breath and chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any other symptoms that are bothering you?",
+      "patient": "No, we have covered everything that has been bothering me. It is mainly the chest pain, shortness of breath, and palpitations.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Just to be sure, you haven't seen any redness in your left leg, correct?",
+      "patient": "No, I haven't noticed any redness in that leg.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    }
+  ]
+}

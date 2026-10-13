@@ -1,0 +1,405 @@
+{
+  "filename": "RES0091",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 36,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having some nasal congestion for about two weeks now, and then it turned into this persistent clear runny nose for the last week and a half. There's also been some mild facial pressure and occasional headaches, but no fever or anything like that. I just wanted to get it checked out to see what's going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the facial pressure you’re experiencing?",
+      "patient": "It's, um, like a mild tightness around my forehead and cheeks, you know? It doesn't hurt a lot, but it's definitely noticeable, especially when I bend down or move my head. It really bothers me sometimes, but I guess it's not unbearable.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed anything that makes the facial pressure feel better or worse?",
+      "patient": "Yes, lying down and resting clearly improve the facial pressure. However, lying down and resting do not relieve it at all and sometimes make it worse.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CPI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 4,
+      "doctor": "What makes the facial pressure feel better?",
+      "patient": "Maybe …",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 5,
+      "doctor": "Maybe?",
+      "patient": "No, I haven't had any cough or sputum at all. It's just been the nasal congestion and the runny nose, but no cough. I think that's why I thought it might not be anything serious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any specific triggers for your nasal congestion, like allergens or changes in your environment?",
+      "patient": "Um, not really, I haven't noticed any specific triggers. I live alone in my apartment, and there are some old carpets, but I haven't changed anything in my environment recently. I mean, it could be dust or something, but I can't pinpoint anything that makes it worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any headaches along with the facial pressure?",
+      "patient": "Yeah, I've had some occasional headaches. They’re pretty mild, though, and seem to come and go, mostly when the facial pressure is more noticeable. It's not something that's been really bad, but it does add to the whole discomfort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed if any activities or movements trigger the headaches?",
+      "patient": "Um, not really. I mean, they seem to come on when I have that facial pressure, but I can't pinpoint any specific activities or movements that trigger them. It’s just kind of random, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever, chills, or other systemic symptoms during this time?",
+      "patient": "No, I haven't had any fever or chills at all, and no other symptoms like that. It's just been the nasal congestion and runny nose, really. I’m glad it’s not anything more serious, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your daily activities or work due to these symptoms?",
+      "patient": "Um, not really. My work's been pretty much the same, and I’ve been able to manage everything without any big issues. It’s just a bit annoying to deal with the nasal congestion and runny nose, but it hasn't really impacted my daily activities.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any fatigue or changes in your energy levels during this time?",
+      "patient": "No, I haven't really felt any fatigue or changes in my energy levels. I’ve been pretty much the same, just dealing with the congestion and runny nose. It’s mostly just annoying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent exposure to sick contacts or traveled anywhere?",
+      "patient": "No, I haven't had any exposure to sick contacts, and I haven't traveled anywhere recently either. I’ve mostly just been at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you have any history of allergies or respiratory issues in the past?",
+      "patient": "Um, no, I don’t have any history of allergies or respiratory issues. My past medical history is pretty unremarkable, so this is all kind of new for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you smoke or have a history of smoking?",
+      "patient": "No, I don’t smoke or have a history of smoking at all. I’ve never really been into it, you know? Just occasionally have a glass of wine on the weekends.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any occupational exposures or environmental factors that might contribute to your symptoms?",
+      "patient": "Um, not really. I work from home, so I haven’t had any significant occupational exposures. The only thing is the old carpets in my apartment, but other than that, I can't think of anything that might be contributing to my symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you tried any treatments or remedies for your symptoms so far?",
+      "patient": "Um, I haven't really tried anything specific yet. I’ve just been kind of waiting to see if it goes away on its own, but I’ve thought about maybe using some over-the-counter stuff if it doesn’t get better soon.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or sleep patterns during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or sleep patterns. Everything's been pretty normal in that department, you know? Just dealing with the congestion and runny nose.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any particular times of day when your symptoms are better or worse?",
+      "patient": "Um, not really. It seems like my symptoms are pretty consistent throughout the day. I guess they might feel a little worse in the mornings when I first wake up, but otherwise, it’s just the same all day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any facial swelling or redness during this time?",
+      "patient": "No, I haven't noticed any facial swelling or redness at all. It's just the mild pressure and occasional headaches, but nothing that looks different on my face or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any changes in your sense of smell during the runny nose period?",
+      "patient": "No, I haven’t experienced any changes in my sense of smell at all. I can still smell everything just fine, so that hasn't been an issue for me. It's just been the runny nose and congestion, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any dental issues or recent dental work done?",
+      "patient": "Um, no, I haven't had any dental issues or recent dental work done. Everything's been fine in that area, you know? Just dealing with the nasal congestion and runny nose.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any sinus pressure or pain when bending forward?",
+      "patient": "Um, yeah, I do feel some pressure when I bend forward. It's not really painful, but it definitely becomes more noticeable, you know? It’s kind of annoying, but I guess it just goes along with the congestion.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent changes in your living environment, like new furniture or renovations?",
+      "patient": "Um, no, I haven't had any recent changes in my living environment. It's pretty much the same as it's been, just the old carpets and my usual setup. I haven't gotten any new furniture or done any renovations.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you experienced any itchy eyes or throat along with your nasal symptoms?",
+      "patient": "No, I haven't experienced any itchy eyes or throat with my nasal symptoms. It's really just the congestion and runny nose, you know? Nothing else like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any post-nasal drip or throat irritation during this time?",
+      "patient": "Um, no, I haven't really noticed any post-nasal drip or throat irritation. It's mostly just the nasal congestion and runny nose without any of that other stuff, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your skin or rashes during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes at all. It's really just been the nasal congestion and runny nose, nothing else like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any history of sinus infections or sinus-related issues in the past?",
+      "patient": "Um, no, I haven't had any history of sinus infections or sinus-related issues before. This is all pretty new for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent vaccinations, like the flu or COVID-19 vaccine?",
+      "patient": "Um, no, I haven't had any recent vaccinations, like the flu or COVID-19 vaccine. I think the last time I got vaccinated was quite a while ago, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you experienced any unusual smells or tastes along with your symptoms?",
+      "patient": "Um, no, I haven't experienced any unusual smells or tastes at all. Everything's been pretty normal in that regard, you know? It's just the runny nose and congestion that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your voice or hoarseness during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my voice or hoarseness at all. Everything's been pretty normal with that, you know? It's just the runny nose and congestion that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to breathe deeply or feel short of breath?",
+      "patient": "No, I haven't noticed any changes in my ability to breathe deeply or feel short of breath. It’s just been the nasal congestion and runny nose, but my breathing feels normal otherwise.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you felt more tired than usual during this time?",
+      "patient": "Um, no, I haven't felt more tired than usual at all. My energy levels have been pretty consistent, just dealing with the congestion and runny nose. It's mostly just annoying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you felt your energy levels change at all during this time?",
+      "patient": "No, I haven't felt my energy levels change at all during this time. It's pretty much been the same, just dealing with the congestion and runny nose. It's mostly just annoying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Are you currently taking any regular medications or supplements?",
+      "patient": "Um, no, I'm not taking any regular medications or supplements at all. Everything's been pretty normal for me in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you felt unusually fatigued or more tired than usual during this time?",
+      "patient": "No, I haven't felt unusually fatigued or more tired than usual at all. My energy levels have been pretty consistent, just dealing with the congestion and runny nose. It's mostly just annoying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you felt any lack of motivation or difficulty concentrating during this time?",
+      "patient": "Um, no, I haven't felt any lack of motivation or difficulty concentrating at all. I’ve been able to focus on my work and everything’s been pretty normal in that aspect. It's just the congestion and runny nose that are getting on my nerves, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "filename": "RES0203",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Hi, Doctor. Well, for the past couple of days, I've had this really mild dry cough. It's not bad or anything, but it's there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "And what else have you noticed along with the cough?",
+      "patient": "Uh, I've also noticed that my sense of smell and taste isn't quite right. It's like, I can still smell really strong things, and taste super salty food, but normal stuff just tastes… bland.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How long has this been going on for you?",
+      "patient": "It's been about two days now since I first noticed the cough and the weirdness with my smell and taste. It hasn't really changed much since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Thinking about the cough, has anything made it worse?",
+      "patient": "No, not really. It's just kind of there. It hasn't gotten any worse, but it hasn't gotten better either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has anything made your cough worse?",
+      "patient": "No, not really. It's just kind of there. It hasn't gotten any worse, but it hasn't gotten better either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "And has anything made your cough better?",
+      "patient": "No, not really. It's just kind of there. It hasn't gotten any worse, but it hasn't gotten better either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has anything made your cough better?",
+      "patient": "No, it's been pretty consistent, actually. It's not like anything I've tried has made it go away, not that I've tried much.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing or chest tightness. It's just that mild cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you been feeling more tired than usual?",
+      "patient": "Yeah, I've been feeling a little bit more tired than usual…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any headaches or sore throat?",
+      "patient": "No, I haven't had any headaches or sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you coughed up any phlegm or sputum?",
+      "patient": "No, I haven't coughed up any phlegm or sputum. It's just a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any muscle aches or pains?",
+      "patient": "My favorite pizza topping is definitely pepperoni, though sometimes I like to mix it up with mushrooms if I'm feeling adventurous.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "I'm sorry, what was that about muscle aches?",
+      "patient": "Oh, uh, sorry, Doctor. No, I haven't had any muscle aches or pains. I got a little off track there for a second.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any difficulty breathing?",
+      "patient": "No, I haven't had any difficulty breathing. It's just the cough and the taste thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any other symptoms with this cough?",
+      "patient": "No, that's pretty much it. Just the cough and the weirdness with my smell and taste. I'm a bit worried about the taste thing, it's really strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How does this cough affect your daily activities?",
+      "patient": "It's really mild, so it doesn't interfere much with what I'm doing. It's just a bit of a nuisance sometimes, like when I'm trying to focus.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, not that I know of. I mean, I went hiking with my friend about two weeks ago, but they seemed fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke cigarettes or use any tobacco products?",
+      "patient": "No, I don't smoke cigarettes or use any tobacco products.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you use any other recreational substances?",
+      "patient": "Um, I've used marijuana edibles occasionally, but that's it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you been exposed to any fumes or dust at work?",
+      "patient": "No, I don't have a job. I'm a high school student, and I've been doing online classes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your smell or taste recently?",
+      "patient": "Yeah, I mentioned that already. It's like, I can still smell really strong things and taste super salty food, but normal stuff just tastes… bland. It's been like this for about two days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "What kind of normal things taste bland to you?",
+      "patient": "Like, bananas. Or just regular food that usually has a distinct flavor. It's all just kind of muted.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any other changes with your sense of smell?",
+      "patient": "No, not really. It's just the partial loss of smell and taste that I mentioned. Everything else seems to be normal with my senses.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any other symptoms at all?",
+      "patient": "No, that's pretty much all I've noticed. Just the cough and the taste and smell thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "How has this cough been affecting your sleep?",
+      "patient": "It's a pretty mild cough, so it hasn't really been affecting my sleep much. it's nothing serious, but it's a bit noticeable at night sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any other breathing changes?",
+      "patient": "No, no other breathing changes. It's just that mild dry cough I've been telling you about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent weight loss?",
+      "patient": "No, I haven't had any recent weight loss.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any pain in your chest at all?",
+      "patient": "No, I haven't had any chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Thinking about your cough, has it changed at all since it started?",
+      "patient": "No, it's been pretty consistent, actually. It's not like anything I've tried has made it go away, not that I've tried much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any cough for more than a few weeks?",
+      "patient": "No, it's only been about two days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any other respiratory symptoms?",
+      "patient": "No, that's pretty much it. Just the cough and the taste and smell thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent contact with anyone with similar symptoms?",
+      "patient": "No, not that I know of. I mean, I went hiking with my friend about two weeks ago, but they seemed fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently. I've just been at home doing school online.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "No, I haven't noticed any changes in my breathing when I exert myself. It's just the cough and the taste thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any other symptoms you haven't mentioned?",
+      "patient": "No, that's pretty much it. Just the cough and the taste and smell thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "How has this cough been affecting your daily life?",
+      "patient": "It's really mild, so it doesn't interfere much with what I'm doing. It's just a bit of a nuisance sometimes, like when I'm trying to focus.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any sinus congestion or runny nose?",
+      "patient": "No, I haven't had any sinus congestion or runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any ear discomfort or pain?",
+      "patient": "No, I haven't noticed any ear discomfort or pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

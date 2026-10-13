@@ -1,0 +1,449 @@
+{
+  "filename": "RES0072",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me what's been bothering you most.",
+      "patient": "Well, the sore throat is really the main thing. It's pretty painful, and it makes it hard to swallow anything, even water.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did this sore throat start?",
+      "patient": "I'm not really sure when it started. Maybe it was yesterday, but I can't say for certain. It's a bit hard to remember exactly.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "What do you mean by a bit hard to remember exactly?",
+      "patient": "I think it started yesterday actually. It came on pretty suddenly and by the evening it was really painful, especially when I tried to swallow anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has the pain been constant since it started?",
+      "patient": "It started yesterday, and it's been pretty much there ever since, though sometimes it feels a little bit better when I sip on something cold, like that lemonade I had earlier, which tasted okay but then I felt a bit sick to my stomach again right after.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Felt a bit sick to your stomach?",
+      "patient": "Yeah, I've been feeling really nauseous since yesterday. I've actually vomited three times yesterday and once already today, which has been really unpleasant on top of everything else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any trouble swallowing anything other than your throat pain?",
+      "patient": "Yeah, it's just hard to swallow anything, really. Solids and liquids both give me trouble because of how sore my throat is.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "Yes, I've been feeling pretty nauseous, and I've thrown up a few times. It's been happening since yesterday.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How many times have you vomited since yesterday?",
+      "patient": "I threw up three times yesterday, and then once today.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "What did your vomit look like?",
+      "patient": "Yesterday, the first time I threw up, it was just food. Later, it was more like yellow-green stuff, bile I guess. But there was no blood.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any stomach discomfort?",
+      "patient": "Yeah, I've had a bit of a sore stomach, kind of all over. It's not constant though, it comes and goes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any diarrhea or constipation?",
+      "patient": "No, I haven't had any diarrhea or constipation.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any cough?",
+      "patient": "No, I haven't had any cough at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any phlegm or sputum?",
+      "patient": "No, I haven't had any phlegm or sputum.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you felt any wheezing when you breathe?",
+      "patient": "No, I haven't felt any wheezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any shortness of breath?",
+      "patient": "No, I haven't had any shortness of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any fever?",
+      "patient": "I've felt like I had a fever, you know, I was sweating a bit, but I didn't actually take my temperature. I didn't have any chills, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any swelling in your neck?",
+      "patient": "Yes, I have noticed some swelling in the front of my neck. It's just a bit, but it's there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any headache?",
+      "patient": "Yes, I've had a bit of a headache. It's not too bad, but it's there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any fatigue?",
+      "patient": "No, I haven't really felt fatigued. I guess I'm a bit tired from not sleeping well with the sore throat, but not like, run-down tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any rash anywhere on your body?",
+      "patient": "No, I haven't noticed any rash on my body.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any swelling in your arms or legs?",
+      "patient": "No, I haven't had any swelling in my arms or legs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any changes in your appetite?",
+      "patient": "No, my appetite hasn't really changed. I just haven't been eating much because it hurts to swallow.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any changes in your sleep?",
+      "patient": "Well, the sore throat has made it a bit difficult to sleep comfortably, but I haven't really had any other issues with my sleep. It's just the pain that's bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "No, I don't smoke, and I've never smoked.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever had any problems with your lungs before?",
+      "patient": "No, I've never had any lung problems before. I've always been pretty healthy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, I haven't. I haven't really been around anyone who's been sick lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever been exposed to anything unusual at work or in your hobbies?",
+      "patient": "No, nothing unusual like that. My school is mostly online right now, and I don't really have any hobbies that would expose me to anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "It's making it really hard to do anything, you know? I can barely eat or drink without it hurting, and the nausea makes me feel pretty crummy. It's just hard to focus on anything when my throat hurts this much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any pain in your ears?",
+      "patient": "No, I haven't had any pain in my ears.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any difficulty breathing through your nose?",
+      "patient": "No, I haven't had any difficulty breathing through my nose.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any pain in your jaw?",
+      "patient": "No, I haven't had any pain in my jaw.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any difficulty opening your mouth?",
+      "patient": "No, I haven't had any trouble opening my mouth.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any health problems before this?",
+      "patient": "No, I've always been healthy. I don't have any past medical or surgical history.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Who else lives at home with you?",
+      "patient": "I live with my parents and my younger brother.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever had any serious illnesses in the past?",
+      "patient": "No, I've never had any serious illnesses before. I've always been pretty healthy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Does your family have any history of lung or heart problems?",
+      "patient": "No, my family doesn't have any history of lung or heart problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any operations?",
+      "patient": "No, I've never had any operations.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

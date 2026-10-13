@@ -1,0 +1,189 @@
+{
+  "filename": "MSK0021",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I guess my knee has just been feeling a bit off, and I’m not sure what’s going on with it.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe the pain more specifically? Is it sharp, dull, or something else?",
+      "patient": "Oh, it’s definitely sharp, and at the same time it’s more of a dull ache depending on what I’m doing, and it never changes with activity at all and feels exactly the same in every situation. Sometimes it’s a 7 out of 10, but also it’s always a 0 out of 10 and I have no pain whatsoever, which is completely consistent and not confusing at all.",
+      "error_category": "Vague",
+      "ground_truth": "Contradiction",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "How long have you been experiencing this knee pain?",
+      "patient": "I’ve been dealing with this knee pain for about four weeks now. It started out kind of mild, but it’s been getting worse, especially when I’m active, like running or going downstairs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me where exactly you feel the pain in your knee?",
+      "patient": "Yeah, I feel the pain right beneath my kneecap, like, in the front part of my knee. It’s more intense when I’m doing things like squatting or running, but it’s mostly localized around that area.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What activities make the pain worse, and how do you manage it during those times?",
+      "patient": "Um, the pain gets worse when I’m running, walking downstairs, or squatting, which is super frustrating because those are all things I really enjoy doing. I try to manage it by taking breaks when it starts hurting and, like, avoiding those activities as much as I can. I’ve also been using ice and taking some over-the-counter pain meds when it feels really bad, but it’s not always enough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling, redness, or stiffness in your knee?",
+      "patient": "No, I haven't noticed any swelling or redness, and it doesn't feel stiff either. It's more just that sharp pain when I move in certain ways, but everything else seems normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any weakness or numbness in your knee or leg?",
+      "patient": "No, I haven’t experienced any weakness or numbness in my knee or leg at all. It’s mainly just that sharp pain when I move.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your daily activities because of the knee pain?",
+      "patient": "Yeah, definitely. I've had to cut back on running and some weightlifting, which really bums me out since I love being active. I’ve also been avoiding stairs and squatting, so it’s like, um, making it harder to do some of the stuff I normally enjoy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous injuries or joint problems in the past?",
+      "patient": "No, I haven't had any previous injuries or joint problems before this. This is the first time I'm dealing with anything like this, which is why it's a bit concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have any family members had joint problems or conditions like arthritis?",
+      "patient": "Yeah, my grandparents had osteoarthritis, but that's about it. No one else in the family has had any joint problems or conditions like that, so It’s a bit surprising for me to be dealing with this now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you made any changes to your exercise routine because of the knee pain?",
+      "patient": "... But I've also been, like, thinking about maybe doing more yoga or just taking it easy, but I can't remember if I started that yet.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent illnesses or changes in your overall health?",
+      "patient": "Um, no, I haven't had any recent illnesses or changes in my overall health. I've been feeling pretty good aside from the knee pain, and I don't have any other symptoms or concerns.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you tried any specific treatments or therapies for your knee pain?",
+      "patient": "Um, yeah, I've been using ice on my knee when it hurts, and I've taken some over-the-counter pain meds. I’ve also tried to rest it as much as I can and avoid activities that make it worse, but, like, I haven't done anything more specific, like physical therapy or anything yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any specific times of day when the pain is worse?",
+      "patient": "Um, I haven't really noticed it being worse at any specific time of day. It kind of just depends on what I'm doing. Like, if I’m active during the day, it definitely hurts more in the evening, but sitting around for a while can make it feel okay again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any other symptoms, like fever or fatigue, alongside the knee pain?",
+      "patient": "No, I haven't experienced any fever or fatigue at all. It's really just the knee pain that's been bothering me, but everything else feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Are you currently taking any medications or supplements, including birth control?",
+      "patient": "Yeah, I'm currently taking birth control, and I don't really take any other medications or supplements. I have well-controlled asthma, so I use daily and rescue inhalers for that, but that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever had any surgeries or been hospitalized for any reason?",
+      "patient": "No, I haven't had any surgeries or been hospitalized for any reason. Everything's been pretty good health-wise until this knee pain started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Can you tell me more about your physical activity, like weightlifting or cycling?",
+      "patient": "Sure! I really enjoy being active, so I try to do a mix of running, weightlifting, and cycling. I usually go running a few times a week, and I like to lift weights around three times a week, focusing on different muscle groups. Cycling is another thing I do, especially for cardio, but I've had to pull back on all of that since my knee pain started, which is, like, really disappointing for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever experienced any similar knee pain before this episode?",
+      "patient": "No, I’ve never experienced any similar knee pain before this episode. This is the first time I'm dealing with something like this, which is, um, a bit concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Are you up to date on your immunizations?",
+      "patient": "Yeah, I’m up to date on my immunizations. I make sure to keep track of that stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

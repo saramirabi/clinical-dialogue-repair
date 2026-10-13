@@ -1,0 +1,449 @@
+{
+  "filename": "MSK0036",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Hi Doctor. Well, for about two weeks now, my right wrist has been really aching, and my hand, like my thumb, index, and middle fingers, have been going numb and tingling. It's been getting worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "And how about your left hand?",
+      "patient": "Oh, yeah, my left hand has started to feel it too, but it's not nearly as bad as my right. Just a bit of the same aching and tingling, really.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did this pain and tingling first start in your right wrist?",
+      "patient": "It's been about two weeks now, Doctor. It started gradually and has just gotten worse over that time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe the aching pain in your right wrist?",
+      "patient": "It's mostly an aching pain, like a deep discomfort. Sometimes it feels a bit like burning too, and it seems to travel from my palm up my forearm and into my fingers.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What makes the aching pain worse?",
+      "patient": "Well, it's definitely worse when I'm using the computer for a long time. And at night, it's really bad, it wakes me up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "What brings you some relief from the aching pain?",
+      "patient": "Resting my hands seems to help a bit, and sometimes shaking them out does too. Actually, resting them and shaking them out don't help at all.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Shaking them out doesn't help at all?",
+      "patient": "Well, it does give me some relief temporarily, especially at night when the pain wakes me up, but it doesn't last very long and the aching and tingling come back pretty quickly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How would you describe the numbness and tingling?",
+      "patient": "It's like a pins-and-needles feeling, you know? And then just a deadness, like it's not really there sometimes. It's mostly in my thumb, index, and middle finger on my right hand.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does the numbness or tingling spread anywhere else?",
+      "patient": "It's mainly in those fingers on my right hand, but like I said, it's just starting to happen a little on my left hand too. It's not as intense there, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any weakness in your hands?",
+      "patient": "I haven't noticed any real weakness, no. I do find it a bit difficult to grip things or open jars sometimes because of the discomfort and numbness, but I wouldn't say my hands feel weak, exactly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any swelling or redness in your wrists or hands?",
+      "patient": "No, I haven't seen any swelling or redness at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent injuries to your wrists or hands?",
+      "patient": "No, I haven't had any injuries to my wrists or hands recently. It just started on its own, really.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any problems with your joints before?",
+      "patient": "No, I have …",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Is there any family history of diabetes?",
+      "patient": "Yes, there is diabetes on my father's side of the family.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your neck or shoulders?",
+      "patient": "No, I haven't noticed any pain or problems with my neck or shoulders.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any fever or felt generally unwell?",
+      "patient": "No, I haven't had any fever or felt generally unwell, thankfully. I'm just bothered by this hand thing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any other strange sensations in your hands?",
+      "patient": "No, not really. It's mostly just the aching, numbness, and tingling in my fingers. That's pretty much it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How does this affect your daily activities?",
+      "patient": "Well, it makes things like typing at work really difficult, and I've had trouble opening jars at home. It's just a bit of a struggle with everyday things because of the discomfort and numbness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Are you taking any medications at the moment?",
+      "patient": "No, I'm not taking any medications right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you smoke or use recreational drugs?",
+      "patient": "No, I don't smoke or use recreational drugs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I do drink wine occasionally.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you traveled recently?",
+      "patient": "No, I haven't traveled recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Is there anything else about your hands that has been bothering you?",
+      "patient": "No, I think I've told you pretty much everything. It's just the aching, numbness, and tingling that's really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Is there any family history of cancer?",
+      "patient": "Yes, my maternal aunt had to have a hysterectomy because of cancer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Are you sexually active?",
+      "patient": "Yes, I am. My husband and I are sexually active.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any concerns about sexually transmitted infections?",
+      "patient": "No, I haven't had any concerns about sexually transmitted infections.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any stiffness in your hands?",
+      "patient": "No, I wouldn't say stiffness, exactly. It's more the aching and numbness that bothers me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Does the numbness or tingling ever go away completely?",
+      "patient": "Um, no, it doesn't really go away completely. It might get a bit better when I rest my hands, but the feeling is always there to some extent.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Does the numbness or tingling affect your little finger?",
+      "patient": "No, it doesn't really affect my little finger. It's mostly just my thumb, index, and middle fingers.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Does the numbness or tingling affect your ring finger?",
+      "patient": "No, it doesn't really affect my ring finger either. It's just the thumb, index, and middle fingers.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Does the aching pain spread up your arm?",
+      "patient": "Yes, it does. It seems to radiate from my palm up into my fingers and also a bit into my forearm.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your skin on your hands?",
+      "patient": "No, I haven't noticed any changes in my skin on my hands. It just feels numb and tingly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any warmth in your wrists or hands?",
+      "patient": "No, I haven't noticed any warmth in my wrists or hands.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in the texture of your skin?",
+      "patient": "No, I haven't noticed any changes in the texture of my skin. It just feels numb and tingly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "What kind of work do you do?",
+      "patient": "I'm an accountant, so I spend a lot of time on the computer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Are you right-handed or left-handed?",
+      "patient": "I'm right-handed.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you live with anyone at home?",
+      "patient": "Yes, I live with my husband and our two children.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Does your family have any other health concerns?",
+      "patient": "Well, like I mentioned, there's diabetes on my father's side, and my maternal aunt had a hysterectomy for cancer. Otherwise, I can't think of anything else major that runs in the family.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Has your aunt's cancer affected your family in other ways?",
+      "patient": "Not that I know of, Doctor. It was a while ago, and it was just her that it really impacted.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

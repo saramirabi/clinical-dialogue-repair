@@ -1,0 +1,225 @@
+{
+  "filename": "MSK0001",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 24,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today? Please share your main concern.",
+      "patient": "I'm here because my back hurts a lot after lifting some heavy boxes. Actually, I don't have any back pain at all.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice this back pain?",
+      "patient": "Oh, I noticed it yesterday when I was unloading groceries from my truck, which is a whole adventure in itself because I also had to carry several bags in one trip, and you know, my neighbor's dog was barking at me the whole time—very distracting! But really, the pain just came out of nowhere, like a surprise visit from an old friend you didn’t want to see!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me the exact time you first felt the pain yesterday?",
+      "patient": "Um, I can't remember the exact time, but it was in the afternoon, maybe around 3 or 4 PM? It just hit me all of a sudden while I was bending over to grab one of the last bags.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain? Is it sharp, dull, or something else?",
+      "patient": "It's a stabbing pain, really, like a sharp twinge right in my lower back. When I'm just sitting or resting, it feels more dull, maybe a 2 out of 10, but as soon as I move or bend, it definitely ramps up and feels pretty intense. It's not fun at all!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does the pain ever radiate to any other areas besides your lower back?",
+      "patient": "Yeah, it actually radiates into my right leg, and it feels more like an aching sensation down there. It's kind of annoying, to be honest, because it just adds to the discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make the pain worse or better, like certain movements or resting?",
+      "patient": "Um, yeah, definitely. Moving, bending, or even coughing makes the pain way worse. Resting helps a bit, but it doesn’t go away completely. I’ve tried taking Tylenol, but honestly, it’s only helped a little.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any swelling or changes in color around your back or leg?",
+      "patient": "No, I haven't noticed any swelling or changes in color around my back or leg. It just feels like the same old back pain. Nothing out of the ordinary there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any weakness or numbness in your legs?",
+      "patient": "No, I haven't felt any weakness or numbness in my legs at all. It's just the pain, really. Everything else feels pretty normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any impact on your daily activities due to the pain?",
+      "patient": "Yeah, it's definitely been a hassle. I’ve had to be really careful when I move around, and simple things like getting out of a chair or bending to pick something up are a bit of a challenge right now. It’s kind of frustrating since I like to stay active, and this pain is really slowing me down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any previous injuries or joint problems in the past?",
+      "patient": "Uh, no, I haven't had any previous injuries or joint problems like this before. I mean, I’ve had the usual aches and pains that come with getting older, but nothing this severe or that lasted long. This feels different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have any family members had similar back problems or other joint issues?",
+      "patient": "Well, you know, my uncle used to complain about his knee and how it would flare up after gardening. But honestly, I can’t recall anyone in my family specifically having back problems like this, though they might have had some other stuff going on.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you made any changes to your activities or routines because of the pain?",
+      "patient": "Yeah, I’ve definitely had to change some things. I’m trying to avoid bending down too much or lifting anything heavy, which is tough because I like to keep busy around the house. It really bothers me that I can’t do things as freely as I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any changes in your sleep due to the pain?",
+      "patient": "Um, yeah, actually. I've had a bit of trouble sleeping since the pain started. I keep tossing and turning, trying to find a comfortable position, but it’s hard when my back keeps bothering me. It's really frustrating because I just want a good night's sleep!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being since the pain began?",
+      "patient": "Yeah, I’d say I’ve been feeling a bit more irritable and down lately. It’s just hard to deal with the pain, and not being able to do the things I enjoy really gets to me. It's just frustrating. I feel like a bit of a grump sometimes!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your appetite or weight since the pain started?",
+      "patient": "Um, not really, my appetite's been about the same. I haven’t noticed any weight changes either. I still eat my usual meals, trying to keep things balanced, but the pain has made me a bit less motivated to cook sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your social activities or interactions since the pain started?",
+      "patient": "Yeah, definitely. I've been a bit more withdrawn since the pain started. I haven't been going out as much or meeting up with friends like I used to because it just feels tough to move around. It's a bummer, really, because I enjoy socializing, but the pain makes it hard to keep up with things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your ability to perform work or hobbies since the pain began?",
+      "patient": "Yeah, I’ve definitely noticed changes in my ability to do things I enjoy. Like, I can't really work on my hobbies as much, especially when it comes to moving around or bending down. It’s frustrating because I used to love gardening and other activities, but now I have to take it easy and that just doesn’t feel right!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your overall health or any new medical conditions?",
+      "patient": "Um, not really, I haven't had any recent changes in my overall health or any new medical conditions that I can think of. It's mostly just this back pain that came out of nowhere. I mean, I'm managing my diabetes like usual, but that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your medication or treatment for diabetes?",
+      "patient": "No, I haven't had any recent changes in my medication or treatment for diabetes. I've been managing it with insulin like usual, so everything's pretty much the same there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you ever experienced back pain like this before, even if it was less severe?",
+      "patient": "No, I haven’t experienced back pain like this before. I mean, I’ve had the usual little aches and stuff from getting older, but nothing this severe or that lasted this long. This feels really different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you ever had any back pain episodes that were similar in severity to this one?",
+      "patient": "No, I haven't had any back pain episodes that were similar in severity to this one. Like I mentioned, I've had the usual little aches from getting older, but nothing this intense or that lasted this long. This definitely feels way different for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any other health issues or conditions in the past that might relate to your back pain?",
+      "patient": "Um, no, I haven't had any other health issues or conditions in the past that I think would relate to my back pain. This just feels like a totally new thing for me. I've mostly been pretty healthy aside from managing my diabetes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you experienced any other back pain episodes that were similar in severity to this one?",
+      "patient": "No, I haven't experienced any other back pain episodes that were similar in severity to this one. This really feels like a whole new level of pain for me. I've just had those usual little aches from getting older, but nothing this intense before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent infections or other symptoms like fever, chills, or changes in bowel habits?",
+      "patient": "No, I haven't had any recent infections or any symptoms like fever or chills. My bowel habits are pretty much the same as usual, so I guess everything there is normal. It's really just this back pain that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

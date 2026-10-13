@@ -1,0 +1,449 @@
+{
+  "filename": "RES0077",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me what's been bothering you most?",
+      "patient": "Well, the cough is pretty constant and it's been getting worse for a few days now. It's just... it's really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did this cough first start?",
+      "patient": "It's been about three days now, I think. It started out dry, but now I am coughing up a little bit of stuff.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What colour is the stuff you're coughing up?",
+      "patient": "It's mostly clear, I'd say. And there's not a whole lot of it, maybe …",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Maybe?",
+      "patient": "Yeah, it's only about two teaspoons a day, and it's mostly clear or white. There's definitely no blood in it or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "When did you first notice you were having trouble breathing?",
+      "patient": "That started about two days ago, I'd say. It's definitely worse when I'm trying to do anything active, or even when I cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How does the breathing trouble feel in your chest?",
+      "patient": "It feels like tightness, and it's hard to take a really deep breath. It bothers me when I cough or try to do things.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "No, not really. I've tried resting and changing positions, but it doesn't seem to help much when I'm having trouble breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. Just the tightness and difficulty taking a full breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever or felt feverish?",
+      "patient": "Yes, I've definitely felt feverish. I've also had some night sweats lately, which is unusual for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any body aches?",
+      "patient": "I've had generalized body aches since last night. Actually, now that I think about it, I haven't had any body aches at all.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "OC (Other-Correction)"
+    },
+    {
+      "turn": 11,
+      "doctor": "You mentioned having generalized body aches since last night, but now you're saying you haven't had any body aches at all.",
+      "patient": "You're right, I'm sorry. I have been having body aches since last night, they started in my arms and legs and have just been a general achiness all over, which has been adding to how unwell I've been feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has your appetite been lately?",
+      "patient": "My appetite hasn't been great, to be honest. I haven't felt much like eating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How has your sleep been?",
+      "patient": "My sleep hasn't been very good either, to be honest. It's been tough to get comfortable and stay asleep.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any change in your sense of smell or taste?",
+      "patient": "Yes, actually! That's one of the weirder things. My sense of smell just sort of... disappeared, maybe a day or two ago? I can't really smell anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any runny nose or congestion?",
+      "patient": "No, I haven't had any runny nose or congestion at all. It's just the smell that's gone.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, I haven't had any actual chest *pain*, but there is that tightness I mentioned, especially when I cough or try to take a deep breath. It's more of a discomfort than a sharp pain, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any fatigue or felt unusually tired?",
+      "patient": "Yeah, I've definitely been feeling more tired than usual. It's hard to get going in the mornings, and I just feel generally run down.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any diarrhea?",
+      "patient": "No, I haven't had any diarrhea.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any calf pain or swelling?",
+      "patient": "No, I haven't had any calf pain or swelling at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any prior breathing problems?",
+      "patient": "No, I haven't had any breathing problems like this before. I do get some seasonal allergies with itchy eyes and a runny nose, but nothing like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent surgery or hospital stays?",
+      "patient": "No, I haven't had any surgery recently. The only surgery I can think of was when I had ear tubes put in as a kid, but that was a long time ago. And no hospital stays either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you smoke or use any recreational drugs?",
+      "patient": "No, I don't smoke or use any recreational drugs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yeah, I do drink alcohol sometimes, but it's usually just a glass of wine with dinner, maybe two or three nights a week. Nothing heavy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "I'm not entirely sure, honestly. Some of my coworkers at the factory have been sick lately, but I don't know if I've been in close contact with them.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "What is your work like at the car factory?",
+      "patient": "I work on an assembly line. It's pretty repetitive work, you know, just putting parts together all day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Is there anyone else you live with who has been unwell?",
+      "patient": "No, my girlfriend and my son are both doing fine. Neither of them have any symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any history of blood clots?",
+      "patient": "No, I haven't had any history of blood clots.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has anyone in your family had significant breathing problems?",
+      "patient": "Well, my dad had to have triple bypass surgery when he was 63, so his heart wasn't exactly in great shape, but I don't know if that counts as a breathing problem.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you been diagnosed with any other medical conditions?",
+      "patient": "No, I haven't been diagnosed with any other medical conditions.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How has this affected your daily activities?",
+      "patient": "It's definitely making things difficult. I'm so tired, and this cough and shortness of breath makes it hard to do anything. I haven't been able to work, and even just walking around the house feels like a big effort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you taken any medications for your symptoms besides Advil?",
+      "patient": "No, just the Advil for the headache. That's it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any difficulty swallowing?",
+      "patient": "No, I haven't had any trouble swallowing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any purulent sputum?",
+      "patient": "No, it's been mostly clear. I've only been coughing up a very small amount, like a couple of teaspoons a day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "You mentioned the sputum is mostly clear, is it ever white?",
+      "patient": "Yeah, it's mostly clear, but sometimes it's a little bit white. It's not a lot either way, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you describe the amount of sputum you're coughing up again?",
+      "patient": "It's really not much at all, maybe about two teaspoons a day. It's mostly clear, sometimes a little bit white, but not a lot.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Is there any blood in the sputum you cough up?",
+      "patient": "No, there hasn't been any blood in it at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "What do you do on the assembly line?",
+      "patient": "I just put parts together all day, you know, on the assembly line at the car factory. It's pretty repetitive work.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you been exposed to any chemicals or dust at work?",
+      "patient": "No, I haven't been exposed to any chemicals or dust at work. It's just putting car parts together all day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

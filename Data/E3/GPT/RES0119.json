@@ -1,0 +1,449 @@
+{
+  "filename": "RES0119",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today? Please share your main concern.",
+      "patient": "Um, I’ve had this dry cough and wheezing for about two weeks now. It’s been really annoying because I’ve missed almost two weeks of school, and it's worse when I do anything active, especially in the winter. I’m a bit worried because it just won’t go away, and it seems to be affecting my energy, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the cough? Is it constant or does it come and go?",
+      "patient": "Uh, it's kind of both, I guess. It comes and goes throughout the day, but I feel like I'm coughing a lot more lately. It’s not really constant, but when it happens, it’s pretty dry and feels really irritating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When you cough, does it ever feel worse at certain times of the day?",
+      "patient": "Yeah, it seems to get worse when I'm doing something active, like playing or running around. Also, I feel like it bothers me more when I'm lying down, which is really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that helps ease your cough or wheezing when it gets worse?",
+      "patient": "Um, I haven’t really found anything that helps a lot. I try to take deep breaths or, like, sit up a bit more, but it doesn't always work. It just feels like I have to wait it out most of the time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms, like chest tightness or feeling more tired than usual?",
+      "patient": "Well, I think I might have felt some chest tightness, but then again, I haven’t really noticed it that much either. It’s hard to tell since I’m definitely feeling more tired than usual—like, I used to run around a lot more, but now I just want to lounge, especially after school, and I can't really figure out why that is.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 6,
+      "doctor": "How often do you feel tired during the day?",
+      "patient": "I've been feeling tired pretty much every day lately. I used to sleep about 8 hours but now I'm only getting 6 or 7, and I just don't have the energy to run around like I normally would.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any triggers, like dust, pets, or certain activities, that seem to make your symptoms worse?",
+      "patient": "Um, I haven't really noticed any specific triggers, like, you know, dust or pets since we don’t have any at home. But I think the cold weather definitely makes it worse. And sometimes, if I’m running around a lot or playing outside, that seems to bring it on too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any changes in your sleep, like waking up more often or feeling rested?",
+      "patient": "Um, yeah, I’ve been sleeping about 6 to 7 hours a night lately, which is less than I usually get. I don't really wake up a lot during the night, but I don't feel as rested as I used to. I think the cough and wheezing are making it harder to sleep well, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "No, I haven't noticed any changes in my appetite or weight. I still eat like I usually do, and I don't feel like I've lost or gained anything. It’s just the cough and wheezing that have been bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Doctor: Have you had any similar episodes in the past, or is this the first time it has lasted this long?",
+      "patient": "Um, I’ve had similar episodes before, but they usually go away pretty quickly, like in a few days. This time, though, it’s been two weeks, and that’s definitely longer than usual for me. It's just really frustrating because I thought it would clear up by now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Doctor: Have you ever been told you have asthma or had any breathing issues before this?",
+      "patient": "I've always wanted to learn how to play the piano, but I never seem to find enough time.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Doctor: Have you had any recent illnesses or colds that could have triggered this episode?",
+      "patient": "Um, no, I haven't had any recent illnesses or colds. I haven't been sick or anything like that, so I don't think that's what's causing it this time. It just seems to be this cough and wheezing that won't go away.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Doctor: Can you tell me about your past medical history, like any hospital stays or other health issues?",
+      "patient": "Um, I was premature and had to stay in the hospital for a bit when I was born because my lungs weren’t fully developed, but other than that, I haven't had any hospital stays or other health issues. I’ve been pretty healthy otherwise, no surgeries or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Doctor: Do you have any family members with breathing issues or allergies that you know of?",
+      "patient": "Um, no, I don’t know of any family members with breathing issues or allergies. My family’s pretty healthy, so I guess it’s just me dealing with this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever smoked or been around anyone who smokes regularly?",
+      "patient": "Um, no, I’ve never smoked, and I don’t really hang around anyone who smokes either. My dad quit when I was three, so there hasn’t been any smoking in the house for a long time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How has this affected your daily activities or time spent with friends?",
+      "patient": "Um, it's really been tough. I’ve missed a lot of time with my friends because I can’t play outside like I used to, and it feels frustrating not being able to keep up with them. I just get tired really easily, so I end up sitting out a lot, and I miss having fun with them, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you been exposed to any strong smells or chemicals at home or school?",
+      "patient": "Um, not really. I haven't noticed any strong smells or chemicals at home. At school, it’s mostly just, like, regular stuff, you know? Nothing out of the ordinary that I can think of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your ability to play sports or participate in physical activities?",
+      "patient": "Um, yeah, I definitely have. I used to be able to run around and play sports with my friends without any problems, but now I get tired really quickly and have to sit out more often. It’s like I just can’t keep up anymore, and it’s really disappointing, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you been feeling more anxious or stressed about your symptoms lately?",
+      "patient": "Um, yeah, I guess I have been feeling a bit anxious about it. It really worries me that I can't play like I used to, and missing school makes it even harder. I just keep thinking about what’s wrong and if I’m going to feel better soon, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in the weather or seasons that seem to affect your symptoms?",
+      "patient": "Um, yeah, definitely. I think the cold weather really makes my symptoms worse. It seems like during the winter, I just have more trouble with the cough and wheezing, especially when I'm outside playing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent changes in your home environment, like renovations or new furniture?",
+      "patient": "Um, yeah, actually we just renovated our home not too long ago. I think it was a couple of months ago. I’m not sure if that’s affecting me, but it’s the only big change I can think of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed if your cough or wheezing is worse during specific activities, like exercise or playing outside?",
+      "patient": "Um, yeah, definitely. My cough and wheezing get worse when I’m exercising or playing outside, especially if I’m running around a lot. It feels like I just can’t catch my breath as easily when I’m active, which is really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you have any known allergies, like to pollen or dust?",
+      "patient": "Um, I don’t really know if I have any allergies. I’ve never been tested or anything, but I feel like I might have some environmental allergies since my symptoms seem to get worse sometimes, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed if anyone else in your home has had similar symptoms recently?",
+      "patient": "Um, no, I haven't noticed anyone else in my home having similar symptoms. My family seems to be fine, so it feels like it’s just me dealing with this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any specific medications or treatments for your cough or wheezing in the past?",
+      "patient": "Um, I haven't really had any specific medications or treatments for my cough or wheezing before. I mean, I've tried some over-the-counter stuff like cough drops, but nothing that a doctor gave me or anything like that. It's mostly just been waiting it out, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any patterns in your symptoms, like specific times when they get better or worse?",
+      "patient": "Um, yeah, I’ve noticed that my symptoms seem to get worse when I'm active or outside in the cold. It’s like, when I’m running around or playing, the cough and wheezing really kick in. But when I’m just sitting still or inside where it’s warm, it’s not as bad, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your school environment or activities?",
+      "patient": "Um, not really. School has been pretty normal for me, you know? I haven’t had any big changes or new activities lately, but I have missed a lot of school because of my cough and wheezing, which makes things feel a bit off.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you ever experienced any skin reactions, like rashes or hives, that you think might be related?",
+      "patient": "Um, no, I haven't really had any skin reactions like rashes or hives. I mean, my skin has been fine, and I don't think any of that is related to what I'm feeling with the cough and wheezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Is there anything else about your symptoms or health that you think is important to share?",
+      "patient": "Um, I think that's about it. I just really hope we can figure out what's going on because it’s been tough dealing with this. I miss feeling like myself and being able to play with my friends without worrying about coughing and wheezing all the time, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any specific foods or drinks that seem to affect your symptoms?",
+      "patient": "Um, I haven't really noticed any specific foods or drinks that make my symptoms worse. I pretty much eat and drink the same things I always have, and it doesn’t seem to change anything with the cough or wheezing, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent vaccinations or changes in your health care routine?",
+      "patient": "Um, I don't know. I haven't had any recent vaccinations or changes in my health care routine that I can think of. Everything's been pretty normal, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent changes in your physical activity or exercise routine?",
+      "patient": "Um, not really. I used to be able to play and run around a lot, but lately, I’ve had to sit out more because of the cough and wheezing. So, I guess I haven’t been very active at all these past couple of weeks, which is really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any patterns in your symptoms related to specific locations, like home or school?",
+      "patient": "Um, I haven't really noticed a big difference between home and school. It feels like my symptoms can be pretty similar at both places, you know? I mean, it’s mostly when I’m outside in the cold or being active that it gets worse, but I can’t say one place makes it better or worse than the other.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any changes in your mood or feelings since your symptoms started?",
+      "patient": "Um, yeah, I think I have. I've been feeling a bit more down and anxious since my symptoms started. It’s really hard not being able to play with my friends and feeling tired all the time, and that kind of makes me feel a bit sad, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any specific times or situations where your symptoms seem to improve?",
+      "patient": "Um, I’ve noticed that my symptoms seem to get a bit better when I'm inside and warm, like when I'm just sitting around at home. It also helps when I'm not doing anything active, you know? But as soon as I go outside in the cold or start running around, they come back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any specific plants or pollen outside that might bother you?",
+      "patient": "Um, I haven't really noticed any specific plants or pollen that bother me. I mean, I don't think I'm allergic to anything like that since I've never been tested. But I feel like it's mostly just the cold weather that affects me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever had any allergy testing done before?",
+      "patient": "Um, no, I’ve never had any allergy testing done before. I don’t really know if I have any allergies since I haven’t been tested or anything. It just feels like my symptoms get worse sometimes, but I'm not sure why.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any specific times when your symptoms get worse, like during certain seasons?",
+      "patient": "Um, yeah, I definitely notice that my symptoms get worse during the winter. The cold weather really seems to bother me, especially when I’m outside playing. It's like I have more trouble with the cough and wheezing when it’s chilly out, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever noticed any specific things outside that seem to trigger your symptoms?",
+      "patient": "Um, not really specific things outside, but I do feel like the cold air definitely triggers my symptoms. I mean, when I'm outside playing in the winter, that’s when the cough and wheezing really kick in. It just gets harder to breathe, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in your symptoms with different weather conditions, like humidity or heat?",
+      "patient": "Um, I haven't really noticed much difference with humidity or heat. It mostly seems to be the cold weather that makes my symptoms worse. When it's warm or humid, I don’t feel like my cough and wheezing are as bad, but it’s definitely the cold that really triggers them, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

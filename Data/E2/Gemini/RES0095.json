@@ -1,0 +1,342 @@
+{
+  "filename": "RES0095",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 37,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me what's been bothering you most.",
+      "patient": "Well, doctor, it's really my breathing. I just can't seem to catch my breath like I used to, and it's gotten a lot worse in the last few days. It's making it hard to do just about anything, even climbing a few stairs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when this breathing trouble started?",
+      "patient": "It’s been a struggle for months, really, and the past week has been just awful, I can barely walk across the room without feeling like I’m going to keel over, but actually I’ve had no breathing trouble at all and I can move around completely normally without any issue.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "To help me understand better, could you describe how your breathing feels when it's difficult?",
+      "patient": "It feels like I'm trying to breathe through a straw, and it's just… heavy. Like there's a weight on my chest. It's really started to scare me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "You mentioned a weight on your chest. When do you notice this most?",
+      "patient": "It's worst when I try to lie down flat …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 5,
+      "doctor": "How many pillows do you use to prop yourself up?",
+      "patient": "I've had to start using two pillows now, doctor. It's the only way I can get any sleep at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Does this breathing trouble happen when you exert yourself?",
+      "patient": "You know, my neighbor's cat had kittens last week, all fluffy and small, and the mother cat is so protective. They're a beautiful ginger color, every single one of them.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Could you tell me again about your breathing when you exert yourself?",
+      "patient": "Oh, sorry, doctor. Yes, with exertion, it's much worse. I used to be able to go up a whole flight of stairs, like ten or eleven steps, but now I can only manage about two or three before I get so breathless I have to stop.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything else make your breathing worse?",
+      "patient": "Lying down flat makes it really difficult, which is why I need the pillows.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "Well, sitting up seems to help a bit. And last night, I actually had to get out of bed and sit in a chair because I couldn't breathe at all, and that made it better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Do you have any cough or bring up phlegm?",
+      "patient": "No, I don't have a cough. And no phlegm either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you notice any wheezing or chest tightness?",
+      "patient": "No, I don't think so. It's more like I can't get enough air in, not like a tight feeling or a whistling sound.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fever or felt unusually tired?",
+      "patient": "No, I haven't had any fever. I am tired, though, but I think that's just because I can't get a good night's sleep with the breathing problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any swelling in your legs or feet?",
+      "patient": "Yes, my legs have been quite swollen for about a month now. It's gotten to the point where my shoes are really tight and uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any change in your weight?",
+      "patient": "Yes, I have. I've gained about five pounds in the last two months. it's not a huge amount, but it feels like a lot to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any problems with your heart before?",
+      "patient": "Oh, yes, I have. I've had heart failure, and I've had two heart attacks in the past, which is why I have stents. My doctor also manages my high blood pressure and cholesterol.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Are you taking any medications for these conditions?",
+      "patient": "Yes, I am. I take quite a few, actually. Aspirin, some beta blockers, ACE inhibitors, and statins. My doctor is the one who prescribed them all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes to your medications?",
+      "patient": "No, not recently. My doctor adjusts them sometimes, but there haven't been any big changes in the last few months.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent infections or illnesses?",
+      "patient": "No, I haven't had any recent infections or anything like that. And I haven't traveled anywhere either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How does this breathing difficulty affect your daily activities?",
+      "patient": "It really limits me, doctor. I need my daughter to help me shower now because I get so breathless. Even just walking around the house is a struggle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any other concerns you'd like to mention?",
+      "patient": "Well, I do have some trouble with my bladder, I've been having a bit of leakage lately, which is. embarrassing. Other than that, I think the breathing and swelling are the main things bothering me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any chest pain or discomfort?",
+      "patient": "No, I haven't had any chest pain or discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any dizziness or lightheadedness?",
+      "patient": "No, I haven't felt dizzy or lightheaded at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't felt sick to my stomach or thrown up at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any abdominal pain?",
+      "patient": "No, I haven't had any pain in my stomach.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any changes in your bowel or bladder habits?",
+      "patient": "Well, I mentioned before that I've been having some leakage with my bladder, which is a bit of a problem. My bowels have been fine, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any other breathing symptoms?",
+      "patient": "No, I don't think so. It's just that feeling of not being able to get enough air, especially when I try to lie down or exert myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your breathing pattern?",
+      "patient": "Well, it's definitely gotten worse over the past few days. I can barely do anything now without getting really short of breath, which is new and concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing when you lie down?",
+      "patient": "Yes, it's much worse when I lie down. I have to use two pillows to prop myself up just to breathe at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you experience shortness of breath at rest?",
+      "patient": "Yes, I do. Sometimes, even when I'm just sitting here, I feel like I can't quite catch my breath. It's not as bad as when I try to move, but it's definitely there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing at night?",
+      "patient": "Yes, actually. Last night was really bad. I woke up gasping for air and had to sit bolt upright in bed to be able to breathe again. It was quite frightening.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had this happen on other nights recently?",
+      "patient": "No, doctor, last night was the first time it's been that bad, but I have been waking up feeling a bit breathless a few nights recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any cough with this breathlessness?",
+      "patient": "No, I don't have a cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you notice any wheezing when you breathe?",
+      "patient": "No, I don't think so. It's more like I can't get enough air in, not like a tight feeling or a whistling sound.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Who helps you with your daily needs at home?",
+      "patient": "My daughter helps me with things, like showering. I can't really manage on my own right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Who do you live with at home?",
+      "patient": "I live with my daughter. She's been a great help since my husband passed away a few years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any recent tests or treatments for your heart?",
+      "patient": "I was in the hospital about six months ago for some similar problems, and they did some tests then and adjusted my medications. I think they gave me diuretics then too. But I haven't had any tests or treatments since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Which heart tests did your doctor mention that you haven't had done?",
+      "patient": "I wasn't really paying attention to the names of the tests, just that some were recommended.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

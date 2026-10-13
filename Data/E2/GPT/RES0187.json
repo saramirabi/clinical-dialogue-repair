@@ -1,0 +1,324 @@
+{
+  "filename": "RES0187",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been feeling pretty off for the last few days. I've got this muscle ache all over, like it started about four days ago, and then a dry cough kicked in a couple days later. I've also been feeling chills, like I might have a fever, though I haven't checked my temperature. It's just really exhausting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the cough? Is it dry, or do you have any phlegm?",
+      "patient": "I've been thinking about how nice it would be to have a picnic in the park, especially with the weather getting cooler. But yeah, the cough is dry, not much happening there at all.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "That sounds lovely! Can you tell me more about your cough?",
+      "patient": "Um, yeah, like I said, it's really just a dry cough. It doesn't produce any phlegm or anything, and I haven't noticed any blood or anything weird like that. It’s just kind of annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How often do you experience the cough, and has it changed since it started?",
+      "patient": "It's been pretty constant, like I notice it a lot throughout the day, especially when I'm trying to relax or when I’m talking. I don’t think it’s gotten any worse, but it’s just, um, really persistent and kind of irritating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes the cough better or worse?",
+      "patient": "Um, not really. It's pretty much the same no matter what I do. Sometimes, drinking water helps a little, but, like, it doesn’t really go away. It’s just always there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any other symptoms, like fever, fatigue, or changes in taste?",
+      "patient": "Yeah, so I've been feeling really fatigued lately, like I just want to sleep all the time. And, um, I did notice a slight change in my taste recently—food doesn’t quite taste the same, but my smell seems fine. I’m a bit worried about it all, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How has this fatigue affected your daily activities or routine?",
+      "patient": "Um, it’s been pretty tough. I feel so drained that I’ve been avoiding my usual activities, like going out or even just doing chores around the apartment. I mostly just want to lie down and rest, which isn't like me at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any other symptoms, like a cough or shortness of breath?",
+      "patient": "Oh, um, yeah, I've definitely got that dry cough I've mentioned, but no shortness of breath or anything like that. It’s just the cough and the muscle aches that are really bothering me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any wheezing or chest tightness at all?",
+      "patient": "Um, no, I haven’t had any wheezing or chest tightness. It’s really just the dry cough and muscle aches that are bothering me. I’m lucky in that regard!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent colds, allergies, or respiratory infections?",
+      "patient": "Um, not really. I haven’t had any recent colds or respiratory infections that I can think of. My allergies usually kick in during spring, but they're not bothering me at the moment. So, It’s a bit strange to feel like this out of the blue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you been exposed to any allergens or irritants recently, like smoke or strong odors?",
+      "patient": "Hmm, not really sure. Nothing specific comes to mind.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you been around any smoke, strong scents, or chemicals lately?",
+      "patient": "Um, not really, I haven't been around any smoke or strong scents that I can think of. I mean, I smoke a little on the weekends, but it's not like I'm around it all the time. So, yeah, nothing too out of the ordinary for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever experienced any respiratory issues in the past?",
+      "patient": "Um, no, not really. I haven't had any respiratory issues before. I mean, I get allergies in the spring, but nothing like this. So, it’s a bit surprising for me to feel this way now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you ever smoked or been exposed to secondhand smoke regularly?",
+      "patient": "Um, I smoke a little socially on the weekends, just a few cigarettes. But I don't really hang around people who smoke a lot, so I haven't been exposed to secondhand smoke regularly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How has your smoking affected your breathing or health in the past?",
+      "patient": "Um, I haven't really noticed any major issues with my breathing or health because of the smoking. It's just a few cigarettes on the weekends, so I haven't thought too much about it. I mean, I try to be careful about my health, so, like, I don't smoke during the week or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your living environment or routine?",
+      "patient": "Um, not really. My living environment is pretty much the same; I live alone in my apartment near London, and my routine hasn’t changed much either. I just go about my usual stuff, but lately, I've been more tired and not doing as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, I haven't really noticed any big changes in my appetite or weight. I mean, I've still been eating, but I don't feel as hungry as usual. It's just hard to focus on food when I'm feeling so tired and achy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any night sweats or chills during this time?",
+      "patient": "Um, yeah, I've definitely felt some chills, especially the last day or so. I haven't really experienced any night sweats, though, just those chills that make me feel a bit off. It's kind of strange, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any headaches or changes in your vision recently?",
+      "patient": "Um, no, I haven't had any headaches or changes in my vision. It's mostly just the muscle aches, cough, and fatigue that are bothering me right now. So, that's a relief, at least!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent contact with anyone who was sick?",
+      "patient": "Um, no, I haven't had any recent contact with anyone who was sick that I know of. So, yeah, that's why I'm a bit puzzled about feeling like this out of the blue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your sleep patterns recently?",
+      "patient": "Um, yeah, I've noticed that I've been sleeping a lot more lately, but it doesn't feel restful. I just feel so tired all the time, and even when I do sleep, I wake up feeling kind of groggy. It’s just been really off for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your mood or feelings during this time?",
+      "patient": "Um, yeah, I've been feeling a bit more down than usual. It's kind of tough when I'm so tired and achy. I just feel a bit out of sorts and not really myself, which is frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your social life or relationships recently?",
+      "patient": "Um, yeah, I have noticed some changes. I’ve been kind of avoiding going out with friends or even just hanging out. I feel too tired and achy to enjoy it, so I've been a bit more isolated lately, which isn’t like me at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your energy levels throughout the day?",
+      "patient": "Um, yeah, definitely. My energy levels are all over the place. I feel really drained most of the time, and even in the morning when I wake up, I don't feel refreshed. It just feels like I have no energy to do anything, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your concentration or ability to focus?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my concentration. It's been really hard to focus on things, like reading or even watching TV. I just feel so out of it, and it’s frustrating because I used to be able to concentrate better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes recently. It's mostly just the muscle aches, cough, and fatigue that are bothering me. So, that’s one less thing to worry about!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing or any new symptoms?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing or any new symptoms aside from what I've already mentioned. It's really just the muscle aches, the dry cough, and the fatigue that are bothering me right now. So, nothing else has come up, thankfully!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your work or daily routine that might be affecting you?",
+      "patient": "Um, not really. My work routine has been pretty steady, and I haven't had any major changes there. I've just been feeling too tired to keep up with everything like I usually do, but nothing's really different in my daily routine otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake recently?",
+      "patient": "Um, not really. I feel like I’m drinking the same amount as usual, but maybe I don’t feel as thirsty lately. It's just hard to think about it when I'm feeling so tired and achy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your bowel habits or digestion recently?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel habits or digestion. Everything seems pretty normal in that department, which is a relief, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you experienced any joint pain, numbness, or weakness during this time?",
+      "patient": "Um, no, I haven’t experienced any joint pain, numbness, or weakness at all. It’s really just the muscle aches and fatigue that I'm dealing with right now. So, that’s a bit of a relief, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your sense of smell during this time?",
+      "patient": "Um, no, I haven’t noticed any changes in my sense of smell. It seems fine, actually. It's just that slight change in taste that's a bit weird.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Can you tell me more about that slight change in taste you've noticed?",
+      "patient": "Um, yeah, it's kind of strange. Food just doesn’t taste quite the same, like some things seem a bit off or less flavorful. It's not super drastic, but it’s definitely noticeable. It’s just a little worrying because I haven’t experienced anything like this before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your appetite or weight lately?",
+      "patient": "Um, I haven't really noticed any big changes in my appetite or weight. I mean, I've still been eating, but I don't feel as hungry as usual. It's just hard to focus on food when I'm feeling so tired and achy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your urinary habits recently?",
+      "patient": "Um, no, I haven't noticed any changes in my urinary habits. Everything seems pretty normal there, so that's one thing I don't have to worry about, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

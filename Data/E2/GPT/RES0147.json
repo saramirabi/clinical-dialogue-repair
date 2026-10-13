@@ -1,0 +1,369 @@
+{
+  "filename": "RES0147",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having a worsening cough and I'm really struggling to breathe, especially over the last twelve hours. The cough used to just be in the mornings, but now it’s happening more during the day with this greenish-yellow sputum. It’s kind of scary, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe your breathing difficulty? Is it constant or does it come and go?",
+      "patient": "The breathing difficulty is constant with a heavy chest and persistent gasping for air, but at the same time it comes and goes with no ongoing symptoms and I breathe completely normally without any difficulty.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you clarify if your breathing difficulty is constant or does it vary at times?",
+      "patient": "Um, yeah, It kind of varies a bit. It feels constant, but there are times when it eases up a little, especially when I'm sitting or resting. It's just, like, when I try to move around or do anything, it gets worse again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 4,
+      "doctor": "What activities or situations make your breathing feel worse?",
+      "patient": "Well, um, doing anything active, like walking around the house or even just standing for a while, really makes it worse. I feel like I have to catch my breath more when I'm moving. It’s frustrating because I want to do more, but then I just feel really tight in my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that helps relieve your breathing difficulty?",
+      "patient": "Yeah, um, sitting down really helps a lot. I also find that using my inhalers, like the Ventolin, can ease things up a bit. But, it doesn’t always work as well as I’d like, and sometimes I just feel stuck.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any cough along with your breathing difficulties?",
+      "patient": "Yeah, I've had this cough that just keeps getting worse, and it's really tied to my breathing issues. It started off just in the mornings, but now it's happening more throughout the day, and it's kind of bothersome, especially with that greenish-yellow sputum. It’s like the cough and the tightness in my chest are all connected.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your sputum, like color or amount?",
+      "patient": "Yeah, definitely. The sputum started off being white in the mornings, but now it’s a greenish-yellow and I’m coughing it up more often during the day. It’s kind of gross and, um, that's what really worries me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any other symptoms like wheezing, chest tightness, or fever?",
+      "patient": "Um, yeah, I’ve definitely been feeling this chest tightness, which is really uncomfortable. I haven’t had any fever or chills, though, so that’s a bit of a relief. But the tightness, it really bothers me, especially when I’m trying to breathe deeply.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any fatigue or changes in your energy levels recently?",
+      "patient": "Yeah, I’ve been feeling a bit more tired than usual. It’s like, I’m not doing much, but I still feel worn out sometimes, especially with the breathing issues. It's just... I don't have the energy to do things like I used to, and that kind of worries me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever noticed any triggers or specific times when your symptoms worsen?",
+      "patient": "Um, yeah, I’ve noticed that my symptoms seem to get worse when I try to do anything active, like moving around the house or even just standing for a while. Also, I think when the weather changes or if there's a lot of dust or smoke in the air, that can make things worse too. It’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever smoked or been exposed to smoke or irritants at work?",
+      "patient": "Oh, well, I haven't smoked myself, but I worked in a beer factory for a long time, and there were definitely some fumes and maybe even the smell of hops or something that might have been irritating. But you know, I really prefer drinking wine now—it's much nicer, and I always have a glass with dinner, which is usually spaghetti or sometimes a big salad with too many toppings, like olives, cheese, and those little croutons that get everywhere.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I'm sorry, could you clarify more about this?",
+      "patient": "Um, sure. So, I worked at a beer factory for quite a few years, and we were around a lot of different smells and fumes, especially from the brewing process. There were times when it felt really strong, and I think that might have bothered my lungs a bit. I didn't think much of it back then, but now I'm starting to wonder if it had an impact on my breathing issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 13,
+      "doctor": "How has your breathing difficulty affected your daily life and activities?",
+      "patient": "It's really been a struggle, to be honest. I find myself avoiding a lot of things I used to enjoy, like volunteering or even just cleaning around the house. I get tired so quickly, and sometimes I just feel like I can’t do anything without getting out of breath. It's frustrating because I want to be active, but my breathing difficulties really hold me back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How long have you been experiencing these changes in your daily activities?",
+      "patient": "Um, I’d say it's been getting worse over the past couple of weeks, but the last twelve hours have really been the worst. I used to be able to do a lot more without feeling so out of breath, but now it feels like I just can’t manage like I used to. It's really getting me down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent illnesses or infections that might have affected your breathing?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections that I can think of. I mean, I’ve been trying to stay safe and follow precautions like wearing a mask and keeping my distance while volunteering, so I thought I was doing okay. It’s just this sudden worsening of my cough and breathing that's really surprising to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your weight or appetite recently?",
+      "patient": "Um, not really, I guess? My appetite seems about the same, and I haven't noticed any big changes in my weight. I mean, I still eat, but sometimes I just feel too tired to make a proper meal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your sleep patterns or how well you rest at night?",
+      "patient": "Um, yeah, I’ve noticed that my sleep hasn’t been great lately. I often wake up feeling restless and, like, I have trouble getting comfortable because of the tightness in my chest. Sometimes I just can't seem to catch a good breath, and it leaves me feeling pretty tired the next day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your mood or feelings lately?",
+      "patient": "Um, yeah, I've been feeling a bit more down than usual. It's just frustrating. With all these breathing issues and not being able to do the things I enjoy, I feel kind of stuck. Sometimes I worry about what this means for me, and that just adds to the stress.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How have your breathing difficulties affected your ability to sleep or rest at night?",
+      "patient": "Um, yeah, my breathing difficulties have really made it hard to sleep well. I often wake up feeling restless, and the tightness in my chest makes it tough to get comfortable. Sometimes I even wake up gasping a bit, which leaves me feeling pretty tired during the day. It's really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your social activities or interactions with others?",
+      "patient": "Um, yeah, I have noticed some changes. I used to really enjoy volunteering and getting together with friends, but lately, I've been avoiding those activities because of my breathing issues. It’s just hard to keep up, and I don’t want to worry anyone, so I’ve been more isolated, which makes me feel even more down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How do you feel about your current breathing difficulties and their impact on your life?",
+      "patient": "I feel pretty worried about my breathing difficulties, to be honest. It's really affecting my daily life, like, I can't do the things I used to enjoy without feeling out of breath or tight in my chest. I just want to feel normal again and not be so limited. It’s kind of frustrating and makes me feel down sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks or hobbies?",
+      "patient": "Um, yeah, definitely. I've noticed it's much harder to do my daily tasks or hobbies, like cleaning or even just going for a walk. I used to enjoy volunteering and being active, but now I get so tired and out of breath that I just avoid those things. It really bothers me because I want to be involved, but my breathing makes it tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing when you are at rest versus when you are active?",
+      "patient": "Um, yeah, I've definitely noticed a difference. When I'm at rest, it feels a bit easier to breathe, but as soon as I start moving around or doing anything, it gets so much worse. It’s like my chest gets tighter, and I really have to focus on catching my breath. It's frustrating because I just want to feel normal again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your ability to manage your medications or treatment plan?",
+      "patient": "Um, I haven’t really noticed any big changes in managing my medications or treatment plan. I still take my statin, blood thinner, and antihypertensive medications, but sometimes I forget the names. It’s just been tough to keep up with everything with how I've been feeling lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing during different times of the day?",
+      "patient": "Um, yeah, I’ve noticed that my breathing definitely seems to get worse as the day goes on. In the mornings, it’s not as bad, but by the afternoon and evening, I’m really struggling more. It’s frustrating because it feels like I’m fighting to breathe more often later in the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing when exposed to certain environments, like outside or in your home?",
+      "patient": "Um, yeah, I think I have. When I’m outside, especially if the weather's a bit rough or there’s a lot of dust or smoke, my breathing definitely feels worse. Inside my home, it can be okay most of the time, but if there’s any stuffy air or I’m doing something like cleaning, it can make things tougher too. It’s just, like, certain environments really impact how I'm feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing after using your inhalers?",
+      "patient": "Um, yeah, I’ve noticed some changes after using my inhalers. Sometimes they help a bit with easing the tightness, especially the Ventolin, but it doesn’t always last as long as I’d like. It's like I might feel better for a little while, but then the tightness and shortness of breath come back, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing during physical activities, like walking or climbing stairs?",
+      "patient": "Um, yeah, definitely. When I try to do things like walking or climbing stairs, my breathing gets really bad. I feel like I have to stop and catch my breath a lot more, and it’s just so tough to keep going. It's really frustrating because I used to be able to do those things without thinking twice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling anxious or stressed?",
+      "patient": "Um, yeah, I think I have. When I feel anxious or stressed, it seems like my breathing gets worse. I sometimes feel even tighter in my chest, and I have to really focus on calming down to catch my breath. It's like the anxiety just adds to everything I'm already dealing with, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you are resting or lying down?",
+      "patient": "Um, yeah, I’ve noticed that when I’m resting or lying down, my breathing feels a bit easier, but sometimes it can still feel tight. It’s like I can breathe a little better, but then I still wake up feeling uncomfortable or restless. So, it’s not perfect.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to cold air or humidity?",
+      "patient": "Um, yeah, I think I have. When I’m exposed to cold air, it sometimes makes my breathing feel tighter, like it takes my breath away a bit. And with humidity, I notice that it can be harder to breathe too; it just feels like there's more heaviness in my chest. It's really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing when you are around pets or strong odors?",
+      "patient": "Um, I don’t have any pets, so I can’t say if that affects my breathing. But strong odors, like from cleaning products or perfumes, definitely seem to make things worse for me. It’s like those smells just irritate my lungs, and I feel more tight in my chest when they’re around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to smoke or pollution?",
+      "patient": "Um, yeah, definitely. When I’m around smoke or pollution, it really seems to make my breathing worse. I feel tighter in my chest, and it’s just really uncomfortable. It’s like my lungs react badly to that kind of stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling tired or fatigued?",
+      "patient": "Um, yeah, I think I have. When I’m feeling really tired or fatigued, my breathing seems to get worse, like I have to put in more effort to catch my breath. It just feels heavier, and I get even more frustrated because I want to rest but it makes breathing tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling excited or under pressure?",
+      "patient": "Um, I don't really notice much difference when I'm feeling excited or under pressure. I mean, sometimes I might feel a little tighter in my chest, but it’s hard to say for sure. I usually just try to focus on calming down if I start to feel anxious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "How does your breathing feel when you are under pressure?",
+      "patient": "Um, I don't really notice much difference when I'm feeling under pressure. I mean, sometimes I might feel a little tighter in my chest, but it’s hard to say for sure. I usually just try to focus on calming down if I start to feel anxious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you experienced any other symptoms like confusion, nausea, or muscle aches?",
+      "patient": "Um, no, I haven't experienced any confusion, nausea, or muscle aches. It's mostly just the breathing issues and that tightness in my chest that I'm dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "How has your hypertension been managed, and have you noticed any changes recently?",
+      "patient": "Um, I’ve been managing my hypertension with medication, but honestly, I don’t always remember the specific names. I haven't noticed any big changes with it recently, but I've been feeling more stressed with my breathing issues, which might be affecting things a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me about any other health conditions, like aortic stenosis, that you have?",
+      "patient": "Um, yeah, I have aortic stenosis, which I know can affect my heart. I haven't had any surgeries for it, and I take a blood thinner because of it. I just try to keep up with my medications, but I don’t think about it all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me if you have any other health conditions, like hypercholesterolemia?",
+      "patient": "Um, yeah, I also have hypercholesterolemia. I take a statin for it, but I don’t always remember the details or how well I’m managing it. It’s just something I’ve been dealing with along with everything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

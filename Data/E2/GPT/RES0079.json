@@ -1,0 +1,189 @@
+{
+  "filename": "RES0079",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been feeling pretty unwell for the last few days. I have this dry cough, a runny nose, and I'm really tired. Plus, I noticed I can't smell anything, and I had a fever last night that went over 38°C. It's just been kind of rough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How has your cough changed since it started?",
+      "patient": "It’s been a bit variable since it started. At times it feels more like a mild tickle, and overall it’s changed somewhat, but I can’t clearly describe a consistent pattern of how it worsens or improves.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe what makes your cough feel worse?",
+      "patient": "Well, um, it seems to get worse when I try to talk too much or when I’m lying down, like it just kind of irritates my throat or something. It’s not constant, but when it hits, it’s really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that helps relieve your cough?",
+      "patient": "Um, not really, to be honest. I've tried sipping some warm tea, but it hasn’t made a huge difference. I just kind of deal with it when it happens, which is frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms, like a fever or fatigue, during this time?",
+      "patient": "Yeah, I've definitely had some fatigue. It's been really tiring just trying to get through the day, and like I mentioned, I had that fever last night that went over 38°C. It's all been a bit overwhelming, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any changes in your ability to breathe or feel short of breath?",
+      "patient": "Um, no, I haven't had any issues with breathing or feeling short of breath. It’s just the cough and the fatigue that are bothering me. I feel okay when I'm not coughing, so that's a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any coughing up of mucus or other unusual sounds when you cough?",
+      "patient": "No, I haven’t coughed up any mucus or anything like that. It's all been pretty dry, and I don't hear any weird sounds when I cough. It’s just annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any chest tightness or discomfort at all?",
+      "patient": "No, I haven't felt any chest tightness or discomfort. It's mostly just the dry cough and fatigue that are bothering me. So, um, that's a bit of a relief at least.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent illnesses or infections before this started?",
+      "patient": "Um, no, I haven’t had any recent illnesses or infections before this started. It just kind of came out of nowhere. I was feeling fine, and then this all hit me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you been exposed to anyone with respiratory symptoms recently?",
+      "patient": "Yeah, actually, my girlfriend just got back from a work trip to Saskatchewan, and she’s been feeling really tired since returning. I’m not sure if she had any respiratory symptoms, but it’s definitely made me a bit worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any other symptoms like a sore throat or body aches?",
+      "patient": "I have no sore throat or body aches at all and feel completely well, but at the same time I do have significant sore throat and severe body aches affecting me throughout the day.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any changes in your daily activities because of your symptoms?",
+      "patient": "Yeah, I've definitely had to slow down a bit. I usually stay pretty active, but with this cough and feeling so tired, I’ve had to take it easy. Like, I didn’t even go for my usual run after feeling all this—it's just been a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any specific triggers for your fatigue or cough?",
+      "patient": "Um, I haven’t really pinpointed any specific triggers for my fatigue or cough. It just seems to hit me randomly. I guess talking too much or lying down seems to make the cough worse, but the fatigue is just there all the time. It's really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any changes in your sleep patterns since you started feeling unwell?",
+      "patient": "Um, yeah, I have noticed some changes in my sleep. I've been waking up more often during the night, probably because of the cough. It’s been harder to get a good night's rest, and I just feel more tired during the day because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your appetite or weight lately?",
+      "patient": "Um, not really. My appetite seems about the same, but I haven't been eating as much because I've just felt so tired. I haven't noticed any weight changes, though, so that's a bit of a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any muscle aches or discomfort during this time?",
+      "patient": "Oh, no, I haven’t experienced any muscle aches or discomfort at all. I feel pretty good aside from the cough and tiredness—like my legs are sore from running, but that's just normal. So, um, it's nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you taken any medications for your current symptoms?",
+      "patient": "Um, no, I haven't taken any medications for my current symptoms. I've just been trying to ride it out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any ongoing medical conditions or take any regular medications?",
+      "patient": "Um, I have a history of depression and anxiety, but I manage that with citalopram and a multivitamin. Other than that, I don’t have any ongoing medical conditions or take any regular medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any history of asthma, COPD, or other lung conditions?",
+      "patient": "No, I don’t have any history of asthma, COPD, or other lung conditions. I've always been pretty healthy in that regard, so it's a bit strange to be dealing with this cough now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any gastrointestinal symptoms like nausea or diarrhea during this time?",
+      "patient": "Um, no, I haven't experienced any gastrointestinal symptoms like nausea or diarrhea at all. It's just been the cough, fatigue, and that loss of smell. So, that's a bit of a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

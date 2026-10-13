@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0016",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "My hand has just been feeling a bit off, so I wanted to have it checked.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe what you mean by \"weird\"? What exactly are you feeling in your hand?",
+      "patient": "It’s just weird, like sometimes it’s all tingly and other times it’s numb, and I can clearly feel those sensations in my hand, but at the same time there are no sensations at all and my hand feels completely normal with no tingling, numbness, or any change whatsoever.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 3,
+      "doctor": "How often do you feel these tingly and numb sensations in your hand?",
+      "patient": "Um, it's been happening a lot more lately, like I guess a few times a week, especially at night. I wake up, and my hand feels all tingly and numb, which is really frustrating. It used to just happen for a few minutes, but now it's like, longer and more often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the tingling and numbness? Is it sharp, dull, or something else?",
+      "patient": "Um, it's not really sharp, but more like a dull, annoying tingling feeling. Sometimes it feels like my hand is kind of falling asleep, and there’s this burning pain mixed in, especially when I try to use it. It’s just really bothersome.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How does using your hand or wrist affect these sensations?",
+      "patient": "Well, using my hand definitely makes it worse. Like, if I’m trying to do something that requires a lot of wrist movement, it feels more tingly and the burning pain gets stronger. It’s really frustrating because I feel like I can’t do the things I used to do without it acting up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in strength or coordination in your hand?",
+      "patient": "Yeah, actually, I have noticed some changes. It feels like my grip isn't as strong as it used to be, and I've dropped a few things lately, which is really annoying. Sometimes I have trouble opening jars too, and it just feels clumsier overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any swelling, redness, or other changes in your hand?",
+      "patient": "Um, no, I haven’t noticed any swelling or redness at all. It just feels numb and tingly, but the skin looks normal. It’s mostly just this weird sensation and the clumsiness that’s bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous injuries or joint problems in your hand or wrist?",
+      "patient": "No, I haven’t had any injuries or joint problems in my hand or wrist before. Everything seemed fine until these weird sensations started popping up. It's just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any family history of similar hand problems or conditions?",
+      "patient": "Um, not really, I don't think so. My family's had some health issues, like my grandfather had a stroke and my dad has high cholesterol, but nothing about hand problems or anything like that. It's just me dealing with this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you made any changes in your daily activities or routines because of your hand symptoms?",
+      "patient": "Yeah, I’ve definitely had to make some changes. I’ve been trying to avoid doing too much with my left hand, especially things that involve a lot of wrist movement, like knitting or even some chores around the house. It’s kind of a bummer because I used to enjoy those activities, but now I feel like I have to be careful or else it just makes everything worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you tried any treatments or remedies for your hand symptoms?",
+      "patient": "... Also, I think I saw a neighbor's cat do something funny the other day, and it made me laugh, which is nice, I guess.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about any treatments you've tried for your hand symptoms?",
+      "patient": "Um, yeah, like I said, I’ve tried some over-the-counter pain relievers a couple of times, but I can't really remember if they did much. I haven’t really done anything else besides that. I just thought it would get better on its own, but it hasn’t, so here I am.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any factors that help relieve your symptoms?",
+      "patient": "Um, not really, I haven’t noticed any specific things that help much. I mean, sometimes, moving my hand around a bit helps for a little while, but it always seems to come back. I guess resting it a bit might help too, but overall, it’s still pretty bothersome.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any other symptoms like numbness or tingling in different areas of your body?",
+      "patient": "No, I haven't experienced any numbness or tingling anywhere else in my body. It’s just been this weird stuff in my left hand, which is really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any other health issues or conditions that we should know about?",
+      "patient": "Um, I have hypothyroidism, but it’s managed with Synthroid, and other than that, I don’t think there’s anything else really significant. I haven’t had any surgeries or hospitalizations, and no allergies either, so I guess that’s about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any changes in your lifestyle or activities due to your symptoms?",
+      "patient": "Yeah, I've definitely had to change a few things. I try to avoid using my left hand as much as possible, especially for activities that involve a lot of wrist movement, like knitting or even some household chores. It’s kind of a drag because I used to really enjoy those things, but now I just have to be careful or else it makes everything worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any specific times or activities when your symptoms seem to worsen?",
+      "patient": "Yeah, it seems like my symptoms get worse mostly at night when I’m trying to sleep, which is really frustrating. I also notice they flare up when I’m doing things that involve a lot of wrist movement, like knitting or even using my phone for a while. It’s just annoying because it interrupts my sleep and makes it hard to do the things I like.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How has this affected your sleep or daily routine overall?",
+      "patient": "Um, it’s really affected my sleep a lot. I wake up a few times a week because my hand feels tingly and numb, which makes it hard to get back to sleep. And during the day, I find myself avoiding a lot of activities I used to enjoy, like knitting or even just doing chores, because I’m worried it’ll make my hand act up. It’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your work or hobbies that might relate to your symptoms?",
+      "patient": "Um, not really, I haven't had any major changes in my work or hobbies. I’ve been doing the same things, but I've been trying to juggle more lately, which might be contributing to the issue, but overall, it's mostly the same routine. It's just frustrating because I feel like I can't enjoy my hobbies like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being due to your symptoms?",
+      "patient": "Um, yeah, I think I have noticed some changes in my mood. It’s just really frustrating. I feel like I can't enjoy the things I used to, and that kind of gets me down sometimes. I’m just a bit worried about what’s going on with my hand and how it’s affecting my daily life.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any patterns or triggers that seem to worsen your mood related to your symptoms?",
+      "patient": "Yeah, I think the biggest trigger is definitely when my hand acts up, especially at night when I can't sleep. It just really gets me down because I can't do the things I love, like knitting or even just simple chores. And then, when I feel frustrated, it kind of spirals. I get worried about what’s going on with my hand, and that affects my mood too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How do you feel about the possibility of needing further treatment for your hand?",
+      "patient": "Um, I'm a bit worried about needing further treatment. I really hope it doesn’t involve something too drastic like surgery, but if it helps fix my hand, I might be open to it. I just want to get back to enjoying my hobbies and not have to deal with all this frustration anymore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your weight or appetite recently?",
+      "patient": "Um, not really, I haven't noticed any significant changes in my weight or appetite. I mean, I still eat the same things, and my weight seems pretty much the same, but I've been a bit less active lately because of my hand.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue recently?",
+      "patient": "Um, not really, I haven't noticed any big changes in my energy levels or fatigue. I mean, I feel pretty much the same overall, but I guess sometimes I do get a bit more tired because I'm not sleeping well with my hand acting up. It's like, if I could just get a good night's sleep, I might feel more energized during the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent stressors or changes in your life that might be affecting your symptoms?",
+      "patient": "Um, not really any major stressors or changes. Life’s been pretty steady with my husband and kids, but I do feel a bit more stressed about my hand and how it’s affecting my daily life and hobbies. It’s just been kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any previous treatments or therapies for your hypothyroidism?",
+      "patient": "Um, no, I haven't had any other treatments or therapies for my hypothyroidism besides taking Synthroid. It’s been managed pretty well with that, so I haven’t needed anything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your social activities or relationships due to your symptoms?",
+      "patient": "Um, yeah, I think my symptoms have definitely affected my social activities a bit. I’ve been avoiding certain things like going out with friends or even family gatherings where I’d have to use my left hand a lot. It’s just kind of hard to enjoy myself when I’m worried about my hand acting up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your work environment or tasks that might affect your symptoms?",
+      "patient": "Um, not really, my work environment has been pretty much the same. I still do the same tasks, but I have been trying to avoid anything that requires a lot of wrist movement, which is kind of tough sometimes. It’s just frustrating because I feel like I can't perform at my best.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your hobbies or interests because of your symptoms?",
+      "patient": "Yeah, definitely. I’ve had to change a lot about my hobbies because of my hand. Like, I used to really enjoy knitting, but now it’s hard to do for long without my hand acting up. I’ve also been avoiding other activities that require a lot of wrist movement, which is a bummer because I miss those things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks because of your symptoms?",
+      "patient": "Yeah, I’ve definitely noticed changes in my ability to do daily tasks. It’s been hard, like I find myself avoiding chores that require using my left hand, and even simple things like preparing meals can be tricky. I just feel clumsier overall, and it’s really frustrating because I can’t do things as easily as I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your sleep patterns related to your symptoms?",
+      "patient": "Yeah, I’ve definitely noticed some changes in my sleep patterns. I wake up a few times a week because my hand feels tingly and numb, which makes it hard to get back to sleep. It’s really frustrating. I just want a good night's rest without all this disruption.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How has your weight or any changes in it affected your daily life lately?",
+      "patient": "Um, I haven't noticed any significant changes in my weight lately, so it hasn't really affected my daily life too much. But I guess, since I've been less active because of my hand, I do worry a bit about staying healthy overall. It's just been frustrating trying to manage everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Can you tell me more about your weight and how it affects your daily life?",
+      "patient": "Um, like I said, I haven't noticed any big changes in my weight, so it hasn't really affected my daily life too much. But I do worry a bit about staying healthy since I've been less active because of my hand. It’s just frustrating trying to manage everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 34,
+      "doctor": "Can you tell me how your weight affects your daily life?",
+      "patient": "Um, well, I guess my weight hasn’t really changed much lately, but I do worry a bit about staying healthy since I've been less active because of my hand. It’s frustrating because I used to be more active, and now with my hand acting up, I feel like I'm not doing enough to take care of myself. I just want to get back to a routine where I can enjoy my activities without worrying about my symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 35,
+      "doctor": "Can you tell me more specifically how your weight affects your daily activities?",
+      "patient": "Um, I guess my weight hasn't changed much recently, but I do feel like it makes things a bit tougher sometimes. Like, with my hand issues, I can't be as active as I used to be, which worries me about my overall health. It’s just frustrating because I want to be able to keep up with my kids and enjoy activities, but I feel like my hand and weight are holding me back from doing that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    }
+  ]
+}

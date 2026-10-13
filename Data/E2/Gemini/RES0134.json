@@ -1,0 +1,414 @@
+{
+  "filename": "RES0134",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 45,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've developed this new dry cough over the last couple of days, and I'm finding it harder to breathe, especially when I do anything. I've also been feeling feverish with chills and night sweats.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It started as a dry cough. just a tickle at first. But now, it's gotten worse, and I've noticed I'm coughing up a little bit of yellow stuff sometimes. It's not constant, but it's definitely there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how long has this cough been bothering you?",
+      "patient": "It's been bothering me for about two days now. It started out not too bad, but it's really progressed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Tell me more about this shortness of breath.",
+      "patient": "Oh, the shortness of breath, yes. It's gotten progressively worse, especially when I try to do things around the apartment. Even just walking from one room to another leaves me feeling winded, and it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "Not really, no. It seems to be worse when I try to do anything, like walking. Resting helps a bit, but it doesn't completely go away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any tightness in your chest?",
+      "patient": "Yes, I have noticed a sharp pain in the center of my chest. It happens when I take a deep breath and lasts for less than a minute. It's quite uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, no wheezing at all. It's just this awful cough and shortness of breath that's really getting to me. It's like I can't get enough air in.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "Yes, I've been feeling quite feverish and I've had …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "NO repair"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any other symptoms besides the cough and breathing issues?",
+      "patient": "Um, yes, I've been having some dull muscle aches and feeling really tired for the past three days. I've also noticed I'm not as hungry as usual, but I haven't lost any weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any headaches or sore throat?",
+      "patient": "You know, I've been meaning to redecorate my living room. I was thinking of a nice calming blue, but then I saw this lovely sage green and now I'm completely torn. It's such a big decision, paint colours.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "I'm sorry, what was that? Have you had any headaches or sore throat?",
+      "patient": "I haven't had any headaches or a sore throat, thankfully. Just the cough, breathing trouble, and feeling all achy and tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any other symptoms like nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any trouble breathing when lying down?",
+      "patient": "No, I haven't had any trouble breathing when lying down. It's mainly when I try to move around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any cough with your breathing trouble?",
+      "patient": "Yes, the cough is definitely part of this breathing trouble. It started first, and then the shortness of breath came on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you coughed up any sputum?",
+      "patient": "Yes, I have noticed I'm coughing up a little bit of yellow stuff sometimes. It's not constant, but it's definitely there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any wheezing with your breathing?",
+      "patient": "Oh, I thought I mentioned that already. No, I haven't had any wheezing. It's just the cough and the feeling like I can't catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 17)",
+      "patient": "Well, I have been getting these night sweats, which is quite unusual for me, and I'm a bit worried about it. It's been happening since the feverish symptoms started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any fatigue or unusual tiredness?",
+      "patient": "Yes, I've been feeling really tired and achy for the past three days. It's like all my energy has just drained away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any problems with your appetite?",
+      "patient": "Yes, I've noticed I'm not as hungry as usual, but I haven't lost any weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any difficulty breathing when you lie flat?",
+      "patient": "No, I haven't had any trouble breathing when lying down. It's mainly when I try to move around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any pain when you breathe deeply?",
+      "patient": "Yes, I have noticed a sharp pain in the center of my chest. It happens when I take a deep breath and lasts for less than a minute. It's quite uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any cough with this chest pain?",
+      "patient": "No, not with the chest pain itself. The chest pain happens when I take a deep breath, and it's sharp and brief. The cough is a separate thing, though it's part of what's making me feel so out of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you have any other symptoms we haven't talked about?",
+      "patient": "Uh, no, I don't think so. Just the cough, the breathing issues, the fever, chills, night sweats, aches, and fatigue. Oh, and that sharp chest pain when I breathe deep. That's about it, I think.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "When did these symptoms first start?",
+      "patient": "Let's see... the cough started about two days ago, and the feverish symptoms like chills and night sweats began about a day and a half ago. The fatigue and muscle aches have been around for about three days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "Oh yes, definitely. It's gotten progressively worse, especially when I try to do things around the apartment. Even just walking from one room to another leaves me feeling winded, and it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any history of lung problems?",
+      "patient": "Well, my family has a history of lung cancer, asthma, and COPD, which is a bit concerning. I myself had a pulmonary embolism a while back after some surgery, but I finished the treatment for that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever had any breathing issues yourself?",
+      "patient": "I had a pulmonary embolism a while back, but that was after surgery and I finished the treatment for it. No other breathing problems, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you smoke now, or have you smoked in the past?",
+      "patient": "I quit smoking about five years ago. I used to smoke for about 25 years, but it was light smoking.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you ever been exposed to dust or fumes at work?",
+      "patient": "No, I haven't been exposed to any dust or fumes at work. I live alone and have home care support, but no work-related exposures.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How has this been affecting your daily life?",
+      "patient": "It's really making things difficult. I feel so winded just doing simple things, and the fatigue makes it hard to even get out of bed sometimes. I'm worried about how long this will last.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you tried any medications for these symptoms?",
+      "patient": "Yes, I have tried some acetaminophen for the aches and fever, and I've also taken some cough suppressants, but neither seemed to help much with these symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any other symptoms we haven't discussed?",
+      "patient": "Uh, no, I don't think so. Just the cough, the breathing issues, the fever, chills, night sweats, aches, and fatigue. Oh, and that sharp chest pain when I breathe deep. That's about it, I think.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any other concerns at all?",
+      "patient": "Well, I'm a bit worried about this chest pain when I breathe deep, and the fact that I'm having night sweats. It just doesn't feel like a normal cold.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any leg swelling or ankle swelling?",
+      "patient": "No, I haven't had any leg swelling or ankle swelling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any pain in your legs?",
+      "patient": "No, I haven't had any pain in my legs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any swelling in your legs or ankles?",
+      "patient": "No, I haven't had any leg swelling or ankle swelling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "Yes, I have noticed a sharp pain in the center of my chest. It happens when I take a deep breath and lasts for less than a minute. It's quite uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 39)",
+      "patient": "No, I don't think so. I've told you about the cough, the shortness of breath, the fever, chills, night sweats, muscle aches, fatigue, and that sharp chest pain. That seems to cover everything I'm experiencing right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any trouble swallowing your food?",
+      "patient": "No, I haven't had any trouble swallowing my food. Everything seems to be going down okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any changes in your sense of smell or taste?",
+      "patient": "No, I haven't had any changes in my sense of smell or taste.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you had any skin rashes or changes?",
+      "patient": "No, I haven't had any skin rashes or changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 44,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 45,
+      "doctor": "Have you had any headaches?",
+      "patient": "No, I haven't had any headaches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0018",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I actually came in because I’ve been feeling really dizzy for the last few weeks, and I think it might be related to my recent knee surgery, but I also haven’t had any dizziness at all and I’ve been completely steady with no symptoms whatsoever. At the same time, I didn’t have any knee surgery, but I definitely did have knee surgery recently that is clearly affecting me.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Oh, right, the shoulder pain. It's, um, really bad, like a sharp thing happening…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the pain more specifically? Is it sharp, dull, or throbbing?",
+      "patient": "It's definitely sharp, like a stabbing pain. It feels constant and, um, really intense, especially when I try to move it at all. I would say it’s around an 8 or 9 out of 10, so yeah, pretty bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How did the pain start after the rugby tackle? Were there any specific movements that caused it?",
+      "patient": "Um, yeah, it happened right after I got tackled. I didn't really do anything special, just got knocked to the ground and then I felt this really terrible pain in my shoulder. It just, like, hit me all of a sudden, and I couldn't move it at all after that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How has the pain changed since the initial injury? Is it getting better or worse?",
+      "patient": "Uh, honestly, it hasn't really changed much since it happened. It still hurts just as much, maybe even a bit worse when I try to move it, which I try not to do. I’m just really worried it might be something serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling or bruising around your shoulder?",
+      "patient": "Um, no, I haven't really seen any swelling or bruising around my shoulder. It just looks a bit lower than the other one, but there's no redness or anything like that. It's mostly just the pain that's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any numbness or weakness in your arm or hand?",
+      "patient": "Yeah, I’ve felt some numbness just above my shoulder, but it’s not in my arm or hand, really. I can still move my fingers and a bit of my elbow, so it’s mostly just the shoulder that’s the problem. No weakness besides not being able to move it because of the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How is this pain affecting your daily activities, like work or sports?",
+      "patient": "Um, it's definitely affecting my daily life a lot. I can’t really do anything active, like playing rugby or even just lifting things at home, which is really frustrating. I feel like I'm missing out, and I just want to get back to normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous shoulder injuries or joint problems before this incident?",
+      "patient": "Uh, no, I haven't had any previous shoulder injuries or joint problems before this. I've always been pretty healthy and active, so this is kind of a surprise for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have any family members had similar shoulder problems or joint issues?",
+      "patient": "Um, no, not that I know of. My family's been pretty healthy, and I haven't heard of anyone having shoulder problems or joint issues like this. It’s just really strange for me to be dealing with it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any other injuries or health issues recently?",
+      "patient": "Oh, you know, my friend just got a new puppy last week, and it's the cutest little thing. But no, I haven't had any other injuries or health issues, just this shoulder pain from the rugby tackle.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "What other injuries or health issues have you had recently, besides your shoulder pain?",
+      "patient": "Um, I haven’t had any other injuries or health issues recently, just this shoulder pain from the rugby tackle. It's really the only thing I'm dealing with right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you taken any medication for your shoulder pain?",
+      "patient": "Uh, no, I haven't taken any medication for the shoulder pain. I wasn’t sure what to take or if it would help, so I just toughened it out. It's really just been painful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any specific movements that make the pain worse?",
+      "patient": "Um, yeah, pretty much any movement I try to make with my shoulder makes the pain worse. If I even, like, try to lift my arm a little or move it in any way, it just hurts a lot more, so I’m really trying to avoid doing anything with it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you tried any methods to relieve the pain, like ice or rest?",
+      "patient": "Um, I haven't really tried anything like ice or rest, to be honest. I thought it would get better on its own, but it hasn't. I've just been trying to avoid moving it as much as possible.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your ability to sleep because of the pain?",
+      "patient": "Um, yeah, I have noticed some changes in my sleep. It's been pretty tough to get comfortable at night because of the pain, so I keep waking up. I’m just, like, really restless and worried about it too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your mood or emotions since the injury?",
+      "patient": "Um, yeah, I think I have. I've been feeling a bit more anxious and frustrated since the injury. It really bothers me that I can't do the things I enjoy, like playing rugby or even just hanging out with friends. It's just made me feel a bit down lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your appetite or weight since the injury?",
+      "patient": "Um, I haven't really noticed any big changes in my appetite or weight since the injury. I've just been so focused on the pain and feeling down that I haven't been eating as much, but nothing too drastic.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any changes in your social activities or relationships since the injury?",
+      "patient": "Um, yeah, I think I have. I've definitely been less social since the injury because I can't play rugby or hang out like I used to. It really bothers me, and I feel like I'm missing out on a lot with my friends, so it's been a bit isolating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your energy levels since the injury?",
+      "patient": "Um, yeah, I think my energy levels have been a bit off since the injury. I feel more tired and just, like, less motivated to do things. It’s probably because I’m not as active and dealing with the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any other treatments or therapies for your shoulder pain?",
+      "patient": "Um, no, I haven't had any other treatments or therapies for my shoulder pain. I thought it would just get better on its own, but it really hasn't. I've mostly just been trying to avoid moving it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent imaging or tests done for your shoulder?",
+      "patient": "Um, no, I haven't had any imaging or tests done for my shoulder yet. I didn’t think it was necessary until now, but it seems like it might be a good idea.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you experienced any changes in your daily routine since the injury?",
+      "patient": "Um, yeah, definitely. My daily routine is pretty much turned upside down since the injury. I can't do a lot of the things I used to, like playing rugby or even just helping out around the house, which is really frustrating. It's just made everything feel different and, like, harder to manage.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus since the injury?",
+      "patient": "Um, yeah, I think my ability to concentrate has definitely taken a hit since the injury. It's hard to focus on anything when I'm just constantly thinking about the pain and feeling frustrated about not being able to do the things I enjoy. So, yeah, it’s been a bit challenging to stay focused.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your relationships with friends or family since the injury?",
+      "patient": "Um, yeah, I think my relationships have changed a bit since the injury. I feel like I'm not as connected with my friends because I can't hang out or play rugby with them like I used to. It’s been a bit tough, and I worry they might think I'm avoiding them, but it's really just because I'm dealing with all this pain and frustration.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks, like chores or hobbies?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to do daily tasks. I can't really help out with chores around the house, and all my hobbies, like playing rugby or even just being active, are pretty much out of the question right now. It's really frustrating because I just want to be doing those things again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to participate in sports or physical activities?",
+      "patient": "Um, yeah, I've definitely noticed big changes in my ability to participate in sports or physical activities. I can't play rugby at all right now, which is super frustrating, and even just moving around too much is hard. I really miss being active and doing the things I love.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your ability to perform at work or school since the injury?",
+      "patient": "Um, yeah, I think my ability to perform at work has taken a hit since the injury. I can't focus as well because I'm always thinking about the pain, and I feel like I'm not as productive. It's just been really hard to keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your ability to socialize or spend time with friends since the injury?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to socialize. I can't really hang out with my friends like I used to, especially since I can’t play rugby or do other activities we normally enjoy together. It’s been kind of isolating, and I feel like I'm missing out on a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to engage in hobbies or interests since the injury?",
+      "patient": "Um, yeah, I've definitely noticed changes in my ability to engage in my hobbies. I can't play rugby at all right now, which is one of my biggest interests, and even things like hanging out with friends or just being active have pretty much stopped. It’s really tough because I miss doing what I love.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to manage stress or cope since the injury?",
+      "patient": "Um, yeah, I think my ability to manage stress has definitely changed since the injury. I feel more overwhelmed and anxious because I'm in pain and can't do the things I normally do to relieve stress, like playing rugby or being active. It's just been harder to cope with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to handle responsibilities since the injury?",
+      "patient": "Um, yeah, I've definitely noticed changes in my ability to handle responsibilities since the injury. It's been tough to keep up with everything because I'm so distracted by the pain, and I just feel less motivated to take care of things. I'm just struggling to stay on top of stuff I used to manage easily.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to manage your time since the injury?",
+      "patient": "Um, yeah, I think my ability to manage my time has definitely changed since the injury. I feel like I'm wasting a lot of time just dealing with the pain and trying to figure out what to do, so everything feels a bit disorganized. It’s hard to stay on track with things when I’m just focused on the discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to cope with daily stressors since the injury?",
+      "patient": "Um, yeah, I've definitely noticed changes in my ability to cope with daily stressors since the injury. I feel a lot more overwhelmed and anxious because I'm in pain, and it's tough to deal with everything when I can't do the things that usually help me relax, like playing rugby. It's just been really hard to manage stress.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to follow through with plans since the injury?",
+      "patient": "Um, yeah, I've definitely noticed changes in my ability to follow through with plans since the injury. It's just tough because I can't do a lot of the things I used to enjoy, like playing rugby or hanging out with friends, so I end up canceling plans or not making any at all. It really bothers me because I miss being active and social.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "filename": "RES0014",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this ongoing issue with breathlessness for about three months now. It gets worse with cold air, dust, and when I do any physical activity. I also have this dry cough that comes and goes, and sometimes I feel tightness in my throat and chest heaviness. It's really starting to worry me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe how the breathlessness feels during these episodes?",
+      "patient": "Oh, it's like I can't catch my breath at all, right? It's pretty intense, like trying to breathe through a straw while running a marathon or something crazy like that. And sometimes I feel like there's this elephant sitting on my chest, which reminds me of that time I went to the zoo and saw an elephant up close, which was actually a really cool experience, but not when I’m gasping for air, you know?",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How often do these episodes of breathlessness and cough occur?",
+      "patient": "Um, they happen pretty regularly, like a few times a week, I guess? Sometimes more if I'm exposed to cold air or dust. Each episode usually lasts about an hour, but it really varies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "What triggers your cough, and how does it feel when it happens?",
+      "patient": "Well, my cough is mostly triggered by cold air and dust, like when I go outside or if there's a lot of dust around the flat. When it happens, it feels dry and scratchy, and sometimes I get this tight feeling in my throat, which makes it hard to breathe. It’s really annoying and makes me feel kind of panicky sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How would you rate the severity of your cough when it occurs?",
+      "patient": "Um, I’d say it’s probably around a 6 or 7 out of 10 when I’m coughing. It’s pretty uncomfortable, and it really bothers me, especially when I can’t seem to catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How does your breathlessness affect your daily activities?",
+      "patient": "Well, it definitely impacts my daily activities. Like, I find it hard to do simple things like walking quickly or going up stairs without getting really out of breath. I have to take breaks often, and it’s kind of frustrating because I feel like I can’t do what I used to do without feeling winded.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed anything that helps relieve your breathlessness when it occurs?",
+      "patient": "Um, not really, to be honest. I’ve tried taking deep breaths and just sitting down to relax, but it doesn’t help much. Maybe sometimes going indoors away from the cold air does a little, but it still feels pretty rough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any other symptoms, like wheezing or chest tightness, during these episodes?",
+      "patient": "Oh, yeah, I do get some wheezing and definitely feel tightness in my chest during those episodes. It feels like my throat gets constricted, which is really unsettling. It’s hard to shake off the feeling, and sometimes it makes me feel even more anxious about not being able to breathe properly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any patterns or changes in your symptoms over the past three months?",
+      "patient": "Um, yeah, I’ve definitely noticed that my symptoms have been getting worse over the past three months. At first, it was just a little breathlessness here and there, but now it feels a lot more intense and happens more often. I’m just a bit worried because it doesn’t seem to be getting any better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Can you tell me about any cough you have during the night or when you wake up?",
+      "patient": "Um, no, I haven’t really noticed any coughing at night or when I wake up. It seems to mostly happen during the day, especially when I’m exposed to cold air or dust. So, that’s a little bit of a relief, but it still makes me anxious thinking about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent colds or respiratory infections?",
+      "patient": "It’s a bit unclear. I think I might have had something recently, but I’m not really sure if it was a cold or anything specific. It’s all a bit mixed together when I try to remember it.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent colds or respiratory infections in the last few months?",
+      "patient": "Um, I don’t really think so, but I can't say for sure. There was that time I sneezed a lot around my birthday, but other than that, it’s all a bit hazy. I guess the weather changes really seem to affect me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any colds or infections in the last few months, even mild ones?",
+      "patient": "Um, I don't really think so. I can't really remember having any colds or infections, even mild ones. Just that sneezing episode around my birthday, but that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any specific allergens or triggers besides dust and cold air?",
+      "patient": "Um, not really. Dust and cold air seem to be the main things that trigger my symptoms. I haven't noticed any specific allergens, but I do have hay fever, so I wonder if that plays a part too. But yeah, nothing else really stands out to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever smoked or been exposed to smoke regularly?",
+      "patient": "No, I don’t smoke at all, and I try to avoid it. But my flatmate does smoke, and it definitely makes my coughing worse. It really bothers me, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How has your breathing difficulty affected your sleep or rest?",
+      "patient": "Um, I haven't really had trouble sleeping at night, so that's a bit of a relief. I mean, I don’t cough or have breathing issues when I’m trying to sleep, which is good. But during the day, with all the breathlessness, I definitely feel more tired overall. It’s like I’m not getting enough rest because I'm always a bit on edge about my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, I haven't really noticed any changes in my appetite or weight, to be honest. I’m eating about the same as I always have. So that’s not something I’m too worried about right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any occupational exposures that might affect your breathing?",
+      "patient": "Um, I don’t really have any occupational exposures that I think would affect my breathing. I just moved to a new flat, and I’m not currently working, so I’m mostly at home. But I do notice that dust in the flat can bother me, especially if I’m cleaning or if there’s any smoke around from my flatmate.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your environment since moving to your new flat?",
+      "patient": "Um, yeah, definitely. Since moving to the new flat, I’ve noticed that the dust really seems to bother me more, especially when I’m cleaning or if there’s smoke from my flatmate. I guess the whole environment feels a bit different, and I’m not sure if it’s just me being sensitive or if it’s actually affecting my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your mood or anxiety related to your breathing difficulties?",
+      "patient": "Um, yeah, I think my mood has definitely been affected a bit. I feel more anxious about going out or doing things because I'm worried about getting breathless or coughing. It really stresses me out sometimes, and I just want to feel normal again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any family members with similar breathing issues or respiratory conditions?",
+      "patient": "Um, yeah, my sister has asthma and eczema, so I guess that runs in the family a bit. But other than that, I don't know of anyone else with breathing issues or respiratory conditions.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any specific activities or situations that make your symptoms worse?",
+      "patient": "Um, yeah, definitely. Cold air really triggers my symptoms, like when I go outside, and dust makes it worse too, especially if I’m cleaning or if there’s a lot of dust around. Physical activity, like walking quickly or going up stairs, also seems to make me feel more breathless. It's pretty frustrating, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing when you exercise or do physical activities?",
+      "patient": "Um, yeah, definitely! Whenever I try to exercise or do any physical activity, I really notice my breathing gets worse. I feel way more breathless and have to take breaks often, which is so frustrating because I want to be able to keep up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your breathing when you are at rest?",
+      "patient": "Um, not really, when I'm just sitting or resting, I don't seem to have much trouble with my breathing. It’s mostly when I’m active or exposed to cold air and dust that I notice the issues. So, at rest, I feel a bit more okay, but I still get anxious thinking about it sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue throughout the day?",
+      "patient": "Um, yeah, I’ve definitely felt more tired throughout the day. I think it’s because of all the breathlessness and worrying about my breathing. It’s like I’m more on edge and not getting enough rest, so I’m just feeling kind of drained.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your social activities or interactions because of your symptoms?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my social activities. I feel more hesitant to go out or do things with friends because I'm worried about getting breathless or coughing in front of them. It kind of makes me feel a bit isolated sometimes, which really bothers me because I miss just hanging out and not worrying about my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to smoke from your flatmate?",
+      "patient": "Um, yeah, definitely. Whenever I'm exposed to the smoke from my flatmate, my breathing seems to get worse. I start coughing more, and it really bothers me because I feel like it makes everything harder to handle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing when you're feeling anxious or stressed?",
+      "patient": "Um, yeah, I think my breathing does get a bit worse when I'm feeling anxious or stressed. It's like I start to feel more tightness in my chest and that whole panicky feeling just makes it harder to catch my breath. It's really frustrating because I just want to relax, but then my breathing gets all messed up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when you laugh or cry?",
+      "patient": "Um, I haven't really thought about that, but I might feel a bit more breathless when I laugh, especially if I’m laughing a lot. Crying hasn’t really been an issue for me lately, so I’m not sure about that. But yeah, laughing can definitely make me feel a little more tight in the chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling unwell or under the weather?",
+      "patient": "Um, I don't really know about that. I haven't felt unwell or under the weather recently, so I can't say for sure how my breathing would change then. I’m just focusing on the breathlessness I have now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when the weather changes?",
+      "patient": "Um, yeah, I definitely think the weather changes affect my breathing. When it gets colder or if there's a sudden change in temperature, I feel like my symptoms get worse. It's kind of annoying because it feels like I can't escape it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing when you are around strong odors or fumes?",
+      "patient": "Um, I haven't really paid much attention to that, but I might feel a bit more bothered if I'm around strong odors or fumes. I know that strong smells can be overwhelming sometimes, and they might make my breathing feel tighter. But I can't say for sure since I haven't really been around anything super strong recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when you're feeling tired or fatigued?",
+      "patient": "Um, I haven't really noticed any specific changes in my breathing when I'm feeling tired or fatigued. I think it mostly just feels the same, but I do feel more out of breath overall during the day, which could be because I'm more tired. So, it’s kind of all tied together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to any strong weather conditions?",
+      "patient": "Um, yeah, I definitely feel like strong weather conditions affect my breathing. When it gets really cold or there's a sudden change in temperature, my symptoms seem to get worse, and I struggle more with breathlessness. It’s really frustrating because it feels like I can't escape those weather triggers.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to strong smells or fumes?",
+      "patient": "Um, I haven't really paid much attention to that, but I might feel a bit more bothered if I'm around strong smells or fumes. I know that strong odors can be overwhelming sometimes, and they might make my breathing feel tighter. But I can't say for sure since I haven't really been around anything super strong recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any other symptoms like cough with sputum, chest pain, or fever?",
+      "patient": "Um, no, I haven't experienced any cough with sputum, chest pain, or fever. Just the dry cough and breathlessness. So, that's a bit of a relief, but I’m still worried about the breathlessness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you experienced any other symptoms like hemoptysis, sore throat, nasal symptoms, or anything else unusual?",
+      "patient": "Um, no, I haven't experienced anything like hemoptysis, sore throat, or nasal symptoms. Just the dry cough and breathlessness. It’s mostly just those symptoms that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever been diagnosed with asthma or any other respiratory issues in your childhood?",
+      "patient": "Um, no, I've never been diagnosed with asthma or any other respiratory issues when I was a kid. This is all pretty new for me, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any chest imaging or lung function tests done before?",
+      "patient": "Um, no, I haven't had any chest imaging or lung function tests done before. This is all pretty new for me, so I haven't really looked into any of that stuff yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you experienced any chills or unusual symptoms at night?",
+      "patient": "Um, yeah, I’ve had some occasional chills at night, but I haven’t measured any fever or anything like that. It just feels a bit strange, but It’s not too concerning since it’s not every night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

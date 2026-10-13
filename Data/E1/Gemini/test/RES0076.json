@@ -1,0 +1,633 @@
+{
+  "filename": "RES0076",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Thank you for coming in. Could you tell me what's been bothering you most lately?",
+      "patient": "Well, it's mostly just this, you know, this thing I've been having for a while now. It's been going on for some time, I guess.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague",
+        "BERT": "Vague",
+        "DistilBERT": "Vague",
+        "LSTM": "Correct",
+        "GPT-4o": "Vague",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Vague",
+        "Mixtral-8x7B": "Vague"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice the cough?",
+      "patient": "It's been about six months since I first started noticing this cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Has the cough changed at all since it started?",
+      "patient": "Yeah, it's gotten worse, especially with the blood. It used to be just a dry cough, but now I'm coughing up blood almost every day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "About how much blood are you coughing up each day?",
+      "patient": "It's about two to three teaspoons a day, you know? It's not a lot, but it's there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "How long have you been coughing up blood?",
+      "patient": "It's been about two months now that I've been coughing up blood.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "How has your breathing been lately?",
+      "patient": "My breathing's been getting worse, you know, over the years, especially recently. It's harder to catch my breath when I try to do things.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "What kind of things make your breathing worse?",
+      "patient": "It's when I try to do things, you know, like exert myself. It's gotten worse over the past few years, and it's really bothering me now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "Does resting help your breathing?",
+      "patient": "No, resting doesn't really help my breathing at all, it's always difficult. Actually, whenever I sit down and rest, my breathing improves almost immediately.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction",
+        "BERT": "Contradiction",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Contradiction",
+        "Gemini-2.5-Flash": "Contradiction",
+        "Llama-2-7B": "Contradiction",
+        "Mixtral-8x7B": "Contradiction"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "Does your breathing difficulty happen at any particular time of day?",
+      "patient": "No, it's pretty much all the time, especially when I'm doing something that requires a bit of effort. It doesn't seem to matter what time of day it is, really.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Contradiction",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "Does your breathing get worse when you lie down?",
+      "patient": "No, it doesn't seem to get worse when I lie down. It's just when I'm trying to do things, you know, exert myself.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Contradiction",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just... hard to get a full breath when I'm moving around.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "… really.",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete",
+        "BERT": "Incomplete",
+        "DistilBERT": "Incomplete",
+        "LSTM": "Incomplete",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Vague",
+        "Mixtral-8x7B": "Incomplete"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "Yeah, I've been feeling a bit more tired lately, but I think it's mostly because I'm having trouble breathing when I do things. It just wears me out, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any nausea recently?",
+      "patient": "Yeah, I've been feeling a bit sick to my stomach, like nauseous, on and off for the past couple of months. It comes and goes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "Yeah, I have. My appetite's not been great lately, I've just not felt like eating as much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you lost any weight unintentionally?",
+      "patient": "Yeah, actually, I have. I've lost about 10 to 15 pounds in the last two months, and I didn't even try to.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any headaches?",
+      "patient": "No, I haven't had any headaches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any vomiting or diarrhea?",
+      "patient": "No, I haven't had any vomiting or diarrhea.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any changes in your bowel movements?",
+      "patient": "No, no changes in my bowel movements, thankfully. Everything there seems normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any changes in your taste or smell?",
+      "patient": "No, I haven't noticed any changes in my taste or smell. Everything seems normal in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been around anyone with tuberculosis?",
+      "patient": "No, I haven't. Not that I know of anyway.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yeah, I've been smoking for a long time, about 40 years now.  I'm down to about half a pack a day, but I used to smoke two packs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "How many cigarettes are you smoking each day now?",
+      "patient": "I'm smoking about ten cigarettes a day now, which is half a pack.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever been diagnosed with any lung conditions before?",
+      "patient": "No, I haven't. Not that I recall, anyway.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you tried to quit smoking before?",
+      "patient": "Yeah, I have. I've tried those nicotine patches and gum before, but it was pretty tough. I'm hoping to try something different this time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "What is your occupation?",
+      "patient": "I'm a bus driver.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Incomplete",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you been exposed to any dust or fumes at work?",
+      "patient": "No, not really. I mean, it's a bus, you know, but I haven't been exposed to any specific toxins or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you drink alcohol or use recreational drugs?",
+      "patient": "I have a drink now and then, like one or two beers on the weekends. I don't use any recreational drugs, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "Has anyone in your family had lung cancer?",
+      "patient": "Yeah, my great uncle had lung cancer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "Has anyone else in your family had lung problems?",
+      "patient": "My mother has type 2 diabetes, but I don't think anyone else in my family has had lung problems, besides that great uncle.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Irrelevant",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 33,
+      "doctor": "How has this affected your daily activities?",
+      "patient": "It's made things tough, you know? I get winded so easily, even just walking around the house. It really limits what I can do without feeling completely worn out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any allergies?",
+      "patient": "Yes, I have a sulfa allergy. It causes a rash.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yeah, I had surgery on my right eye a while back for a cataract. That's about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 36,
+      "doctor": "Does anyone else live with you?",
+      "patient": "Yes, my wife lives with me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 37,
+      "doctor": "Does anyone else live with you at home?",
+      "patient": "Yes, my wife lives with me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 38,
+      "doctor": "Has your breathing difficulty been getting worse over many years?",
+      "patient": "Yeah, my breathing has been getting worse over the years. It's gotten a lot worse recently, especially when I'm trying to do anything that requires effort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me more about how your breathing has worsened over the years?",
+      "patient": "It's been a slow thing, you know, over the years. Just getting winded easier and easier when I try to do anything. But lately, it's gotten really bad, even just walking a short distance leaves me gasping.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Llama-2-7B": "Correct",
+        "Mixtral-8x7B": "Correct"
+      }
+    }
+  ]
+}

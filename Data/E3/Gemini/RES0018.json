@@ -1,0 +1,449 @@
+{
+  "filename": "RES0018",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you most lately.",
+      "patient": "You know, I was thinking about that new coffee shop that opened up down the street. The decor is really something, very industrial chic, and their oat milk latte was surprisingly good.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 2,
+      "doctor": "What symptoms have been bothering you most?",
+      "patient": "Oh, I just remembered I need to book a car service appointment. My wife has been reminding me for weeks and I keep forgetting about it.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Keep forgetting about it?",
+      "patient": "Yeah, I've just had so much on my mind lately with this cough that's been going on for days and getting worse, and these headaches that won't go away, and feeling so nauseous all the time, and my taste has been off too, and last night I had this terrifying episode where I couldn't breathe lying down, and my coworker was sick last week as well, so there's just been a lot going on all at once, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How severe would you say this cough is?",
+      "patient": "It's pretty bad, doctor. It's almost continuous now, and it's making me feel really wiped out. It's hard to get anything done when I'm coughing like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes the cough worse?",
+      "patient": "Not really, no. It just seems to be there all the time, no matter what I'm doing. It's just a constant tickle that turns into this big cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "What makes the cough better?",
+      "patient": "Nothing really makes it better, unfortunately. It just seems to be there all the time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you felt any shortness of breath at all?",
+      "patient": "Well, yes, actually. Last night, when I was lying down to sleep, I felt like I couldn't catch my breath. I had to sit up, and then it got better. It hasn't happened again since then, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any tightness in your chest?",
+      "patient": "No, I haven't had any tightness in my chest. Just that shortness of breath when I was lying down.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "I've had chills at night, but no fever that I've noticed. It's more like I just feel cold when I'm trying to sleep.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any headaches?",
+      "patient": "Yes, I've been having headaches. They're not terrible, but they're definitely there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yeah, I have. I'm just really fatigued, like I can barely get out of bed some days. It's a lot worse than I normally feel, for sure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any nausea or upset stomach?",
+      "patient": "Yes, I have been feeling a bit nauseous, but I haven't actually thrown up. It's just this queasy feeling in my stomach.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your sense of taste or smell?",
+      "patient": "Yes, actually. It's kind of strange, but I've noticed my taste isn't as good as it used to be. Things just don't taste as strong.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any sore throat or runny nose?",
+      "patient": "No, I haven't had a sore throat or a runny nose at all. It's just this dry cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any cough that brings up phlegm?",
+      "patient": "No, it's a dry cough. There's no phlegm or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any changes in your vision?",
+      "patient": "No, I haven't noticed any changes in my vision.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any pain in your abdomen?",
+      "patient": "No, I haven't had any pain in my abdomen.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any pain in your joints or muscles?",
+      "patient": "No, I haven't had any pain in my joints or muscles.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "No, I don't smoke.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you been around anyone else who is unwell?",
+      "patient": "Well, there was a coworker who had a cough recently and was out of work for a bit. I'm not sure if it was anything serious, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "It's really tough. The cough makes it hard to concentrate, and I'm so tired all the time. I've had to miss work because I just don't feel up to it. It's just difficult to do much of anything when I feel this run down.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any hoarseness or voice changes?",
+      "patient": "No, I haven't had any hoarseness or voice changes. My voice sounds normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any diarrhea?",
+      "patient": "No, I haven't had any diarrhea.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any palpitations or feeling your heart race?",
+      "patient": "No, I haven't had any palpitations or feeling my heart race.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known drug allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any problems with your ears?",
+      "patient": "No, I haven't had any problems with my ears.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any urinary symptoms?",
+      "patient": "No, I haven't had any urinary symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any rash on your skin?",
+      "patient": "No, I haven't had any rash on my skin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Is there anything else at all that you've noticed that feels unusual?",
+      "patient": "You know, the only other thing I can think of is that episode of shortness of breath when I was lying down last night. It was pretty scary, but it went away when I sat up. It hasn't happened again, thankfully.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent exposure to any chemicals or dust at work?",
+      "patient": "No, I haven't had any recent exposure to chemicals or dust at work. My job is pretty much all computer work.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you have any history of breathing problems in the past?",
+      "patient": "No, I haven't. I've always been pretty healthy, so this is all new to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Does anyone else in your family have similar symptoms?",
+      "patient": "No, thankfully, everyone else at home seems to be fine. They haven't had any of these symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any family history of lung conditions?",
+      "patient": "No, not that I know of. My aunt had breast cancer, but I don't recall any lung conditions in my family.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Do you take any regular medications or supplements?",
+      "patient": "No, I don't take any regular medications or supplements.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you live with anyone else at home?",
+      "patient": "Yes, I live at home with my wife and our two children.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "What kind of engineering do you do?",
+      "patient": "I'm an engineer. My work is mostly computer-based.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you live in a house or an apartment?",
+      "patient": "I live in a townhouse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you ever get exposed to dust or fumes at home?",
+      "patient": "No, I haven't had any recent exposure to chemicals or dust at home. My job is pretty much all computer work.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me more about your family at home?",
+      "patient": "I live at home with my wife and our two children. They're all doing fine, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

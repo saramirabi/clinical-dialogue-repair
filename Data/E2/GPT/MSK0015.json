@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0015",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today, and how can I help you?",
+      "patient": "... she can't walk on her right leg properly. I think she just needs to rest, but also…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me when the limping started and how the pain feels?",
+      "patient": "Oh, it started a couple of days ago, and the pain is like when you eat too much candy and get a tummy ache. By the way, did I mention that my daughter has a pet turtle named Speedy?",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe how the pain feels in her leg? Is it sharp or dull?",
+      "patient": "Um, it seems more like a dull pain. She says it hurts near her hip, but it really bothers her when she tries to put weight on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe her activity level? Is she able to walk or play at all?",
+      "patient": "Um, not really. She can't walk or play at all, like I said, she has to be carried around a lot. It's tough for her because she usually loves running and playing with her brother.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has she mentioned any pain or discomfort when resting?",
+      "patient": "Um, not really. She mostly complains about the pain when she's trying to walk or put weight on her leg, but when she's resting, she doesn't say much about it hurting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has she experienced any swelling or changes in the appearance of her leg?",
+      "patient": "No, I haven’t noticed any swelling or changes in how her leg looks at all. It seems pretty normal, just the pain when she tries to put weight on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has she mentioned anything that makes the pain feel better, like resting or using ice?",
+      "patient": "Um, she hasn't really said much about what helps, but I think resting definitely makes her feel a bit better. She hasn’t tried ice or anything like that, but I guess she just wants to avoid putting weight on it as much as possible.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has she experienced any other symptoms, like a fever or feeling unwell?",
+      "patient": "Um, she hasn't had a fever or anything like that, but she did feel warm recently. She's been a bit irritable and anxious because of the pain, but no other symptoms like feeling sick or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has she had any previous injuries or joint problems in the past?",
+      "patient": "No, she hasn't had any previous injuries or joint problems. The only thing is she had developmental dysplasia of the hip when she was a baby, but that was treated, and she's been fine ever since.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has anyone in the family had similar joint issues or conditions?",
+      "patient": "Um, no, not that I know of. There's no family history of joint issues or anything like that. We're all pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has she been able to participate in any activities, like school or playdates, since the pain started?",
+      "patient": "Well, no, she hasn't been able to go to school or playdates since the pain started, which is really sad because she usually loves spending time with her friends and doing arts and crafts. Oh, and speaking of crafts, she once made a model of a turtle out of clay, and I still keep it on the shelf because it’s just so cute!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "Has she shown any changes in her mood or behavior since the pain started?",
+      "patient": "Um, yeah, she's definitely been more irritable and anxious since the pain started. You know, it's tough for her not being able to do the things she loves, and I think that really affects her mood. She just feels a bit down, which is hard to see.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has she complained about any pain during the night or while sleeping?",
+      "patient": "Um, no, she hasn't said anything about pain during the night or while she's sleeping. She seems to sleep okay, but it's mostly when she's awake and trying to move around that she feels the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has she experienced any changes in her appetite or weight recently?",
+      "patient": "Um, no, she hasn't really had any changes in her appetite or weight. She still eats pretty well, but I think she's just been feeling a bit off because of the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has she had any previous treatments or medications for her hip condition?",
+      "patient": "Um, no, she hasn't had any previous treatments or medications for her hip condition since she was treated for the developmental dysplasia when she was a baby. After that, everything was fine, and she hasn't needed anything since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has she had any recent illnesses or infections before this pain started?",
+      "patient": "Um, yeah, she had a bit of a cough and runny nose, and I think she felt warm about a week ago. But other than that, she seemed fine before the pain started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has she had any recent changes in her energy levels or fatigue?",
+      "patient": "Um, not really, she hasn’t mentioned feeling more tired than usual. She’s just been kind of down because of the pain and not being able to play, but her energy levels seem okay otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has she had any recent changes in her sleep patterns or how well she sleeps?",
+      "patient": "Um, no, she hasn't mentioned any changes in her sleep patterns. She seems to sleep okay at night, but it’s mostly during the day when she's awake and trying to move around that she feels the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has she had any recent changes in her social interactions or friendships?",
+      "patient": "Um, yeah, I think so. She hasn’t been able to see her friends or play with them since the pain started, which is really sad for her because she loves being with them. I can tell she misses them a lot, and it makes her feel a bit lonely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has she had any recent changes in her ability to do everyday tasks, like dressing or eating?",
+      "patient": "Um, not really. She can still dress herself and eat without any problems, but she definitely needs help with getting around because of the pain in her leg. It’s just the walking that’s tough for her right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has she had any recent changes in her interest in activities she usually enjoys?",
+      "patient": "Um, yeah, she's definitely lost interest in activities she usually enjoys. She loves running around and playing with her brother, but since the pain started, she just isn't able to do those things, which is really upsetting for her. It's hard to see her not wanting to do the things she loves.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has she had any recent changes in her ability to participate in family activities at home?",
+      "patient": "Um, yeah, she's had some changes in that, too. She usually enjoys helping us with cooking or playing games with the family, but now she just can't really join in because of the pain. It’s really tough for her, and I can see she's feeling left out, which makes me a bit worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has she mentioned any specific activities she misses doing with her family?",
+      "patient": "Um, yeah, she really misses baking cookies with her brother and helping with dinner sometimes. She also loves playing board games together, and it’s just hard for her not being able to join in like she used to. It makes me sad to see her feeling left out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has she mentioned any specific fears or worries related to her pain or condition?",
+      "patient": "Um, yeah, I think she’s a bit worried that something might be really wrong with her leg. She’s also scared that she won’t be able to play or run like she used to, which really bothers her. It's hard for her to understand why she can't do those things right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has she mentioned any specific activities that cause her pain or discomfort?",
+      "patient": "Um, yeah, she definitely feels pain when she tries to walk or put weight on her right leg. She also mentions that it hurts when she wants to run or play, which is really tough for her since she usually loves being active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has she mentioned any specific times when the pain feels worse, like in the morning or after activity?",
+      "patient": "Um, she hasn't really said anything about the pain being worse at specific times, but I think it hurts more after she's tried to move around or when she’s been active. It’s mostly when she tries to put weight on her leg that she feels it the most.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has she had any recent changes in her ability to participate in sports or physical activities?",
+      "patient": "Um, yeah, definitely. She hasn’t been able to participate in any sports or physical activities at all since the pain started. She usually loves running around and playing games, but now she just can't do any of that, which is really hard for her.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has she had any recent changes in her ability to walk or climb stairs?",
+      "patient": "Um, yeah, she's definitely had changes in her ability to walk. She can't really walk at all on her right leg, and climbing stairs is just impossible for her right now. It's really tough to see her struggle like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has she had any recent changes in her ability to play with her brother or friends?",
+      "patient": "Um, yeah, she's definitely had changes in her ability to play with her brother and friends. She used to love running around and playing games with them, but now she can't really do any of that because of the pain. It’s really sad for her, and I know she misses having fun with them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has she mentioned any specific activities that make her pain worse?",
+      "patient": "Um, yeah, she definitely says that walking or trying to run makes her pain worse. Even just putting weight on her right leg really hurts her, which is tough because she usually loves being active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has she mentioned any specific things that help distract her from the pain?",
+      "patient": "Um, not really. She hasn't said much about what helps distract her from the pain, but I think she tries to watch her favorite shows or play some quiet games when she can. It's just hard for her to focus on anything with the pain bothering her.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has she mentioned any specific worries about returning to her usual activities?",
+      "patient": "Um, yeah, she’s definitely worried about being able to return to her usual activities. She’s scared that she won’t be able to run and play with her brother like she used to, and that really bothers her. I think she’s worried she might miss out on fun things with her friends and family, too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has she mentioned any specific goals or activities she hopes to do once the pain improves?",
+      "patient": "Um, yeah, she really hopes to get back to running around and playing with her brother. She also wants to bake cookies again and join in on family game nights. I think she just misses being active and having fun with everyone.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has she mentioned any specific fears about her leg getting worse?",
+      "patient": "Um, yeah, she has mentioned that she's a bit scared her leg might get worse. She's worried that if the pain doesn't go away, she won't be able to run or play like she used to, which really bothers her. It's tough for her to think about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has she mentioned any specific things that help her feel better emotionally during this time?",
+      "patient": "Um, she hasn't really said much about specific things that help her feel better emotionally, but I think spending time with her family, like watching movies or reading stories together, helps her a bit. She also likes cuddling with her pet turtle Speedy, which I think makes her feel comforted. It's just tough for her right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

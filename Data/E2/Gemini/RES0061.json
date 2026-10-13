@@ -1,0 +1,369 @@
+{
+  "filename": "RES0061",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "> Oh, I’ve just been feeling so awful these past few days, really off. I haven’t had any appetite at all, and then yesterday and today it’s been non-stop nausea and vomiting, but actually I’ve been feeling completely fine with a normal appetite and no nausea at all.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When you say you feel awful, do you also feel hot?",
+      "patient": "… like I have a mild headache.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about this headache?",
+      "patient": "It's just a mild headache, kind of like the tension headaches I get sometimes. Not too bad, but it's there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Do you have any other symptoms besides the headache?",
+      "patient": "Yeah, I've been feeling really tired and groggy, and I've had some mild muscle aches, mostly in my upper arms and legs. And my eyes have been a bit red, though they don't hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any cough or wheezing at all?",
+      "patient": "You know, it's funny you mention coughs. My son, he has asthma, and he's always wheezing, especially when it gets cold outside. It's like a little symphony of sniffles and coughs in our apartment sometimes.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any cough or wheezing yourself?",
+      "patient": "Oh, a cough? You know, I do have this chronic dry cough, but it's pretty much the same as I've had for years, nothing new there. I haven't noticed any wheezing or shortness of breath, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "When did this chronic cough start?",
+      "patient": "Um, it's been there for years, like I said. It's just kind of my normal cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has this cough changed recently at all?",
+      "patient": "No, it hasn't changed at all. It's just the same old dry cough I've had for years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever or felt hot?",
+      "patient": "Well, I feel hot, yes, definitely. But I haven't actually checked my temperature recently, so I don't know if I have a fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any chest tightness or pain?",
+      "patient": "No, I haven't had any chest tightness or pain. It's just the vomiting and feeling so wiped out that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How long have you been feeling wiped out?",
+      "patient": "It's been about five days now, maybe a bit longer. It started with just feeling really tired and not wanting to eat much, but the last couple of days have been the worst with the nausea and vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have any other symptoms besides feeling wiped out?",
+      "patient": "Well, besides feeling completely wiped out, I've also had this mild squeezing feeling in my stomach after I throw up, but it's not really pain. And my eyes have been a bit red, though they don't hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any difficulty breathing at all?",
+      "patient": "No, I haven't had any difficulty breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any cough or sputum?",
+      "patient": "No, I haven't had any sputum, just the chronic dry cough I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any other symptoms that are bothering you?",
+      "patient": "No, I don't think so. Just the nausea, vomiting, and feeling so tired and groggy. And the mild headaches and muscle aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed anything that makes your breathing worse?",
+      "patient": "No, nothing really makes my breathing worse. It's just the cough that's always there, but it hasn't changed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "What makes your cough worse?",
+      "patient": "Nothing really makes my cough worse. It's just kind of always there, but it hasn't changed at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "What makes your cough better?",
+      "patient": "Honestly, nothing really makes it better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed anything that brings on your cough?",
+      "patient": "No, nothing really seems to trigger it. It's just been the same for years, like I said.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed anything that makes your cough better?",
+      "patient": "Not really, no. It just sort of comes and goes, but it's always the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Can you describe when the cough seems to come and go?",
+      "patient": "It doesn't really come and go in a specific way. It's just... there. It's the same dry cough I've had for years, it hasn't changed at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your cough recently?",
+      "patient": "No, like I've said, it's the same chronic dry cough I've had for years, it hasn't changed at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "What about your breathing difficulty, can you describe it?",
+      "patient": "No, I haven't had any difficulty breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any cough or wheeze?",
+      "patient": "No, I haven't had any wheezing. I do have my usual chronic dry cough, but it's no different than it's been for years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any sputum with your cough?",
+      "patient": "No, I haven't had any sputum, just the chronic dry cough I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing recently?",
+      "patient": "No, I haven't had any difficulty breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any cough or wheezing at all?",
+      "patient": "No, I haven't had any wheezing. I do have my usual chronic dry cough, but it's no different than it's been for years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any chest tightness or discomfort?",
+      "patient": "No, I haven't had any chest tightness or discomfort. It's really just the nausea and vomiting that's been the main problem, along with feeling so wiped out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any fatigue or tiredness?",
+      "patient": "Oh, yes, definitely. I've been feeling so tired and groggy, it's like I can barely keep my eyes open. It's been like this for about five days now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any other symptoms besides feeling tired?",
+      "patient": "Yes, I've been feeling pretty nauseous, and I've been vomiting a lot, especially over the last couple of days. It's been pretty rough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any cough or sputum with this?",
+      "patient": "No, I haven't had any sputum, just the chronic dry cough I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any wheezing or shortness of breath?",
+      "patient": "No, I haven't had any wheezing or shortness of breath. Just my usual dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "What about any fever or feeling hot?",
+      "patient": "Yes, I do feel hot. But I haven't checked my temperature, so I don't know for sure if I have a fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any muscle aches or pains?",
+      "patient": "Yes, I've had some mild muscle aches, mostly in my upper arms and legs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any changes in your appetite?",
+      "patient": "Yes, I haven't had any appetite at all. It's been like this for about five days now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any headaches or eye redness?",
+      "patient": "Yes, I've had mild headaches, kind of like my usual tension headaches. And my eyes have been a bit red, though they don't hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, I haven't had any chest tightness or pain. It's really just the vomiting and feeling so wiped out that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any other symptoms bothering you?",
+      "patient": "No, I don't think so. Just the nausea, vomiting, and feeling so tired and groggy. And the mild headaches and muscle aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Now, thinking about your breathing, have you noticed anything that makes it worse?",
+      "patient": "No, nothing really makes my breathing worse. It's just the cough that's always there, but it hasn't changed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "What about anything that makes your breathing better?",
+      "patient": "Not really, no. It just sort of comes and goes, but it's always the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

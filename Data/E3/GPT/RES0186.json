@@ -1,0 +1,449 @@
+{
+  "filename": "RES0186",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been dealing with a dry cough for the last couple of days, and it's been getting worse. I've also had a fever around 38.5°C, and now I'm feeling short of breath even with just little activities. Plus, I have some muscle aches and this weird abdominal discomfort, which has made me lose my appetite. I guess I'm a bit worried it might be something serious, like COVID-19.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your shortness of breath?",
+      "patient": "Um, it’s pretty concerning. I feel like I get out of breath really quickly, even with simple things like walking from one room to another. It’s definitely worse than normal for me, and it really bothers me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did you first notice the shortness of breath?",
+      "patient": "I first noticed the shortness of breath just yesterday. It kind of came on suddenly, and I didn't think much of it at first, but it's definitely been getting worse since then.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any specific activities that make your shortness of breath worse?",
+      "patient": "Yeah, it's mostly just moving around the house, like walking from one room to another or even just standing up for a bit. I feel like I have to catch my breath after those little things, which is really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any coughing or wheezing along with the shortness of breath?",
+      "patient": "Yeah, I have this dry cough that started a couple of days ago, and it’s definitely gotten worse. I haven’t noticed any wheezing, though. It’s just the cough and the shortness of breath that are really getting to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in the cough, like how often it happens or if it feels different?",
+      "patient": "Um, yeah, the cough has been happening pretty often, like it feels almost constant at times. It’s dry and irritating, and I don’t think it’s changed much in how it feels, but it definitely seems more frequent now compared to the first day. It just adds to everything else I’m feeling, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any fever or chills in addition to the cough and shortness of breath?",
+      "patient": "I finally finished reading that mystery novel everyone kept recommending, and the ending really surprised me.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "Finally finished reading?",
+      "patient": "Oh sorry, yes, I've had a dry cough that's been getting worse over the past two days, and I've also been running a fever of 38.5°C and feeling really short of breath even with minimal activity.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any abdominal discomfort or changes in your appetite?",
+      "patient": "Yeah, I've been feeling some abdominal discomfort, and it's kind of new for me. It’s this weird, diffuse pain, and it’s definitely made me lose my appetite. I just don’t feel like eating at all, which is unusual for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any nausea or vomiting along with the abdominal discomfort?",
+      "patient": "Yeah, I’ve been feeling nauseous, too. It’s like this constant churn in my stomach, and I've definitely had moments where I feel like I might throw up, but I haven't actually done it yet. It’s just adding to everything else I'm dealing with, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your sleep or energy levels during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my sleep. I've been having trouble sleeping because I keep waking up feeling hot or just uncomfortable, and I feel really fatigued during the day. It’s like even though I’m not doing much, I’m just really low on energy, which is kind of frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent exposure to anyone who was sick or showing similar symptoms?",
+      "patient": "Um, I work in a factory, so I've been around people, and there might have been some folks who were not feeling well, but I’m not sure. I haven’t been in any close contact with anyone specifically that I know of, but you know how it is, it can be hard to keep track. Honestly, I’m just worried about what it could mean.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you traveled anywhere recently or been in a crowded place?",
+      "patient": "Um, no, I haven’t traveled anywhere recently, and I don’t think I’ve been in any really crowded places either. Just mostly at work and home, you know? So, I guess it’s just been the factory environment for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any previous respiratory issues or illnesses in the past?",
+      "patient": "Um, no, I haven't really had any major respiratory issues or illnesses in the past. I’ve been pretty healthy overall, aside from my diabetes and hypertension, which are managed. So, this is all kind of new and a bit concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever smoked or been exposed to secondhand smoke?",
+      "patient": "No, I’ve never smoked, and I haven’t been exposed to secondhand smoke either. I guess I’ve just kept away from that kind of stuff.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your living environment, like renovations or new furnishings?",
+      "patient": "Yeah, actually, we recently had some renovations done in our home. I don’t know if that could be related, but I guess it’s worth mentioning since I’ve been feeling unwell. It’s just a bit concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any specific triggers for your cough, like certain times of day or activities?",
+      "patient": "Um, not really, I haven't noticed any specific triggers for my cough. It seems to happen pretty much all the time, and it doesn't seem to get worse at certain times of the day or with any specific activities. It's just really annoying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How have your symptoms affected your daily activities or routines?",
+      "patient": "Um, it's definitely been tough. I’ve found it hard to do even simple things, like getting up to make a meal or just moving around the house. I feel really fatigued and unmotivated, and it’s frustrating because I’m usually more active. I’m worried about how long this will last and how it’s going to affect my daily life and responsibilities.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any swelling in your legs or feet?",
+      "patient": "Um, no, I haven't noticed any swelling in my legs or feet. They seem fine, so that's not something I've been dealing with, at least.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent vaccinations, like for the flu or COVID-19?",
+      "patient": "Um, I haven't had any recent vaccinations for the flu or COVID-19. The last time I got a flu shot was a while ago, and I haven't had a COVID-19 vaccine yet. So, I guess I'm a bit behind on that, which makes me even more worried about getting sick now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you been feeling more anxious or stressed than usual during this time?",
+      "patient": "Um, yeah, I definitely feel more anxious and stressed than usual. With all these symptoms and not knowing what's going on, it’s really been weighing on me. I’m just worried about my health and how it’s affecting my family, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any recent changes in your weight?",
+      "patient": "Um, not really. I haven’t noticed any significant changes in my weight. I mean, I’ve lost my appetite, but I’m not sure if that’s affected my weight yet, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any history of allergies or asthma?",
+      "patient": "Um, no, I haven’t had any history of allergies or asthma. I guess I’ve just been pretty healthy overall aside from my diabetes and hypertension.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent dental work or procedures?",
+      "patient": "Um, no, I haven’t had any recent dental work or procedures. I’ve been good in that area, too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your work environment or duties?",
+      "patient": "Um, no, there haven’t been any recent changes in my work environment or duties. It's pretty much the same as it always has been, just working in the factory with my usual tasks. I guess I haven't noticed anything different that might explain how I've been feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your skin, like rashes or discoloration?",
+      "patient": "Um, no, I haven't noticed any changes in my skin, like rashes or discoloration. Everything seems normal there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent illnesses or infections, like a cold or flu, before these symptoms started?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections like a cold or flu before these symptoms started. I felt fine before all of this came on, so it’s really just hit me out of the blue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your sense of taste or smell?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of taste or smell. Everything seems pretty normal in that area for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you been feeling any chest tightness or discomfort?",
+      "patient": "Um, no, I haven't felt any chest tightness or discomfort. It's mostly just the cough and shortness of breath that are bothering me, but nothing really in my chest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you been in close contact with anyone who tested positive for COVID-19 recently?",
+      "patient": "Um, no, I haven't been in close contact with anyone who tested positive for COVID-19 recently. I mean, like I mentioned, I've just been around people at work, but I don't know if anyone specifically has tested positive. It's just been a bit stressful with all these symptoms and uncertainty.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you experienced any headaches or dizziness during this time?",
+      "patient": "Um, no, I haven't experienced any headaches or dizziness. It's mostly just the cough, shortness of breath, and all the other symptoms that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you been feeling any palpitations or changes in your heart rate?",
+      "patient": "Um, no, I haven't felt any palpitations or noticed any changes in my heart rate. It's really just the cough and shortness of breath that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your bowel habits recently?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel habits recently. Everything seems pretty normal in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent changes in your stress levels or coping mechanisms?",
+      "patient": "Um, yeah, I've definitely had some changes in my stress levels. With all these symptoms and not knowing what's going on, it's been really overwhelming. I guess I've been trying to cope by just taking it easy, but it's hard when I’m feeling so unwell and worried about everything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes. I haven’t been drinking as much as usual because I haven't felt like eating or drinking, and sometimes I just forget to hydrate. I know I should be drinking more, but it's been tough with everything going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any changes in your vision or hearing recently?",
+      "patient": "Um, no, I haven't noticed any changes in my vision or hearing. Everything seems normal in that area for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you experienced any issues with your vision or hearing recently?",
+      "patient": "Um, no, I haven't noticed any changes in my vision or hearing. Everything seems normal in that area for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any problems with your vision or hearing lately?",
+      "patient": "Um, no, I haven't had any problems with my vision or hearing lately. Everything seems normal in that area for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any blurriness or ringing in your ears recently?",
+      "patient": "Um, no, I haven't experienced any blurriness or ringing in my ears recently. Everything seems normal with that, too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any issues with your vision or hearing lately?",
+      "patient": "Um, no, I haven't noticed any issues with my vision or hearing lately. Everything seems normal in that area for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

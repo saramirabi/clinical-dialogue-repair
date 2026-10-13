@@ -1,0 +1,369 @@
+{
+  "filename": "RES0149",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I started having some shortness of breath this morning, and there's this sharp pain on the right side of my chest that really hurts when I take a deep breath or cough. I also noticed my left calf is swollen and warm, and I just got back from a long flight two days ago, so I thought I should get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How severe would you rate your shortness of breath on a scale of 1 to 10?",
+      "patient": "It's like a 7 or maybe …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has your shortness of breath changed since this morning?",
+      "patient": "Um, it’s pretty much stayed the same since this morning. I still feel that tightness when I breathe deeply, and it’s just, like, really uncomfortable. It hasn’t gotten worse or better, but I’m definitely still feeling it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any specific activities that make your breathing feel worse?",
+      "patient": "Yeah, um, it definitely gets worse when I take a deep breath or, like, cough or even laugh. Just normal breathing is okay, but those other things really make it hurt more. It’s really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you found anything that helps relieve your breathing discomfort?",
+      "patient": "Um, not really. I’ve tried just sitting still and relaxing, but it doesn’t seem to help much. It’s just, like, there all the time and I’m a bit worried about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any other symptoms like cough, fever, or fatigue?",
+      "patient": "No, I haven’t had any cough, fever, or really any fatigue. It's just the shortness of breath and the chest pain. I feel okay otherwise, but this stuff is really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you ever experienced similar breathing issues in the past?",
+      "patient": "Um, no, I haven't had anything like this before. I had asthma when I was a kid, but it’s all resolved now, so this feels really different. It’s kind of scary, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your activity level recently?",
+      "patient": "Um, not really, I mean, I was just sitting at home watching TV after the flight, but I haven't been very active since I got back. Before that, I was doing okay, just regular stuff, nothing extreme. But with this shortness of breath and pain, I definitely haven’t felt like doing much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you been exposed to any allergens or irritants recently?",
+      "patient": "Um, no, I haven't been around any allergens or irritants that I can think of. I’ve mostly just been at home since I got back from my trip, so I don't think that would be it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever smoked or been exposed to secondhand smoke?",
+      "patient": "No, I’ve never smoked, and I haven’t been around secondhand smoke either. I’ve always tried to stay away from it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any occupational exposures that might affect your breathing?",
+      "patient": "I was just thinking about how I really love ice cream, especially chocolate chip cookie dough. It’s my favorite treat when I'm feeling down, and I always keep some in the freezer for a midnight snack. But as for work, I've mostly just been at home doing nothing since that flight.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me about your job and any exposures you might have there?",
+      "patient": "Um, I don't really have a job right now. I've just been at home, mostly relaxing since I got back from my trip. So, no exposures or anything like that at work to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "How has this breathing issue affected your daily activities or routine?",
+      "patient": "Um, it’s definitely made it harder for me to just do normal things. I haven’t felt like doing much at all, like I usually just hang out at home or watch TV, but now even that’s a bit tough with the shortness of breath and chest pain. I’m just feeling a bit more anxious about everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your sleep pattern since this started?",
+      "patient": "Um, not really, I mean, I’ve been able to sleep okay, but I find myself waking up a bit more often because of the discomfort. It's just been hard to get really comfortable with this shortness of breath and pain, but I’m managing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your mood or anxiety since this started?",
+      "patient": "Um, yeah, I’ve definitely been feeling more anxious since this all started. It’s like, with the shortness of breath and the pain, I can’t help but worry about what’s going on. I’m just feeling more on edge and it’s really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent travel or activities that might have contributed to your symptoms?",
+      "patient": "Yeah, um, I just got back from a long flight to India two days ago, and that's when all this started. I don't really know if that’s related, but it seems like it could be since everything kicked in right after I got home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any swelling or changes in your legs or feet since this started?",
+      "patient": "Yeah, um, I’ve noticed that my left calf is swollen and it feels warm to the touch. I didn’t have any trauma or anything like that, and it’s just been bothering me along with the shortness of breath and chest pain. It’s really concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your appetite or eating habits since this started?",
+      "patient": "Um, no, I haven't really noticed any changes in my appetite or eating habits. I'm still eating like I usually do, even though I've been feeling a bit off. It’s just the shortness of breath and pain that are bothering me more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent illnesses or infections that might be relevant?",
+      "patient": "Um, no, I haven’t had any recent illnesses or infections that I can think of. It’s just the shortness of breath and chest pain that started this morning, but I haven’t been sick or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your breathing when lying down or during physical activity?",
+      "patient": "Um, I haven’t really noticed much difference when I lie down, but I haven't been very active since this started, so I can't say for sure how it feels during physical activity. I’m just trying to take it easy right now because of the shortness of breath and pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your heart rate or palpitations since this started?",
+      "patient": "Um, no, I haven't noticed any changes in my heart rate or palpitations. It’s mostly just the shortness of breath and chest pain that I'm really focused on right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent stressors or changes in your life that might be affecting you?",
+      "patient": "Um, not really, I mean, I’ve just been at home relaxing since I got back from my trip. the whole situation with my breathing and the pain is stressing me out a bit, but other than that, things have been pretty normal for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any family members with similar breathing issues or health concerns?",
+      "patient": "Um, no, I haven’t had any family members with breathing issues like this. My family has had some health problems, like heart attacks and diabetes, but nothing really related to breathing. So, It’s just me dealing with this right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your skin or any rashes since this started?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes since this started. It's just really the shortness of breath and chest pain that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you experienced any recent changes in your weight or energy levels?",
+      "patient": "Um, no, I haven’t experienced any changes in my weight or energy levels. I feel pretty much the same in those areas, it’s just the shortness of breath and chest pain that are really getting to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing when you are active or moving around?",
+      "patient": "Um, I haven’t really been active much since this started, so I can't say for sure. I’ve mostly just been sitting around at home, and moving around a bit does make me feel more short of breath, but I’m trying to take it easy right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing when you are stressed or anxious?",
+      "patient": "Um, I haven’t really paid much attention to that specifically, but I do feel more anxious with all this going on, so it’s possible that might make my breathing feel worse. It’s just tough to think about everything right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any specific triggers that seem to make your anxiety worse?",
+      "patient": "Um, I think just worrying about my breathing and the pain definitely makes my anxiety worse. Like, every time I feel a tightness or discomfort, I start to panic a bit, and that just adds to it. It's really hard to stay calm when I'm feeling this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when you are resting or sitting still?",
+      "patient": "Um, not really, when I'm sitting still, it feels a bit more manageable, but I still notice that tightness and discomfort. It's just, like, always there in the background.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you are outside or in different environments?",
+      "patient": "Um, I haven't really been outside much since this started, so I can't say for sure. I’ve mostly just been at home, and I’m a bit hesitant to go out with how I’m feeling. But I don't think being outside would make it worse or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when you are around other people?",
+      "patient": "Um, I haven't really noticed any changes in my breathing when I'm around other people. I’ve mostly just been at home since all this started, so I can't say for sure how it feels in a crowd or anything like that. But I’m just trying to take it easy right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing during physical exertion, like climbing stairs?",
+      "patient": "Um, I haven't really been doing much physical exertion since this all started, so I can't say for sure. I mean, just moving around a bit makes me feel more short of breath, but I haven't tried anything like climbing stairs. I'm just trying to avoid anything that might make it worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling relaxed or calm?",
+      "patient": "Um, not really. I mean, when I try to relax, it feels a bit easier, but I still notice that tightness and discomfort in the background. It's just, like, always there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are in a warm or cold environment?",
+      "patient": "Um, I haven’t really been in many different environments since this started, so I can't say for sure. I've mostly just been at home, and I haven't noticed anything specific about how the temperature affects my breathing. I’m just trying to stay comfortable right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when you are lying down or propped up?",
+      "patient": "Um, I haven’t really noticed much difference when I lie down or if I’m propped up. It’s just kind of uncomfortable no matter what position I’m in, but I’m trying to stay as comfortable as I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any night sweats or changes in sweating since this started?",
+      "patient": "Um, no, I haven't experienced any night sweats or changes in sweating since this started. It’s really just the shortness of breath and chest pain that I'm dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any changes in your weight since this started?",
+      "patient": "Um, no, I haven’t noticed any changes in my weight since this started. It’s really just the shortness of breath and chest pain that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any changes in your urinary habits or symptoms since this started?",
+      "patient": "Um, no, I haven’t noticed any changes in my urinary habits or symptoms since this started. It's really just the shortness of breath and chest pain that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any night sweats or changes in sweating recently?",
+      "patient": "Um, no, I haven't experienced any night sweats or changes in sweating recently. It’s really just the shortness of breath and chest pain that I'm dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you experienced any nausea or stomach issues since this started?",
+      "patient": "Um, no, I haven't experienced any nausea or stomach issues since this started. It's really just the shortness of breath and chest pain that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

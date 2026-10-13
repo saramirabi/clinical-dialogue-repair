@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0034",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I hurt my right hip and groin while playing soccer yesterday. I fell onto the grass, and it started hurting right after. It really hurts a lot, like an 8 out of 10, especially when I try to move or stand.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me if the pain has changed since it first started?",
+      "patient": "Um, I don’t think it’s really changed much since it started. It's still really sharp and painful, and it feels just as bad when I move or put weight on it. It kind of feels like it’s stuck.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the pain? Is it sharp, dull, or something else?",
+      "patient": "It's sharp, I think, but sometimes it feels a little different. Also…",
+      "error_category": "Vague",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe how the pain feels when you’re just sitting still?",
+      "patient": "Um, when I’m just sitting still, it still hurts, but it’s not as bad as when I move. It’s like a constant ache, but if I try to shift or adjust my leg, it really spikes up again. So, It’s still pretty uncomfortable, but not the worst when I’m not doing anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "What activities make the pain worse, and what helps relieve it?",
+      "patient": "Um, definitely moving or trying to stand makes it worse. Like, even just walking a little bit really hurts. I haven’t really found anything that helps relieve it, though—sitting still is okay, but I can’t really find a comfortable position.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling or changes in the appearance of your hip?",
+      "patient": "I did see a really cool movie about dinosaurs last weekend. They were so big and interesting, especially the T-Rex! But yeah, no swelling or anything like that on my hip.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "That sounds interesting! Can you tell me more about your hip? Any swelling or changes?",
+      "patient": "Um, I think I already mentioned that I haven't seen any swelling or changes. But that movie about dinosaurs was really cool! Anyway, my hip just really hurts when I move it, but nothing looks different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 8,
+      "doctor": "I’m curious, could you focus a bit more on your hip pain?",
+      "patient": "Oh, sure! So, like I said, the pain is mostly sharp and localized around my hip and groin area. It really hurts when I try to move or put weight on it, and I’ve noticed my right leg feels a bit shorter and is kind of turned outwards. It's pretty frustrating because I can't stand up without help, and I really just want to get back to playing soccer with my friends.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any weakness or numbness in your leg?",
+      "patient": "Um, no, I haven't felt any weakness or numbness in my leg. It just really hurts when I try to move it or put weight on it. So, It's mostly just the pain that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any previous injuries or joint problems before this incident?",
+      "patient": "Um, no, I haven’t had any previous injuries or joint problems before this. I've always been pretty active without any issues, so this is really frustrating for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your ability to walk or participate in activities?",
+      "patient": "Um, yeah, I've definitely noticed changes. I’m having a really hard time walking, and I can’t really participate in activities like soccer anymore. Just standing up is tough, and I’ve got this limp that makes it really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any family history of joint problems or similar injuries?",
+      "patient": "Um, no, I don’t think there’s any family history of joint problems or similar injuries. My family is pretty healthy, and no one in my family has had anything like this before. It’s just really weird for me to be dealing with this right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How has this pain affected your daily activities, like school or chores?",
+      "patient": "Um, it's really affecting my daily activities a lot. I can't play soccer with my friends or even walk around at school like I used to. It makes things like going to class or helping out at home super difficult, and I feel kind of left out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any recent changes in your overall health or well-being?",
+      "patient": "Um, I haven’t really had any changes in my overall health, but I did just get a new video game that’s super fun and takes a lot of my time! I guess sometimes I feel a bit tired from playing too much, but that’s normal, right? Anyway, I'm mostly just focused on my hip pain right now.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your energy levels or mood related to your hip pain?",
+      "patient": "Um, I’ve been feeling a bit more tired lately, especially since I can’t do much because of the pain. It kind of makes me a little down. I really miss playing soccer with my friends and just feeling normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you tell me more about how your pain affects your sleep at night?",
+      "patient": "Um, yeah, my pain definitely affects my sleep. I’ve been having a hard time getting comfortable at night because the pain makes it tough to find a good position. I keep tossing and turning, and sometimes I wake up because it hurts too much, which is really frustrating. I just want to sleep well like I used to!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or eating habits since the pain started?",
+      "patient": "Um, I haven’t really noticed any big changes in my appetite or eating habits. I still eat meals, but sometimes I just don’t feel as hungry, especially since I’m not as active. It’s kind of weird.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent injuries or falls aside from the one that hurt your hip?",
+      "patient": "Um, no, I haven't had any recent injuries or falls besides the one that hurt my hip. That fall while playing soccer was the only thing that happened recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any treatments or medications for your hip pain since the injury?",
+      "patient": "Um, no, I haven't had any treatments or medications for my hip pain since the injury. I just kind of deal with it, but it really hurts a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any imaging or tests done for your hip pain yet?",
+      "patient": "Um, no, I haven't had any imaging or tests done yet. The doctor mentioned something about getting an X-ray to check for a fracture or anything like that, but we haven't done it yet. I'm just a bit anxious to find out what's going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How do you feel about the upcoming X-ray? Are you worried or hopeful?",
+      "patient": "Um, I’m a bit worried about the X-ray, to be honest. I just really hope it’s nothing serious. But I’m also hopeful that it will help find out what’s wrong so I can start feeling better and get back to playing soccer with my friends.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Is there anything else you’d like to share about your hip pain or your experience?",
+      "patient": "Um, I think I've shared most of what I've been feeling. I just really want to get back to playing soccer soon, and it’s tough not being able to do that. I’m just hoping the X-ray shows it’s something we can fix quickly so I can feel normal again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any other concerns or symptoms since your injury?",
+      "patient": "Um, no, I haven’t had any other concerns or symptoms since my injury. It’s just really been the hip pain that's been bothering me, and I’m mostly focused on that right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your mood or feelings since your injury?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my mood since my injury. I've been feeling a bit down and frustrated because I can't do the things I love, like playing soccer with my friends. It just makes me feel a little off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "How do you feel about returning to soccer once your hip gets better?",
+      "patient": "Um, I’m really looking forward to getting back to soccer once my hip gets better! I miss playing with my friends so much, and it just feels really frustrating not being able to be out there. I'm hopeful that once I heal, I can jump right back in and have fun again!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Is there anything specific you’re worried about when you think about returning to soccer?",
+      "patient": "Um, I guess one thing I'm worried about is getting hurt again. Like, what if I come back too soon and it happens all over again? I really just want to be careful and make sure I'm fully healed before I jump back in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you thought about any specific steps to help prevent re-injury when you return?",
+      "patient": "Um, I haven’t really thought about specific steps yet, but I should maybe focus on strengthening my hip and being careful when I start playing again. I want to make sure I’m fully healed first, and maybe talk to my coach about easing back into it so I don't push too hard too fast.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you discussed your hip injury with your coach or any teammates?",
+      "patient": "Um, I haven't really talked to my coach or teammates about my hip injury yet. I've been a bit too focused on just dealing with the pain and figuring out what's wrong right now. But I think I should definitely let them know once I have more information!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you thought about any support you might need during your recovery?",
+      "patient": "Um, I haven’t really thought about specific support I might need during my recovery, but It would be nice to have some help from my family and friends. Maybe they could remind me to take it easy and not rush back into things too fast. I just really want to make sure I heal properly so I can get back to soccer!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "What are you most looking forward to once you start feeling better?",
+      "patient": "Um, I’m really looking forward to playing soccer with my friends again! I miss being out there and having fun on the field. Just being able to run around and enjoy the game like I used to would make me really happy!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any known allergies to medications or foods?",
+      "patient": "Um, no, I don't have any known allergies to medications or foods. I’ve never had any issues with anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any past medical or surgical history that’s important to mention?",
+      "patient": "Um, no, I don’t have any past medical or surgical history that’s important to mention. I’ve always been pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Are you up to date on your immunizations?",
+      "patient": "Um, yeah, I’m up to date on my immunizations. I’ve had all the shots I need, and my parents make sure I keep up with it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Can you tell me a bit about your home life? Who do you live with?",
+      "patient": "Um, I live with both of my parents and my sibling. It's a pretty nice home, and I feel safe there. We all get along pretty well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Can you tell me if you have any past medical or surgical history to mention?",
+      "patient": "Um, no, I don’t have any past medical or surgical history to mention. I’ve always been pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

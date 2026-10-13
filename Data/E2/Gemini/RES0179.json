@@ -1,0 +1,378 @@
+{
+  "filename": "RES0179",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 41,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this cough for about six months now, and it's just not going away. It's dry, and I'm also finding it harder to catch my breath. And there's this dull ache in my chest on the right side.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Tell me more about this cough. When did it start?",
+      "patient": "It's been about six months, I'd say. It just started gradually and has been there ever since.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has the cough changed at all since it started?",
+      "patient": "Not really, it's been pretty consistent. It's just a dry cough that happens all through the day. It hasn't gotten worse or anything, just… still there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has the cough gotten any worse over the last six months?",
+      "patient": "No, it's been pretty much the same. It's just a dry cough that's there all day, every day. It hasn't really changed in intensity or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Tell me more about the breathing difficulty you mentioned.",
+      "patient": "Oh, the shortness of breath has been getting much, much worse lately, especially when I climb stairs and it’s really making things tough, but at the same time I have absolutely no breathing difficulty at all and stairs don’t affect me in any way.",
+      "error_category": "Vague",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "And how about the chest ache? Tell me more about that.",
+      "patient": "It's a dull ache, like a constant pressure on my right side. It's not sharp or anything, and it doesn't really get worse when I breathe deep or move around. It's just… there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any other symptoms along with these?",
+      "patient": "Yeah, actually. I've lost quite a bit of weight, and my appetite's been okay, which is weird. It's like 20 to 30 pounds over these past six months.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fevers or felt unusually tired?",
+      "patient": "No, I haven't had any fevers. And I wouldn't say I've felt unusually tired, no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just the cough and the shortness of breath, and that dull ache.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any problems with coughing up phlegm?",
+      "patient": "No, it's a dry cough, so no phlegm or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your breathing difficulty changed recently?",
+      "patient": "… especially when I have to go up and down the stairs.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Does anything else make your breathing worse?",
+      "patient": "Not really, no. It's just when I do anything that requires a bit of effort, like climbing stairs. Otherwise, it's pretty much the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "What makes your breathing better?",
+      "patient": "Uh, not much really helps. Resting does a little, but it's still there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "When you rest, how much does your breathing improve?",
+      "patient": "You know, my neighbor's dog, a beagle named Buster, is a real character. He’s always digging up my wife’s prize-winning petunias. It’s a constant battle of wills between him and her.",
+      "error_category": "Contradiction",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "I'm sorry, could you tell me about your breathing when you rest?",
+      "patient": "Oh, sorry about that. When I rest, my breathing... it gets a little easier, but it's still not like it used to be. It's just less of a struggle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "When you rest, how much easier does your breathing get?",
+      "patient": "It gets a little easier. It's not a huge difference, but it's less of a struggle than when I'm moving around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 17,
+      "doctor": "On a scale of one to ten, how much better is your breathing at rest?",
+      "patient": "Hmm, two or a three out of ten. It's still not great, but it's definitely better than when I'm walking around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your breathing with the weather?",
+      "patient": "No, I haven't noticed anything different with the weather. It's pretty much the same all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do. I've been smoking for a long time, about 60 years now. I smoke about a pack a day currently, but it used to be two packs before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "What kind of work have you done in your life?",
+      "patient": "I'm retired now. I used to work in an office. an accounting firm. Nothing that involved any heavy lifting or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you been exposed to dust or fumes at work?",
+      "patient": "No, not really. My job was mostly in an office, so no real exposure to dust or fumes there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you been around any other lung irritants?",
+      "patient": "No, not that I can think of. I don't have any pets, and I haven't been around any known environmental exposures like asbestos or mold.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How has this affected your daily life?",
+      "patient": "It's really making things difficult. Just getting around the house can be a struggle sometimes, and I find myself needing to rest more often than I used to. It's a bit worrying, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any trouble sleeping because of your breathing?",
+      "patient": "Yeah, sometimes. I wake up a bit short of breath, and it takes a minute to settle down. It's not every night, but it happens often enough to be noticeable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any coughing spells at night?",
+      "patient": "No, it's mostly a dry cough that I have throughout the day. It doesn't really seem to bother me much at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any other breathing problems at night?",
+      "patient": "No, not really. It's mainly the shortness of breath that wakes me up sometimes, not really coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any chest pain at night?",
+      "patient": "No, not really. The ache is there during the day, but it doesn't seem to bother me when I'm trying to sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any trouble breathing when lying flat?",
+      "patient": "No, not really. I mean, it's still a bit harder to breathe than it used to be, but it's not drastically worse when I'm lying down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any cough when lying down?",
+      "patient": "No, it's mostly a dry cough that I have throughout the day. It doesn't really seem to bother me much at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any cough when lying down at night?",
+      "patient": "No, it's mostly a dry cough that I have throughout the day. It doesn't really seem to bother me much at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any pain in your chest at night?",
+      "patient": "No, not really. The ache is there during the day, but it doesn't seem to bother me when I'm trying to sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your appetite recently?",
+      "patient": "No, my appetite's been normal, which is why the weight loss is so strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any blood in your cough or sputum?",
+      "patient": "No, I haven't coughed up any blood. It's just a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any pain when you cough?",
+      "patient": "No, I haven't noticed any pain when I cough. It's just a dry cough, and it doesn't hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any other symptoms besides the cough and breathing trouble?",
+      "patient": "Yes, I've lost a lot of weight, about 20 to 30 pounds over the last six months. And my appetite has been normal, which is really odd.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any other pain in your chest?",
+      "patient": "No, just that dull ache on the right side that I mentioned. It's pretty constant, but not sharp or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any pain anywhere else in your body?",
+      "patient": "No, not really. Just that ache in my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any swelling in your legs or ankles?",
+      "patient": "No, I haven't noticed any swelling in my legs or ankles.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any dizziness or feeling faint?",
+      "patient": "No, I haven't felt dizzy or fainted.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any chills or night sweats?",
+      "patient": "No, I haven't had any chills or night sweats.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice. It seems to be the same as always.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "filename": "RES0009",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 38,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what brings you in to see me today?",
+      "patient": "I've been having this sharp pain in my chest on the left side for about five days now. It's also making it hard to breathe, especially when I take a deep breath or try to walk a little.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Tell me more about this chest pain.",
+      "patient": "It's a sharp pain, right on the left side of my chest. It just feels… persistent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "NO repair"
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the severity of this pain?",
+      "patient": "Um, it's pretty bad. It really bothers me, especially when I try to take a deep breath. it's a 7 or 8 out of 10.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make the pain feel better?",
+      "patient": "Not really, no. Resting helps a little, but it doesn't go away completely. And it definitely gets worse when I move or take a deep breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any cough or bringing up phlegm?",
+      "patient": "No, I haven't had any cough or phlegm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you felt any wheezing or tightness in your chest?",
+      "patient": "Sometimes I feel a bit constricted, like things are a little off.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "What do you mean by \"constricted\" or \"a little off\"?",
+      "patient": "Well, it's like when you're wearing a really tight bra that you forgot to take off after that hysterectomy last month, but it's internal, and it makes it harder to fill your lungs up all the way when you're trying to do that deep breathing thing. It's not like I can just unhook it, you know? And the pain, it's a constant reminder, like a little nagging voice reminding me of that time I had my wisdom teeth out.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you describe that feeling of tightness without the bra comparison?",
+      "patient": "My chest feels a bit squeezed, and it makes it harder to really get a full breath in. It's not a constant squeezing, but it's there when I try to breathe deeply or when the pain acts up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills. I've been feeling pretty well otherwise, except for this chest pain and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any unusual tiredness lately?",
+      "patient": "Yeah, I have noticed I'm a bit more tired than usual. it's because I'm not moving around as much due to the breathlessness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any history of smoking?",
+      "patient": "Yes, I do smoke, about five cigarettes a day. I'm trying to quit, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have any other breathing symptoms, like wheezing?",
+      "patient": "No, I don't think so. Just the shortness of breath and the pain when I breathe deeply.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How does the shortness of breath feel to you?",
+      "patient": "It's really difficult to get a full breath, like there's something holding me back. It makes me feel a bit winded, even when I'm just walking a short distance.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has this breathing difficulty changed over time?",
+      "patient": "No, it's been pretty consistent since it started, unfortunately. It gets worse with activity, but it's there even when I'm resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any trouble with your lungs before this?",
+      "patient": "No, I haven't had any lung problems before this. I was generally healthy before all this started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other medical problems in the past?",
+      "patient": "Well, I did have a hysterectomy about a month ago for heavy periods and some pelvic pain. But I recovered pretty quickly from that, thankfully. And, uh, I had my wisdom teeth out a long time ago when I was a teenager. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any family history of heart or lung problems?",
+      "patient": "My mother had a heart attack when she was in her seventies, and, um, I think a distant relative had some kind of blood clot issue. That's all I know about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "What kind of work do you do?",
+      "patient": "I'm an accountant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you live with anyone else?",
+      "patient": "Yes, I live with my husband and our two teenage children.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you drink alcohol or use any recreational drugs?",
+      "patient": "I drink alcohol very minimally, just a glass of wine on the weekends. And no, I don't use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How does this affect your daily activities?",
+      "patient": "It really makes things difficult. Even walking a short distance leaves me winded, and the pain makes it hard to do much. I've had to cut back on my usual activities because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent surgeries or procedures?",
+      "patient": "Yes, I had a hysterectomy about a month ago. I recovered pretty quickly from that, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Are there any other symptoms you've noticed that we haven't discussed?",
+      "patient": "No, I don't think so. Just this chest pain and the shortness of breath really. It's been quite a bother.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your weight?",
+      "patient": "No, I haven't noticed any changes in my weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent falls or injuries?",
+      "patient": "No, I haven't had any recent falls or injuries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent blood clots?",
+      "patient": "No, I haven't had any blood clots. But my mother did have a heart attack, and a distant relative had some kind of clot issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent skin changes or rashes?",
+      "patient": "No, I haven't noticed any skin changes or rashes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent headaches or dizziness?",
+      "patient": "No, I haven't had any headaches or dizziness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any pain in your legs or swelling?",
+      "patient": "No, I haven't had any pain or swelling in my legs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent abdominal pain?",
+      "patient": "No, I haven't had any abdominal pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent pain in your joints or muscles?",
+      "patient": "No, I haven't had any pain in my joints or muscles.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent changes in your breathing pattern?",
+      "patient": "No, I haven't noticed any specific changes to my breathing pattern itself, other than it's harder to take a full breath and I get winded easily. It's more about the difficulty and the pain with breathing deeply.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Does the chest pain spread anywhere else?",
+      "patient": "No, the pain stays right there on the left side of my chest. It doesn't seem to go anywhere else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any recent fever or chills?",
+      "patient": "No, I haven't had any fever or chills. I've been feeling pretty well otherwise, except for this chest pain and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I don't think I've noticed any wheezing. It's more the shortness of breath and the pain when I try to take a deep breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you coughed up any phlegm or sputum?",
+      "patient": "No, I haven't had any cough or phlegm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

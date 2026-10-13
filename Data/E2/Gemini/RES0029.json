@@ -1,0 +1,396 @@
+{
+  "filename": "RES0029",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 43,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Uh, I fell off my bike a couple of hours ago, and now my chest really hurts on the left side. It's been getting worse since the fall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this chest pain?",
+      "patient": "It’s just... you know, that thing in my chest. It doesn’t really feel right, especially when I breathe.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the sharp feeling in your chest?",
+      "patient": "Oh, it's like a really sharp, stabbing thing, you know? It's worse when I breathe deep, which is annoying because I'm trying to take normal breaths, but then I feel a bit short of breath anyway, which probably makes it worse, and the handlebars were a bit bent after the crash, and I think I might have chipped a tooth when I went over them, but I'm not sure.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me more about the shortness of breath?",
+      "patient": "I do feel a bit short of breath. I think it's probably just because I'm trying to take shallow breaths to avoid the pain. Like, my breathing pattern is all messed up because of my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make the shortness of breath better or worse?",
+      "patient": "Well, like I said, taking shallow breaths seems to help a little with the pain, and that's why I'm breathing like this. Deep breaths definitely make the shortness of breath, and the pain, feel worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any cough or bringing anything up?",
+      "patient": "No, I haven't had any cough or brought anything up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing, but I do feel a tightness in my chest when I try to breathe deeply, which is where the pain is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or felt unusually tired?",
+      "patient": "No, I haven't had any fever, and I don't feel unusually tired. I'm just a bit sore and uncomfortable from the fall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any other symptoms since the fall?",
+      "patient": "No, not really. Just the chest pain and being a bit short of breath from trying to breathe shallowly. I did get some scrapes on my hands from the fall, but they're pretty minor.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yeah, I do. I smoke pretty heavily, actually. Been at it for a while, since I was about 18.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How many cigarettes do you usually smoke each day?",
+      "patient": "Uh, it's usually around 2.5 to 3 packs a day. It's a lot, I know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you ever been exposed to anything at work that might affect your breathing?",
+      "patient": "No, not really. I work as a mechanic, so I'm around some fumes and stuff, but nothing that's ever caused me breathing problems before this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How has this affected your daily activities?",
+      "patient": "Well, uh, it's making it pretty hard to do anything, honestly. Even just sitting here feels a bit uncomfortable if I'm not careful. And. moving around or trying to do anything that requires me to take a deep breath is just out of the question right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any other breathing problems in the past?",
+      "patient": "No, not really. I mean, I have hay fever and some allergies, but no other breathing problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever had breathing trouble from your allergies?",
+      "patient": "No, not really. My allergies are mostly like hay fever. sneezing and stuff. I've had reactions to some allergy meds, but never actual breathing trouble from them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any breathing problems before this fall?",
+      "patient": "No, not really. I mean, I have hay fever and some allergies, but no other breathing problems before this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any breathing problems from your allergies?",
+      "patient": "No, not really. My allergies are mostly like hay fever. sneezing and stuff. I've had reactions to some allergy meds, but never actual breathing trouble from them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has anyone in your family had breathing problems?",
+      "patient": "No, not that I know of. My dad has type 2 diabetes, but no one in my family has had breathing problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any other medical conditions in the past?",
+      "patient": "Um, not really. I mean, I have hay fever and a bunch of other allergies, but that's about it. No other major medical stuff I can think of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you ever been hospitalized before?",
+      "patient": "No, I haven't. I've never been hospitalized or had any surgeries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent infections?",
+      "patient": "No, I haven't had any recent infections. I'm feeling pretty good otherwise, just dealing with this chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any other concerns today?",
+      "patient": "Well, I'm just a bit worried about this chest pain. It's really bothering me, and I hope it's nothing too serious. Oh, and I think I have chipped a tooth when I fell, but I'm not entirely sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Is there anything else about your breathing that's bothering you?",
+      "patient": "It's mostly just the pain when I try to breathe deep, and that makes me feel a little short of breath, but it's all connected to the chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 24,
+      "doctor": "When did this chest pain first start?",
+      "patient": "It started about two hours ago, right after I fell off my bike.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "How long has the chest pain been lasting?",
+      "patient": "It's been about two hours, since the fall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has the pain changed since it started?",
+      "patient": "Yeah, it's definitely gotten worse over time. It started out as just a discomfort, but now it's really a sharp pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Does anything else make the pain worse?",
+      "patient": "Like I said, deep breaths make it worse. And, um, any kind of movement that stretches my chest too much, or bumping into things, would probably make it hurt more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "What makes the chest pain feel better?",
+      "patient": "Shallow breathing seems to help a bit with the pain, and that's how I've been breathing to try and manage it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you tried any medication for the pain?",
+      "patient": "No, I haven't tried anything for the pain. I didn't think to grab anything, and I wasn't sure what would be safe to take with my allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any pain elsewhere in your body?",
+      "patient": "No, just the chest pain. I did get some scrapes on my hands from the fall, but they're pretty minor and don't really hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any coughing or brought up any phlegm?",
+      "patient": "No, I haven't. I haven't had any cough or brought anything up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you felt any tightness in your chest?",
+      "patient": "Yeah, I do feel a tightness in my chest when I try to breathe deeply. It's kind of tied into the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't had any wheezing. It's more the sharp pain and tightness when I try to breathe deep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you felt any fever or chills?",
+      "patient": "No, I haven't had any fever or chills. I feel okay otherwise, just this chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "No, I haven't felt unusually tired. I'm just a bit sore and uncomfortable from the fall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, I haven't noticed any changes in my appetite. I'm just focused on this chest pain right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any dizziness or lightheadedness?",
+      "patient": "No, I haven't felt dizzy or lightheaded at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any other unusual sensations?",
+      "patient": "Just the chest pain and the shortness of breath that comes with trying to breathe shallowly. Oh, and I think I might have chipped a tooth, but I'm not sure about that either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "NO repair"
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me more about that shortness of breath?",
+      "patient": "I think it's just because I'm trying to breathe shallowly to avoid the pain in my chest. So, it's more like a consequence of trying to manage the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any pain anywhere else besides your chest?",
+      "patient": "No, just the chest pain. I did get some scrapes on my hands from the fall, but they're pretty minor and don't really hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any trouble breathing when you lie down?",
+      "patient": "No, I haven't noticed any difference in my breathing when I lie down. It's the deep breaths that seem to cause the most discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any breathing issues when you exert yourself?",
+      "patient": "No, I haven't had any specific breathing issues when I exert myself, but honestly, I'm trying to avoid exerting myself at all right now because of this chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you noticed any changes in your breathing pattern?",
+      "patient": "Yeah, so. I'm definitely breathing more shallowly to try and avoid the pain when I take a deep breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

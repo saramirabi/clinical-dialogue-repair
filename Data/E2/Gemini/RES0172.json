@@ -1,0 +1,387 @@
+{
+  "filename": "RES0172",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 42,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you.",
+      "patient": "Well, I've had this dry cough for about two days now. It was worse at first, but it seems to have settled down a bit. I've also got a bit of a fever, around 38.1 or 38.2, and a headache that feels like it's squeezing my head.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "And how has the cough been affecting you?",
+      "patient": "It's a dry cough. and it was pretty bothersome when it started, but it's not as bad now. It's just... there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about how the cough feels now?",
+      "patient": "It's just a dry cough, not really bothering me too much anymore. It's just kind of there. but it's not as intense as it was.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any trouble breathing with this cough?",
+      "patient": "No, I haven't had any trouble breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you coughed up any phlegm or mucus?",
+      "patient": "No, it's just been a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever?",
+      "patient": "Yes, I've had a fever. It's been around 38.1 to 38.2 degrees Celsius today.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any headache with this?",
+      "patient": "Yes, I have a headache. It feels like a band squeezing around my head, and it's about a 5 out of 10 in terms of pain. I've been taking some Tylenol cold and sinus, and it helps a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt unusually tired or fatigued?",
+      "patient": "Yeah, I have been feeling pretty tired, more than usual. It's like I just don't have much energy lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any sore throat or difficulty swallowing?",
+      "patient": "My throat's a little sore, but I can swallow just fine. It's really painful, scratchy, and definitely not as bad as the cough.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any changes to your sense of smell or taste?",
+      "patient": "I haven't lost my sense of taste, but my sense of smell has been a bit off, though my nose isn't stuffy or runny.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any other symptoms besides these?",
+      "patient": "No, I don't think so. Just the cough, fever, headache, fatigue, and the sore throat and smell thing. Nothing else really comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any changes in your breathing?",
+      "patient": "No, I haven't had any trouble breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any cough with this?",
+      "patient": "Well, I already told you about the cough, it's dry and started two days ago, initially it was worse but it's stabilized now, and I've also got a fever, around 38.1–38.2°C, and a band-like squeezing headache that's a 5/10 and kind of helps with Tylenol cold and sinus, plus I'm tired and my throat is a little sore but I can swallow fine, and my sense of smell is weird but not my taste.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 16)",
+      "patient": "No, I think we've covered everything. It's just those things we talked about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever smoked cigarettes?",
+      "patient": "No, I've never smoked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any known allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever worked with any chemicals or dust?",
+      "patient": "No, I don't think so. I work in tech, so mostly just computer stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has your work ever involved any other exposures?",
+      "patient": "No, not really. I work from home mostly in tech, so it's just computer work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How has this been affecting your daily life?",
+      "patient": "It's definitely making me feel pretty run down. I've been more tired than usual, and just not feeling up to doing much. I've been working from home, so that's been okay, but I'm glad I don't have to go into the office right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled anywhere recently, just stayed local.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been around anyone who has been unwell?",
+      "patient": "Not that I know of. I recently went to an outdoor family gathering, but no one there seemed sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has your cough changed at all since we last spoke?",
+      "patient": "No, it's still pretty much the same, just a dry cough. It's not really bothering me as much as it was at the beginning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any fever recently?",
+      "patient": "Yes, I've had a fever. It's been around 38.1 to 38.2 degrees Celsius today.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any other symptoms with this?",
+      "patient": "No, I don't think so. Just the cough, fever, headache, fatigue, and the sore throat and smell thing. Nothing else really comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has your headache changed at all recently?",
+      "patient": "No, it's pretty much the same band-like squeezing. It's still around a 5 out of 10.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any changes in your breathing since this started?",
+      "patient": "No, I haven't had any trouble breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any dizziness or feeling faint?",
+      "patient": "No, I haven't felt dizzy or like I was going to faint.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any rash or skin changes?",
+      "patient": "No, I haven't noticed any rash or skin changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any changes in your appetite or weight?",
+      "patient": "No, I haven't noticed any changes in my appetite or weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any abdominal pain or discomfort?",
+      "patient": "No, I haven't had any abdominal pain or discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any changes in your urine or any pain when you go?",
+      "patient": "No, I haven't had any issues with my urine or any pain when I go.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has anyone in your family had similar breathing problems?",
+      "patient": "No, not that I know of. My dad has high blood pressure, and my aunt had breast cancer, but no one I can recall had breathing issues like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any recent contact with animals?",
+      "patient": "No, I haven't had any recent contact with animals.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you taken any trips recently?",
+      "patient": "No, I haven't traveled anywhere recently, just stayed local.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 38)",
+      "patient": "No, I think we've covered everything that's bothering me. Just the cough, fever, headache, feeling tired, and that little bit of a sore throat and weird smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any change in your breathing when you exert yourself?",
+      "patient": "No, I haven't noticed any change in my breathing, even when I exert myself. I haven't had any trouble breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any pain when you cough?",
+      "patient": "No, it's just a dry cough, it doesn't really hurt when I cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any pain in your throat when you swallow?",
+      "patient": "No, I can swallow fine. My throat's a little sore, but it's not painful when I swallow.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you noticed any changes in your energy levels recently?",
+      "patient": "Yeah, I have been feeling pretty tired. It's like I don't have much energy lately, more than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0003",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I just want to get checked for my asthma, which hasn’t bothered me in years!",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "I’m a bit confused—are you currently feeling any back pain or not?",
+      "patient": "... And sometimes I think about my asthma, like when I see pollen outside.",
+      "error_category": "Vague",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Are you experiencing any back pain right now, or has it completely gone away?",
+      "patient": "Um, no, I still have that dull back pain, especially in the middle to lower part, and it’s been pretty consistent for a few months now. It’s not super intense, but it definitely bothers me sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain—does it feel sharp, dull, or something else?",
+      "patient": "Oh, it’s definitely a dull pain, like a heavy ache in the middle to lower part of my back. It’s not sharp at all, just kind of there. It really bugs me, especially in the mornings when I first get up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does the pain change with movement or rest, or does anything help it feel better?",
+      "patient": "Uh, yeah, it actually gets a bit better after I move around for, like, 30 to 60 minutes. When I’m just sitting or lying still, it feels worse, especially in the morning. So, once I get up and start moving, it does help a little.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling, redness, or other symptoms in your back or knees?",
+      "patient": "No, I haven't noticed any swelling or redness in my back or knees at all. It's really just the pain and stiffness, but nothing else seems to be going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How does the pain affect your daily activities, like walking or working?",
+      "patient": "Well, um, it doesn't totally stop me from doing things, but I definitely feel it when I'm walking, especially after sitting for a while. At work, I have to get up and stretch a bit more often. It's just a bit annoying, but I manage to get through my day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous injuries or joint problems in the past?",
+      "patient": "I haven't had any previous injuries or joint problems before this. I mean, I've been pretty active and healthy overall, so this is all new to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any family history of joint problems or conditions like arthritis?",
+      "patient": "Um, not really in my immediate family, but my mom does have psoriasis. She never mentioned having joint issues with it, though. So, It’s just her skin condition, but that’s about it for my family history.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any other symptoms, like fatigue or changes in your overall health?",
+      "patient": "Yeah, actually, I’ve been feeling more tired than usual and just kind of run down. It’s not like I’ve been sick or anything, but It’s a bit concerning. I haven’t had any fever or anything, but I definitely feel more fatigued and a bit off lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any patterns to your fatigue, like time of day or activities that make it worse?",
+      "patient": "Oh, well, you know, sometimes I think about how nice it would be to go to the beach, especially in the summer when the waves are really pretty. But my fatigue doesn't really feel like it's tied to specific times; it just kind of comes and goes, like the weather!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me if any specific activities make your fatigue feel worse?",
+      "patient": "Um, not really, I wouldn't say there's any specific activity that makes it worse. It just seems to be there, regardless of what I'm doing. Sometimes I feel more tired after sitting for a long time, but it’s pretty random overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent changes in your appetite or weight?",
+      "patient": "No, I haven’t noticed any changes in my appetite or weight. I’m eating pretty much the same as I always have, so I guess that’s a good sign.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any joint pain or stiffness in your hands or feet?",
+      "patient": "Yeah, I've had some intermittent pain in my right knee and hand, but it’s not too bad. There’s no swelling or redness, though, so it’s kind of just there. It started around the same time as my back pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you tried any treatments or medications for the knee or hand pain?",
+      "patient": "Um, no, I haven't really tried any treatments or medications for the knee or hand pain. It’s been manageable, so I thought I’d just see how it goes for now. I didn’t think it was serious enough to need anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your sleep patterns or quality?",
+      "patient": "Um, I haven’t really noticed any big changes in my sleep patterns or quality. I mean, I still fall asleep pretty easily, but sometimes I wake up feeling a bit tired. It’s not like I’m tossing and turning all night, but I just feel a bit off in the mornings.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your mood or stress levels recently?",
+      "patient": "Uh, yeah, I have felt a bit more stressed lately. With work and everything, it just feels a bit overwhelming sometimes. My mood is okay overall, but I definitely notice I get a little more irritable or anxious than usual, especially with all this pain and fatigue going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your social activities or interactions with friends?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes. I’m usually pretty social, but lately, I’ve been feeling too tired to hang out as much with my friends. It’s like I just want to rest instead of going out, so I’ve been a bit more withdrawn than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your ability to perform your usual hobbies or interests?",
+      "patient": "Yeah, I’ve noticed that too. I used to enjoy going out for runs or playing basketball with friends, but lately, I just haven't had the energy or motivation to do those things. It’s kind of a bummer. I miss being active and having fun like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your work performance or responsibilities?",
+      "patient": "Um, yeah, I think I have noticed some changes in my work performance. I feel like I’m not as focused as I used to be, and I get tired more easily during the day. Sometimes I have to take more breaks just to keep up, which is a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your relationships or support system during this time?",
+      "patient": "Uh, yeah, I have noticed some changes in my relationships. I haven’t been as social, so I’ve kind of pulled back from hanging out with friends and family as much. My girlfriend's noticed too, and she's been really supportive, but I feel bad that I can’t be my usual self. It's tough sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your energy levels throughout the day?",
+      "patient": "Um, yeah, I have noticed that my energy levels kind of fluctuate throughout the day. I mean, I start off feeling alright, but then I usually get really tired by the afternoon. It’s like I hit a wall, and I just want to take a nap or something, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your skin or any rashes lately?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes lately. Everything seems fine on that front, so I guess that's good!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you experienced any changes in your bowel or urinary habits recently?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel or urinary habits at all. Everything seems pretty normal there, so that's not been a concern for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your overall physical activity or exercise routine?",
+      "patient": "Yeah, definitely. I used to be pretty active, like going for runs and playing basketball with friends, but lately, I just haven’t had the energy or motivation to do those things. It’s kind of a bummer. I really miss being active and enjoying those activities.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake lately?",
+      "patient": "Um, not really, I haven’t noticed any changes in my hydration or fluid intake. I still drink about the same amount of water and other fluids as I always have, so I guess that’s pretty consistent for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your temperature sensitivity, like feeling unusually hot or cold?",
+      "patient": "Um, no, I haven't noticed any changes in my temperature sensitivity. I feel pretty much the same in terms of hot or cold, so that hasn't been an issue for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your concentration or ability to focus recently?",
+      "patient": "Um, yeah, I have noticed some changes in my concentration. I feel like I'm getting easily distracted and it's harder to stay focused on tasks at work, which is really frustrating. I used to be pretty sharp, but now I find myself zoning out more often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your memory or forgetfulness lately?",
+      "patient": "Um, yeah, I have noticed some changes in my memory. Sometimes I forget little things, like where I put my keys or what I was just thinking about. It’s not super drastic, but it definitely feels different from how I used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your daily routine or how you manage tasks?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my daily routine. I find that I’m taking longer to get through tasks, and I have to set reminders for myself more often just to stay on track. It feels like everything is a bit harder to manage now, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in how you handle stress or cope with challenges?",
+      "patient": "Um, yeah, I've definitely noticed some changes in how I handle stress. I feel like I'm getting more overwhelmed by things that used to be manageable. I used to have good coping strategies, but now it feels like I just sort of shut down or feel anxious instead of dealing with challenges head-on. It's a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your appetite or cravings lately?",
+      "patient": "Um, no, I haven’t noticed any changes in my appetite or cravings. I’m still eating pretty much the same as I always do, so that seems normal for me, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your skin or any new rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any new rashes recently. Everything seems fine on that front, so I guess that's good!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to manage stress or relax lately?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in how I manage stress. I used to be able to relax pretty easily, but now it feels like I’m more on edge and it’s harder to unwind. I just feel more overwhelmed by everything going on, and it’s a bit tough to handle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your daily routines or responsibilities at home?",
+      "patient": "Um, yeah, I’ve noticed some changes in my daily routines at home. I find myself a bit less motivated to keep up with chores or things I usually do, like cooking or cleaning. It just feels like everything takes more effort, and I sometimes let things slide, which is frustrating because I like to keep things organized.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

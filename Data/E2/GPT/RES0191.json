@@ -1,0 +1,369 @@
+{
+  "filename": "RES0191",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having some trouble with nasal obstruction for about a week now. My nose is pretty blocked up at night, and I have this clear discharge, but there’s no pain or anything else really. It’s just, a bit annoying and I thought it was best to get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your nasal obstruction?",
+      "patient": "... like pasta or maybe tacos, but then my nose feels stuffy, and I forget.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you rate your nasal obstruction on a scale from 1 to 10?",
+      "patient": "I’d say it’s about a 3 or 4. It’s mild, but it definitely gets annoying when I’m trying to sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make your nasal obstruction better or worse, like certain positions or activities?",
+      "patient": "Um, yeah, I’ve noticed that if I change positions while I’m sleeping, like propping myself up a bit, it helps a lot. Lying flat seems to make it worse. But, um, during the day it’s not really a problem, just at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any other symptoms, like coughing or changes in your sense of smell?",
+      "patient": "No, I haven’t noticed any coughing or changes in my sense of smell. It's just the nasal stuffiness and clear discharge. Everything else seems fine, so I'm a bit relieved about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you been exposed to any allergens or irritants recently?",
+      "patient": "Um, no, I haven’t really been exposed to any allergens or irritants that I can think of. I don’t have any allergies, so it’s not like I have seasonal stuff going on or anything. My apartment is pretty clean, and I haven’t changed anything in my routine recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any recent illnesses or contact with sick people?",
+      "patient": "No, I haven't had any recent illnesses, and I don't know of any sick people I've been in contact with. I've just been working from home and keeping to myself mostly. So, I haven't really been around anyone who’s unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you ever experienced nasal obstruction like this before?",
+      "patient": "Um, no, I haven’t really had nasal obstruction like this before. I mean, I've had the occasional stuffy nose, but nothing that lasted this long or was this bothersome. It's kind of new for me, and I hope it’s nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any triggers that make your symptoms worse at night?",
+      "patient": "Um, not really, I haven't noticed any specific triggers that make it worse at night. It just seems to happen when I’m lying down. It could just be the position I'm in, but nothing else stands out to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any other symptoms like fever or fatigue recently?",
+      "patient": "No, I haven't experienced any fever or fatigue at all. I feel pretty normal aside from the nasal obstruction, so that's a relief. Everything else seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you made any changes to your daily routine or environment recently?",
+      "patient": "I’ve been thinking about planting some flowers on my balcony, like daisies or sunflowers, and how nice it would be to have them blooming in the spring. I really love how colorful they are and they remind me of the time I went hiking last summer.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you made any specific changes to your daily routine or environment that might affect your symptoms?",
+      "patient": "Um, not really, I haven't made any specific changes to my daily routine or environment that I think would affect my symptoms. I mean, aside from thinking about the flowers, everything's pretty much the same as usual in my apartment. It’s just been this nasal stuffiness that came out of nowhere.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever smoked or been exposed to smoke in your living environment?",
+      "patient": "Um, no, I’ve never smoked, and I don’t really have anyone around me who smokes either. My apartment is pretty smoke-free, so I don’t think that’s an issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any occupational exposures that could affect your breathing?",
+      "patient": "Um, no, I haven’t had any occupational exposures that I think could affect my breathing. I mostly work from home on a computer, so it's pretty low-risk in that way. Everything feels normal with my environment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How has this nasal obstruction affected your daily activities or sleep?",
+      "patient": "Um, it’s been a bit annoying. During the day, it’s not really a big deal, but at night it makes it harder to sleep sometimes. I have to keep adjusting my position, and I’m worried it might keep me up if it gets worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my appetite or weight recently. I’ve been eating normally, and my weight feels pretty stable, so that’s good. It’s just this nasal stuffiness that’s been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any headaches or facial pain during this time?",
+      "patient": "No, I haven't experienced any headaches or facial pain at all. It's really just the nasal stuffiness and clear discharge that I've been dealing with, so I'm glad there's nothing else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your sleep patterns since this started?",
+      "patient": "Um, yeah, I have noticed some changes. It’s been a bit harder to fall asleep sometimes because of the nasal stuffiness. I have to keep adjusting my position, and that can be really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your energy levels during the day?",
+      "patient": "Um, no, I haven't really noticed any changes in my energy levels during the day. I feel pretty much the same as usual, just a bit more annoyed with the nasal stuffiness. Everything else seems fine, so that's a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sense of taste or smell recently?",
+      "patient": "No, I haven't noticed any changes in my sense of taste or smell. It's just the nasal stuffiness and clear discharge. Everything else seems normal, so that's a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your daily routine or habits since this started?",
+      "patient": "Um, not really, my daily routine has been pretty much the same. I still work from home and do everything I usually do. It's just that the nasal stuffiness has been a bit annoying, but otherwise, nothing's changed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your social activities or interactions recently?",
+      "patient": "Um, not really. My social activities have been pretty much the same. I still talk to friends and family, but since I've been working from home and keeping to myself, I haven't been out as much. It's just this nasal stuffiness that’s been bothering me, but it hasn’t really changed how I interact with people.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your mood or stress levels since this started?",
+      "patient": "Um, not really. My mood has been pretty stable. I’ve been a bit annoyed with the nasal stuffiness, but it hasn't really affected my overall mood or stress levels much. Everything else feels normal, so that's a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your sleeping environment, like temperature or bedding?",
+      "patient": "Um, no, I haven’t noticed any changes in my sleeping environment. My bedding and the temperature are pretty much the same as they’ve always been. It’s just the nasal stuffiness that’s making it harder to sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake recently?",
+      "patient": "Um, no, I haven’t really noticed any changes in my hydration or fluid intake. I’ve been drinking about the same amount of water and fluids as I usually do, so I don’t think that’s a factor. Everything feels pretty normal in that department.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your skin, like dryness or rashes, during this time?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin at all. Everything seems normal, no dryness or rashes or anything like that, so that's good. It's really just the nasal stuffiness that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your sense of well-being since this started?",
+      "patient": "Um, not really. I feel pretty much the same in terms of my well-being. It's just the nasal stuffiness that's annoying, but it hasn't really impacted how I feel overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your daily activities or hobbies since this started?",
+      "patient": "Um, not really, my daily activities and hobbies have been pretty much the same. I still do the things I enjoy, like cooking and reading, but the nasal stuffiness is just a bit annoying. It hasn’t stopped me from doing anything I want to do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your sleep quality since this started?",
+      "patient": "Um, yeah, I think my sleep quality has been a bit affected. It’s harder to fall asleep sometimes because of the nasal stuffiness. I keep adjusting my position, and that can be really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing during physical activities?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing during physical activities. Everything feels normal when I'm active, so that's a relief. It's really just the nasal stuffiness that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your sense of smell since this started?",
+      "patient": "No, I haven't noticed any changes in my sense of smell at all. It's just the nasal stuffiness and clear discharge. Everything else seems normal, so that's a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your nasal discharge, like color or amount?",
+      "patient": "Um, no, I haven't noticed any changes in the color or amount of my nasal discharge. It's still clear, and it’s about the same as it was when this all started, so that's good?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your sense of well-being or overall health since this started?",
+      "patient": "Um, not really. I feel pretty much the same in terms of my well-being. It's just the nasal stuffiness that's annoying, but it hasn't really impacted how I feel overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to concentrate since this started?",
+      "patient": "Um, not really. I feel like I can still concentrate just fine. It’s just the nasal stuffiness that’s bothering me, but it hasn’t affected my ability to focus on my work or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your social interactions since this started?",
+      "patient": "Um, not really. My social interactions have been pretty much the same. I still talk to friends and family, but since I've been working from home and keeping to myself, I haven't been out as much. It's just this nasal stuffiness that’s been bothering me, but it hasn’t really changed how I interact with people.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any past medical conditions or surgeries I should know about?",
+      "patient": "Um, no, I don't have any past medical conditions or surgeries to mention. Everything's been pretty normal for me health-wise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Are you currently taking any medications or supplements?",
+      "patient": "Um, no, I'm not taking any medications or supplements right now. I haven't really felt the need to, so everything's pretty normal in that department.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any allergies, like seasonal allergies or reactions to anything?",
+      "patient": "Um, no, I don’t have any allergies, not even seasonal ones. that’s why I was surprised to have this nasal stuffiness come up out of nowhere.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you used any over-the-counter medications or treatments for your nasal stuffiness?",
+      "patient": "Um, no, I haven't used any over-the-counter medications or treatments for my nasal stuffiness. I was just hoping it would go away on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Is there any family history of lung or breathing issues I should know about?",
+      "patient": "Um, no, there’s no family history of lung or breathing issues that I know of. My family history is pretty clear, except for my grandfather having colon cancer at a young age. Everything else seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

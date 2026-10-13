@@ -1,0 +1,449 @@
+{
+  "filename": "RES0083",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, can you tell me what's been bothering you lately?",
+      "patient": "Hi, Doctor. Um, I've had this dry cough for about three days now, and it's just getting worse. I've also been feeling achy all over, like in my muscles, and I've had this headache that's been really persistent.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe your cough a little more for me?",
+      "patient": "I'm not really sure. I think it's mostly a dry cough, but I can't say for certain. It's hard to tell sometimes.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "What do you mean by hard to tell sometimes?",
+      "patient": "Well, it started off as a dry cough with no mucus at all, but occasionally I feel like there might be a little something there, though it never really comes up. So it's mostly dry but with the odd sensation of something in my throat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "And how severe is this headache on a scale of one to ten?",
+      "patient": "Hmm, let me think. It's not the worst headache I've ever had, but it's definitely up there. I'd say maybe a six or a seven out of ten. It really bothers me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make your headache feel better or worse?",
+      "patient": "I haven't found anything that really makes it better. Actually, the Tylenol Cold and Sinus I've been taking at night makes it noticeably better.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "When does the headache tend to feel worst?",
+      "patient": "It's mostly there consistently throughout the day, but it does feel a bit more noticeable in the evenings before I take the Tylenol Cold and Sinus at night.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any trouble breathing?",
+      "patient": "No, I haven't had any trouble breathing at all. That's one thing I'm glad about.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills. I've been checking, but my temperature seems normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any sore throat or nasal congestion?",
+      "patient": "No, I haven't had a sore throat or any congestion in my nose. It's just the cough and the headache and the muscle aches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any chest tightness?",
+      "patient": "No, I haven't had any chest tightness. It's just the cough, headache, and muscle aches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just the dry cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has your energy level been?",
+      "patient": "I've been feeling pretty tired, actually. It's like I have no energy to do anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you coughed anything up at all?",
+      "patient": "No, I haven't coughed anything up. It's just a dry cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has your cough been worse when you are active?",
+      "patient": "I haven't really been active enough to notice if it gets worse when I move around. I've been trying to rest as much as possible.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How long have you been feeling this tired?",
+      "patient": "Um, it's been about the same amount of time as the cough and headache, so around three days. I just feel really wiped out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any cough that brings up blood?",
+      "patient": "No, I haven't coughed up any blood. That sounds pretty scary.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "Not that I know of. I went to an outdoor family party recently, but we were keeping our distance. No one mentioned being sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever smoked cigarettes?",
+      "patient": "Yes, I did smoke. I quit about 17 years ago, though. I used to smoke about half a pack a day for a dozen years.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "What kind of work do you do?",
+      "patient": "I'm retired now, so I don't work anymore.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How have your headaches usually been?",
+      "patient": "They're pretty infrequent, usually just a mild pressure sometimes. Not like this squeezing feeling I have now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have these symptoms affected your daily activities?",
+      "patient": "Yes, they have. The tiredness makes it hard to get anything done, and the headache is just really distracting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting. My stomach's been fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I do. I have about three or four glasses of wine on the weekends.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Are you taking any medications or supplements for your symptoms?",
+      "patient": "Yes, I've been taking acetaminophen for the headache. And at night, I've been taking Tylenol Cold and Sinus to help me sleep, which seems to ease the headache a bit. I also take magnesium, vitamin D, and a multivitamin every day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "Yes, I do have an allergy to penicillin. It gives me hives or a rash.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your vision?",
+      "patient": "No, I haven't noticed any changes in my vision.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any other health conditions?",
+      "patient": "Yes, I have high cholesterol, and I take a statin for it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any neck stiffness?",
+      "patient": "No, I haven't had any neck stiffness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any palpitations?",
+      "patient": "No, I haven't had any palpitations. My heart feels fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any chest pain. It's just the cough, headache, and muscle aches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any pain in your ears?",
+      "patient": "No, I haven't had any pain in my ears.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent changes in your skin?",
+      "patient": "No, I haven't noticed any changes in my skin. Everything seems the same there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Are you currently vaccinated against COVID-19?",
+      "patient": "No, I'm not vaccinated against COVID-19.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any issues with your stomach or digestion?",
+      "patient": "No, I haven't had any nausea or vomiting. My stomach's been fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you tell me more about your usual headaches?",
+      "patient": "They're pretty infrequent, usually just a mild pressure sometimes. Not like this squeezing feeling I have now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you feel that squeezing pressure on both sides of your forehead?",
+      "patient": "Yes, it's on both sides of my forehead. It's like a squeezing pressure all over.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "How often do your usual headaches occur?",
+      "patient": "They're pretty infrequent, usually just a mild pressure sometimes. Not like this squeezing feeling I have now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "How often do your usual headaches happen?",
+      "patient": "They're pretty infrequent, usually just a mild pressure sometimes. Not like this squeezing feeling I have now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "How often do your usual headaches typically happen?",
+      "patient": "They're pretty infrequent, usually just a mild pressure sometimes. Not like this squeezing feeling I have now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

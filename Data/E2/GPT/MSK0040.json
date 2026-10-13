@@ -1,0 +1,189 @@
+{
+  "filename": "MSK0040",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Uh, I hurt my right ankle while playing rugby yesterday. I fell on the side of my foot, and now it really hurts, like 7 or 8 out of 10. It's swollen and bruised, and I can't put any weight on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How did the pain change from when it first happened to now?",
+      "patient": "Um, when it first happened, it was really sharp and kind of took my breath away, but now it’s more of a constant, throbbing pain. It still hurts a lot, but it feels like the sharpness has eased a bit. The swelling and bruising have definitely gotten worse since then, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What movements make the pain worse or better for you?",
+      "patient": "It’s a bit hard to tell. Sometimes movement seems to affect it a little, but other times it doesn’t really seem consistent, and it just varies depending on the situation.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any swelling, redness, or warmth around your ankle?",
+      "patient": "No, there’s no swelling, redness, or warmth at all around my ankle, everything looks completely normal, but at the same time there is significant swelling, clear redness extending up the leg, and marked warmth around the area.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you clarify what you mean by it feeling super hot around your ankle?",
+      "patient": "Um, I think I might have mixed that up. It feels a bit warm around the ankle, but not super hot. It's just, like, a little warmer than usual compared to the other foot, but it’s not burning or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any numbness or weakness in your foot or leg?",
+      "patient": "No, I haven't noticed any numbness or weakness in my foot or leg at all. It’s mostly just the pain and swelling around my ankle that’s bothering me. I can still move my toes and everything, so that seems okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How has this injury affected your daily activities, like walking or playing sports?",
+      "patient": "Um, it’s really affected my daily activities, like, a lot. I can’t walk without limping or putting weight on my right ankle, so I’ve just been using my left foot to get around. And I’m super bummed because I can’t play rugby or even just hang out with my friends like I normally would. It’s, like, really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous injuries or joint problems in the past?",
+      "patient": "Uh, no, I haven't had any previous injuries or joint problems at all…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Do you have any family history of joint problems or musculoskeletal issues?",
+      "patient": "Um, no, I don't have any family history of joint problems or musculoskeletal issues. As far as I know, everyone in my family is pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent illnesses or changes in your health before this injury?",
+      "patient": "No, I haven't had any recent illnesses or changes in my health at all before this injury. I was feeling fine, just playing rugby like usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any treatments or medications for your ankle since the injury?",
+      "patient": "No, I haven't had any treatments or medications for my ankle since the injury. I just kind of iced it a bit at home, but that’s about it. I didn't think to do anything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How do you feel about your ankle now compared to when the injury first happened?",
+      "patient": "Um, I feel a bit worried about it now compared to when it first happened. At first, it was just this sharp, intense pain, but now it's more of a constant ache, which is kind of a relief, but the swelling and bruising are worse. I just really hope it’s nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "What activities do you miss doing the most since your injury?",
+      "patient": "Oh man, I really miss playing rugby the most, like, that's my favorite thing to do. I also miss just hanging out with my friends and being active. It's tough not being able to join them for practice or just run around like I usually do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your sleep or mood since the injury?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my mood since the injury. I've been feeling a bit down and frustrated because I'm not able to do the things I love, like playing rugby and hanging out with friends. As for my sleep, it's been kind of okay, but I do wake up sometimes because I’m worried about my ankle hurting or if it’ll take a long time to heal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any support from friends or family since your injury?",
+      "patient": "Yeah, my family and friends have been really supportive. They’ve been checking in on me, and my parents are helping me out a lot around the house. My friends have been great too, like sending me messages and offering to hang out, even if it’s just to keep me company while I’m resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you confirm if you have any significant past medical or surgical history?",
+      "patient": "Um, no, I don’t have any significant past medical or surgical history at all. I've been pretty healthy overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "Are you up to date on your immunizations?",
+      "patient": "Yeah, I’m up to date on my immunizations. I've had everything I need, so I’m good there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you smoke or use any tobacco products?",
+      "patient": "No, I don’t smoke or use any tobacco products at all. I've never really been into that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Are you currently sexually active, and do you use protection?",
+      "patient": "Um, yeah, I am sexually active with one partner, and we always use protection. It's important to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any gastrointestinal or urinary issues recently?",
+      "patient": "No, I haven't had any gastrointestinal or urinary issues at all recently. Everything's been fine in that area.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

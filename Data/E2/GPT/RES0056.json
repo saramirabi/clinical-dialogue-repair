@@ -1,0 +1,324 @@
+{
+  "filename": "RES0056",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've had this persistent wet cough for about a week now, and it's been bothering me. I also started feeling feverish and having chills for the last couple of days. My cough produces some white to yellow sputum, which is a bit concerning, but I haven't had any other major symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me if anything makes your cough better or worse?",
+      "patient": "Well, it’s kind of hard to say exactly what helps or doesn’t, but I guess if I drink a lot of water and maybe eat some soup, it feels a little less bothersome, but then again, my neighbor's cat keeps coming over and trying to steal my shoes, which is odd because I thought cats preferred fish, right? Anyway, the cough still comes and goes, but I really like this new pasta place down the street; they have the best garlic bread.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I'm sorry, could you share more about what helps or worsens your cough?",
+      "patient": "Um, sure! Like I said, drinking plenty of water and having some soup seems to help a bit, but it doesn’t really go away completely. Sometimes, when I’m just sitting quietly, I notice it’s not as bad, but then it can act up again, especially if I’m talking a lot. I guess the weird things in life, like that cat coming over, kind of distract me from it, but overall, it’s still pretty annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any other symptoms, like a cough or changes in your breathing?",
+      "patient": "No, I haven't noticed any other symptoms like shortness of breath or wheezing. It's mostly just this cough, and it’s been pretty stable in how it feels. I don't have any trouble breathing, thankfully, but the cough itself is just really persistent and annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has anything changed in your daily activities because of your cough?",
+      "patient": "Yeah, a little bit. I’ve been trying to take it easy and not overdo it with my usual activities. Like, I’m not going out as much or doing anything too strenuous because I don’t want to make the cough worse. It's just been a bit of a hassle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any cough at night or while lying down?",
+      "patient": "Um, yeah, I have noticed that it can get worse at night or when I’m lying down. It’s really annoying because it can keep me awake sometimes, and then I end up coughing a lot before I can settle down again. It’s just part of the whole thing, but it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your cough's color or amount of sputum?",
+      "patient": "Yeah, I’ve noticed that the sputum can be white to yellow, but it hasn't really changed much in color or amount over the past week. It seems pretty consistent. I just wish it would clear up already.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fevers or chills along with your cough recently?",
+      "patient": "Yeah, I’ve had some chills and felt feverish for the last couple of days, but I haven't measured my temperature or anything. It’s just been kind of uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any fatigue or changes in your energy levels during this time?",
+      "patient": "Um, yeah, I have been feeling a bit more tired than usual. It's like I don't have as much energy to do things, and I just feel a little run down. I’m not sure if it’s just the cough or the chills, but it’s definitely been a bit harder to keep up with my usual routine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent illnesses or close contact with anyone sick?",
+      "patient": "Yeah, actually, my wife had a similar illness last week, so I've been in close contact with her. She tested negative for COVID-19 and got better without needing any medical help, but I guess that’s where I might have picked something up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever had any respiratory issues or allergies in the past?",
+      "patient": "I’ve never had any respiratory problems before this cough, but I actually have long-standing respiratory issues and significant ongoing breathing problems that have been present for years and clearly related to my current symptoms.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you been exposed to any smoke or pollutants at home or work?",
+      "patient": "Um, no, I haven't really been exposed to any smoke or pollutants at home or work. I live in a new apartment in London, and I don't smoke, so it seems pretty clean. I just have my seasonal allergies to deal with, but nothing else like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you have any history of smoking or using tobacco products?",
+      "patient": "No, I don’t smoke, and I’ve never used tobacco products. I do use marijuana occasionally, about one joint a month, but that’s it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How has your cough affected your sleep or rest at night?",
+      "patient": "Um, it’s definitely affected my sleep. The cough can get worse at night or when I’m lying down, and it sometimes keeps me awake for a while because I end up coughing a lot before I can settle down. It’s really frustrating because I just want a good night’s sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any triggers for your cough, like certain activities or environments?",
+      "patient": "Um, not really, I haven't pinpointed any specific triggers for my cough. It kind of seems to happen randomly, and sometimes it acts up when I'm talking a lot, but other than that, I haven't noticed anything in particular that makes it worse. It just feels like it comes and goes on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Uh, not really. My appetite seems about the same; I’m still eating normally, and I haven’t noticed any weight changes either. I'm just trying to make sure I stay hydrated and eat healthy, especially since I've been feeling a bit under the weather.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent travel or changes in your environment that could have affected your health?",
+      "patient": "Um, no, I haven’t traveled recently or had any changes in my environment that I think would affect my health. I’ve just been in this new apartment in London, and it seems pretty normal here. I just got caught up in whatever my wife had.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your mood or stress levels during this time?",
+      "patient": "Um, yeah, I have felt a bit more stressed and maybe a little down lately. With the cough and feeling tired, it's just been hard to keep my usual positive mood. I’m trying to stay upbeat, but it’s tough when you're not feeling well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your social activities or interactions with others?",
+      "patient": "Yeah, I've definitely been a bit less social lately. I haven't been going out much or seeing friends because I don't want to spread anything or make my cough worse. It’s just been easier to stay home and take it easy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus lately?",
+      "patient": "Um, yeah, I have noticed some changes in my ability to concentrate. It’s been hard to focus on things because I feel a bit foggy, and with the cough and feeling tired, my mind just wanders more. It’s frustrating because I want to keep up with everything, but it’s like I’m just a bit off right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your skin, like rashes or irritation?",
+      "patient": "Um, no, I haven't noticed any changes in my skin, like rashes or irritation. Everything seems normal there. I'm just dealing with this cough and feeling under the weather.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your sleep patterns or how rested you feel?",
+      "patient": "Yeah, I’ve definitely noticed changes in my sleep patterns. I don’t feel as rested because the cough keeps waking me up at night, and I end up tossing and turning a lot. It’s really frustrating because I just want to feel refreshed in the morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing during physical activities?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing during physical activities. I mean, I’ve been taking it easy, but when I do move around a bit, it feels pretty normal. I'm just trying not to push myself too hard right now with this cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake during this time?",
+      "patient": "Um, not really. I’ve been trying to stay hydrated and drink plenty of water, especially with this cough. I've been more aware of it lately since I know it helps a bit, but my fluid intake seems pretty normal overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your work or daily routine due to your cough?",
+      "patient": "Yeah, I’ve definitely had to change my daily routine a bit. I’m trying to take it easy and not overdo it, so I’ve been working from home more and avoiding any strenuous activities. It’s just a hassle because I want to get back to my normal routine, but the cough makes it tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your relationships or support from family and friends during this time?",
+      "patient": "Um, yeah, I guess there have been some changes. I haven't been seeing friends as much because of the cough, and I feel like I’m leaning on my wife more for support, which is nice, but I also don’t want to be a burden. It’s just been a bit isolating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to manage daily tasks or responsibilities?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in how I manage my daily tasks. It feels like I'm a bit slower or less motivated to get things done, and I've had to prioritize resting more than usual. It’s frustrating because I want to keep up with everything, but the cough and feeling tired make it harder.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your memory or how well you remember things lately?",
+      "patient": "Um, yeah, I think I have noticed some changes in my memory. It's like I forget little things more often or have a harder time recalling stuff, especially when I'm feeling foggy from the cough and tiredness. It's kind of annoying because I want to stay on top of everything, but it feels like my brain is just not as sharp right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your skin or hair during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or hair during this time. Everything seems pretty normal there. I'm just focused on dealing with this cough and feeling under the weather.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your sense of taste or smell recently?",
+      "patient": "Um, no, I haven't noticed any changes in my taste or smell. Everything seems pretty normal in that regard. It's just really the cough and feeling under the weather that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you experienced any gastrointestinal symptoms, like nausea or diarrhea, during this time?",
+      "patient": "Um, no, I haven't had any gastrointestinal symptoms like nausea or diarrhea. Everything seems normal in that area. It's really just the cough and feeling a bit under the weather that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your taste or smell during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my taste or smell. Everything seems pretty normal in that regard. It's just really the cough and feeling under the weather that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you have any history of chronic illnesses or hospitalizations?",
+      "patient": "Um, no, I don’t have any history of chronic illnesses or hospitalizations. The only thing is I had my appendix out when I was a kid, but that’s about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Is there any family history of lung or heart disease that we should know about?",
+      "patient": "Um, no, there's no family history of lung or heart disease that I know of. My dad has hypertension, but he was diagnosed in his 40s, and my mom's sister had ovarian cancer in her 50s. Other than that, everything seems pretty normal in the family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you experienced any dizziness, headaches, confusion, gastrointestinal symptoms, or joint/muscle pain recently?",
+      "patient": "Um, no, I haven't experienced any dizziness, headaches, confusion, gastrointestinal symptoms, or joint or muscle pain recently. Everything seems normal in that regard. It's really just this cough and feeling a bit under the weather that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

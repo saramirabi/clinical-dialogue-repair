@@ -1,0 +1,189 @@
+{
+  "filename": "RES0034",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What seems to be bothering your child the most right now?",
+      "patient": "Um, I think the fever and the cough are really bothering her the most. She's been pretty irritable, and it seems like she's just not comfortable. Plus, the diarrhea is, making things a bit tougher for her.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long has your child had the cough and fever?",
+      "patient": "Oh, the cough and fever have been going on for about three or four days, but just yesterday I made her a sandwich with peanut butter and jelly because that's her favorite, and she usually eats it all, but she only took a couple of bites this time because she wasn't feeling well, and I think that upset her. The weather has also been kind of strange lately, you know, warm one day and chilly the next, which might be affecting her too.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you please confirm how many days your child has had the cough and fever?",
+      "patient": "Yeah, it's been about three to four days now that she’s had the cough and fever. It feels like a long few days for both of us.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How has her breathing been? Any difficulty or changes you’ve noticed?",
+      "patient": "Um, her breathing has been okay overall. There have been some times when she's been breathing a bit faster than usual, but she’s not wheezing or anything like that, so It's not too concerning? She seems to be able to play and talk without any issues, so I hope that’s a good sign.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any triggers that make her breathing faster, like activity or certain environments?",
+      "patient": "Um, I haven't really noticed any specific triggers. It seems to happen a bit randomly, but she does breathe a little faster when she's active or playing, but nothing major. In general, she seems okay when she's just resting or sitting quietly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any cough or sputum changes during her illness?",
+      "patient": "Um, yeah, I have noticed some changes. At first, her cough was more dry, but now it's producing this green, slimy sputum, which is kind of concerning. It definitely seems to have gotten worse over the last couple of days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has your child experienced any chest tightness or discomfort with her cough?",
+      "patient": "Um, no, I haven't noticed any chest tightness or discomfort with her cough. She seems more bothered by the cough itself than anything else. It really worries me, but she hasn't complained about her chest hurting or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has she had any fever, cough, or breathing changes during the night?",
+      "patient": "Um, yeah, the fever has been pretty persistent, and it sometimes spikes during the night. The cough does seem to get worse too, and she's had some trouble sleeping because of it. I can hear her coughing, which really worries me, and she's been a bit restless.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has she had any other symptoms like a runny nose or fatigue?",
+      "patient": "Yeah, she had a runny nose at first, but it seems to have calmed down a bit. She's definitely been more tired than usual, not sleeping well at night and just seeming more worn out during the day. It really bothers me to see her like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has she had any cough or fever after taking any medication?",
+      "patient": "Um, yeah, she still has the cough and fever even after taking Tylenol. It gives her a little bit of relief for a short time, but then the fever comes back and she still seems uncomfortable. It's really tough to see her like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has she had any changes in her appetite or fluid intake during this illness?",
+      "patient": "Her appetite and fluid intake seem a bit variable during this illness. There may have been some changes, but it’s not very clear or consistent, and it’s hard to tell exactly how much she’s been eating or drinking.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about how her fluid intake has changed? How much is she drinking?",
+      "patient": "Um, her fluid intake has really dropped. I’ve been offering her juice and water, but she doesn't seem as interested in drinking as she normally is. It's hard to say exactly how much she's getting, but it feels like she’s only having a few sips here and there, and her mouth is getting really dry, which worries me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any signs of dehydration, like dry lips or fewer wet diapers?",
+      "patient": "Yeah, I've definitely noticed some signs of dehydration. Her lips are really dry and cracked, and I think she's having fewer wet diapers than usual. It really worries me because I know she should be drinking more, but it seems like she just isn’t.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in her energy levels or activity during this time?",
+      "patient": "Um, yeah, I've definitely noticed she's not as energetic as she usually is. She’s been more tired and just seems to want to lie down or sit quietly instead of playing like she normally would. It really makes me worry to see her like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in her sleeping patterns during this illness?",
+      "patient": "Um, yeah, her sleeping patterns have definitely changed. She's been really restless at night and only getting a few hours of sleep, which is so tough for her. I can hear her coughing and tossing around, and it just makes me feel really bad for her.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has your child had any episodes of inconsolable crying during this illness?",
+      "patient": "Um, yeah, there have been a few times when she's had these episodes of inconsolable crying. It's really tough to watch because I feel like she’s just so uncomfortable and upset, and sometimes nothing seems to help her calm down. It really worries me when she cries like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "Has your child experienced any vomiting during this illness?",
+      "patient": "Um, no, she hasn't had any vomiting at all during this illness. It's just been the fever, cough, and diarrhea, but thankfully no vomiting. That would just make things even harder.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has your child had any ear pain or discharge during this illness?",
+      "patient": "Um, no, she hasn't had any ear pain or discharge at all. It seems like her ears are okay, which I'm glad about because that would be just another thing to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has your child had any surgeries in the past?",
+      "patient": "Um, no, she hasn’t had any surgeries in the past. She’s been pretty healthy overall, just the usual childhood stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How has her diarrhea been, and have you noticed any blood in the stool?",
+      "patient": "Um, her diarrhea has been pretty watery for the past two days, and she's had about 4-5 liquid diaper changes each day. Thankfully, I haven't noticed any blood in her stool, but it still makes me a bit worried seeing her like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

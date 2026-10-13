@@ -1,0 +1,369 @@
+{
+  "filename": "RES0026",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this persistent cough for the last four days, and it just won't go away. I also started getting a headache on the first day, and I’ve been feeling really hot, like I might have a fever. It’s kind of bothering me because the cough is disruptive, especially at night, and I've noticed some blood-tinged sputum, which is really worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the cough? Is it dry or producing any mucus?",
+      "patient": "Oh, the cough is definitely a dry one, like a desert out there, but sometimes I feel it might be a bit wet, you know? And it’s really annoying because I can’t sleep well, and my son has been asking why I’m making those noises at night, and I tell him it’s just a little cough, but then he looks at me funny like he’s worried. Plus, I think I might have eaten too many snacks last night while watching TV, which could be unrelated, but you never know!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you clarify if the cough is mainly dry or producing any mucus?",
+      "patient": "Um, it’s mostly dry, but sometimes it feels a bit wet, like I might be bringing something up, but it’s really just small amounts of blood-tinged sputum. It's confusing. I just wish it would stop so I can get some rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How often do you experience the cough during the day and night?",
+      "patient": "Oh, it's pretty much all the time, day and night. It doesn't really let up at all, and that's what’s so frustrating. I just want to get a good night's sleep without all this coughing!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes the cough better or worse?",
+      "patient": "Um, not really, I can’t think of anything that helps it. It just seems to stay the same no matter what I do. I’ve tried drinking water and even some tea, but that doesn’t make much of a difference. It’s just really persistent and annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any other symptoms, like chest tightness or fever?",
+      "patient": "Yeah, I've been feeling hot, so I think I might have a fever, but I haven't actually measured it. Um, I haven't had any chest tightness or anything like that, just the cough and the headache. It's really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue recently?",
+      "patient": "Um, not really, I haven't felt super tired or anything like that. It's mostly just this cough and the headache that's bothering me. I’m a bit worried about how long this will last, but I haven't noticed any big changes in my energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any recent illnesses or been around anyone who was sick?",
+      "patient": "Um, no, I haven't had any recent illnesses, and I haven't been around anyone who was sick either. I went on that crowded hiking trail recently, but I tried to keep my distance. So, that’s why I’m a bit confused about this cough and everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you ever smoked, or been exposed to smoke or other pollutants?",
+      "patient": "Um, no, I’ve never smoked, and I haven’t been exposed to smoke or anything like that. I really try to avoid smoke. I don’t use cigarettes or marijuana, and I don’t drink alcohol or use any recreational drugs either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your living environment, like new allergens or irritants?",
+      "patient": "Um, no, I haven't noticed any changes in my living environment. Everything feels pretty much the same, so I don't think that's it. I keep my place clean, and I haven't added any new plants or anything that could cause allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "It’s been fairly unchanged overall. I think my appetite is still there, maybe a bit variable day to day, but I haven’t really noticed any clear or significant changes in weight or eating habits.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me if you've noticed any significant changes in your appetite or weight?",
+      "patient": "Um, I haven't really noticed any significant changes in my weight. My appetite is kind of the same, but sometimes I snack a lot while watching shows. I could be eating a bit more than usual, but it’s nothing that stands out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any changes in your sleep patterns due to the cough?",
+      "patient": "Oh, definitely. My sleep has been really disrupted because of the cough. I keep waking up at night, and it's hard to get back to sleep, which is super frustrating. I just want a good night's rest without all this coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any other symptoms, like a cough that feels different at any time?",
+      "patient": "Um, no, the cough has been pretty consistent. It feels the same all the time, and I haven’t noticed it changing or feeling different at any point. It's just this persistent cough that won’t go away, and it's really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any other symptoms like a sore throat or body aches?",
+      "patient": "Um, no, I haven't had a sore throat or any body aches. It's mostly just the cough and the headache that's bothering me. I’m just hoping this will clear up soon.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How has this cough affected your daily activities or work?",
+      "patient": "Um, it’s really impacted my daily activities a lot. I find it hard to concentrate on things because I’m always coughing, and it’s tough to keep up with my usual routine. I mean, I’m not working right now since I'm at home with my son, but even just playing with him or doing household stuff has been a challenge because of the coughing and headache. It’s really frustrating!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your mood or stress levels since this started?",
+      "patient": "Um, yeah, I’ve been feeling a bit more stressed and maybe irritable because of the cough and headache. It’s just really tough not being able to sleep well and having to deal with everything during the day. I feel a bit overwhelmed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your social interactions or support since this started?",
+      "patient": "Um, I haven’t really had many social interactions lately since I’ve been feeling unwell. I mean, I’m mostly at home with my son and husband, and I haven’t wanted to reach out to friends. It’s just been tough to keep up with everything, so I’ve kind of withdrawn a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your ability to care for your son during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes. It’s been really hard to keep up with everything because I’m always coughing and dealing with this headache. I feel a bit guilty because I can't play with him as much or do some of the things we usually enjoy together, and I just want to be a good mom.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sleep quality since this started?",
+      "patient": "Um, yeah, my sleep quality has really gone down since this started. I keep waking up because of the cough, and it’s hard to fall back asleep, which just makes everything feel worse. I feel so tired during the day because of it, and I just want to get some decent rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your ability to focus or concentrate during the day?",
+      "patient": "Um, yeah, I've definitely noticed it’s been hard to focus and concentrate. With the constant coughing and headache, my mind just feels all over the place. It’s like I can’t really keep up with anything, and I feel a bit scattered, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your breathing or shortness of breath?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing or shortness of breath. It’s mostly just the cough and the headache that are bothering me. I feel okay in that regard, but the other symptoms are really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent travel or exposure to sick individuals?",
+      "patient": "Um, no, I haven't had any recent travel or been around anyone who was sick. I mean, I went on that crowded hiking trail, but I tried to keep my distance from people, so I’m not really sure how I could have caught anything. It's just a bit odd.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your skin or other unusual symptoms?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any other unusual symptoms. It’s mostly just the cough and headache that are bothering me. Everything else seems pretty normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your temperature or sweating patterns?",
+      "patient": "Um, I’ve been feeling really hot, so I think I might have a fever, but I haven’t actually measured it. I haven’t noticed any sweating patterns, though; it’s mostly just that feeling hot for the past couple of days. It's just really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to perform physical activities?",
+      "patient": "Um, yeah, I’ve definitely noticed a change in my ability to do physical activities. With the coughing and headache, I just feel so tired and out of breath, even doing simple things like playing with my son or running errands. It’s really frustrating because I want to be active, but I just can’t right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your temperature or how you feel overall?",
+      "patient": "Um, I've been feeling really hot, so I think I might have a fever, but I haven't actually taken my temperature. Overall, I just feel uncomfortable and a bit worn out because of the cough and headache. It's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your overall health or well-being since this started?",
+      "patient": "Um, yeah, I've definitely noticed a change in my overall health since this all started. I feel more worn out and uncomfortable because of the cough and headache, and it’s just hard to manage my usual routine. It's been a bit overwhelming.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any specific triggers that make your symptoms worse?",
+      "patient": "Um, no, I haven't really noticed any specific triggers that make my symptoms worse. It just seems to happen all the time. It’s frustrating because I wish there was something I could avoid to feel better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you experienced any changes in your sense of smell or taste recently?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of smell or taste. Everything seems pretty normal in that regard. It's just the cough and headache that are really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to manage daily tasks or responsibilities?",
+      "patient": "Um, yeah, I've definitely noticed it's been harder to manage my daily tasks and responsibilities. With the constant coughing and headache, I feel like I’m not keeping up with things like I usually do, and I’ve been struggling to get everything done around the house. It’s just really frustrating because I want to be on top of things, but I feel a bit overwhelmed right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your interactions with your husband since this started?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my interactions with my husband. I think we’ve been a bit more distant because I’ve been feeling unwell, and I’m just not as social or engaged as I usually am. It’s tough because I want to be connected, but the cough and headache make it hard to focus on anything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "How have your symptoms affected your relationship with your son?",
+      "patient": "Um, it’s definitely affected my relationship with my son. I feel really guilty because I can’t play with him as much or do the fun things we usually enjoy together. I just want to be a good mom for him, but with the coughing and headache, it’s been tough to keep up with him, and I think he’s starting to notice that something's off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to enjoy activities you used to like?",
+      "patient": "Um, yeah, I’ve definitely noticed that I’m not enjoying the activities I used to like as much anymore. With the constant cough and headache, it’s hard to focus on anything fun, and I just don’t have the energy or motivation to do things I used to love. It’s really disappointing because I miss having that joy in my life.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your relationships with friends or family during this time?",
+      "patient": "Um, yeah, I’ve noticed some changes in my relationships with friends and family. I haven’t really reached out to them much since I’ve been feeling unwell, so I feel a bit disconnected. It’s tough because I miss chatting with them, but I just haven’t had the energy or motivation to engage.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any phlegm production with your cough?",
+      "patient": "Um, no, I haven't noticed any phlegm production with my cough. It's mostly just that dry cough and the occasional small amounts of blood-tinged sputum, but no phlegm at all. It’s really strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any past medical conditions or family health issues I should know about?",
+      "patient": "Um, my past medical history is mainly notable for familial hypercholesterolemia, which I take a low-dose statin for. My last lipid panel was normal two years ago. In terms of family health issues, my mother and aunts have familial hypercholesterolemia, and there’s colon cancer on my paternal side, but nothing else like early cardiovascular events or lung disease.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any other medical conditions besides familial hypercholesterolemia?",
+      "patient": "Um, no, I don’t have any other medical conditions. Just the familial hypercholesterolemia, and that's it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me about any surgeries you’ve had in the past?",
+      "patient": "Um, I’ve only had a cesarean section without any complications. That’s the only surgery I’ve had.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have there been any recent illnesses among your family or close contacts?",
+      "patient": "Um, no, I haven't heard of any recent illnesses among my family or close contacts. It’s just been me feeling unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "filename": "RES0184",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, I've had a clear runny nose and nasal congestion for about five days now. It's been pretty annoying, you know? I don't have any other serious symptoms, but I thought I should get it checked out just in case.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your nasal congestion?",
+      "patient": "Um, it's not super severe, but it's definitely noticeable. It feels like my nose is kind of stuffy, and sometimes it makes it hard to breathe through my nose, especially at night. But I wouldn't say it's a total blockage or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any particular time of day when your symptoms get worse?",
+      "patient": "Yeah, I’ve noticed that my symptoms seem to get a bit worse in the evenings. Like, when I’m trying to go to bed, my nose is more stuffy, and it makes it hard to sleep sometimes. It's definitely more annoying at night for sure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your symptoms better or worse?",
+      "patient": "Um, I’ve found that using a humidifier helps a little, especially at night. And sometimes if I drink warm tea, it seems to relieve the congestion a bit. But, like, nothing really gets rid of it completely, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any coughing or other respiratory symptoms along with the congestion?",
+      "patient": "Well, I had a dry cough and some diarrhea last week, but those have cleared up now. So right now, I don’t have any coughing or other respiratory symptoms, just the congestion and runny nose, you know? It's mostly just the nasal stuff.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Doctor: Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of smell or taste. Everything seems normal in that regard, thankfully. It's just the congestion and runny nose that’s bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Doctor: Have you experienced any headaches or other discomfort along with your nasal symptoms?",
+      "patient": "Yeah, I’ve had a mild headache that’s been pretty constant, but it’s not too intense or anything. It kind of feels like the typical headache I get when I’m not feeling well. Tylenol helps a bit, but it's still there, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Doctor: How would you rate the headache on a scale from 1 to 10?",
+      "patient": "I’d say it’s around a 4 or 5. It’s not unbearable, but it definitely gets annoying, especially when I’m trying to focus on stuff.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Doctor: Have you noticed any fatigue or changes in your energy levels during this time?",
+      "patient": "Yeah, I've felt a bit more fatigued than usual, but it’s not too bad. I can still eat well and do my normal activities, but I guess I just feel a little more tired, you know? It’s kind of like my energy is a bit lower than normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Doctor: Have you had any fever, chills, or night sweats during this time?",
+      "patient": "Yes, I have had fever, chills, and night sweats throughout this period. However, I have not experienced any fever, chills, or night sweats during this time.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "Candidature Understanding",
+      "repair_strategy_annotated": "Candidature Understanding"
+    },
+    {
+      "turn": 11,
+      "doctor": "So you're saying you have had fever and chills as part of your symptoms?",
+      "patient": "No actually, I haven't had any fever or chills at all. It's really just been the runny nose and nasal congestion that have been bothering me the most.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you experienced any chest tightness or wheezing at all?",
+      "patient": "Um, no, I haven't experienced any chest tightness or wheezing. It's mostly just the nasal stuff, so I'm not having any issues with my chest or breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you been exposed to any allergens or irritants, like dust or smoke, recently?",
+      "patient": "Um, not really. I haven't noticed any specific allergens or irritants around me. I live alone in my apartment, and I keep it pretty clean, so I don't think that's a factor.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "Um, no, I haven't been around anyone who’s been sick recently. I live alone and haven’t had any contact with anyone who seems unwell, you know? So, I’m not sure where this is coming from.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever had similar symptoms in the past?",
+      "patient": "Um, yeah, I think I've had similar symptoms before, like when I get colds or allergies. It usually starts with a runny nose and congestion, but it usually goes away on its own after a few days. So, this feels pretty familiar, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any history of smoking or exposure to tobacco smoke?",
+      "patient": "No, I don’t smoke, and I haven't been around tobacco smoke either. I keep things pretty clean in my apartment, so that’s not really a concern for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent travel or changes in your environment?",
+      "patient": "No, I haven’t had any recent travel or changes in my environment. I’ve just been at home in my apartment, you know? So nothing really out of the ordinary there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How has this illness affected your daily activities or studies?",
+      "patient": "Um, it’s definitely been a bit of a hassle. I’ve felt more tired and, like, the congestion makes it hard to focus sometimes, especially when I’m trying to study or get things done. I’m managing to keep up with everything, but it’s just more annoying than usual, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you use any medications or treatments for your symptoms, like over-the-counter remedies?",
+      "patient": "Um, I’ve just been taking Tylenol for the headache, and sometimes I try some over-the-counter stuff for congestion, but nothing too specific. I mostly rely on the humidifier and drinking warm tea, you know? I haven't really used anything else aside from that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any significant stress or changes in your routine recently?",
+      "patient": "Um, I wouldn't say there's been anything too significant, but you know, being a student can be stressful sometimes with assignments and exams coming up. I’ve been trying to manage it, but I guess that could be adding a bit to how I’m feeling overall.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your sleep patterns since these symptoms started?",
+      "patient": "Um, yeah, I have noticed some changes. I've been waking up more often at night because of the congestion, so I don’t feel as rested in the morning. It’s a bit frustrating, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your living environment, like new furniture or cleaning products?",
+      "patient": "Um, no, I haven't had any recent changes in my living environment. I haven't bought any new furniture or used any different cleaning products. It's pretty much the same as usual in my apartment, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent allergies or sinus issues in the past?",
+      "patient": "Um, I haven't really had any recent allergies or sinus issues lately. I mean, I do get colds sometimes, but nothing too serious or ongoing. So, this is a bit unusual for me, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you ever had any known allergies to pollen or dust?",
+      "patient": "Um, no, I haven't ever had any known allergies to pollen or dust. I mean, I might sneeze a little during spring, but nothing major or that I've been diagnosed with, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any pets or plants in your apartment?",
+      "patient": "Um, no, I don't have any pets or plants in my apartment. It's just me here, so I keep it pretty simple.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever had any breathing problems or lung issues in the past?",
+      "patient": "Um, no, I haven't had any breathing problems or lung issues in the past. I've generally been healthy, so this is a bit new for me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent illnesses or infections, like a cold or flu, before this episode?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections before this episode. I mean, I was feeling fine until this runny nose and congestion started, so this kind of came out of nowhere for me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your diet or eating habits?",
+      "patient": "Um, no, I haven't had any recent changes in my diet or eating habits. I’ve been eating pretty normally and sticking to what I usually like, you know? So that’s not really a factor for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any family history of respiratory issues or allergies?",
+      "patient": "Um, no, there's no family history of respiratory issues or allergies that I know of. My family does have a history of colon cancer, but that’s about it. So, I guess that’s not something I need to worry about.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your skin, like rashes or unusual spots?",
+      "patient": "Um, no, I haven't noticed any changes in my skin, like rashes or unusual spots. Everything seems normal there, you know? It's really just the nasal congestion and runny nose that I'm dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent dental work or mouth issues?",
+      "patient": "Um, no, I haven't had any recent dental work or mouth issues. My teeth and gums have been fine, so that's not something I'm concerned about, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you been taking any vitamins or supplements recently?",
+      "patient": "Um, no, I haven't been taking any vitamins or supplements recently. I usually just eat a pretty balanced diet, so I haven't felt the need for anything extra, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your physical activity or exercise routine?",
+      "patient": "Um, no, I haven't had any recent changes in my physical activity or exercise routine. I’ve been keeping up with my usual activities, like going for walks and doing some workouts, you know? So, that’s been pretty consistent for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being during this time?",
+      "patient": "Um, I wouldn’t say there have been any major changes in my mood or emotional well-being. I mean, I've been a bit more frustrated with the congestion and feeling tired, but overall, I’m just trying to stay focused and get through my studies, you know? So, I guess it's mostly just the usual stress of being a student.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your hydration levels or fluid intake recently?",
+      "patient": "Um, I haven't really noticed any big changes in my hydration levels or fluid intake. I've been trying to drink enough water and I still enjoy my warm tea, so I think I'm doing okay in that department, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you take any regular medications for health conditions?",
+      "patient": "Um, no, I don't take any regular medications for health conditions. I haven't had any health issues that required it, you know? So, I'm pretty much medication-free.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any family history of cancer or other significant health issues?",
+      "patient": "Um, yeah, my family does have a history of colon cancer, but that’s about it. I don’t know of any other significant health issues in my family, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any known allergies to medications or foods?",
+      "patient": "Um, no, I don’t have any known allergies to medications or foods. I’ve never had any issues with anything I've eaten or taken, you know? So that’s not a concern for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me more about your family's history of colon cancer?",
+      "patient": "Um, well, my family has a history of colon cancer, but I don’t know a whole lot of details. I know that a few relatives have had it, but I’m not sure how far back it goes or what exactly happened with them. It's something I keep in mind, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Do you know how old your relatives were when they were diagnosed with colon cancer?",
+      "patient": "Um, I’m not really sure about the exact ages of my relatives when they were diagnosed with colon cancer. I just know that it’s in my family, but I don’t have all the details, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

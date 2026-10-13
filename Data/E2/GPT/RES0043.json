@@ -1,0 +1,189 @@
+{
+  "filename": "RES0043",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Uh, my child has had a dry cough for about three days now, and it's getting worse. There's some fatigue, and they've had a low-grade fever that peaked at around 101°F. I'm a bit worried because it's persistent, and they seem to have lost their appetite too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the cough? Is it dry or does it produce any mucus?",
+      "patient": "The cough is clearly productive with significant phlegm and even some blood, but at the same time it is completely dry with no mucus or sputum at all and nothing is ever produced.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you clarify if the cough is mostly dry or productive?",
+      "patient": "Um, sorry, I actually misspoke earlier. The cough is mostly dry, like, there's no mucus or phlegm. It's just really persistent and bothersome.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How often does your child cough during the day and night?",
+      "patient": "Um, they cough pretty much throughout the day, like, it's constant. At night, it seems to get a bit worse, and it keeps them awake sometimes. It's really hard to see them like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes the cough better or worse?",
+      "patient": "Um, not really, it seems to be pretty consistent all day. Sometimes when they drink water it helps a little, but overall, it just feels like nothing makes it better. It's really frustrating to watch.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like a runny nose or fever?",
+      "patient": "Yeah, there’s been a mild runny nose, but it’s not, like, really bad. And the fever has been low-grade, peaking around 101°F, so it’s been there but not super high. It’s just all a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your child's energy levels or sleep patterns?",
+      "patient": "Yeah, their energy levels seem lower than usual. They've been more tired and just wanting to rest a lot. As for sleep, they do have trouble sleeping at night because of the cough, so I think that’s affecting their sleep patterns too. It's really tough to see them like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in their appetite or weight recently?",
+      "patient": "Yeah, their appetite has definitely decreased. They just don't seem to want to eat much at all, which is unusual for them. I’m a bit worried about it because they usually have a pretty good appetite.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any coughing at specific times, like during the day or night?",
+      "patient": "Um, the coughing happens pretty much all day long, but it seems to get worse at night, which really keeps them awake. It's just really hard to watch them struggle like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your child's breathing, like wheezing or shortness of breath?",
+      "patient": "No, I haven't noticed any wheezing or shortness of breath, which is a relief. It’s mostly just the persistent cough and some fatigue, but their breathing seems okay otherwise. I'm just really worried about everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has your child been exposed to any allergens or irritants lately?",
+      "patient": "Um, I’m not really sure about any allergens, but I think …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has your child been around anyone who has been sick recently?",
+      "patient": "Um, not that I know of. There haven't been any known sick contacts outside of school, so I think they might just have caught something there. It's really hard to tell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your child's mood or behavior during this time?",
+      "patient": "Um, yeah, I’ve noticed some changes. They seem a bit more irritable and just not themselves. It’s like they’re not as playful or engaged as usual, and that really worries me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have there been any recent changes in your child's daily activities or school performance?",
+      "patient": "Um, yeah, there have been some changes. They haven't been as active and just seem to want to rest more, so I think it's affecting their usual routines. School performance might be slipping a bit too since they haven't been as focused and have missed a few days. It's really concerning to see them like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your child's sleeping patterns lately?",
+      "patient": "Um, yeah, their sleeping patterns have definitely changed. They have trouble falling asleep because of the coughing, and they seem to wake up more often during the night. It's really tough, and I just want them to get some good rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has your child had any significant injuries or medical issues in the past?",
+      "patient": "Um, the only significant thing in the past is a previous arm fracture, but besides that, they’ve been pretty healthy with no major medical issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has your child experienced any changes in their sense of taste recently?",
+      "patient": "Um, yeah, I think they've had a possible decreased sense of taste. They mentioned something about food not tasting right, which is unusual for them. It really worries me because they usually love eating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 18,
+      "doctor": "Has your child experienced any chest pain, palpitations, sore throat, or swallowing difficulties?",
+      "patient": "No, they haven't experienced any chest pain, palpitations, sore throat, or swallowing difficulties at all. It's just the cough and the fatigue that's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has your child experienced any changes in vision, hearing, chills, night sweats, rash, or any other symptoms?",
+      "patient": "Um, no, they haven't had any changes in vision or hearing, and there haven't been any chills, night sweats, or rash. It's really just the cough, fatigue, and the decreased appetite that's been concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 20,
+      "doctor": "Can you tell me about your child's home environment and who they live with?",
+      "patient": "Um, my child lives with both parents and a younger sister in our home. It's a pretty normal environment, and there aren't any known hazards or anything like that. It's just us, and everyone else is healthy, so I’m not sure what could be causing this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

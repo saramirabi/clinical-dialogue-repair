@@ -1,0 +1,198 @@
+{
+  "filename": "RES0177",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 21,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, my child has been feeling really unwell for the past couple of days. They started with a fever, and now they have this really bad cough with greenish-yellow sputum. It's getting harder for them to breathe, even when they're just resting, and they say their chest hurts when they take a deep breath. I'm a bit worried, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long has your child been experiencing the cough and shortness of breath?",
+      "patient": "I was just thinking about how much fun we had at the park last weekend! The weather was perfect, and my child was running around playing tag with the other kids. But, um, the cough has been around for about two days now, and the breathing is still a bit rough.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I appreciate your thoughts! Can you tell me again?",
+      "patient": "Sure! The cough has been going on for about two days now. It started after the fever, and it's just getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the shortness of breath? Is it constant or does it come and go?",
+      "patient": "Um, it's pretty constant, actually. It's really concerning because even when they're just sitting still, they seem to be struggling to catch their breath. It feels like it's getting worse, which makes me worry.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes the breathing difficulty better or worse?",
+      "patient": "Um, not really, it mostly just seems to be getting worse on its own. I haven't noticed anything that helps, but it definitely feels worse when they try to move around or take a deep breath. It's really tough to see them like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like a cough or fever, since this started?",
+      "patient": "Yeah, my child had a fever when this all started, and the cough is definitely still there. The fever went up to about 38.7°C, but I haven't noticed any new symptoms, just the same cough and the breathing issues. Um, their appetite has been a bit off too, but no nausea or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in the color or amount of sputum?",
+      "patient": "Yeah, actually, the sputum is kind of greenish-yellow. It just seems thicker than normal too, but I haven't really been keeping track of the amount. It’s definitely not clear like it usually is, which makes me think something's not right.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any wheezing or chest tightness along with the cough?",
+      "patient": "Uh, no, I haven't noticed any wheezing or chest tightness, just the cough and the chest pain when they take a deep breath. It's mostly the shortness of breath that's really concerning right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your child's energy levels or activity?",
+      "patient": "Um, yeah, I've definitely noticed a drop in my child's energy levels. They usually have so much energy and are always running around, but now they just want to lie down and rest. It really worries me because they're not acting like themselves at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any recent illnesses or coughs in anyone around your child?",
+      "patient": "Yeah, actually, my younger sister had a cough and fever recently, and she was treated with antibiotics. that could be related, but I didn't think much of it at the time. It’s just tough seeing my child go through this now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has your child been exposed to anyone with similar symptoms recently?",
+      "patient": "Hmm, hard to say. Maybe at the park, but I'm not really sure.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me if any of the kids at the park were definitely sick?",
+      "patient": "Um, I can't really say for sure if any of the kids were definitely sick. There were a few who were coughing, but they seemed to be having fun. It's hard to tell when kids are just being kids, but It’s possible some of them might have been under the weather.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Has your child had any recent illnesses or treatments apart from this current situation?",
+      "patient": "Um, no, my child hasn't had any other recent illnesses or treatments besides this cough and fever. They’ve been pretty healthy up until now, so this is really unexpected for us. It’s just tough seeing them like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has your child ever smoked or been exposed to smoke?",
+      "patient": "Um, no, my child has never smoked, and they haven't been exposed to smoke either. We don't have any smokers in the house, and I try to keep the environment clean for them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has your child had any occupational or environmental exposures that might be concerning?",
+      "patient": "Um, no, my child hasn’t had any occupational exposures since they're pretty young. As for environmental ones, we haven’t really been around anything concerning like mold or smoke. I try to keep our home environment safe and clean.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How has this illness impacted your child's daily activities or play?",
+      "patient": "Um, it's really affected my child's daily activities a lot. They used to be so energetic and loved playing outside, but now they just want to lie down and rest all the time. It's hard to see them not being able to enjoy their usual activities or play with their sister like they used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has your child had any hospitalizations, surgeries, or chronic health issues in the past?",
+      "patient": "Um, no, my child hasn't had any hospitalizations, surgeries, or chronic health issues in the past. They’ve always been pretty healthy, which is why this is really surprising and worrisome for us.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Does your child have any known allergies to medications or other substances?",
+      "patient": "Um, no, my child doesn't have any known allergies to medications or other substances. They've never really had any issues with that before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Has your child experienced any other symptoms like weight loss, rash, or gastrointestinal issues?",
+      "patient": "Um, no, my child hasn't experienced any weight loss, rash, or gastrointestinal issues. It's mostly just the fever, cough, and shortness of breath that have been really concerning. Everything else seems pretty normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has your child ever had any chronic medical conditions in the past?",
+      "patient": "Um, no, my child hasn't had any chronic medical conditions in the past. They've always been healthy and met all their growth and development milestones, so this is really unexpected for us.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Can you tell me if there are any lung, heart diseases, or cancers in your family history?",
+      "patient": "Um, no, there’s no history of lung, heart diseases, or cancers in our family. As far as I know, everyone has been pretty healthy, which is why this situation with my child feels so concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

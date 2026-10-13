@@ -1,0 +1,449 @@
+{
+  "filename": "RES0175",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you most lately.",
+      "patient": "Well, Doctor, for the past couple of days I've just been feeling generally unwell. It's mostly this new dry cough and I've had a lot of muscle aches all over my body.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Have you noticed anything else alongside the cough and aches?",
+      "patient": "Yeah, I've also been having chills and feeling like I have a fever, though I haven't actually taken my temperature. And, uh, I've noticed a bit of wheezing when I breathe sometimes, and I'm just really tired. It's also really weird, but I seem to have lost my sense of taste recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did this cough first start?",
+      "patient": "It started about two days ago, along with all the other symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How has the cough changed since it began?",
+      "patient": "It's still a dry cough, and it hasn't really changed much since it started, I guess. It's just been pretty constant.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe the wheezing you've noticed?",
+      "patient": "It's just mild, you know? Like a little bit of a whistling sound when I exhale sometimes. It's not all the time, but I've noticed it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How much does the wheezing bother you when it happens?",
+      "patient": "It's not too bad, really. It's just a little noticeable when it happens, but it doesn't make it hard to breathe or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How has your breathing been generally?",
+      "patient": "My breathing's been okay, I guess. It's just that little bit of wheezing I mentioned sometimes, but it's not like I'm struggling to catch my breath or anything. I'm just feeling generally tired, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any tightness in your chest?",
+      "patient": "No, I haven't had any tightness in my chest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any cough with phlegm or bringing anything up?",
+      "patient": "No, I haven't had any cough with phlegm at all. Actually, I've been coughing up clear mucus sometimes.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "What is this clear mucus you've been coughing up?",
+      "patient": "Sorry, I misspoke. I'm not actually coughing anything up. It's a dry cough, with no phlegm or mucus at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "Yes, I've been having chills, and I feel like I have a fever, but I haven't actually checked my temperature.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has your energy level been with this tiredness?",
+      "patient": "It's really low, Doctor. I'm just feeling so fatigued, it's hard to get going with anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any muscle aches or pains?",
+      "patient": "Yes, I've had a lot of muscle aches all over my body. It's been quite uncomfortable, actually.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your sense of taste or smell?",
+      "patient": "Yes, I mentioned that earlier. I seem to have lost my sense of taste recently. It's quite strange.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your sense of smell?",
+      "patient": "No, I haven't noticed any changes in my sense of smell, just my taste.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any headaches?",
+      "patient": "No, I haven't had any headaches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any sore throat or runny nose?",
+      "patient": "No, I haven't had a sore throat or a runny nose.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any difficulty swallowing?",
+      "patient": "No, I haven't had any difficulty swallowing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any abdominal pain?",
+      "patient": "No, I haven't had any abdominal pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any diarrhea or stomach upset?",
+      "patient": "No, I haven't had any diarrhea or stomach upset.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any skin changes?",
+      "patient": "No, I haven't noticed any skin changes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any dizziness or feeling faint?",
+      "patient": "No, I haven't had any dizziness or felt faint.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, I haven't had any chest pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any urinary symptoms?",
+      "patient": "No, nothing beyond my usual issues with that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any palpitations?",
+      "patient": "No, I haven't had any palpitations.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't had any recent travel.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, not that I know of. My wife is feeling fine, and I haven't been around anyone who seemed sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you smoke or have you smoked in the past?",
+      "patient": "Yes, I used to smoke cigarettes. I quit about 10 years ago, though. I smoked for about 20 years before that, but it wasn't a heavy habit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "How much alcohol do you usually drink?",
+      "patient": "I drink alcohol occasionally, maybe once or twice a month.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you ever worked with any dust or chemicals?",
+      "patient": "No, I haven't.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How has this illness affected your daily activities?",
+      "patient": "It's really making me feel tired, you know? It's hard to get much done when I'm just feeling so run down and achy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any difficulty breathing when you exert yourself?",
+      "patient": "No, I haven't had any difficulty breathing, even when I exert myself. It's just that mild wheezing sometimes, but it's not like I'm struggling to breathe.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any other symptoms we haven't discussed?",
+      "patient": "No, I don't think so. We've covered pretty much everything that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any other people in your household feeling unwell?",
+      "patient": "No, not that I know of. My wife is feeling fine, and I haven't been around anyone who seemed sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you coughed up any thick or colored mucus?",
+      "patient": "No, I haven't had any cough with phlegm at all. It's been a dry cough mostly, though sometimes I bring up a little clear mucus.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you coughed up any blood?",
+      "patient": "No, I haven't had any blood in my cough or mucus.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "You mentioned clear mucus; has it been thick or colored at all?",
+      "patient": "No, it's just been clear, and it's not very much at all, honestly. It's mostly just a dry cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you have any other ongoing health concerns?",
+      "patient": "Well, I do have something called benign prostatic hyperplasia, BPH. My doctor prescribed me tamsulosin, Flomax, for that. Other than that, I don't think so.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "No, I haven't had any surgeries.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

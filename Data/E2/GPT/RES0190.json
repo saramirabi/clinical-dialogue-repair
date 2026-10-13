@@ -1,0 +1,369 @@
+{
+  "filename": "RES0190",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having a sore throat for about four days now, and it’s been getting worse. I also have a fever that hit about 38.4°C, chills, and my throat looks really red with some white spots. It's been pretty painful to swallow solids, and I noticed some swelling in my neck too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Have you noticed any other symptoms, like a cough or difficulty breathing?",
+      "patient": "Hmm, hard to say. Maybe a scratchy throat, but I think breathing's fine.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Could you describe any cough or breathing issues more clearly?",
+      "patient": "Uh, I don’t really have a cough right now, and my breathing feels okay. I did have a runny nose and cough about two weeks ago, but that all cleared up, so it’s not an issue now. It’s mostly just the sore throat and fever that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any swelling or pain in your neck?",
+      "patient": "Yeah, I've definitely noticed some swelling in my neck. There are lumps that I can feel, and it kind of hurts a bit too, especially when I swallow. It’s really uncomfortable, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How would you rate the pain when swallowing on a scale from 1 to 10?",
+      "patient": "I’d say it’s around a 6 or 7. It's pretty painful, especially with solids, but liquids aren’t too bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your appetite or ability to eat?",
+      "patient": "Um, yeah, I've definitely noticed a change in my appetite. It's been kind of hard to eat because of the pain when swallowing solids, so I've been sticking to liquids mostly. It's not like I have no appetite, but I’m just not really in the mood to eat much right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any fever or chills recently?",
+      "patient": "Yeah, I’ve had a fever for about two days now, and it peaked at 38.4°C. I’ve definitely been feeling chills too, which is, like, really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any fatigue or weakness lately?",
+      "patient": "Um, not really, I haven't felt fatigued or weak or anything like that. I mean, besides the sore throat and fever, I feel okay otherwise. It's more the pain and discomfort that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any specific triggers that make your throat pain worse?",
+      "patient": "Um, not really specific triggers, but eating anything solid definitely makes it worse. It’s just really painful when I try to swallow. Other than that, I haven’t really noticed anything else that sets it off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any other symptoms, like a rash or changes in your voice?",
+      "patient": "Um, no, I haven't noticed any rashes or changes in my voice. My voice seems normal, really. It's just the throat pain that's the big issue for me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you been exposed to anyone with similar symptoms recently?",
+      "patient": "I have been exposed to someone with similar symptoms recently (my brother with a sore throat), but at the same time I have had no exposure to anyone with similar symptoms at all and no relevant contacts.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you clarify if you've been close to your brother during his illness?",
+      "patient": "Yeah, I was around him a bit while he was sick. We live together, so it’s hard to avoid each other. I mean, I tried to keep my distance, but I might have been exposed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent travel or exposure to new environments?",
+      "patient": "Um, no, I haven't traveled anywhere recently or been in any new environments. I've mostly just been at home with my family, so I don't think that’s a factor in what's going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been experiencing any other symptoms like a headache or ear pain?",
+      "patient": "Uh, no, I haven't had any headaches or ear pain at all. It's just the sore throat, fever, and the swelling in my neck that's really bothering me. So, It's nothing like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any difficulty sleeping due to your symptoms?",
+      "patient": "Um, not really, I haven’t had too much trouble sleeping. I mean, I might wake up a bit because of the discomfort, but overall, I can still fall asleep okay. It’s mostly the throat pain that’s bothering me during the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your daily activities or mood due to your symptoms?",
+      "patient": "Um, yeah, I have noticed some changes. I’ve been feeling a bit more irritable and less motivated to do things because of the pain and fever. It’s just hard to focus on anything when I’m dealing with this sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any exposure to allergens or irritants recently?",
+      "patient": "Um, no, I haven't really been around any allergens or irritants recently. I mean, I’m mostly just at home, and I don’t think there's anything that would have triggered my symptoms. It’s just the sore throat and fever that I've been dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your environment, like new pets or cleaning products?",
+      "patient": "Um, no, I haven't had any recent changes in my environment. I mean, we haven't gotten any new pets or used any new cleaning products or anything like that. It's just been the usual stuff at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent illnesses or infections before this sore throat?",
+      "patient": "Um, yeah, about two weeks ago, I had a runny nose and cough, but that cleared up before this sore throat started. So, you could say I was a bit under the weather then, but it wasn't anything serious, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any vaccinations recently or any changes in your health history?",
+      "patient": "Um, no, I haven’t had any recent vaccinations or any changes in my health history. My immunizations are all up to date, and I don’t have any past medical issues that I’m aware of. Everything seems pretty normal on that front.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any significant stress or changes in your life recently?",
+      "patient": "Um, not really. I mean, with school being online because of the pandemic, it’s been a bit different, but I’ve adjusted pretty well. So, everything has been pretty stable for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever smoked or been exposed to secondhand smoke?",
+      "patient": "Um, no, I’ve never smoked, and I haven’t really been around anyone who smokes either. So, I don’t think that’s been a factor for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent changes in your work or school environment?",
+      "patient": "Um, not really. I mean, since school is online because of the pandemic, it's been the same routine for me. I’ve adjusted pretty well to it, so no big changes there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your social activities or interactions lately?",
+      "patient": "Um, not really. I mean, with everything going on, I haven't been socializing much. I've mostly just been at home with my family and focusing on school, so I haven't really interacted with friends or done anything social lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your energy levels during the day?",
+      "patient": "Um, not really. I mean, I feel like my energy levels are pretty much the same. It’s just that the pain and fever make it hard to focus, but I don't feel overly tired or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your sleep patterns or how rested you feel?",
+      "patient": "Um, not really. I mean, I can still fall asleep okay, and even though I might wake up a bit because of the discomfort, I don't feel like my sleep patterns have changed too much. I feel pretty much the same in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus lately?",
+      "patient": "Um, yeah, I’ve definitely noticed that it’s harder to concentrate. With the pain and fever, it’s just tough to focus on anything. I feel like my mind keeps wandering because I’m just so distracted by how uncomfortable I am.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your thirst or fluid intake recently?",
+      "patient": "Um, not really. I mean, I've been drinking liquids to stay hydrated since eating solids is hard, but I don't think my thirst has changed much. I'm just trying to sip on things like water and soup to help with the throat pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes at all. It's really just the sore throat and fever that I'm dealing with, so nothing like that has come up for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake habits?",
+      "patient": "Um, not really. I mean, I've been drinking liquids to stay hydrated since eating solids is hard, but I don't think my thirst has changed much. I'm just trying to sip on things like water and soup to help with the throat pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your sense of taste or smell lately?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of taste or smell. Everything seems pretty normal there, it's just mainly the sore throat and fever that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your skin or any new rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any new rashes at all. It's really just the sore throat and fever that I'm dealing with, so nothing like that has come up for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to stay hydrated or any increased thirst?",
+      "patient": "Um, not really. I mean, I've been drinking liquids to stay hydrated since eating solids is hard, but I don't think my thirst has changed much. I'm just trying to sip on things like water and soup to help with the throat pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your bowel habits or digestion lately?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel habits or digestion. Everything seems pretty normal there, so that's not a concern for me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your skin or any new lumps besides those in your neck?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any new lumps besides those in my neck. It's really just the swelling in my neck that's been bothering me, so nothing else like that has come up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any night sweats or unusual sweating lately?",
+      "patient": "Um, no, I haven't experienced any night sweats or unusual sweating at all. It's really just the sore throat and fever that I've been dealing with, so nothing like that has happened for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any other unusual symptoms, like headaches or ear pain?",
+      "patient": "Um, no, I haven’t had any headaches or ear pain at all. It’s just the sore throat, fever, and the swelling in my neck that’s really bothering me. So, It’s nothing like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any other symptoms like dizziness, chest pain, or fatigue?",
+      "patient": "Um, no, I haven’t noticed any dizziness, chest pain, or fatigue. It's really just the sore throat, fever, and swelling in my neck that are bothering me. So, It’s nothing like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any night sweats or unusual sweating recently?",
+      "patient": "Um, no, I haven't experienced any night sweats or unusual sweating at all. It's really just the sore throat and fever that I've been dealing with, so nothing like that has happened for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever experienced any physical or emotional violence in your life?",
+      "patient": "Um, no, I haven't experienced any physical or emotional violence in my life. I feel safe at home with my family, so that's not really an issue for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

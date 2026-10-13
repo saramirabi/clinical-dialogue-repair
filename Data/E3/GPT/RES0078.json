@@ -1,0 +1,449 @@
+{
+  "filename": "RES0078",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today, and how can I help you?",
+      "patient": "Um, I've been having some trouble breathing for the last few days, and I've got this cough that's producing some whitish sputum. It feels like it's getting worse, and I also developed this sharp chest pain right here by my sternum, especially when I take a deep breath or cough. I guess I just want to find out what's going on, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long have you been experiencing this trouble breathing?",
+      "patient": "I've been dealing with the trouble breathing for about 3 or 4 days now. It started out kind of mild, but it’s really been getting worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe how your breathing feels? Is it more difficult at rest or with activity?",
+      "patient": "It feels tight, especially when I…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your breathing feel better or worse?",
+      "patient": "Um, I’ve noticed that it feels worse when I’m coughing or taking a deep breath. I guess resting a bit helps, but it’s still uncomfortable. Sometimes just sitting up straight seems to make it a little easier, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any cough along with your breathing difficulty?",
+      "patient": "Yeah, I've definitely got a productive cough along with the breathing trouble. It's been bringing up some whitish sputum, and I guess it's pretty annoying, especially with everything else going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like fever, chills, or fatigue?",
+      "patient": "Um, I’ve been feeling a bit feverish, but I haven’t measured my temperature or anything. I don’t have chills or any of that, but I guess I do feel a little more tired than usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any pain or discomfort in your chest besides the sharp pain by your sternum?",
+      "patient": "My daughter just started a new school this year, and she's already making lots of new friends.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "Any other chest discomfort?",
+      "patient": "Um, not really, I guess. My appetite seems about the same, and I haven't noticed any weight changes. I'm just trying to manage all this other stuff going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any exposure to allergens or irritants recently, like dust or smoke?",
+      "patient": "Um, I don’t think so. I mean, I live in a townhouse, and it’s usually pretty clean, but I guess my daughter has been bringing home some stuff from school. Other than that, I haven’t really had any exposure to anything that I can think of, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever had similar breathing issues or coughs in the past?",
+      "patient": "No, I haven’t had any similar breathing issues or coughs in the past. This is the first time I’ve experienced anything like this, so it’s a bit concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you have a history of smoking or exposure to secondhand smoke?",
+      "patient": "No, I don’t have a history of smoking, and I haven’t really been around secondhand smoke either. I guess I’ve just occasionally used marijuana socially, but that’s about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you been around anyone who has been sick recently, aside from your daughter?",
+      "patient": "Um, not that I can think of, really. I mean, my daughter’s been dealing with her runny nose and sore throat, but I haven’t been around anyone else who's been sick. It’s just been the usual stuff at home, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How has this breathing difficulty affected your daily activities or work?",
+      "patient": "Uh, it’s definitely made things a bit harder for me, you know? I’ve had to take more breaks when I’m working from home, and even simple tasks feel a bit exhausting. It really bothers me because I want to keep up with everything, but I just feel a bit off right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your sleep due to your breathing or cough?",
+      "patient": "Um, yeah, I guess my sleep has been a bit off lately. I find it harder to get comfortable, and sometimes I wake up coughing. It's just not as restful as it usually is, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any wheezing or noisy breathing along with your symptoms?",
+      "patient": "Um, no, I haven't really noticed any wheezing or noisy breathing. It's mostly just the tight feeling in my chest and the cough, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any history of allergies or asthma in your family?",
+      "patient": "Um, no, I don’t really have a history of allergies or asthma in my family that I know of. It’s just been my dad with hypertension and my grandfather having a heart issue, but nothing like allergies or asthma.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you traveled anywhere recently or been in crowded places?",
+      "patient": "Um, no, I haven't traveled anywhere recently, and I haven't really been in crowded places either. I've mostly just been at home working, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your skin, like rashes or unusual spots?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or anything like rashes or unusual spots. It’s just been the breathing and cough that’s been bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any pets at home or live near any animals?",
+      "patient": "Um, no, I don’t have any pets at home, and I don’t really live near any animals either. It's just me, my wife, and our daughter. So, I guess that’s not a factor in all this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent stress or changes in your routine that might be affecting you?",
+      "patient": "Um, I guess there’s been a bit of stress with my daughter going back to school and all the changes that come with that. It’s been a little chaotic, and I’ve been trying to manage everything at home while also keeping up with work. So, yeah, I think that might be playing a part in how I’m feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent illnesses or infections, like a cold or flu?",
+      "patient": "Um, not really, I haven't had any recent illnesses or infections that I can think of. It’s mostly just been this cough and trouble breathing, but I guess my daughter had a runny nose and sore throat, so maybe she brought something home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any history of high blood pressure or other medical conditions?",
+      "patient": "Yeah, I have hypertension, but it's managed with amlodipine. Other than that, I don't really have any other medical conditions.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any swelling in your legs or ankles recently?",
+      "patient": "Um, no, I haven't noticed any swelling in my legs or ankles recently. They seem fine, so that's not something I've been worried about.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you ever been hospitalized for any respiratory issues or related problems?",
+      "patient": "Um, no, I’ve never been hospitalized for any respiratory issues or related problems before. This is all new for me, so it's a bit concerning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you taken any over-the-counter medications or remedies for your symptoms?",
+      "patient": "Um, no, I haven't taken any over-the-counter medications or remedies for my symptoms yet. I guess I was hoping it would just get better on its own, but it's been bothering me a bit too much now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you experienced any heartburn or gastrointestinal symptoms recently?",
+      "patient": "Um, no, I haven't experienced any heartburn or gastrointestinal symptoms recently. It's really just been the breathing trouble and cough that’s been on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your work environment or routine?",
+      "patient": "Um, not really, I guess. I’ve been working from home the same as usual, but there’s been a bit of added stress with my daughter going back to school. It’s kind of thrown off my routine a little, but nothing too drastic, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent vaccinations, like for the flu or COVID-19?",
+      "patient": "Um, I don't know. I haven’t really kept track of any recent vaccinations, to be honest. I guess I should probably check on that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when lying down?",
+      "patient": "Um, yeah, I have noticed that my breathing feels a bit more difficult when I’m lying down. It’s like I can’t quite get as much air in, so I’ve been trying to sleep propped up a bit. It’s just uncomfortable, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you been experiencing any night sweats or chills?",
+      "patient": "Um, no, I haven't been experiencing any night sweats or chills. It's mostly just the breathing trouble and cough that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your living environment, like renovations or new furniture?",
+      "patient": "Um, no, I haven't had any recent changes in my living environment. Everything's pretty much the same at home; no renovations or new furniture or anything like that. It's just been the usual routine, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any unusual smells or tastes recently?",
+      "patient": "Um, no, I haven't noticed any unusual smells or tastes recently. It's really just been the breathing trouble and the cough that's on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you recently had any contact with anyone who has tested positive for COVID-19?",
+      "patient": "Um, I don't know. I haven't really been in contact with anyone who tested positive for COVID-19 that I'm aware of. It's just been my daughter with her runny nose and sore throat, but I haven't heard anything about her being tested for it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any dizziness or lightheadedness along with your symptoms?",
+      "patient": "Um, no, I haven't experienced any dizziness or lightheadedness. It's mostly just the breathing trouble and cough that's really been bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you been feeling more anxious or worried about your symptoms lately?",
+      "patient": "Um, yeah, I guess I have been feeling a bit more anxious about my symptoms lately. It’s just all a bit concerning, you know? I worry about what’s going on, especially since this is new for me and it's affecting my daily life.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any chills along with your feverish feeling?",
+      "patient": "Um, no, I haven't had any chills at all. It's just this feverish feeling, but no chills or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any abdominal pain, diarrhea, or urinary symptoms recently?",
+      "patient": "Um, no, I haven't had any abdominal pain, diarrhea, or urinary symptoms recently. It's really just been the breathing trouble and cough that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any changes in your sense of taste or smell recently?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of taste or smell recently. It's really just been the breathing trouble and the cough that's been on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any muscle aches or body pain during this time?",
+      "patient": "Um, no, I haven’t really experienced any muscle aches or body pain during this time. It’s mostly just been the breathing trouble and the cough that’s been bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in your ability to taste or smell anything?",
+      "patient": "Um, no, I haven't noticed any changes in my ability to taste or smell anything. It's really just been the breathing trouble and the cough that's been on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

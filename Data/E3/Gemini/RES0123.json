@@ -1,0 +1,449 @@
+{
+  "filename": "RES0123",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Hi Doctor. Well, for about a week now, I've had this really bad headache, mostly in the front and sides of my head. It's a constant aching pain, and it was pretty severe at first, maybe a 7 out of 10, but it's gotten a little better, down to a 5. Tylenol helps a bit, but it just comes back after a few hours.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did the headache first start?",
+      "patient": "It started about a week ago, so, you know, seven days.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has anything else started since the headache began?",
+      "patient": "Yeah, uh, over the last three or four days, I started getting these muscle aches all over and feeling chills, though I haven't checked my temperature. And then yesterday, a dry cough started up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me more about these muscle aches?",
+      "patient": "They're pretty generalized, like all over my body, and I've had some chills too, but no fever that I've measured. It's just a general achiness, really.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How would you describe the cough?",
+      "patient": "It's a dry cough, like I said, and it just started yesterday. It's not really bringing anything up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has the cough gotten any worse since yesterday?",
+      "patient": "No, not really. It's still pretty much the same, just a dry cough that started yesterday.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make the cough better or worse?",
+      "patient": "Uh, not really. It just kind of comes and goes, but nothing specific seems to make it better or worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just a dry cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Any tightness in your chest?",
+      "patient": "You know, I was just thinking about how much I miss going to the driving range on Saturdays. It's been ages since I've properly swung a club, and I'm sure my game has completely gone to pot.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Any tightness in your chest?",
+      "patient": "No, I haven't had any tightness in my chest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your energy been lately?",
+      "patient": "I've been feeling pretty run down, you know? Like, a lot less energy than usual. It's probably the headache and the aches making me feel that way.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fevers that you've measured?",
+      "patient": "No, I haven't. I've felt chills, but I haven't actually taken my temperature to see if it's a fever.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any sore throat?",
+      "patient": "No, I haven't had a sore throat at all. Actually, I've had a sore throat since the coughing started.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "When did the scratchy feeling in your throat start?",
+      "patient": "Um, it started around the same time as the cough, I think. So, like, yesterday.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any pain or discomfort when you swallow?",
+      "patient": "No, I haven't had any pain when I swallow. It's just a little scratchy sometimes when I cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting. It's just the headache and the muscle aches and that dry cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any changes in your vision?",
+      "patient": "No, I haven't had any changes in my vision. It's just the headache, muscle aches, and the dry cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, I haven't had any chest pain. It's just the headache, muscle aches, and the dry cough that's bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any other symptoms we haven't talked about?",
+      "patient": "Well, I have felt a bit stiff in my neck and upper back, but I think that's probably just from the muscle aches. It doesn't feel like a real stiff neck, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Does the neck stiffness limit your movement?",
+      "patient": "No, it doesn't really limit my movement. It's more of a mild stiffness, like I said, kind of in the upper back and lower neck area. I'm guessing it's just part of the muscle pain I'm feeling everywhere else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any trouble sleeping lately?",
+      "patient": "Yeah, I have been having some trouble sleeping, actually. It's probably because of the headache and the general feeling of being unwell.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you traveled recently?",
+      "patient": "No, I haven't traveled recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you have any close contacts who have been unwell?",
+      "patient": "No, not that I know of. Everyone at home is fine, and I haven't been around anyone who's sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do. I smoke about half a pack a day, and I've been doing that for about 20 years.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you use marijuana?",
+      "patient": "Yeah, I do, but only occasionally. Like, once or twice a month, just to help with sleep.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yeah, I do drink alcohol sometimes. It's usually just one or two beers every few days.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any exposure to anyone with similar symptoms?",
+      "patient": "No, not that I know of. My wife and daughter are fine, and I haven't been around anyone who's been sick recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you recently returned to work in person?",
+      "patient": "Yes, I have recently returned to working in person.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you remove your mask at work?",
+      "patient": "Yeah, I do sometimes. Like, in the break room, if I'm just grabbing a quick coffee or something. It's a small room, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "How often do you remove your mask at work?",
+      "patient": "It's not very often, you know? Just sometimes when I'm in the break room for a quick moment. It's a small space, so I try not to linger.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Does your work involve any exposure to dust or chemicals?",
+      "patient": "No, my work doesn't involve any exposure to dust or chemicals. It's mostly office work.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How does this affect your daily activities?",
+      "patient": "It's definitely making things tough. The headache is really distracting, and the muscle aches just make me feel so tired and achy, it's hard to focus on anything. I'm finding it difficult to get through a normal day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you ever been diagnosed with asthma or COPD?",
+      "patient": "No, I haven't been diagnosed with asthma or COPD.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any family history of breathing problems?",
+      "patient": "No, I haven't. My mom has type 2 diabetes, but that's about it for family history. My dad's health is fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Does your daughter attend school remotely?",
+      "patient": "Yes, she does. She's doing school remotely from home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Are your wife and daughter well?",
+      "patient": "Yes, they're both doing fine, thankfully. No symptoms at all for them.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any other health issues in the past?",
+      "patient": "Well, I do have some possible high blood pressure that they're looking into, but I'm not currently on any medication for it. And, uh, I had my tonsils out a long time ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any other health concerns in the past?",
+      "patient": "Well, I do have some possible high blood pressure that they're looking into, but I'm not currently on any medication for it. And, uh, I had my tonsils out a long time ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Does the neck stiffness feel like it's in your muscles?",
+      "patient": "Yes, it feels like it's in my muscles, definitely. It's not like a rigid neck or anything, just general muscle soreness that's also in my neck and upper back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

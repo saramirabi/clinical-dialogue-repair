@@ -1,0 +1,270 @@
+{
+  "filename": "RES0102",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 29,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Hi Doctor. Well, I've had this dry cough for about two weeks now, and it's just gotten worse. And lately, in the last couple of days, I've been coughing up a little bit of blood, which is. really concerning me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's a dry cough, mostly, and it's been going on for about two weeks. It's gotten progressively worse, and now I'm seeing some bright red blood when I cough, just small amounts in tissues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did the blood first appear in your cough?",
+      "patient": "It started just in the past two days, Doctor.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How much blood have you been coughing up?",
+      "patient": "It's just small amounts, really, just in tissues. Bright red blood, but not a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make the bleeding worse?",
+      "patient": "Well, the coughing itself makes the bleeding worse, of course, and when I breathe in deeply, it feels like a sharp stab right here on my left side, almost in the middle too, and it's definitely worse when I try to lie down flat or move around too much, but leaning forward a little bit does seem to help ease that sharp pain, which is odd because the cough is just constant and I can't seem to get comfortable.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything else seem to bring on the cough?",
+      "patient": "No, not really. It's just... there. it's not really brought on by anything specific, it just seems to happen more when I'm already coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any wheezing or chest tightness?",
+      "patient": "No, I haven't noticed any wheezing. It's more of a sharp pain when I cough or take a deep breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "Yes, I've been feeling feverish, and I've had these night sweats on and off for a few months now. It's been quite a while.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any shortness of breath at all?",
+      "patient": "No, I haven't really felt short of breath. It's more the chest pain and the cough that bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yes, I have. I'm just so much more tired than I used to be, it's really hard to get through the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any cough with phlegm?",
+      "patient": "Before this whole blood thing started, it was just dry. Now, well, things are a bit different, you know? It's hard to say exactly what's coming up.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you describe what's coming up with your cough now?",
+      "patient": "Well, before the blood, it was definitely dry. Now... it's a bit mixed, I suppose. It's not like a big production of phlegm or anything, but things are a bit different now with the bleeding.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you describe the color or consistency of what you're coughing up?",
+      "patient": "Now, with the blood, it's... I don't know, it's just a little bit, not much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Can you tell me if it's thick or thin?",
+      "patient": "It's not really thick, and it's not really thin either, with the blood in it now. It's just... a little bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Can you describe the color of what you're coughing up?",
+      "patient": "It's bright red blood, Doctor, like I mentioned before. It's just small amounts. when I cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Is there anything else in the cough besides the blood?",
+      "patient": "Before the blood started, it was just a dry cough. Now, with the blood, it's hard to tell if there's anything else, but it's not a lot of anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 17,
+      "doctor": "Can you describe what else, if anything, comes up with the blood?",
+      "patient": "Not really, Doctor. It's mainly just the blood, and it's not much. It's hard to tell if there's anything else mixed in, but it's definitely not a lot of anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 18,
+      "doctor": "Can you describe any other material, even a little bit?",
+      "patient": "No, Doctor, just the blood, and it's not very much. It's hard to tell if there's anything else mixed in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any unintentional weight loss?",
+      "patient": "Yes, I have. I've lost about 20 pounds over the last two months without trying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you smoke cigarettes or have you in the past?",
+      "patient": "No, I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you ever been exposed to dust or fumes at work?",
+      "patient": "No, I haven't. I don't think I've been exposed to dust or fumes at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you been around anyone with a cough or lung problems?",
+      "patient": "Yes, actually. I volunteer at a homeless shelter, and I've been around people with respiratory symptoms there. Some of them were recently discharged from the hospital. My husband also has a cough, but it’s not like mine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Does anyone else in your household have a cough?",
+      "patient": "Yes, my husband has a cough, but it's not like mine. My daughters are all well, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "What is your husband's cough like?",
+      "patient": "Oh, my husband's cough is... it's different. It's not the same as mine, he doesn't have the blood or the sharp chest pain like I do. It's more of just a persistent cough he's had for a while now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "How long has your husband had his cough?",
+      "patient": "Um, he's had it for a while now, I'm not exactly sure how long, but it's been going on for quite some time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your weight recently?",
+      "patient": "Yes, I have. I've lost about 20 pounds over the last two months without trying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Oh, it's really making things difficult. I'm just so incredibly tired all the time, and this cough and the pain just make it hard to do anything. I'm having trouble getting through my usual routines.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "Yes, I've been feeling feverish, and I've had these night sweats on and off for a few months now. It's been quite a while.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any unintentional weight loss recently?",
+      "patient": "Yes, I have. I've lost about 20 pounds over the last two months without trying at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

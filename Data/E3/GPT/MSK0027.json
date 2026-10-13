@@ -1,0 +1,449 @@
+{
+  "filename": "MSK0027",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, um, my daughter has been holding her right elbow in a weird way. She’s been, like, refusing to stretch it out, and it seems to really hurt her. It all started after my husband was swinging her by the arms at the park yesterday.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How is she holding her elbow—can you describe the position for me?",
+      "patient": "Sure, um, she’s holding it slightly bent, you know, like in a flexed position. It’s not fully straightened out; she just keeps it close to her body and doesn’t want to move it much at all. It's really concerning to see her like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has she mentioned any specific pain or discomfort when you try to help her move it?",
+      "patient": "Oh, definitely. Whenever I try to help her move it, she lets out a little cry and says it hurts. It seems like any movement, even just a little, really bothers her. It's so tough to watch!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has she shown any signs of swelling or redness around her elbow?",
+      "patient": "No, I haven’t noticed any swelling or redness around her elbow at all. It just looks normal, but she clearly feels a lot of pain when I try to touch it. It's really worrying!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has she been able to use her arm for any activities, like playing or lifting things?",
+      "patient": "No, she hasn't been able to use her arm at all. She won't even try to play with her toys or lift anything with that arm. It's like she's avoiding using it completely, and that really worries me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has she experienced any other symptoms, like fever or changes in her mood?",
+      "patient": "No, she hasn’t had any fever or anything like that. She seems to be in a pretty good mood otherwise, but, you know, it’s hard to tell because she’s just focusing on her arm. I’m just really worried about her not using it at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has she ever had any similar issues with her arm or other joints before?",
+      "patient": "Yes, she has had the same kind of problem with her arm and other joints before. However, she has never experienced anything like this in her arm or joints previously.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "Candidature Understanding",
+      "repair_strategy_annotated": "Candidature Understanding"
+    },
+    {
+      "turn": 8,
+      "doctor": "So you're saying the fall a few months ago is the only incident that could be related to what she's experiencing now?",
+      "patient": "Yes, exactly. Nothing else has happened — that fall is the only thing I can think of that might have caused this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has anyone in your family had similar arm or joint issues?",
+      "patient": "Um, no, not that I know of. There isn’t really any history of arm or joint issues in our family. It feels a bit unsettling, you know, like I’m just trying to understand why this is happening to her.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has she been able to sleep well, or has the pain disturbed her rest?",
+      "patient": "Um, she seems to be sleeping okay for the most part, but I think the pain might be bothering her a bit. Sometimes she'll wake up and, like, move around because of it. It’s just hard to say for sure since she can’t really tell me what’s going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has she been able to use her other arm normally, or does she seem to be favoring it?",
+      "patient": "Oh, yeah, she’s been using her other arm normally. It’s like she’s completely fine with that one, but she really favors the injured arm and doesn’t want to use it at all. It's just so tough to see her like this!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has she shown any signs of weakness or difficulty moving her fingers on that arm?",
+      "patient": "It's hard to tell. I'm not really sure whether she's having difficulty or not.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has she had any recent changes in her activities or play that might have led to this?",
+      "patient": "Um, not really, she’s been playing like normal up until this happened. I mean, she’s really active and loves to run around and play, but this whole arm situation just came out of nowhere after the swinging at the park. It's just so sudden, and that’s what makes it all the more concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has she been able to eat and drink normally, or has the pain affected that?",
+      "patient": "Um, she’s been eating and drinking normally, thank goodness. I think she’s been fine with that, but I just feel like her focus is mostly on her arm and the pain. It’s a relief that at least she’s still able to eat and drink without any issues.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has she had any recent vaccinations or illnesses that might be relevant?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has she been feeling well overall, aside from the arm issue?",
+      "patient": "Um, yeah, aside from the arm issue, she seems to be feeling pretty good overall. She's been in a decent mood and eating and drinking normally, so I guess it's just this arm pain that's really got me worried.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has she been able to interact normally with family and friends during this time?",
+      "patient": "Um, yeah, she’s been able to interact normally with us, like her family, but I think she’s a bit more reserved because of her arm. She still plays with her sibling sometimes, but you can tell she’s kind of hesitant to move around too much. It's just really tough to see her not being her usual self.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has she been playing any sports or engaging in physical activities that involve her arms recently?",
+      "patient": "Um, no, she hasn't really been playing any sports or doing anything too physical that involves her arms recently. She’s just been her usual active self, running around and playing, but nothing specific that I can think of. It just makes this whole arm situation feel so sudden and concerning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has she shown any changes in her mood or behavior since the arm issue started?",
+      "patient": "Um, not really, her mood has been pretty good overall, but I think she’s a bit more reserved because of her arm. She still interacts with us, but you can tell she’s hesitant to move around too much. It’s just hard to see her not being her usual, active self.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has she been able to participate in any normal daily routines, like getting dressed or playing?",
+      "patient": "Um, not really. She’s been having a hard time getting dressed because she doesn't want to move her arm at all, and playing is pretty much out of the question since she’s avoiding using it. It’s just so tough to see her struggling with those everyday things!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has she had any recent changes in her environment or routine that might have affected her?",
+      "patient": "Um, not that I can think of. Her routine has been pretty normal, and nothing in her environment has changed recently. It's just this arm issue that suddenly popped up, and it’s really worrying me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has she had any recent changes in her appetite or energy levels?",
+      "patient": "Um, no, her appetite has been normal, and she seems to have her usual energy levels, aside from the arm issue. It’s a relief that she’s still eating and seems to have energy, but, you know, I just wish she could use her arm like before. It’s really tough to see her struggle with that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has she had any recent exposure to anyone who was sick?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has she been able to play with her favorite toys at all during this time?",
+      "patient": "Um, no, she hasn’t really been able to play with her favorite toys at all. It’s like she’s avoiding using that arm completely, so she’s just not engaging with her toys, and it’s really hard to see her like this. I just wish she could go back to playing like she used to!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has she had any recent changes in her mood or behavior since the arm issue started?",
+      "patient": "Um, not really, her mood has been pretty good overall, but I think she’s a bit more reserved because of her arm. She still interacts with us, but you can tell she’s hesitant to move around too much. It’s just hard to see her not being her usual, active self.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has there been any recent travel or changes in your family’s routine?",
+      "patient": "Um, no, there hasn’t been any recent travel or changes in our family’s routine. Everything has been pretty normal, which is why this whole arm situation feels so sudden and concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has she had any other recent bumps or bruises that you noticed?",
+      "patient": "Um, no, I haven’t noticed any other bumps or bruises recently. It’s just this arm issue that came out of nowhere after the swinging at the park. It’s really worrying me!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has she had any recent changes in her behavior or interactions with her sibling?",
+      "patient": "Um, not really. She’s been interacting with her sibling, but I think she’s a bit more cautious because of her arm. It’s just tough to see her not playing like she usually does.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has she had any recent changes in her clothing or gear that might have affected her arm?",
+      "patient": "Um, no, there haven’t been any recent changes in her clothing or gear that I can think of. She's been wearing her usual clothes, and nothing seems different there. It just feels like this arm issue popped up out of nowhere!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Did she seem to be in any distress when the injury happened?",
+      "patient": "Um, yeah, she definitely seemed to be in distress when it happened. She cried a lot right after my husband was swinging her, and I think it really scared her. It’s just tough to see her like that!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has she shown any changes in her interest in her usual activities or favorite shows?",
+      "patient": "Um, not really. She still seems interested in her favorite shows and activities, but I think she’s just a bit hesitant to fully engage because of her arm. It’s hard to watch her not enjoy the things she usually loves!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has she had any recent changes in her play environment, like new toys or activities?",
+      "patient": "Um, no, there haven’t been any recent changes in her play environment. She’s been playing with the same toys and doing the same activities she always has, so it’s really confusing why this arm issue just came up out of nowhere. It’s really worrying me!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has she had any recent changes in her mood since the arm issue started?",
+      "patient": "Um, not really. Her mood has been pretty good overall, but I think she’s just a bit more reserved because of her arm. It’s hard to see her not being her usual, active self.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has she had any recent changes in her social interactions or playdates with friends?",
+      "patient": "Um, no, there haven’t been any recent changes in her social interactions or playdates with friends. She hasn’t really been able to play like that since the arm issue started, so it’s just tough to see her miss out on that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has she had any recent changes in her mood or behavior that seemed out of character?",
+      "patient": "Um, not really. Her mood has been pretty good overall, but I think she’s just a bit more reserved because of her arm. It’s hard to see her not being her usual, active self.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has she had any past medical or surgical issues that you're aware of?",
+      "patient": "Um, no, she hasn't had any past medical or surgical issues that I'm aware of. She's been pretty healthy overall, so this arm problem is really concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has she been around anyone who has been sick or around tobacco smoke recently?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has she been around anyone who was sick recently or near any smoke?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Has she ever had any serious health issues or surgeries in the past?",
+      "patient": "Um, no, she hasn't had any serious health issues or surgeries in the past that I'm aware of. She's been pretty healthy overall, so this arm problem is really concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Has she been around anyone who has been ill or near smoke at all?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

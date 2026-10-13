@@ -1,0 +1,369 @@
+{
+  "filename": "RES0171",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having some pretty bad shortness of breath for the past day. It's gotten worse, and now I feel it even when I'm resting. I also have this sharp chest pain when I take deep breaths, and I’ve noticed my heart racing a bit, which makes me a bit worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your shortness of breath on a scale from 1 to 10?",
+      "patient": "Oh, it's definitely like a 7 or maybe even an 8 on some days, especially when I'm just sitting down, and you know, it's so hard to breathe that I start thinking about all the things I need to get done at home, like the laundry and cleaning up after the kids, which can pile up really quick if I don't stay on top of it. Plus, I keep wondering if I should try a new recipe or maybe even go back to school for something fun, but right now, breathing feels like the biggest challenge!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "On a scale from 1 to 10, how severe is your shortness of breath right now?",
+      "patient": "Right now, I’d say it’s about an 8. It’s really uncomfortable, and I can feel it even more when I try to talk or do anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How has this shortness of breath changed since it first started?",
+      "patient": "Uh, it started off just being there when I was doing stuff, like moving around the house, but then it got worse really quickly. Now, it's not just when I'm active; I can feel it even when I'm sitting still. It's just so frustrating because I didn't expect it to escalate like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes your breathing feel better or worse?",
+      "patient": "Um, I’ve noticed that taking deep breaths really hurts, so I try to avoid that. But, like, if I sit up straight or lean forward a bit, it can help a little, even though it's not a huge difference. Honestly, just resting seems to be the only thing that provides any slight relief, but it’s still tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any other symptoms like a cough, sputum, or chest tightness?",
+      "patient": "Yeah, I’ve had a dry cough, but there’s no sputum or anything like that. And I wouldn’t really say it feels tight, just really uncomfortable with the pain when I breathe deeply. It's all a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any patterns or triggers for your cough?",
+      "patient": "Um, I haven’t really noticed any specific patterns or triggers for my cough. It just seems to be there all the time, and it doesn’t really get better or worse with anything I do. It’s just kind of annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever, chills, or other symptoms accompanying your cough?",
+      "patient": "No, I haven't had any fever or chills or anything like that. It's just the cough and the shortness of breath, but no other flu-like symptoms at all. It's a bit weird, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any swelling, redness, or warmth in your legs?",
+      "patient": "No, I haven't noticed any swelling, redness, or warmth in my legs. They do feel a bit sore, especially in my right calf, but that's about it. It's kind of strange, since I thought there might be more going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any pain or discomfort in your chest apart from the breathing pain?",
+      "patient": "Um, no, I haven't really felt any other pain or discomfort in my chest apart from that sharp pain when I take deep breaths. It's mostly just that breathing pain that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever smoked or been exposed to any harmful substances at work?",
+      "patient": "Well, I've been smoking for about 10 …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you been exposed to any harmful substances at work, like chemicals or dust?",
+      "patient": "Um, I don't know. I haven't really worked with any harmful substances or anything like that. It's mostly been just regular office jobs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any impact on your daily activities due to your breathing difficulties?",
+      "patient": "Yeah, definitely. It's really affecting my daily activities. I used to be able to take care of the house and play with my kids without any issues, but now even simple things like going up the stairs or doing laundry leave me feeling out of breath. It’s really frustrating because I want to be more active and involved with them, but this shortness of breath just makes it so hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your sleep due to your breathing difficulties?",
+      "patient": "Yeah, actually, I have. I’ve been having a hard time getting comfortable at night because I feel like I can’t catch my breath. I end up tossing and turning a lot, and it’s really affecting how well I sleep. I just feel so tired during the day because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any feelings of anxiety or panic related to your breathing difficulties?",
+      "patient": "Um, yeah, I have felt some anxiety because of how hard it is to breathe. It really freaks me out sometimes, especially when I think about not being able to do things with my kids or feeling like I can't catch my breath. It just adds to everything I’m already worried about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, I haven't really noticed any big changes in my appetite, but I've been so focused on my breathing issues that I haven't been as hungry as usual. As for my weight, I’m actually trying to lose some, but it’s tough right now with everything going on. I just feel a bit overwhelmed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue recently?",
+      "patient": "Yeah, I’ve definitely noticed I'm feeling more fatigued lately. Just getting through the day feels like a struggle, and I find myself needing to rest a lot more than I used to. It's really frustrating because I want to be active with my kids and get things done, but I just feel so drained all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your mood or feelings of sadness recently?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I've been feeling a bit more down and overwhelmed lately, especially with all this breathing stuff going on. It's just hard not to feel sad when I can't do the things I enjoy or spend quality time with my kids like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your social support or relationships?",
+      "patient": "Um, I haven’t really had any big changes in my social support or relationships, but I do feel a bit more isolated lately with all this going on. I mean, I still have my husband and kids around, but with my breathing issues, I haven’t been able to see friends or do things I used to enjoy. It’s just been hard to keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your ability to perform physical activities?",
+      "patient": "Yeah, definitely. I’ve noticed that I can’t do physical activities like I used to. Even just walking around the house or going up the stairs leaves me feeling really winded, and it’s frustrating because I want to keep up with my kids and be active. It's just a lot harder now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your breathing when you’re lying down?",
+      "patient": "Um, yeah, I have noticed that my breathing feels a bit worse when I'm lying down. It's like I can't catch my breath as easily, and I end up propping myself up with pillows just to feel more comfortable. It's really annoying because I want to be able to relax and sleep well, but this makes it tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your breathing during physical activity?",
+      "patient": "Yeah, for sure. I've noticed that even light physical activities, like walking around or doing simple chores, leave me feeling really short of breath. It's just way harder than it used to be, and I get winded so quickly, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling anxious?",
+      "patient": "Um, yeah, I have noticed that my breathing gets worse when I’m feeling anxious. It’s like the anxiety just makes everything feel more tight and hard to catch my breath. It’s really tough because then I start to panic more, which doesn’t help at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any recent changes in your heart rate or palpitations?",
+      "patient": "Yeah, I’ve definitely noticed some changes in my heart rate. It feels like my heart is racing more than usual, and I can feel the palpitations especially when I’m short of breath. It's a bit unsettling, honestly, because it adds to the whole anxious feeling I’ve been having.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any recent changes in your ability to concentrate or focus?",
+      "patient": "Um, yeah, I have noticed that it's been harder for me to concentrate lately. With everything going on, especially the breathing issues and feeling so tired, I find my mind wandering a lot more, and I can't seem to focus on tasks like I used to. It’s really frustrating because I want to be present for my kids and manage everything, but it just feels like my brain is all over the place.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your social activities or hobbies recently?",
+      "patient": "Yeah, definitely. I haven’t been able to do the things I used to enjoy, like going out with friends or even just hanging out at home with them. It’s really tough because I miss those moments and feel a bit isolated.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any recent changes in your ability to manage stress or cope with challenges?",
+      "patient": "Um, yeah, I've definitely noticed some changes in how I manage stress. With all these breathing issues and feeling so overwhelmed, I don’t feel as capable of handling challenges like I used to. I get stressed out more easily, and I find myself just wanting to avoid everything instead of dealing with it, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, I don’t know. I haven’t really noticed any changes in my skin or any rashes or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any recent changes in your ability to breathe when you’re active outdoors?",
+      "patient": "Um, yeah, I have noticed that my ability to breathe when I’m active outdoors has really declined. Even just going for a short walk leaves me feeling super winded, which is so frustrating because I used to love being outside with my kids. Now, I feel like I have to take breaks often, and it’s just not the same anymore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any recent changes in your ability to take deep breaths?",
+      "patient": "Yeah, I’ve definitely noticed that it’s harder for me to take deep breaths lately. It feels really uncomfortable, and when I do try to take a deep breath, I’m met with that sharp pain, so I’ve been avoiding it as much as I can. It’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any recent changes in your ability to speak or communicate?",
+      "patient": "Um, yeah, I’ve noticed that it’s been a bit tougher for me to talk sometimes. I get winded quickly, especially when I’m trying to say more than just a few sentences. It’s frustrating because I want to be able to express myself without feeling out of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any recent changes in your ability to manage daily tasks at home?",
+      "patient": "Yeah, I've definitely noticed some changes in my ability to manage daily tasks at home. It's been really hard to keep up with everything, like cleaning or even cooking, because I get so winded so quickly. I used to handle things without a problem, but now even small chores feel like a big deal, and it’s really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any recent changes in your ability to enjoy activities with your kids?",
+      "patient": "Yeah, I’ve really noticed a change in my ability to enjoy activities with my kids. I used to love playing games or going for walks with them, but now I feel so short of breath that I can't keep up. It’s really disappointing because I want to be more involved, but instead, I just feel like I’m missing out on those moments.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any recent changes in your ability to participate in family outings or events?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to participate in family outings or events. I used to love going to the park or having family get-togethers, but now I feel so out of breath that I worry about keeping up. It’s really disappointing because I want to make those memories with my family, but I just feel like I can't fully enjoy it anymore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any recent changes in your ability to manage your time or daily schedule?",
+      "patient": "Um, yeah, I've definitely noticed some changes in how I manage my time and daily schedule. It feels like everything takes me so much longer now because I have to rest more often, and I can’t just jump from one task to another like I used to. It’s really frustrating because I end up feeling overwhelmed with everything piling up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "How have you been feeling since your hysterectomy two weeks ago?",
+      "patient": "Um, since the hysterectomy, I’ve been feeling really sore and limited in what I can do. I expected to bounce back a bit faster, but I’ve been pretty tired and, like, not as active as I used to be, which is frustrating. It’s hard to adjust to this new pace, especially with everything else going on with my breathing and feeling overwhelmed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you share how your diabetes, weight, or anxiety have affected your recovery since surgery?",
+      "patient": "Um, I think my diabetes and weight have definitely made recovery a bit harder. I mean, managing my blood sugar levels can be tricky, especially when I’m not as active, and that just adds to my stress. Plus, my anxiety has been flaring up with everything going on, which makes it even tougher to focus on my recovery. It’s just a lot to handle right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me more about the medications you take for your diabetes and anxiety?",
+      "patient": "Sure! For my diabetes, I take insulin and metformin to help manage my blood sugar levels. And for my anxiety, I’m on an SSRI called sertraline, which has helped me a bit, but with everything going on, it’s been a struggle to feel balanced lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 39,
+      "doctor": "Is there any family history of health issues, like strokes or heart problems?",
+      "patient": "Um, yeah, my father had a stroke when he was 68, so that's definitely something I'm aware of. Other than that, I don't know of any other significant health issues in my family, but it does make me a bit concerned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in your bowel habits since your surgery?",
+      "patient": "Um, I don’t know. I haven’t really noticed any changes in my bowel habits since the surgery. Everything feels pretty normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

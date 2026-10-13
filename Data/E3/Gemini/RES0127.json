@@ -1,0 +1,438 @@
+{
+  "filename": "RES0127",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what brings you in today.",
+      "patient": "Hi Doctor. Well, I've been having a lot of sneezing and a runny nose for years now, it seems. It gets worse in the spring, and dust really seems to set it off, especially after I vacuum.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe how your breathing feels when these symptoms are bad?",
+      "patient": "When it's bad, my breathing feels a bit stuffy, like my nose is completely blocked up and I can't get a good deep breath in, especially when I'm trying to sleep or after I've been exercising, which I've been trying to do more of lately to lose a bit of weight, about four pounds actually, and I'm eating a lot healthier too, but yeah, breathing can be tough.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Where does your breathing feel blocked?",
+      "patient": "Just in my nose. It gets really congested and stuffy, but my chest is fine and I'm not short of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Tell me more about the dust making things worse.",
+      "patient": "Yeah, like, when I vacuum, even if I'm not right there, the dust in the air afterward really makes me sneeze a lot. It just seems to trigger it right away.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Do you notice anything else that makes your sneezing or runny nose worse?",
+      "patient": "You know, the spring season is a big one for me. That's when it really flares up, along with the dust.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "What happens to your eyes when your symptoms are bad?",
+      "patient": "My eyes get really itchy and watery, and they turn red too. It's quite bothersome.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you have any trouble breathing through your nose when it's stuffy?",
+      "patient": "Oh, speaking of things that are bothersome, I've been trying to organize my entire movie collection lately. It's a huge undertaking, I tell you. I've got all these DVDs and Blu-rays, and I'm trying to sort them by genre, then by director, and it's just taking forever.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Your movie collection?",
+      "patient": "Oh, sorry, I got sidetracked. Yes, when my nose is stuffy it's hard to breathe through it, and I have some trouble smelling things too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Can you tell me more about the cough you get in the mornings?",
+      "patient": "Oh, the cough. Yeah, it's usually in the mornings. It's a bit of a wet cough, and I bring up some, uh, sputum. It's mostly clear, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Does the feeling of stuffiness in your nose bother you at other times of the day?",
+      "patient": "Yeah, it can be pretty constant, especially when my other symptoms are bad. It really makes it hard to breathe through my nose sometimes, even when I'm not actively sneezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you ever feel a sensation of something dripping down the back of your throat?",
+      "patient": "Yes, I do. It's like there's always something dripping down the back of my throat, especially when I have the morning cough. It's kind of annoying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you ever feel tightness in your chest?",
+      "patient": "No, I don't get any tightness in my chest. It's really just the sneezing, runny nose, and stuffy feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing at all. It's just the stuffy nose and sneezing, you know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any fevers or chills with these symptoms?",
+      "patient": "No, I haven't had any fevers or chills. It's just the other symptoms I've mentioned.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you feel more tired than usual when these symptoms are bothering you?",
+      "patient": "Yes, I do feel more tired when my symptoms are bad. It's like I just don't have as much energy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any headaches with these symptoms?",
+      "patient": "No, I haven't had any headaches. It's just the sneezing, runny nose, and the stuffy feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever had trouble smelling things?",
+      "patient": "Yeah, sometimes when my nose is really stuffy, I have a bit of trouble smelling things. But it's not all the time, just when it's really blocked up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you tried any treatments for these symptoms?",
+      "patient": "Yes, I have. I tried Reactine, which is an antihistamine, and it did help a bit, but I'm not taking it right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Does anything make your symptoms better?",
+      "patient": "Well, like I said, Reactine helped a little when I took it. Other than that, I'm not sure what else makes it better, really.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "No, I don't smoke.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you work around any dust or chemicals?",
+      "patient": "No, I don't work around any dust or chemicals. I go to school virtually, so I'm home a lot.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How do your symptoms affect your daily activities?",
+      "patient": "Oh, um, they can be pretty disruptive, you know? Like, the sneezing can happen out of nowhere, and the stuffy nose makes it hard to focus when I'm trying to do schoolwork. And the itchy eyes are just really distracting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent weight loss?",
+      "patient": "Yes, I have lost about four pounds over the last few months. But I think that's from me trying to diet and exercise more.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any known allergies?",
+      "patient": "No, I don't have any known allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Is there anyone in your family who has similar symptoms?",
+      "patient": "Yes, my mom and my younger brother, they seem to have similar allergy-type symptoms too. It runs in the family, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you been around any animals recently?",
+      "patient": "No, I haven't been around any animals recently. Just dust, really.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you been sick with anyone recently?",
+      "patient": "No, I haven't been sick with anyone recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you lost your sense of taste?",
+      "patient": "No, I haven't lost my sense of taste.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any childhood breathing problems?",
+      "patient": "Yes, I did have some shortness of breath occasionally when I was a child. But it's not something I experience now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent exposure to fumes?",
+      "patient": "No, I haven't had any recent exposure to fumes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any hospital stays or surgeries?",
+      "patient": "No, I haven't had any hospital stays or surgeries.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Are you currently taking any regular medications?",
+      "patient": "No, I'm not taking any regular medications right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Do you have any known drug allergies?",
+      "patient": "No, I don't have any known drug allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you felt unusually hot or cold?",
+      "patient": "No, I haven't had any fevers or chills. It's just the other symptoms I've mentioned.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you felt sick to your stomach at all?",
+      "patient": "No, I haven't felt sick to my stomach. It's just the sneezing, runny nose, and the congestion.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me more about the sputum you cough up in the mornings?",
+      "patient": "Oh, the sputum. Yeah, it's mostly clear, I think. It's usually just a little bit when I cough in the morning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever been diagnosed with any other medical conditions?",
+      "patient": "No, I haven't. This is the first time I've really seen a doctor about these symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever been told you have any other health problems?",
+      "patient": "No, I haven't. This is the first time I've really seen a doctor about these symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

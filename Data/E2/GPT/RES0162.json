@@ -1,0 +1,198 @@
+{
+  "filename": "RES0162",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 21,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having these really bad coughing fits for about three months now. They started off mild, but they've gotten worse, triggered mostly by exercise and things like vacuuming or cleaning. It’s really bothering me because it's affecting my fitness goals and daily life, and I just want to get it figured out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when these coughing fits occur? Are there specific times or activities?",
+      "patient": "The coughing fits occur randomly with no specific pattern or triggers, but at the same time they consistently occur at clear specific times and activities (morning, night, cleaning, resting, and even during sleep) with a predictable pattern.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the severity of these coughing fits? Are they mild, moderate, or severe?",
+      "patient": "Um, I’d say they’re pretty severe, to be honest. Like, when they happen, I can’t catch my breath and it feels really tight in my chest. It lasts for about 15-20 minutes, and I just feel kind of helpless during those episodes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes the coughing fits better or worse?",
+      "patient": "Yeah, so, vacuuming definitely makes it worse, like I mentioned. And I think exercising sometimes triggers it too, but it’s hard to say because I really want to push myself to stay fit. I haven’t found anything that makes it better, though; it just kind of happens and I have to wait it out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms, like a cough, wheeze, or chest tightness, during these fits?",
+      "patient": "Yeah, during the coughing fits, I definitely feel a lot of chest tightness, and it’s hard to breathe sometimes. I can't say I've noticed any wheezing, but the dry cough is pretty uncontrollable. It’s really uncomfortable, and I just feel like I can’t get enough air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed if these symptoms change with certain activities or environments?",
+      "patient": "Um, yeah, definitely. Like I said, vacuuming seems to make it worse, and exercising can trigger it too. But it's mostly when I'm doing those household activities that I really notice a difference. I haven't noticed much change with other environments, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any coughing or breathing issues during your daily activities or exercise?",
+      "patient": "Yeah, definitely. I’ve had those coughing fits during daily activities, especially when I’m vacuuming or cleaning, and they can happen when I’m trying to exercise too. It feels really tough to breathe sometimes, which is frustrating because I want to stay active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any triggers in your environment, like dust or allergens?",
+      "patient": "Um, yeah, I think dust might be a trigger for me, especially when I’m vacuuming. I’ve also got those seasonal allergies that I manage with Reactine, so I wonder if that’s playing a part too. But otherwise, I haven't really noticed any other specific allergens or changes in my environment that could be causing this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any other symptoms like a fever, fatigue, or changes in weight?",
+      "patient": "No, I haven't had any fever or fatigue, and my weight has been pretty stable. I feel fine otherwise, so it's really just these coughing fits that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your sleep or energy levels during this time?",
+      "patient": "Um, I haven’t really noticed anything major with my sleep, but I think I might be sleeping a bit more lightly since these coughing fits started. My energy levels have been okay overall, but I do feel a bit more tired after those episodes since they can be pretty exhausting. So, It’s like I’m not getting the best rest because of the coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever smoked or been exposed to smoke or other irritants?",
+      "patient": "Um, I’ve never smoked or anything like that, but I was exposed …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about any other irritants you've been around recently?",
+      "patient": "Um, I can't really think of any specific irritants besides the dust from vacuuming. I haven’t been around any strong smells or anything like that lately, and I haven’t had any exposure to smoke besides that campfire a while back. It’s just been the usual household stuff, but nothing too out of the ordinary.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any impact on your daily life or activities because of these symptoms?",
+      "patient": "Yeah, for sure. These coughing fits really impact my daily life, like I mentioned earlier. It's tough to do simple things like cleaning or even exercising, which I really enjoy. I feel like I'm always trying to avoid those triggers, and it's frustrating because I want to stay active and feel good. It's just becoming a hassle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your mood or stress levels because of these symptoms?",
+      "patient": "Um, I have noticed some changes in my mood. It’s been a bit stressful dealing with these coughing fits, especially since they interfere with my daily activities and fitness goals. I feel frustrated and sometimes a bit anxious about when the next episode will happen. It’s just been hard to stay positive with all this going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you discussed these symptoms with anyone, like a family member or friend?",
+      "patient": "Yeah, I’ve talked to my parents about it since I moved back home. They’re pretty concerned too, especially since they’ve seen how much these coughing fits are bothering me. I haven’t really mentioned it to friends yet, but I should.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your appetite or eating habits recently?",
+      "patient": "Um, no, I haven't really noticed any changes in my appetite or eating habits. I’m still eating normally, so that's one thing that hasn't been affected by all this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever had any respiratory issues, like asthma or eczema, in the past?",
+      "patient": "No, I’ve never had any respiratory issues like asthma or eczema before. This is all new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any seasonal allergies or other sensitivities that might affect your breathing?",
+      "patient": "Yeah, I do have seasonal allergies, especially in the spring, but I manage them with Reactine. I think that might be playing a part in my breathing issues, especially since I notice the coughing fits getting worse around that time. Other than that, I don't really have any other sensitivities that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever had any other respiratory issues or conditions aside from your seasonal allergies?",
+      "patient": "No, I’ve never had any other respiratory issues or conditions besides my seasonal allergies. This coughing is really the first major thing I've experienced.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you ever used any medications or treatments for your seasonal allergies?",
+      "patient": "Um, yeah, I usually take Reactine to manage my seasonal allergies. It helps with the symptoms, but I didn’t realize it might also be connected to these coughing fits I’ve been having.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you ever experienced any breathing issues related to your seasonal allergies before this?",
+      "patient": "No, I’ve never really had any breathing issues related to my seasonal allergies before this. It's mostly just been sneezing and stuffy nose, so this coughing and tightness in my chest is totally new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

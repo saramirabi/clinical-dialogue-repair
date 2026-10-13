@@ -1,0 +1,333 @@
+{
+  "filename": "RES0004",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 36,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I’ve had a sore throat for like two to three weeks now, and it feels really burning and scratchy, especially when I swallow anything. It’s been pretty uncomfortable, and I noticed some soreness in my neck too. There's also this rash that showed up on my chest and hands, which is kinda concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the soreness in your neck? How does it feel?",
+      "patient": "Um, yeah, the soreness in my neck is mostly on the right side. It feels tender when I touch it, and I'd say it's around a 2 or 3 out of 10 in terms of discomfort. It’s not really bothering me that much, though; I can still sleep and do my usual stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any other symptoms, like a cough or fever, along with your sore throat?",
+      "patient": "There have been some other symptoms at times, like maybe feeling a bit off or unwell, but it’s not very clear or consistent. Sometimes I think there might be a fever, but I’m not entirely sure.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What specific symptoms have you noticed besides your sore throat?",
+      "patient": "I’ve been thinking about how I really enjoy pancakes on Sunday mornings. They’re my favorite breakfast, especially with syrup! But, um, I also have some muscle and joint aches sometimes, but it’s hard to focus on that when I’m dreaming of pancakes.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you tell me more about the muscle and joint aches you've been experiencing?",
+      "patient": "Yeah, the muscle and joint aches have been kinda annoying. It's mostly like a dull ache. Sometimes I feel it in my arms and legs, but it’s not super intense—just enough to notice. It doesn't really stop me from doing things, but it does make me feel a bit run down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your appetite or energy levels during this time?",
+      "patient": "Um, yeah, my appetite has been a bit lower than usual. I don’t feel like eating as much, especially when my throat hurts, but I’m still trying to have some meals. As for my energy, I feel a little more tired than normal, but it’s not too bad—I can still manage to do stuff with my friends and go to school.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any cough, wheezing, or chest tightness during this time?",
+      "patient": "Um, no, I haven't really had any cough or wheezing or anything like that. My chest feels okay, and I haven't noticed any tightness. It's mostly just the sore throat and the other stuff I've mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed anything that makes your sore throat feel better or worse?",
+      "patient": "Um, yeah, I’ve noticed that cold things, like ice water or popsicles, kinda help soothe my throat a bit. It feels a little better when I have something cold, but swallowing solids and even liquids can be pretty painful. So, um, I try to stick to softer foods and drinks when I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent illnesses or contact with anyone who was sick?",
+      "patient": "Um, I haven’t really been sick myself, but some of my classmates had similar illnesses a few weeks ago. I didn’t have any direct contact with them, though. I just started feeling this way after that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever had any similar throat issues in the past?",
+      "patient": "Um, not really like this. I mean, I had sore throats when I was younger, but those were treated with antibiotics and didn’t last this long. This feels different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any allergies or asthma symptoms recently?",
+      "patient": "Um, I haven't had any allergy symptoms lately, but I do have asthma. I use my Ventolin when I need it, but I’ve been okay with that. No major issues right now, just the sore throat and everything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has your asthma affected your daily activities recently?",
+      "patient": "Um, my asthma hasn’t really affected my daily activities much lately. I’ve been using my Ventolin when I need it, but I’ve been doing okay overall. Just dealing with this sore throat and the other stuff is what's been more on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your sleep or how you feel during the day?",
+      "patient": "Um, I haven’t really noticed any major changes in my sleep. I still manage to get enough rest, but I do feel a bit more tired during the day. It's just from feeling a bit run down with the sore throat and everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent changes in your environment, like new pets or dust exposure?",
+      "patient": "Um, not really. I haven’t had any new pets or anything like that. I’ve been exposed to some dust at home, but that’s pretty normal for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever smoked or been exposed to smoke in your home or work environment?",
+      "patient": "Um, no, I don’t smoke, and I haven’t really been exposed to smoke at home or anywhere else. It’s just me and my family, and we keep it pretty smoke-free.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your mood or feelings during this time?",
+      "patient": "Um, I’ve been feeling a bit more down or, like, off than usual. It's kinda frustrating dealing with the sore throat and everything. But I try to stay positive since I can still hang out with my friends and do stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your social activities or how you interact with friends?",
+      "patient": "Um, yeah, I've noticed some changes there. I don't feel like hanging out as much lately because of the sore throat and feeling a bit off. It's not like I can't be around my friends, but I just don't feel up to doing as much as I usually would.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your school performance or focus during this time?",
+      "patient": "Um, yeah, I think my focus has been a little off lately. It's been hard to concentrate in class with everything going on. I feel like I'm not performing as well as I usually do, but I’m still trying my best to keep up with my work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your physical activities or sports participation lately?",
+      "patient": "Um, yeah, I've definitely noticed some changes there. I haven't been as active in sports or physical activities lately because of the sore throat and feeling tired. I used to be really into playing basketball, but now I just don’t have the energy or motivation to do much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sleep patterns or how rested you feel?",
+      "patient": "Um, I haven't really noticed any major changes in my sleep patterns. I still manage to get enough rest at night, but I do feel a bit more tired during the day, like I said earlier. It's just because I'm dealing with the sore throat and all the other stuff going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your thirst or fluid intake recently?",
+      "patient": "Um, I haven't really noticed any big changes in my thirst or how much I'm drinking. I still try to stay hydrated, especially with the sore throat, but I'm not drinking as much as I usually would. I do have cold drinks like ice water or popsicles to help soothe my throat when I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any changes in your skin or the rash since it appeared?",
+      "patient": "Um, I haven't really noticed any big changes with the rash since it showed up. It’s still there, and it doesn't itch or hurt or anything, but It’s just, like, a bit concerning seeing it on my skin. I’m not sure if it’s something I should be worried about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your temperature or any chills during this time?",
+      "patient": "Um, I haven't really been keeping track of my temperature, but I do feel like I've had some fever off and on. Sometimes I'll feel a bit hot, but I haven't really had any chills or anything like that. It's just kinda been there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your skin or any new rashes recently?",
+      "patient": "Um, yeah, I have this rash that showed up on my chest and hands a little after my sore throat started. It’s still there, and it doesn’t itch or hurt or anything, but it’s kinda concerning to see it. I haven't noticed any new rashes or changes since then, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your daily routine because of your symptoms?",
+      "patient": "Um, yeah, I guess my daily routine has definitely changed a bit. I’m not as active as I used to be, especially with sports and hanging out with friends. It’s just hard to focus on my usual activities when I’m dealing with the sore throat and feeling kind of run down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your relationships with family or friends during this time?",
+      "patient": "Um, I've been a bit more distant with my friends and family lately. It's not that I don't want to be around them, but with the sore throat and feeling off, I just haven’t had the energy or motivation to hang out as much. I still talk to them, but it feels different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your overall health or how you feel physically?",
+      "patient": "Um, I feel like my overall health has taken a bit of a hit lately. I mean, with the sore throat and everything else going on, I just don't feel like myself. I’m definitely more tired and kind of run down, and it's frustrating because I want to be more active and social.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin or any new symptoms since we last spoke?",
+      "patient": "Um, no, I haven't noticed any new symptoms since we last spoke. The rash is still there, but it hasn't changed or caused any itching or pain. I'm still just dealing with the same stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your thoughts or feelings about your health lately?",
+      "patient": "Um, yeah, I've been feeling a bit more anxious or worried about my health lately. It's just, like, frustrating not knowing what's going on with the sore throat and everything, and I keep thinking about what it could be. I really hope it's nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your family’s health or any new illnesses among them?",
+      "patient": "Um, no, I haven't noticed any changes in my family's health or any new illnesses among them. Everyone seems to be doing okay, so it's just me dealing with this sore throat and everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your hydration or how much you're drinking lately?",
+      "patient": "Um, I haven't really noticed any big changes in my hydration or how much I'm drinking. I still try to stay hydrated, especially with the sore throat, but I'm not drinking as much as I usually would. I do have cold drinks like ice water or popsicles to help soothe my throat when I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any specific temperature readings or when your fever occurs?",
+      "patient": "Um, I haven’t really been keeping track of my temperature, but I feel like my fever comes and goes. Sometimes I just feel a bit hot, but I don’t have exact numbers or anything like that. It’s just kinda there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recorded temperature readings, like a fever of 38.7°C?",
+      "patient": "Um, yeah, I did have a recorded fever of 38.7°C at one point. It kind of came and went, but that’s the highest I remember seeing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any similar throat issues in the past, like childhood sore throats treated with antibiotics?",
+      "patient": "Um, yeah, I had sore throats when I was younger, but those were treated with antibiotics and didn’t last this long. This feels different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 35,
+      "doctor": "Is there any significant health history in your family, like heart or lung diseases?",
+      "patient": "Um, not really. The only significant health history I know of is my grandfather had pancreatic cancer, but there's no heart or lung disease in my family that I'm aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any recent travel or been to any new places?",
+      "patient": "Um, no, I haven't had any recent travel or been to any new places. I’ve just been hanging out at home and going to school like usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

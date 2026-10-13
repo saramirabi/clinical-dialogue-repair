@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0041",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having this really intense, sharp pain just below my right big toe for about six hours now. It really hurts, like an 8 out of 10, and it gets worse when I move it or if my shoe touches it. It's been bothering me a lot, and I just want to figure out what's going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me if there’s anything that helps relieve the pain?",
+      "patient": "Uh, not really. I've tried resting it and keeping it elevated, but it still hurts just as much. It's just really uncomfortable and nothing seems to help right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any swelling or redness in that area?",
+      "patient": "Yeah, actually, there’s definitely some swelling and redness around my big toe. It feels warm to the touch, and there's this noticeable bump too. It’s pretty concerning, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any previous injuries or problems with that toe or foot?",
+      "patient": "Um, no, I haven't had any injuries or problems with that toe or foot before. This is really the first time I'm experiencing something like this. It’s kind of surprising, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms, like numbness or weakness in your foot?",
+      "patient": "I’ve been thinking about how my neighbor just got a new dog, and it’s a really cute puppy. Anyway, as for numbness or weakness, I haven’t noticed anything like that in my foot.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Oh, um, I haven’t noticed any numbness or weakness in my foot. It's just this really intense pain in my big toe. Sorry for the mix-up!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your daily activities because of this pain?",
+      "patient": "Well, you know, my daily activities have been quite affected since I can't really walk properly, but speaking of walking, I remember when I used to go for runs in the park every Saturday, which was nice because I’d often see all the squirrels and the flowers blooming. Anyway, I’m just taking it easy for now, but I really miss those park days!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How exactly has this pain affected your ability to do daily activities?",
+      "patient": "Um, it's really made things difficult. I can still walk, but I have this awkward limp. Simple things like going to the kitchen or running errands are tough because I just don't want to move my toe too much. It’s frustrating because I feel like I'm missing out on my usual routine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any similar issues in the past or any family history of joint problems?",
+      "patient": "Um, I haven’t had any issues like this before, but I do know that there’s a family history of arthritis and gout. My dad had some problems with his joints, so I guess that might have something to do with it. It's a bit worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you made any recent changes to your diet or lifestyle?",
+      "patient": "Um, not really, but I do have a pretty heavy diet with a lot of red meat, and I drink about two glasses of wine and a beer daily. I haven't changed anything recently, but I could probably stand to eat a bit healthier. It's just, sometimes it's hard to make those changes!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent illnesses or hospital visits that might be relevant?",
+      "patient": "I might have had some illness or a hospital visit in the past, but I’m not entirely sure about the details right now. It’s a bit unclear when I think back, and I can’t quite remember everything clearly.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about that recent illness or hospital visit? What happened?",
+      "patient": "Oh, um, I was recently hospitalized for kidney stones, and they treated me with this lithotripsy procedure. It was pretty uncomfortable, but thankfully, I got through it. I guess that’s the last big health issue I dealt with, but I haven’t had any problems since then, until now with my toe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you made any recent changes to your medications or treatments?",
+      "patient": "Um, no, I haven’t made any recent changes to my medications or treatments. I'm still taking ramipril for my hypertension and insulin for my diabetes, and everything's been the same for a while now. It's just this new pain that's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any other symptoms, like fever or chills, along with the pain?",
+      "patient": "Um, no, I haven't noticed any fever or chills or anything like that. It's just the pain in my toe that's been really intense. It's nothing serious, but it definitely has me worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your sleep due to the pain?",
+      "patient": "Uh, yeah, actually, I have. It's been hard to find a comfortable position to sleep because whenever I move my toe, it really hurts. I’ve been tossing and turning a lot, which is pretty frustrating because I just want to get a good night's rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your mood or stress levels because of the pain?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I’ve been feeling a bit more stressed and frustrated because of the pain. It’s tough not being able to do the things I usually enjoy, and it's kind of bringing me down a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, not really, I haven't noticed any changes in my appetite or weight recently. I've been eating about the same, but with all this pain, I’m not really focusing on food as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your physical activity or exercise routine?",
+      "patient": "Uh, not really, I haven't been very active lately because of this pain in my toe. I used to go for runs in the park every Saturday, but now I can barely walk without limping, so I guess my exercise routine has taken a hit. It's really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any specific activities that make the pain worse?",
+      "patient": "Oh, definitely. It really hurts when I try to move my toe or if my shoe rubs against it. Even just walking, it’s tough because I have to be careful not to put too much pressure on it. any movement just seems to make it worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your foot's appearance, like skin color or texture?",
+      "patient": "Um, yeah, I’ve noticed that the skin around my big toe is red and a bit swollen. It feels warm too, like there’s definitely something going on there. It’s just not looking right.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any triggers or patterns related to when the pain occurs?",
+      "patient": "Um, I haven't really noticed any specific triggers or patterns. It just seems to hurt all the time, especially when I try to move it or if anything touches it. It just came out of nowhere and has been pretty constant since it started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your joint movement or flexibility?",
+      "patient": "Um, yeah, I have noticed that I can't really move my toe like I used to. It feels really stiff, and I can’t flex or extend it properly without a lot of pain. It’s definitely limiting how I can move my foot, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your overall health or any new symptoms since this pain started?",
+      "patient": "Um, I wouldn't say I've noticed any major changes in my overall health besides this pain. It's really just the discomfort in my big toe that's been bothering me, and I haven’t experienced any new symptoms or issues aside from that. It's just this pain that's taking a toll on me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your ability to perform work or household tasks?",
+      "patient": "Um, yeah, definitely. This pain has made it really hard to do my usual work around the house. Simple tasks like cooking or cleaning are tough because I don’t want to move my toe too much. It's kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your social activities or interactions because of the pain?",
+      "patient": "Um, yeah, I have noticed changes in my social activities. I’ve been avoiding going out with friends or even just hanging out, because I don’t want to be on my feet too much. It’s kind of disappointing because I used to enjoy those moments, but now it’s just tough to be active like I used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your relationships because of the pain?",
+      "patient": "Um, yeah, I've noticed some changes in my relationships. I mean, I’ve been a bit more withdrawn, and I haven’t been as social lately, which is kind of affecting how I connect with friends and family. It's tough because I really miss spending time with them, but the pain just makes it hard to be present.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your energy levels since this pain started?",
+      "patient": "Um, yeah, I have noticed a drop in my energy levels since this pain started. It's just hard to feel motivated or lively when I'm dealing with this constant discomfort. I've been feeling a bit more tired and sluggish because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus since the pain started?",
+      "patient": "Um, yeah, I have noticed it’s been harder to concentrate lately. I find myself getting distracted more easily. It’s like the pain is always on my mind, and it's tough to focus on anything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your skin or nails since this pain started?",
+      "patient": "Um, no, I haven't really noticed any changes in my skin or nails since this pain started. Everything seems pretty much the same in that regard. It's just this pain that's been the main issue for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your daily routine or habits since this pain started?",
+      "patient": "Um, yeah, I've definitely noticed changes in my daily routine. I've had to slow down a lot and avoid doing things I normally enjoy, like going out or even just walking around the house. It's frustrating because I used to be really active, and now I feel like I'm just trying to manage this pain instead of living my life fully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to manage stress since this pain started?",
+      "patient": "Um, yeah, I've definitely noticed changes in how I manage stress since this pain started. It's just been harder to stay calm and focused. I feel like the pain is always on my mind, and it adds this extra layer of stress that I didn't have before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to cope with daily challenges since the pain started?",
+      "patient": "Um, yeah, I have noticed that it's been tougher to cope with daily challenges since this pain started. It's like everything feels a bit overwhelming. I used to handle things pretty well, but now it's just hard to deal with the pain on top of everything else, and it really wears me down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to enjoy activities you used to like?",
+      "patient": "Um, yeah, I've definitely noticed changes in my ability to enjoy activities I used to like. I used to love going for runs or hanging out with friends, but now it’s just tough to do those things because of the pain. It really bums me out because I miss those moments.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to drive or use a vehicle since the pain started?",
+      "patient": "Um, yeah, I have noticed some changes in my ability to drive since the pain started. It’s uncomfortable to move my foot around, especially when I need to use the pedals, so I’ve been a bit hesitant to drive. I just don't want to risk making it worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to participate in hobbies or interests since the pain started?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to participate in hobbies since the pain started. I used to enjoy things like gardening and going for walks, but now it’s hard to do those activities without discomfort. It’s really disappointing because those hobbies brought me a lot of joy, and now I feel like I'm missing out on them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any changes in your weight recently?",
+      "patient": "Um, not really, I haven't noticed any changes in my weight recently. I've been eating about the same, but with all this pain, I’m not really focusing on food as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any other systemic symptoms, like night sweats or other joint pains?",
+      "patient": "Um, no, I haven’t noticed any night sweats or other joint pains at all. It’s really just this pain in my big toe that’s been bothering me. I’m just focused on that right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me more about your family's health history, especially regarding diabetes?",
+      "patient": "Um, yeah, I know there's a family history of diabetes. My dad had it, and I think my mom might have had some issues too, but I’m not exactly sure about all the details. It runs in the family, which is something I've been mindful of since I was diagnosed myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any recent changes in your weight since your toe pain started?",
+      "patient": "Um, not really, I haven't noticed any changes in my weight since my toe pain started. I've been eating about the same, but with all this pain, I’m not really focusing on food as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you experienced any weight changes unrelated to your toe pain recently?",
+      "patient": "Um, not really, I haven't experienced any weight changes unrelated to my toe pain recently either. Everything's been pretty much the same for me in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "filename": "RES0015",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 38,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been having some trouble breathing lately, and a cough that's been getting worse for about six weeks now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this trouble breathing?",
+      "patient": "It's hard to take a really deep breath. It's pretty constant, and it gets worse when I try to do anything, like walk up stairs. Sometimes it feels like I just can't get enough air in for about ten to fifteen minutes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And what about the cough you mentioned?",
+      "patient": "I cough up a little bit of phlegm each time, maybe about a spoonful. It's been different colors, sometimes pinkish, sometimes brown or green.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any fever or chills with this?",
+      "patient": "Yes, I've had a fever, especially the last two to three weeks. I've also been getting chills, and it happens every other night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any night sweats?",
+      "patient": "Yes, I have been having night sweats, pretty much every other night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yes, I have been feeling really tired, much more than usual. It's like I have no energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your weight?",
+      "patient": "Yes, I think I've lost some weight. I just feel like I've been losing weight, even though I haven't really been trying to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any cough at night?",
+      "patient": "Sometimes when I cough, it's more noticeable at night, but it's not always the case.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How often does your cough happen at night?",
+      "patient": "Well, it's funny you ask about the night cough, because it's not always the same, you know? Sometimes it's really bad, and I'm coughing a lot, and other times it's not so much, but then I do get these chills that are pretty uncomfortable, and they happen every other night, which is quite disruptive to my sleep schedule, especially since it’s hard to get a full night’s rest with the limited space in the house and all the other people who are also a bit unwell, making it noisy.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 10,
+      "doctor": "Can you tell me how many nights a week you cough at night?",
+      "patient": "Uh, it's not every night, but it's definitely happening quite a bit, probably around three or four nights a week.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I don't think so. It's more like I can't get a deep breath in, not that I'm wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any chest pain with your breathing?",
+      "patient": "No, I haven't had any chest pain. It's just the breathlessness and the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I've been smoking for about 10 years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you ever been around others who smoke?",
+      "patient": "Well, I live in a shared house with six other people, and about three of them have been having some coughs and breathing problems too.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you been around others who are smoking?",
+      "patient": "No, I haven't been around others who are smoking. It's the others in my house who have been coughing and having breathing issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any problems with your breathing when you are around dust or strong smells?",
+      "patient": "No, I haven't noticed any issues with dust or strong smells affecting my breathing. It's more just the general breathlessness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has your breathing ever been difficult when you exercise?",
+      "patient": "Yes, it definitely gets worse when I try to do anything, like walk up stairs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any other things that make your breathing worse?",
+      "patient": "Not really, no. It's mostly just when I exert myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "What makes your breathing feel better?",
+      "patient": "Honestly, nothing seems to make it feel much better. Resting helps a little, but it doesn't really go away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any chest pain. It's just the breathlessness and the cough that bother me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any swelling in your legs?",
+      "patient": "No, I haven't noticed any swelling in my legs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any headaches or dizziness recently?",
+      "patient": "No, I haven't had any headaches or dizziness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any changes in your bowel or bladder habits?",
+      "patient": "No, I haven't noticed any changes in my bowel or bladder habits. Everything seems normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent skin rashes?",
+      "patient": "No, I haven't had any skin rashes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any problems with your throat or sinuses?",
+      "patient": "No, my throat and sinuses have been fine. It's just the breathing and the cough that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any cough in the morning?",
+      "patient": "Uh, not particularly in the morning, no. It's more of an all-day thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any cough that brings up blood?",
+      "patient": "No, I haven't seen any blood in my cough. It's just the phlegm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any issues with your voice?",
+      "patient": "No, my voice has been fine. I haven't had any hoarseness or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any problems with your ears or hearing?",
+      "patient": "No, my ears and hearing have been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent travel outside of Canada?",
+      "patient": "Yes, I recently immigrated from India about a year ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you lived in India for a long time?",
+      "patient": "Yes, I lived there for most of my life before coming to Canada.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "What is your occupation or what kind of work do you do?",
+      "patient": "I'm a student, so I don't really have a job right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any past illnesses or medical problems?",
+      "patient": "Yes, I had pneumonia a few years ago back in India. I don't think I finished the treatment though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you tell me more about that pneumonia in India?",
+      "patient": "It was a few years ago, and I think it was pneumonia, but they weren't entirely sure. I didn't finish all the medication they gave me for it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 37,
+      "doctor": "Who else lives in your home with you?",
+      "patient": "I live in a shared house with six other people.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "How many other people share the house with you?",
+      "patient": "I live in a shared house with six other people.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

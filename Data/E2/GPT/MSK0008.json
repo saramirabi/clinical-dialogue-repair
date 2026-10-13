@@ -1,0 +1,189 @@
+{
+  "filename": "MSK0008",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I actually came in because I sprained my ankle while playing basketball. I’ve never had any injuries before, but at the same time this is another injury that’s making my whole leg feel swollen.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Could you clarify if your pain is in your ankle or knee?",
+      "patient": "..., but I think it's mostly the ankle, or maybe just one of them really.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me where the pain is the worst, in your ankle or knee?",
+      "patient": "Um, I guess the pain is the worst in my ankle. It's sharp and really bothers me when I try to move it, but the swelling around my knee is definitely noticeable too. So, it’s kind of hard to say which one is worse, but I’d say the ankle hurts more overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain in your ankle? Is it constant or does it come and go?",
+      "patient": "Uh, the pain in my ankle is pretty constant, but it gets worse when I try to move it or put weight on it. It’s sharp and, like, really nagging. Sometimes I feel a bit of a dull ache when I'm just sitting, but moving it is definitely the worst part.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How long have you been experiencing this pain in your ankle?",
+      "patient": "I've been dealing with this pain in my ankle for about two days now. It started right after I got injured during the game, so it feels like it's been a while already.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling or bruising in your ankle?",
+      "patient": "Yeah, there's definitely some swelling in my ankle, and I think I see a little bit of bruising around it too. It's not super dark, but it’s there. It's kind of concerning, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How would you rate the severity of the pain in your ankle on a scale of 1 to 10?",
+      "patient": "I’d say it's around a 6 out of 10. It really hurts, especially when I try to move it or walk on it. It’s definitely not the worst pain I’ve ever felt, but it’s pretty uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any specific movements that make the pain worse?",
+      "patient": "Um, yeah, definitely! Moving my ankle, like trying to twist it or put weight on it, makes the pain way worse. Even just bending it a little bit can really hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you found anything that helps relieve the pain in your ankle?",
+      "patient": "Um, yeah, I've been icing it a lot, and that helps a bit. It feels nice and cool, so it's kind of relieving. But honestly, once I stop icing, the pain just comes back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any swelling or changes in color around your ankle?",
+      "patient": "Yeah, there's definitely some swelling around my ankle, and I think I see a little bit of bruising too. It's not super dark, but it’s there. It’s kind of concerning, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any numbness or weakness in your ankle or leg?",
+      "patient": "Numbness? Oh, you know, I once had this really cool dream where I was flying over a rainbow, and it felt like I was weightless. But no, I haven't noticed any numbness or weakness in my ankle or leg, just the pain and swelling from the injury.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Could you clarify if you've felt any numbness or weakness in your ankle or leg?",
+      "patient": "No, I haven't felt any numbness or weakness in my ankle or leg, just the pain and swelling from the injury.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any difficulty walking or doing daily activities?",
+      "patient": "Yeah, I’ve definitely had some difficulty walking. It’s kind of awkward. I can walk, but it’s uncomfortable and I have to be careful not to put too much weight on my ankle. Daily activities, like going up and down stairs, are a bit of a challenge too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any previous injuries to your ankle or other joints?",
+      "patient": "No, I haven't had any previous injuries to my ankle or any other joints. This is the first time I've really hurt myself like this. It’s a bit frustrating, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have any family members had similar joint problems or injuries?",
+      "patient": "No, not that I know of. My family doesn’t really have a history of joint problems or injuries like this. It's all a bit new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How has this injury affected your school activities or sports?",
+      "patient": "Um, it's definitely affected my school activities and sports a lot. I haven't been able to play soccer or basketball, which really stinks because those are my favorite things to do. I’m also worried about missing classes or practices, and it’s just frustrating not being able to keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How are you managing your schoolwork while dealing with this injury?",
+      "patient": "Um, it’s been a bit tough, honestly. I’ve been trying to keep up with my assignments, but it’s hard to focus when I'm in pain or super uncomfortable. I've been asking friends for notes and help with some of the stuff I’ve missed, but I’m worried about falling behind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "What year are you in school, and how does this affect your studies?",
+      "patient": "I'm in grade 12, and it’s really affecting my studies. I feel stressed about keeping up with everything, especially since I’m missing practices and classes. It’s hard to concentrate on my assignments when I’m in pain, and I'm worried about falling behind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How is your ankle injury affecting your ability to participate in school activities or sports?",
+      "patient": "Um, it's really affecting my ability to participate in school activities and sports. I haven't been able to play soccer or basketball, which are my favorites, and it really stinks. I’m worried about missing practices and classes, and it’s just frustrating not being able to keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any pain or swelling in your knee as well?",
+      "patient": "Yeah, I’ve noticed some swelling around my knee too. It’s not as painful as my ankle, but there’s definitely some sharp pain there, especially when I move it. It’s kind of concerning since I wasn’t really expecting that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

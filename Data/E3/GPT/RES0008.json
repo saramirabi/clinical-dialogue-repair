@@ -1,0 +1,449 @@
+{
+  "filename": "RES0008",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this really bad cough for the last three days, and it's been getting worse. It’s not like my usual cough from smoking; now I’m producing this dark greenish-yellow sputum. I also have this sharp pain on my right side that gets worse when I cough or take deep breaths, and I’ve been feeling feverish too. So, I thought I should get it checked out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the intensity of your cough on a scale from 1 to 10?",
+      "patient": "Maybe a seven, although sometimes it…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 3,
+      "doctor": "When does your cough feel most intense?",
+      "patient": "Yeah, it really started getting worse about three days ago. I noticed I was coughing a lot more frequently, like several times an hour, and that’s when the sputum changed to the dark greenish-yellow color. Before that, I just had my usual dry cough, but this feels way different and more intense.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any specific activities or situations that make your cough or breathing worse?",
+      "patient": "Um, not really. I haven't noticed any specific activities that make it worse, you know? It just seems to happen all the time, like no matter what I'm doing. It's pretty frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any shortness of breath along with your cough?",
+      "patient": "Yeah, I have. It’s been pretty noticeable, especially when I’m trying to do anything physical or even just talking sometimes. It feels like I’m not getting enough air, and that’s really concerning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How would you describe the severity of your shortness of breath on a scale from 1 to 10?",
+      "patient": "I’d say it’s around a 6 or 7. It’s definitely not the worst I’ve ever felt, but it’s definitely bothersome, especially when I’m active or even just talking. I’m really worried about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue lately?",
+      "patient": "Yes, my energy level has decreased and I have been feeling much more fatigued lately. However, my energy level has remained completely normal and I have not felt any more tired than usual.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "Energy level has remained completely normal?",
+      "patient": "Yeah, I've been feeling feverish, and I even checked my temperature; it was 38.6°C. I haven't really had chills, but I definitely feel warmer than usual. It's kind of uncomfortable, honestly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your cough, like any wheezing or tightness in your chest?",
+      "patient": "Um, I haven't really noticed any wheezing, but I do feel a bit of tightness in my chest sometimes. It’s not constant, but there are moments when it feels a little constricted, especially when I’m coughing or trying to take a deep breath. It’s honestly a bit worrying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any chest pain besides the sharp pain on your right side?",
+      "patient": "No, I haven't really felt any other chest pain apart from that sharp pain on my right side. It's mostly just that one spot, and it definitely gets worse with coughing or deep breaths. It really bothers me, to be honest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your sputum, like the amount or color, besides what you've mentioned?",
+      "patient": "Um, yeah, the color has really changed to this dark greenish-yellow, which is definitely different from my usual sputum. I’ve been producing more of it too, so it feels like a lot more than I’m used to. It's kind of alarming, honestly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent exposures to allergens, illness, or anyone who has been sick?",
+      "patient": "Um, I haven't had any recent exposures that I can think of, like no one close to me has been sick. I volunteer at a homeless shelter, but I haven't noticed any specific illness there either. It's just been really strange, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any changes in your appetite or weight recently?",
+      "patient": "Um, I haven’t really noticed any big changes in my appetite, but I guess I haven’t been eating as much just because I feel a bit off. As for my weight, I’m not really sure; I haven't weighed myself recently, but I feel like I might be a little lighter than usual. It’s hard to say, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been experiencing any nausea or gastrointestinal symptoms, like stomach upset?",
+      "patient": "Um, not really. I haven't had any nausea or stomach upset, just that sharp pain on my right side and feeling feverish. Otherwise, my stomach feels fine, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever experienced anything like this before, or is this the first time?",
+      "patient": "Um, no, this is definitely the first time I've experienced something like this. I've had my usual cough from smoking for years, but this feels completely different and way more intense. It's really worrying me, to be honest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have a history of smoking, and if so, how long have you been smoking?",
+      "patient": "Yeah, I’ve been a long-term smoker for about 30 years, usually around a pack a day. It's definitely taken a toll on my lungs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any occupational exposures or been around any irritants at work?",
+      "patient": "Um, I don't really have any specific occupational exposures or irritants at work. I mostly work in an office setting, so it's not like I'm around smoke or chemicals or anything. It's just that I’ve been a smoker for so long, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How has this cough affected your daily activities or routine?",
+      "patient": "Um, it's really been tough. I’ve had to cut back on things I usually do, like light exercise or even just going out for walks, because I get out of breath so easily. Plus, I find it hard to focus on work or even enjoy time with my wife because I’m just so distracted by the cough and the pain. It’s really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any swelling in your legs or ankles?",
+      "patient": "No, I haven't noticed any swelling in my legs or ankles. They seem fine, but I guess I've been more focused on the cough and the pain in my side. It's just the coughing and shortness of breath that are really bothering me right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you been taking any medications or treatments for your cough or symptoms?",
+      "patient": "Um, yeah, I've been taking acetaminophen and ibuprofen for the pain, but honestly, they haven't really helped much. It hasn’t eased the cough or the discomfort I’m feeling, so it’s been pretty frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any family history of lung disease or respiratory issues?",
+      "patient": "Um, not really. My family history mostly includes some heart issues and hypertension, but I don’t know of any lung disease or respiratory problems in my family. It's just me dealing with this, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent travel or changes in your living environment?",
+      "patient": "Um, no, I haven’t traveled recently or had any changes in my living environment. I've just been at home, you know, living the same routine with my wife. Nothing's really different other than this cough and the pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any vaccinations, like the flu or pneumonia vaccine, in the past few years?",
+      "patient": "Um, I don't really remember if I've had those vaccinations in the past few years. I might have gotten the flu shot, but I'm not sure about the pneumonia vaccine. It's just been a while since I thought about it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any pets at home or have you been around any recently?",
+      "patient": "Um, no, I don't have any pets at home, and I haven't been around any recently either. It's just been me and my wife, so I haven't had any exposure to pets.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you experienced any night sweats or unusual sweating during this time?",
+      "patient": "Um, no, I haven't really noticed any night sweats or unusual sweating. It's mostly just the cough and that sharp pain on my side that's been bothering me. So, no sweating issues on top of everything else, thankfully.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you been feeling more anxious or stressed than usual during this time?",
+      "patient": "Um, yeah, I have been feeling more anxious than usual. With this cough and the pain, it’s really hard to not worry about what’s going on, you know? I just keep thinking about it, and it’s definitely stressing me out more than I’d like.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your sleep patterns lately?",
+      "patient": "Um, yeah, I have noticed some changes in my sleep patterns. I’ve been having a harder time falling asleep because I keep coughing, and even when I do manage to sleep, I wake up feeling uncomfortable. It's really been affecting my rest, and I feel more tired during the day because of it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin, like rashes or discoloration?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin, like rashes or discoloration. It's mostly just the cough and that pain on my side that I'm focused on right now, you know? Everything else seems normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent dental work or infections, like a sinus infection?",
+      "patient": "Um, no, I haven’t had any recent dental work or infections, like a sinus infection. Everything's been pretty normal on that front, just dealing with this cough and the pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when lying down?",
+      "patient": "Um, yeah, I have noticed that my breathing feels a bit more difficult when I'm lying down. It’s not super severe, but I definitely feel more short of breath, and it’s kind of uncomfortable, you know? So, I’ve been trying to prop myself up a bit more when I sleep.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your bathroom habits, like urination?",
+      "patient": "Um, no, I haven't really noticed any changes in my bathroom habits or urination. Everything seems pretty normal in that regard, you know? It's mostly just the cough and the pain I'm worried about.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent changes in your mood or feelings of depression?",
+      "patient": "Um, yeah, I guess I have felt a bit down and more irritable lately. With all this coughing and the pain, it's hard to stay positive, you know? I just keep worrying about what’s going on, and it’s definitely affecting how I feel overall.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to perform your usual activities, like work or hobbies?",
+      "patient": "Yeah, I definitely have noticed some changes. I’ve had to cut back on work and even my usual hobbies because I get out of breath so easily. It’s really frustrating not being able to do things I enjoy or focus on my tasks like I used to.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent exposure to smoke or fumes, like from cooking or other activities?",
+      "patient": "Um, no, I haven’t really had any recent exposure to smoke or fumes from cooking or anything like that. It’s mostly just been my usual routine at home, and I haven’t noticed anything different in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your skin, like discoloration or bruising?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin, like discoloration or bruising. It's mostly just the cough and that pain on my side that I'm focused on right now, you know? Everything else seems normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any other medical conditions besides diabetes and hypertension?",
+      "patient": "Um, no, I don't have any other medical conditions besides my diabetes and hypertension. Those are really the main things I deal with, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you experienced any gynecological or menstrual issues in the past?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any gynecological or menstrual issues in the past that you'd like to share?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you clarify if you've had any gynecological or menstrual concerns in the past?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any gynecological or menstrual concerns that you remember?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

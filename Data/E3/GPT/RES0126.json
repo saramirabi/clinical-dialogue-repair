@@ -1,0 +1,449 @@
+{
+  "filename": "RES0126",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, I’m here because I’ve had this shortness of breath that’s been getting worse for about two months, but honestly, it’s also not just that—I've had this nagging cough for years, and it feels like it’s been the same, yet different, too. Plus, I've been feeling a bit off overall, like sometimes I get headaches or even feel a bit feverish, you know?",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 2,
+      "doctor": "How long have you had the shortness of breath?",
+      "patient": "It's been getting progressively worse over the past two months. I've had my COPD for years but this feels different, like even small things like walking around the house leave me really breathless now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the severity of your shortness of breath on a scale of 1 to 10?",
+      "patient": "I’d say it’s probably around a 7 or 8 when I’m active. It really feels tough, you know? When I’m just sitting still, it eases a bit, but when I try to do anything—just walking across the room, for example—it really hits me hard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What activities make your shortness of breath feel worse?",
+      "patient": "I honestly don't know. I haven't noticed any clear pattern.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Doctor: Have you noticed anything that helps relieve your shortness of breath, besides resting?",
+      "patient": "Um, not really, I mean, the resting helps a bit, but sometimes I use my rescue inhaler if I’m really struggling, though I feel like it’s not working as well as it used to. It’s just, you know, frustrating because I thought it would help more than it does now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any changes in your cough recently?",
+      "patient": "Oh, definitely. My cough has been pretty persistent for years, but lately, it feels different. Sometimes I notice it’s more productive, and I've had some pink-tinged sputum with a few streaks of blood, which really worries me. It seems like it’s getting worse along with the shortness of breath, and I’m not sure why.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any specific triggers for your cough or shortness of breath?",
+      "patient": "Um, not really, I can't think of any specific triggers. It just seems to happen more when I'm, you know, active or trying to do things around the house. I haven’t been around any smoke or anything like that lately, so it’s kind of puzzling to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever, chills, or other signs of infection recently?",
+      "patient": "Uh, not really, I mean, about a month ago I had some mild fever and felt a bit off, but no chills or anything significant since then. I’ve been keeping to myself at home, so I haven’t had any contact with anyone who might be sick. It’s just been, you know, a bit strange lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your energy levels or overall fatigue recently?",
+      "patient": "Yeah, I’ve definitely noticed that my energy levels have been lower lately. I feel more fatigued than usual, like just doing basic things around the house tires me out a lot quicker. It’s really frustrating because I used to be more active, and now I just feel worn out all the time, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any chest pain or tightness, especially with your coughing or shortness of breath?",
+      "patient": "Um, yeah, I do get some occasional chest pain, but it’s mostly like a sharp feeling when I take a deep breath or cough. It’s not constant, but it can be pretty uncomfortable, you know? I wouldn't say it's severe, but it definitely adds to the whole situation I'm dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any swelling in your legs or feet recently?",
+      "patient": "Uh, no, I haven’t noticed any swelling in my legs or feet. They seem pretty normal to me, so that's not something I've been dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you ever coughed up any large amounts of sputum or mucus?",
+      "patient": "Um, not really. I mean, I've had some sputum lately, but it’s not like a large amount or anything. Just, you know, the pink-tinged stuff with a few streaks of blood, but nothing too much overall.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your sleeping patterns or experienced any nighttime symptoms?",
+      "patient": "Um, no, I haven’t really noticed any changes in my sleeping patterns. I mean, I sleep pretty much the same as always, and I haven't had any serious nighttime symptoms or anything like that. It’s just during the day when I feel more short of breath, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent hospital visits or changes in your medications?",
+      "patient": "Yeah, I've had a few hospital visits this past year for COPD exacerbations, like four times, I think. I was treated and needed oxygen while I was there, but I wasn't sent home on oxygen afterward. I still just use my inhalers, but honestly, they don't seem to work as well as they used to.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you been able to identify any specific activities or situations that make your cough worse?",
+      "patient": "It seems worse when I…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How long have you been using your inhalers, and have you noticed any side effects from them?",
+      "patient": "I've been using my inhalers for quite a few years now, maybe like, um, around 10 years? I haven't really noticed any major side effects, though sometimes, I think the rescue inhaler makes my heart race a little, but it's not too bad. Overall, I just wish they worked better for me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have a history of smoking, and if so, how long have you been smoking?",
+      "patient": "Yeah, I’ve been smoking for about 60 years, one pack a day. I've tried to quit a few times, but it just hasn’t worked out for me. It's definitely been a big part of my life.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you worked in any specific jobs that might have exposed you to harmful substances?",
+      "patient": "Um, no, I haven't really worked in any jobs that exposed me to harmful substances or anything like that. I was a mechanic, but I didn't work with chemicals or asbestos or anything like that, so I think I'm in the clear there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How has your breathing difficulty affected your daily activities or quality of life?",
+      "patient": "Um, it’s really taken a toll on my daily life, you know? Simple things like going for a short walk or even just moving around the house feel so exhausting now. I used to enjoy doing more activities, but now I find myself avoiding them because I get so winded. It’s honestly frustrating and kind of depressing, too, because I feel like I’m missing out on so much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any weight loss or changes in your appetite recently?",
+      "patient": "Uh, no, I haven’t noticed any significant weight loss or changes in my appetite. I’m eating pretty much the same as always, but I guess I haven't felt like eating as much sometimes because of how I’ve been feeling overall. It’s just been, you know, a bit tough to really enjoy food lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any allergies or reactions to medications in the past?",
+      "patient": "Um, not really, I haven't had any allergies or reactions to medications that I know of. The only allergy I have is to cats, but I've had no exposure to them recently. So, I guess I’m in the clear there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent vaccinations, such as for pneumonia or flu?",
+      "patient": "Um, I don’t really remember getting any recent vaccinations for pneumonia or the flu. I mean, I might have had them in the past, but it's been a while. I guess I should probably look into that, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent changes in your living situation or support at home?",
+      "patient": "Uh, no, I haven’t had any recent changes in my living situation. I live alone, and I don’t really have anyone around to help me out much. It can be a bit isolating, to be honest, especially with how I’ve been feeling lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any family history of respiratory diseases besides your father’s COPD?",
+      "patient": "Um, no, there's nothing else really in my family history besides my dad having COPD. No lung cancer or anything like that either, as far as I know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your mood or feelings of sadness?",
+      "patient": "Um, yeah, I’ve definitely been feeling a bit more down lately. With all this breathing trouble and feeling worn out, it’s kind of hard to stay positive, you know? I guess I just feel a bit isolated and frustrated, and it’s really getting to me sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks, like cooking or cleaning?",
+      "patient": "Yeah, definitely. I used to be able to cook and clean without too much trouble, but now, even just doing the dishes or making a meal feels really tough. I get tired so quickly, and it’s frustrating because I want to keep up with things, but I just can’t manage like I used to.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to socialize or connect with others?",
+      "patient": "Yeah, I have noticed some changes. I used to enjoy visiting friends or family and going out, but now I just feel too tired and short of breath to really do much socializing. It’s been hard, you know? I feel pretty isolated lately, and it makes me a bit sad because I miss that connection with people.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your breathing during physical activity, like walking or climbing stairs?",
+      "patient": "Um, yeah, definitely. My breathing gets worse when I try to do any physical activity, like walking or even just going up a few stairs. It feels like I can't catch my breath at all, and I get really winded very quickly, which is frustrating because I used to be able to do those things without much trouble.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent experiences with stress or significant life changes?",
+      "patient": "Um, yeah, I guess I've been feeling more stressed lately. With all this breathing trouble and feeling so worn out, it’s just been hard to keep a positive outlook. Plus, living alone can make things feel a bit heavier sometimes, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent changes in your sleep quality or comfort while sleeping?",
+      "patient": "Um, no, I haven’t really noticed any changes in my sleep quality. I pretty much sleep the same as always, and I don’t have any big issues at night. It’s just during the day when I feel more short of breath and worn out, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to take deep breaths?",
+      "patient": "Um, yeah, I have noticed that taking deep breaths feels a bit more difficult lately. It’s like I can’t fill my lungs as well as I used to, and it sometimes feels uncomfortable when I try. It's just another thing that adds to the whole breathing struggle, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent changes in your thirst or urination habits?",
+      "patient": "Um, no, I haven’t really noticed any changes in my thirst or urination habits. Everything feels pretty normal in that regard, so that’s not something I’ve been dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your ability to engage in hobbies or interests you used to enjoy?",
+      "patient": "Um, yeah, I've definitely noticed changes there. I used to enjoy working on my car or even just tinkering around the house, but now I find it really hard to get into those hobbies. I just get too winded and tired, and it's honestly really frustrating because those activities used to bring me a lot of joy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any recent changes in your skin color or any bluish tint to your lips or fingers?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin color or any bluish tint to my lips or fingers. Everything seems normal there, so that's not something I'm worried about.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any recent changes in your ability to concentrate or think clearly?",
+      "patient": "Um, yeah, I guess I've noticed some changes. I feel like I’m a bit more forgetful lately and sometimes have trouble focusing on things. With everything going on, it’s just hard to keep my mind clear, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "How many times have you been hospitalized for your breathing issues in the past year?",
+      "patient": "I've been hospitalized about four times in the past year for my breathing issues.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any significant weight loss since your breathing difficulties began?",
+      "patient": "Uh, no, I haven’t noticed any significant weight loss since my breathing difficulties began. I’m pretty much eating the same as always, but I guess I haven’t felt like eating as much sometimes because of how I’ve been feeling overall. It’s just been a bit tough to really enjoy food lately, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you needed oxygen during any of those hospitalizations?",
+      "patient": "Yeah, I needed oxygen during those hospitalizations. It’s just been a bit tough, you know? But when I got home, I wasn't sent home on oxygen, even though we talked about the possibility.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any night sweats recently?",
+      "patient": "Um, yeah, I’ve had some occasional night sweats, but it’s been pretty mild. It’s just one of those things that’s been happening here and there, you know? It’s a bit annoying but not too serious, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever woken up at night feeling short of breath?",
+      "patient": "Um, no, I haven’t really woken up at night feeling short of breath. I usually sleep pretty much the same as always, so that’s not something I deal with. It's just during the day when I feel more short of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

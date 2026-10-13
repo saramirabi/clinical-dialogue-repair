@@ -1,0 +1,351 @@
+{
+  "filename": "RES0057",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 38,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been having this dry cough that's gotten worse over the last few days, and I'm finding it a bit harder to catch my breath. It's just been making me feel really tired, too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "> It’s been a real nuisance, this cough. Actually, it’s completely dry with nothing to clear from my throat, and at the same time I’m bringing up a lot of mucus every time I cough.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "You mentioned your cough was dry earlier, but now say it's not. Could you clarify that for me?",
+      "patient": "Oh, you're right. I misspoke when I said dry. It started out feeling dry, but then. it's been producing this clear, watery stuff that I've been trying to clear. Sorry about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 4,
+      "doctor": "When did the cough start producing this watery stuff?",
+      "patient": "Um, I'd say it started about a day or so after the cough began, so maybe two days ago? It's just been that way since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "And how has the shortness of breath been?",
+      "patient": "It's mostly happening after I cough, like I can't quite get a full breath in then. It's not really any worse when I'm moving around, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How long does this shortness of breath usually last?",
+      "patient": "It's hard to say exactly, but it feels like it takes a few moments to get back to normal after a coughing spell. It's not constant, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "...I've been using my inhaler, but it's not really doing anything.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything else happen when you try to catch your breath?",
+      "patient": "No, not really. It's just that feeling of not being able to get a full breath in right after I cough. It's a bit unsettling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 9,
+      "doctor": "How severe is this feeling of not getting a full breath?",
+      "patient": "It's not like I can't breathe at all. It's just a definite feeling that I can't get a full, deep breath in, and it lasts for a few seconds after I cough. It's definitely noticeable and a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Does anything else happen when you feel short of breath?",
+      "patient": "No, not really. It's just that feeling of not being able to get a full breath in right after I cough. It's a bit unsettling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fever or chills with this?",
+      "patient": "Yes, I've been feeling feverish. like I have a temperature. I haven't actually taken it, but I just feel really warm and achy all over.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any headaches with this?",
+      "patient": "Yes, I've had a headache. It's sort of like a squeezing sensation, and it's similar to when I haven't had enough water or sleep. I took some ibuprofen, and that helped a little.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any other symptoms like muscle aches or fatigue?",
+      "patient": "Yeah, I've been feeling pretty wiped out, and my whole body aches. It's like I'm just run down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any nasal congestion or runny nose?",
+      "patient": "I've got some mild nasal congestion, yeah, but my nose isn't really running.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any sore throat or eye irritation?",
+      "patient": "No, I haven't had a sore throat or any irritation in my eyes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, I haven't had any chest pain or tightness at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any issues with your stomach?",
+      "patient": "No, my stomach has been fine. I haven't had any issues with it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any changes in your taste or smell?",
+      "patient": "No, I haven't noticed any changes in my taste or smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any other symptoms you've noticed?",
+      "patient": "Not that I can think of. It's just these things that have been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "It's definitely made me feel more tired than usual, so I'm not as active. Working from home has been a bit of a challenge with the coughing fits.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any triggers for your cough or shortness of breath?",
+      "patient": "Not really, no. It just seems to happen, especially after I cough. It's not worse when I'm doing stuff around the house or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any history of asthma?",
+      "patient": "Yes, I do have a history of asthma.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How often do you use your asthma inhaler?",
+      "patient": "I use it infrequently, and honestly, it hasn't been helping much lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any allergies?",
+      "patient": "Yes, I have environmental allergies. They usually act up in the spring.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke cigarettes or use any tobacco products?",
+      "patient": "No, I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever used marijuana or other recreational drugs?",
+      "patient": "No, I haven't. I mean, I did a bit back in college, but that was a long time ago. I don't use any drugs now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I drink alcohol socially on weekends.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you traveled recently?",
+      "patient": "No, I haven't traveled recently. I've been working from home and practicing social distancing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you been around anyone who has been sick?",
+      "patient": "No, I haven't been around anyone who has been sick. I've been pretty good about social distancing and working from home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any occupational exposures to dust or fumes?",
+      "patient": "No, I haven't had any exposure to dust or fumes at work. I've been working from home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any other concerns I should know about?",
+      "patient": "Well, I'm a bit worried about this cough and the shortness of breath. It's just not something I've experienced before, even with my asthma. I'm hoping it's nothing serious, but it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any trouble sleeping because of this?",
+      "patient": "Yes, actually. The coughing fits sometimes wake me up, and that shortness of breath afterwards makes it hard to settle back down. I'm just feeling really tired overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any fever recently?",
+      "patient": "Yes, I've been feeling feverish. like I have a temperature. I haven't actually taken it, but I just feel really warm and achy all over.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any chills with the fever?",
+      "patient": "No, I haven't had any chills. Just the feverish feeling and the body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any other breathing symptoms, like chest tightness?",
+      "patient": "No, I haven't had any chest pain or tightness at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any cough with this?",
+      "patient": "Yes, I have this dry cough that's been bothering me for a few days now. It's gotten worse, and it's what seems to trigger the shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "What does the watery stuff from your cough look like?",
+      "patient": "It's just clear and watery, like you'd expect from a runny nose, but it's coming up when I cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "How much of this watery stuff are you coughing up?",
+      "patient": "It's not a huge amount. Just enough that I feel like I need to clear my throat periodically. It's not like I'm spitting up big globs or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

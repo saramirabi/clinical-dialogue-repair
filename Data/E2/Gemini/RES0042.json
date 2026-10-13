@@ -1,0 +1,369 @@
+{
+  "filename": "RES0042",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Hi Doctor, I've got this dry cough that just won't go away. It's been about three days now, and I even had a slight fever this morning, around 99.9°F.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's just... dry. Like, there's nothing coming up when I cough. It's been pretty persistent, and it's really starting to bother me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How severe is your cough when it happens?",
+      "patient": "It's pretty consistent, like it happens a lot throughout the day. It's not like a sudden, hacking cough, but it's definitely there and it's dry.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How many times would you say you cough each hour?",
+      "patient": "It feels like it's just going on and on, you know, that dry sort of thing.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you estimate how many times you cough in an hour?",
+      "patient": "It feels like a lot. Maybe ten or more times an hour? It's just so persistent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make your cough worse?",
+      "patient": "Not really, no. It just seems to happen on its own, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make your cough better?",
+      "patient": "Not really, no. I've tried drinking water, but it doesn't seem to make much difference. It just kind of keeps going.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you notice any tightness in your chest when you cough?",
+      "patient": "No, I don't think so. It's just a dry cough, no tightness or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't heard any wheezing, but this cough is really something. It's like a constant tickle in my throat, and it's been going on for days. I've been trying to drink more water, which helps a little bit, but it's still there, you know? It's just a dry, persistent thing that's driving me crazy. I even thought about calling my daughter to see if she had any old cough drops, but I didn't want to bother her, she's so busy with work and the kids.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "So, no wheezing. Have you had any fever?",
+      "patient": "Yes, I actually did have a slight fever this morning. It was 99.9°F.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any cough with phlegm?",
+      "patient": "No, it's a dry cough, no phlegm at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have any shortness of breath?",
+      "patient": "No, I don't have any shortness of breath. It's just this dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any chest pain at all?",
+      "patient": "No, I haven't had any chest pain. It's just the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you felt tired or had any chills?",
+      "patient": "No, I haven't felt particularly tired, and no chills either. It's just this persistent dry cough that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any sore throat or runny nose?",
+      "patient": "I've had a bit of a runny nose, just some mild rhinorrhea, but no sore throat, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any coughing up of blood?",
+      "patient": "No, definitely not. There's no blood at all when I cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any difficulty breathing when you exert yourself?",
+      "patient": "No, I haven't had any difficulty breathing, even when I exert myself. It's just this dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any fever recently?",
+      "patient": "Yes, I had a slight fever this morning, around 99.9°F.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any cough with sputum?",
+      "patient": "No, it's a dry cough, no sputum at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any cough that wakes you from sleep?",
+      "patient": "No, it hasn't been that bad. It's more of a constant irritation during the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any family history of lung problems?",
+      "patient": "Uh, not that I know of. My dad has high blood pressure, but I don't think anyone in my family has had lung problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever had a cough like this before?",
+      "patient": "Um, not really, no. I mean, I get the usual sniffles with my allergies sometimes, but this dry, persistent cough is new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, my voice seems fine. It's just this dry cough that's the main issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any exposure to dust or fumes at work?",
+      "patient": "No, I haven't had any exposure to dust or fumes at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "I used to smoke a little bit when I was younger, just for a few years when I was around 18, but I quit then. I don't smoke at all now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "How much alcohol do you drink?",
+      "patient": "I drink alcohol occasionally, usually on weekends.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "How has this cough affected your daily activities?",
+      "patient": "Well, it's a bit disruptive. It makes it hard to concentrate sometimes, and I'm a bit worried about bringing it up around my children, even though I'm trying to be careful. It's just this constant dry cough, and it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your living situation?",
+      "patient": "Yes, I have. I recently moved into a new townhouse in London.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, I haven't had any known sick contacts. I live alone, and I haven't been around anyone who's been unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your bowel habits?",
+      "patient": "No, not really. My bowel habits are pretty much the same as they usually are with my Crohn's.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent changes in your appetite?",
+      "patient": "No, my appetite seems to be the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any changes in your skin recently?",
+      "patient": "No, my skin seems fine. I do have my usual eczema, which I manage with moisturizers and sometimes hydrocortisone cream, but nothing new has popped up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any changes in your vision or hearing?",
+      "patient": "No, I haven't noticed any changes in my vision or hearing. Everything seems normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any other symptoms you haven't mentioned?",
+      "patient": "No, I don't think so. I've tried to tell you everything that's been bothering me. just this dry cough and the slight fever this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any difficulty swallowing food?",
+      "patient": "No, I haven't had any difficulty swallowing food. It's just this dry cough that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any changes in your urine recently?",
+      "patient": "No, I haven't had any changes in my urine. Everything seems normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any dizziness or feeling faint?",
+      "patient": "No, I haven't had any dizziness or feeling faint.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any confusion or memory problems?",
+      "patient": "No, I haven't had any confusion or memory problems. Everything seems clear mentally.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any recent headaches?",
+      "patient": "No, I haven't had any headaches. It's just this cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "filename": "RES0088",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, thank you for coming in. Can you tell me what's been bothering you most lately?",
+      "patient": "Hi, doctor. It's my voice. It's gotten really hoarse and scratchy over the last few days, and my throat is sore too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice your voice changing?",
+      "patient": "Um, it started about two or three days ago, and it's just been getting worse since then.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How does your throat feel when you talk?",
+      "patient": "It's a bit sore when I talk, and it's definitely painful to use my voice.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has your cough changed at all recently?",
+      "patient": "No, my cough hasn't changed at all, it's pretty much gone now, but actually, it's still a little bit of a dry cough that's been lingering.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "OC (Other-Correction)"
+    },
+    {
+      "turn": 5,
+      "doctor": "You mentioned your cough has mostly resolved, but now you're saying there's still a bit of a dry cough lingering.",
+      "patient": "You're right, I should clarify. The cough started about four days ago and has mostly gone away, but there is still a little bit of dryness there that hasn't completely cleared up yet.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any trouble breathing at all?",
+      "patient": "No, I haven't had any trouble breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you felt any tightness in your chest?",
+      "patient": "No, I haven't had any chest pain or tightness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "I haven't really paid much attention to whether I'm wheezing, but my younger sibling just got this new video game with amazing graphics, and they've been playing it nonstop. I'm hoping I can borrow it this weekend.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Hoping to borrow it this weekend?",
+      "patient": "Oh sorry, I got distracted. No, I haven't noticed any wheezing when I breathe. It's mostly just been the hoarseness and the sore throat that have been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yeah, I guess I have been a little more tired lately. Nothing too crazy, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your appetite been?",
+      "patient": "My appetite has been fine, actually. I'm still eating normally.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any trouble swallowing your food?",
+      "patient": "Maybe a little bit when I swallow.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any other symptoms besides the hoarseness and sore throat?",
+      "patient": "No, it's mostly just the hoarseness and the sore throat. I guess I've been a little more tired, but that's about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any runny nose or congestion?",
+      "patient": "No, I haven't had any runny nose or congestion.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever had this happen before?",
+      "patient": "No, I haven't. This is the first time my voice has gotten like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "No, I don't smoke.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "No, I haven't been around anyone who's been sick lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Are there any other people in your home who are unwell?",
+      "patient": "No, everyone else at home seems fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you been exposed to any dust or fumes lately?",
+      "patient": "No, I haven't been exposed to any dust or fumes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any allergies you know of?",
+      "patient": "I have seasonal allergies, but I don't think I have any other allergies I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Does anything make your throat feel worse?",
+      "patient": "Talking really makes it worse, and it hurts more when I try to swallow.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Does anything make your throat feel better?",
+      "patient": "Not really, no. Mostly just trying to rest my voice and not talk much helps a little, but it doesn't make it go away.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How have you been sleeping lately?",
+      "patient": "My sleep has been pretty normal, actually. I don't think it's been affected much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any changes in your weight?",
+      "patient": "No, my weight has been the same. I haven't noticed any changes there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any headaches recently?",
+      "patient": "No, I haven't had any headaches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you lost your sense of taste or smell?",
+      "patient": "No, I haven't lost my sense of taste or smell. Everything tastes and smells normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How has this affected your daily activities?",
+      "patient": "Well, mostly it makes it hard to talk in class or play with my friends. I have to be really quiet, which is a bit frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you take any regular medicines?",
+      "patient": "Uh, just a multivitamin every day. That's it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has anyone in your family had similar breathing or voice problems?",
+      "patient": "No, not that I know of. My family hasn't really had any issues like this with their voices or breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has anyone in your family had any other serious illnesses?",
+      "patient": "Well, my paternal uncle was diagnosed with colon cancer a while back, but that's about it for serious illnesses that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you been around any pets lately?",
+      "patient": "No, I haven't been around any pets.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any surgery in the past?",
+      "patient": "No, I haven't had any surgeries.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Does swallowing feel uncomfortable at all?",
+      "patient": "It's a little painful when I swallow, but not as bad as when I talk.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Does swallowing food or liquids feel uncomfortable?",
+      "patient": "It's a little painful when I swallow, but not as bad as when I talk.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Does it hurt when you swallow anything at all?",
+      "patient": "Yeah, it's a little painful when I swallow, but honestly, talking is much worse for my throat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Has your cough brought up any phlegm?",
+      "patient": "No, I didn't cough up any mucus or anything. It was a dry cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Does swallowing food or liquids feel uncomfortable at all?",
+      "patient": "It's a little painful when I swallow, but honestly, talking is much worse for my throat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

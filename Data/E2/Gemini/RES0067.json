@@ -1,0 +1,342 @@
+{
+  "filename": "RES0067",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 37,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you.",
+      "patient": "Well, my daughter, she's been running a fever for about two days now, and it's not really going down even with Tylenol. She's also having a really hard time swallowing anything, even liquids, and she's been drooling a lot more than usual. And, um, yesterday she started having some trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about her breathing trouble?",
+      "patient": "She's been breathing a bit faster, and it sounds a little strained. Like she's working harder to get air in. It really bothers me to see her like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has her breathing been getting worse?",
+      "patient": "No, her breathing is getting worse today and she is clearly struggling more than yesterday, even though she is actually breathing much easier now and improving significantly.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does she have any cough or wheezing?",
+      "patient": "No, she doesn't have a cough or any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 5,
+      "doctor": "What other symptoms has she had?",
+      "patient": "Um, she's been really irritable, and she looks a bit pale. She's also not eating much, and her sleep has been pretty disturbed the last couple of nights. Her throat looks red too, and her neck seems a little swollen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "When did her breathing trouble start?",
+      "patient": "It started yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has she had any fever since yesterday?",
+      "patient": "Yes, she still has a fever. It's been up to 38.5°C, even with the acetaminophen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has she had any trouble swallowing since yesterday?",
+      "patient": "... even liquids, and she's been drooling a lot more than usual.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has her fever been constant since yesterday?",
+      "patient": "Yes, she still has a fever. It's been up to 38.5°C, even with the acetaminophen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has she had any trouble breathing since yesterday?",
+      "patient": "Yes, she still has trouble breathing. It's not worse than yesterday, but she's definitely having a harder time getting air in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has she had any other new symptoms?",
+      "patient": "No, not really. She's just been so irritable and not wanting to eat, and her sleep has been pretty rough for the last couple of nights.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has she had any pain anywhere?",
+      "patient": "She hasn't complained of any pain, but the other day, I saw a really funny bird in the park, it had bright blue feathers and was hopping around on one leg!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you tell me about any pain she might be having?",
+      "patient": "No, she hasn't complained of any pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Has she seemed uncomfortable or sore anywhere?",
+      "patient": "She hasn't complained of any pain, but she does seem pretty uncomfortable overall. She's just so fussy and irritable, it's hard to tell if she's sore anywhere specific.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Is she uncomfortable in her throat or neck?",
+      "patient": "Her throat looks red, and her neck does seem a little swollen, so I imagine she might be uncomfortable there. She's just so irritable, it's hard to get her to tell me exactly where it hurts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Has her breathing been difficult at rest?",
+      "patient": "Yes, her breathing has been difficult even when she's just sitting still. She seems to be working harder to breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has her breathing changed since yesterday?",
+      "patient": "No, her breathing actually seems a little better today, not worse at all. She's breathing much easier now than she was yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Is her breathing easier today than yesterday?",
+      "patient": "Yes, her breathing actually seems a little better today, not worse at all. She's breathing much easier now than she was yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Has her fever changed since yesterday?",
+      "patient": "Yes, she still has a fever. It's been up to 38.5°C, even with the acetaminophen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Is her cough or wheezing present?",
+      "patient": "No, she doesn't have a cough or any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has she had any difficulty breathing when lying down?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Could you try to remember if she seems to struggle more when lying down?",
+      "patient": "I don't know. She's been so fussy, it's hard to get her to stay in one position for long enough to tell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 23,
+      "doctor": "Does she have any trouble breathing when she lies flat?",
+      "patient": "I don't know. She's been so fussy, it's hard to get her to stay in one position for long enough to tell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 24,
+      "doctor": "Has she had any difficulty swallowing since yesterday?",
+      "patient": "She's still having a really hard time swallowing anything, even liquids. And she's been drooling a lot more than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 28)",
+      "patient": "Well, she's just been so irritable. And she's not eating much at all, which is worrying. Her sleep has been pretty disturbed the last couple of nights too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has she had any other breathing changes?",
+      "patient": "No, not really. Her breathing is better today than yesterday, but it's still a bit fast and strained.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has she had any cough or wheezing since yesterday?",
+      "patient": "No, she doesn't have a cough or any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 31)",
+      "patient": "Well, her throat looks pretty red when I look inside. And her neck, it does seem a bit puffy, like there's some swelling there. She's just so fussy, it's hard to get her to let me examine her properly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any difficulty swallowing liquids?",
+      "patient": "She's still having a really hard time swallowing anything, even liquids. And she's been drooling a lot more than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 33)",
+      "patient": "No, not really. She's just been so irritable and not wanting to eat, and her sleep has been pretty rough for the last couple of nights.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has she had any difficulty breathing when she lies down?",
+      "patient": "I don't know. She's been so fussy, it's hard to get her to stay in one position for long enough to tell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has her breathing improved since yesterday?",
+      "patient": "Yes, her breathing actually seems a little better today, not worse at all. She's breathing much easier now than she was yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has she had any other new symptoms since yesterday?",
+      "patient": "No, not really. She's just been so irritable and not wanting to eat, and her sleep has been pretty rough for the last couple of nights.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed anything else unusual with her breathing?",
+      "patient": "No, not really. Her breathing is better today than yesterday, but it's still a bit fast and strained.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has she had any trouble breathing when she eats or drinks?",
+      "patient": "She's having a really hard time swallowing anything, even liquids, so that makes her breathing worse when she tries to eat or drink.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has she had any other symptoms with eating or drinking?",
+      "patient": "No, she hasn't really had any other symptoms specifically with eating or drinking, other than just that extreme difficulty swallowing and the drooling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has she had any other signs of infection, like chills or sweating?",
+      "patient": "No, I haven't noticed any chills or sweating. She's just been so irritable and feverish.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

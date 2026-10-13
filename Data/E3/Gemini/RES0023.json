@@ -1,0 +1,449 @@
+{
+  "filename": "RES0023",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what's been bothering you the most?",
+      "patient": "Well, the cough, definitely. It's been going on for five days now, and it's just getting worse. It even wakes me up at night, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the cough itself?",
+      "patient": "It's a dry cough, mostly. It just keeps coming, all through the day, and like I said, it's really messing with my sleep. It's been five days of this, and it's just getting more frequent.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does anything make the cough better or worse?",
+      "patient": "The throat pain seems to get worse when I cough a lot, which is pretty much all the time lately. Nothing really seems to make the cough itself better, unfortunately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the throat pain?",
+      "patient": "It's a sore throat, and it really bothers me when I cough. It feels like it's right there in my throat, you know? It's just painful.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any other breathing changes besides the cough?",
+      "patient": "Well, besides the cough that's just been relentless, I haven't really noticed anything else out of the ordinary with my breathing. I mean, the cough is pretty much the main event, isn't it? It's a dry, hacking thing that just won't quit, and it makes my throat feel like sandpaper, especially when I try to talk or swallow, which I do a lot, obviously. It’s been five days of this, and honestly, the cough is the most significant symptom.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any wheezing or tightness in your chest?",
+      "patient": "No, I haven't had any wheezing or tightness in my chest. The pain I'm feeling is mostly just in my throat when I cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fever or felt generally unwell?",
+      "patient": "I've been feeling feverish, yeah. Last night, my shirt was completely soaked with sweat, like I had a drenching night sweat. I'm just so exhausted, too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Yes, actually, that's a new thing. Since this morning, my sense of smell has been… off. Like, different. But my taste seems fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any chills or shakes?",
+      "patient": "No, I haven't had any chills or shakes. Just the feverish feeling and the exhaustion.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any cough with phlegm or mucus?",
+      "patient": "No, it's been a dry cough. No phlegm or mucus at all, just dry hacking.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your energy been lately?",
+      "patient": "I'm just so exhausted. It's like I have no energy at all, really.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, my appetite has been pretty normal. I've actually gained a few pounds lately, so I don't think my appetite has changed much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "The pain I'm feeling …",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "No, I haven't noticed any changes in my breathing when I exert myself. It's mostly just the cough that's the issue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any sore throat?",
+      "patient": "Yes, I have a sore throat. It really bothers me, especially when I cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any unintentional weight loss?",
+      "patient": "No, actually, I've gained about five to ten pounds recently. My appetite's been fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any allergies to pollen?",
+      "patient": "Yes, I do have environmental allergies to pollen.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "No, I don't smoke. I haven't ever smoked.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "What is your work?",
+      "patient": "I work at a grocery store.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Who do you live with at home?",
+      "patient": "I live with my wife and our two kids.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you traveled recently?",
+      "patient": "No, I haven't traveled recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, not that I know of. My family hasn't really been out much either, and I haven't been exposed to anyone sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any known allergies to medications?",
+      "patient": "No, I don't have any drug allergies that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you take any regular medications?",
+      "patient": "Yes, I do. I take ramipril for my high blood pressure and metformin for my type 2 diabetes. I also take vitamin D supplements.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any history of asthma?",
+      "patient": "Yes, actually. My mother and my brother both have asthma.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any surgery in the past?",
+      "patient": "Yes, I had my gallbladder out about ten years ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How often do you drink alcohol?",
+      "patient": "I have a few beers occasionally, maybe three or four a week. It's not a lot.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "How has this affected your daily activities?",
+      "patient": "It's really making things difficult. The constant coughing is exhausting, and it's hard to get anything done when you're feeling so tired and your throat hurts. And, you know, the sleep disruption is the worst part.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any changes in your ability to smell since this morning?",
+      "patient": "Yes, actually, that's a new thing. Since this morning, my sense of smell has been… off. Like, different. But my taste seems fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any changes in your taste since this morning?",
+      "patient": "No, my taste seems fine. It's just my smell that's changed.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "What is your daily routine like?",
+      "patient": "Oh, you know, it's pretty standard. I work at the grocery store, then come home to my family. Lately, though, my daily routine has been mostly focused on just trying to get through the day with this cough and exhaustion. It's definitely not my usual routine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any difficulty breathing?",
+      "patient": "No, I haven't had any difficulty breathing. It's just the cough that's the main problem.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent exposure to chemicals at work?",
+      "patient": "No, I haven't had any recent exposure to chemicals at work. It's a grocery store, so nothing unusual like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you taken any vitamin D supplements recently?",
+      "patient": "Yes, I do take vitamin D supplements.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Would you be willing to have a swab taken to help us understand what's causing this?",
+      "patient": "Yes, I can do that. I want to figure out what's going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Just to be thorough, have you noticed any other new symptoms at all?",
+      "patient": "Um, no, I don't think so. Just the cough, the sore throat, the feverish feeling, exhaustion, and the weird smell thing. That's about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "What kind of things do you do at the grocery store?",
+      "patient": "Oh, you know, the usual stuff. Stocking shelves, helping customers find things, running the register sometimes. Just a regular grocery store job.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Would you be okay with us taking a small sample from your nose to help us understand this better?",
+      "patient": "Yes, I can do that. I want to figure out what's going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "To help us understand this better, would you be okay with a quick nasal swab?",
+      "patient": "Yes, I can do that. I want to figure out what's going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

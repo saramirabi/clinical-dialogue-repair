@@ -1,0 +1,449 @@
+{
+  "filename": "RES0131",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve had this dry cough that's been getting worse over the past few days, and I've also been feeling really achy and tired. I’ve had a mild headache too, and my throat is a bit sore, especially in the mornings. I’m just a bit worried, you know, with everything going on right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long have you noticed the cough getting worse?",
+      "patient": "I've noticed the cough getting worse for about three to four days now. It's just been really persistent, and it’s starting to bother me more.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe how the cough feels? Is it dry or is there any phlegm?",
+      "patient": "I'm not really sure. It's hard to describe exactly how it feels.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI",
+      "repair_strategy_annotated": "CPI"
+    },
+    {
+      "turn": 4,
+      "doctor": "What do you mean by not really sure?",
+      "patient": "Well, I haven't actually measured my temperature, but I've just been feeling a bit off and run down. It's hard to tell if it's a proper fever or just the body aches making me feel warm.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms, like fever or difficulty breathing?",
+      "patient": "No, I haven't had a fever that I can measure, and I don't usually have trouble breathing, except for a little bit of shortness of breath after I cough really hard. It's mostly just that dry cough and feeling achy and tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any changes in your daily activities or routines since the cough started?",
+      "patient": "Um, yeah, I guess I have. I’ve been feeling really tired, so I’m not able to focus as much on my classes, and I’ve kind of been taking it easy. I usually like to go out and do things, but now I just feel like I want to rest more, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your sleep or appetite during this time?",
+      "patient": "Um, yeah, I guess my sleep has been a bit off. I’m having trouble falling asleep because of the coughing, and I feel more tired during the day. As for my appetite, it’s kind of the same, I guess—I’m eating, but I don’t really feel like it much. It’s just, like, harder to focus on food when I’m not feeling great, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any other symptoms, like a runny nose or any congestion?",
+      "patient": "Maybe a little congestion, but…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any coughing fits that make you feel lightheaded or dizzy?",
+      "patient": "Um, not really lightheaded or dizzy, but I do get a bit short of breath after coughing really hard. It’s mostly just really annoying and exhausting, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any sputum or phlegm when you cough, or is it completely dry?",
+      "patient": "Oh, um, it's completely dry. I haven’t noticed any sputum or phlegm at all, just that really irritating dry cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any chest tightness or discomfort along with the cough?",
+      "patient": "Um, no, I haven't really felt any chest tightness or discomfort along with the cough, but at the same time, there have been moments where it might feel a little tight after I cough a lot, you know? It's just hard to pinpoint because I’ve been so focused on the dry cough and the other symptoms, so maybe there’s something there, or maybe not, really.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 12,
+      "doctor": "How long have you been feeling this way?",
+      "patient": "It's been about two to three days now, the body aches and fatigue started a bit after the cough did.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any allergies or respiratory issues in the past that might be relevant?",
+      "patient": "Yeah, I have asthma and some allergies, mostly to cats. I manage my asthma with Ventolin sometimes, but it hasn’t been a huge issue lately. I guess I’m just a bit concerned about how it might be affecting this cough, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent exposure to cats or other allergens?",
+      "patient": "Um, no, I haven't been around any cats recently, so I don't think that’s it. I usually try to avoid them, you know? But I guess with allergies, sometimes it can just flare up out of nowhere.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent colds or infections before this cough started?",
+      "patient": "Um, no, I haven’t had any recent colds or infections before this cough started. It just kind of came on suddenly, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever smoked or been around secondhand smoke?",
+      "patient": "Um, no, I haven't smoked at all, and I try to avoid being around secondhand smoke too. I’m pretty conscious about that kind of stuff, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your environment or living situation?",
+      "patient": "Um, not really. My living situation is pretty much the same—I’m still in my apartment with my roommate, and nothing has changed there. I guess I've just been focusing on my studies and trying to stay healthy, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been experiencing any stress or unusual changes in your life lately?",
+      "patient": "Um, I wouldn’t say anything super unusual, but I’ve been a bit stressed with my classes, you know? It’s a lot to manage with everything going on, and I guess that could be contributing to how I’m feeling. But overall, it’s just been the usual school stuff and trying to keep up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you been taking any medications or treatments for your cough or other symptoms?",
+      "patient": "Um, no, I haven't been taking anything specifically for the cough or other symptoms. I've just been using Tylenol or Advil for the headache, but that's about it. I guess I've been hoping it would just pass on its own, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue since this started?",
+      "patient": "Yeah, definitely. I’ve been feeling really fatigued, more than usual, and I just don’t have the same energy to do things like I normally would. It's like I’m just dragging through the day, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent travel or contact with anyone who was sick?",
+      "patient": "Um, no, I haven't traveled recently, and I don't know anyone who's been sick either. I just kind of stay in my apartment and focus on my classes, you know? So I guess I'm not sure where this cough is coming from.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any significant weight changes recently?",
+      "patient": "Um, no, I haven't noticed any significant weight changes recently. I mean, my weight feels about the same, but with not feeling great, I guess I haven't been paying too much attention to it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any headaches or migraines in the past that are similar to what you're experiencing now?",
+      "patient": "Um, I’ve had headaches before, but nothing quite like this one. They were usually just tension headaches, and they didn’t last as long or feel as persistent. This one is different, and it’s more annoying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any family members with similar respiratory symptoms recently?",
+      "patient": "Um, no, I haven't had any family members with similar respiratory symptoms recently. Everyone seems to be doing okay, you know? It's just me feeling this way.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been experiencing any heart palpitations or changes in your heartbeat?",
+      "patient": "Um, no, I haven't noticed any heart palpitations or changes in my heartbeat. It’s really just been the cough and the other symptoms that are bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you been exposed to any chemicals or irritants at home or in your environment?",
+      "patient": "Um, no, I haven't been exposed to any chemicals or irritants that I know of. My apartment is pretty normal, and I try to keep it clean, you know? I haven't noticed anything that would make me think there’s a problem like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your skin, like rashes or unusual irritation?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin, like rashes or irritation or anything like that. It seems fine, you know? It’s really just the cough and the other symptoms that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent vaccinations or illnesses that could be relevant?",
+      "patient": "Um, I’m up to date on my immunizations, including my annual flu shot, so I haven't had any recent vaccinations that I can think of. I haven't been sick with anything else either, just this cough and the other symptoms I'm dealing with now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your menstrual cycle or any other gynecological symptoms?",
+      "patient": "Um, no, I haven't noticed any recent changes in my menstrual cycle or any other gynecological symptoms. Everything seems pretty normal in that area, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent dental work or changes in your oral health?",
+      "patient": "Um, no, I haven’t had any recent dental work or changes in my oral health. Everything seems fine with that, you know? It's really just the cough and the other symptoms that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any patterns in your cough, like it being worse at certain times of the day?",
+      "patient": "Um, yeah, I’ve noticed that it does tend to be worse in the mornings, especially right when I wake up. It’s like my throat feels more sore and the cough kicks in more then, you know? After that, it kind of varies throughout the day, but the mornings are definitely the roughest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you been feeling more anxious or worried than usual with everything going on?",
+      "patient": "Um, yeah, I have been feeling a bit more anxious and worried than usual, especially with all the health concerns in the news and my cough on top of that. It just kind of makes me think about everything more, you know? I guess it's just a lot to deal with right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake during this time?",
+      "patient": "Um, I haven’t really noticed any big changes in my hydration or fluid intake. I’m trying to drink enough water, but sometimes it slips my mind when I’m not feeling great. I guess I've just been focusing more on resting and dealing with the cough, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent changes in your living conditions or air quality at home?",
+      "patient": "Um, no, I haven't had any recent changes in my living conditions or air quality at home. It’s pretty much the same as always, and I try to keep my apartment clean, you know? So I don’t think that’s contributing to how I’m feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to exercise or be active since this started?",
+      "patient": "Um, yeah, I definitely have. I usually like to be active and go for runs or to the gym, but lately, I've just felt too tired and worn out to do much of anything. Even just walking around feels a bit exhausting, you know? It's really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "How long have you been using birth control?",
+      "patient": "Um, I've been using birth control for about eight years now. It's been pretty consistent for me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you felt dizzy or lightheaded during those coughing fits at all?",
+      "patient": "Um, no, I haven't felt dizzy or lightheaded during the coughing fits. It's really just the cough that's been bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any other family members with respiratory or significant health issues?",
+      "patient": "Um, no, I don't have any family members with respiratory issues or significant health problems that I know of. Everyone seems to be doing okay, you know? It's just me feeling this way.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your sense of smell or taste recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my sense of smell or taste. Everything seems pretty normal in that area, you know? It's really just the cough and the other symptoms that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you experienced any neurological symptoms, like numbness or weakness, during this time?",
+      "patient": "Um, no, I haven't experienced any neurological symptoms like numbness or weakness. It's really just the cough and the other symptoms that are bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

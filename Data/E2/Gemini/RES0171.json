@@ -1,0 +1,360 @@
+{
+  "filename": "RES0171",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been having trouble breathing, like it's getting harder to catch my breath, even when I'm just sitting here. It started yesterday and it's gotten worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Tell me more about this trouble breathing.",
+      "patient": "It's just... you know, I can't seem to get a full breath in. It feels like my chest is tight and it's really bothering me. And when I try to take a deep breath, it hurts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe that chest tightness more?",
+      "patient": "It's like a pressure. And it gets sharp when I breathe in deep. It really hurts, and that's what makes the shortness of breath worse, I think.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "When did this chest pain and tightness begin?",
+      "patient": "It started around the same time as the breathing trouble, so yesterday. It's been going on since then, getting worse with the breathing.",
+      "error_category": "Vague",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make the chest pain better or worse?",
+      "patient": "No, it's pretty much the same all the time, no matter what I do. Actually, it feels a bit better when I'm lying down, so I've been doing a lot of that.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything else make your breathing difficulty better or worse?",
+      "patient": "Not really, no. It's just there. Lying down seems to help a little with the chest pain, but the shortness of breath is still there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any cough along with this?",
+      "patient": "Yes, I have a cough. It's been dry, though, with no phlegm or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or felt generally unwell?",
+      "patient": "… had any fever, but I have been feeling a bit off lately.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How have you been feeling \"off\" lately?",
+      "patient": "Oh, you know, it's the weather. It's been so unpredictable lately, one minute it's sunny and the next it's pouring. I really need to get my garden planted, but I'm waiting for a good spell of weather.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "I'm sorry, could you tell me more about how you've been feeling \"off\"?",
+      "patient": "Oh, um, no, it's not the weather. I meant I've just been feeling a bit... I don't know, tired. And I've noticed my heart beating really fast sometimes, like it's racing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Can you tell me more about this tiredness?",
+      "patient": "It's not really a deep tiredness, more like I just don't have my usual energy. And then my heart starts beating really fast, like a hummingbird's wings. It’s a bit worrying, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any pain in your legs?",
+      "patient": "Yes, actually, my right calf has been sore. It's not swollen or red or anything, but it's just been achy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "When did this calf soreness start?",
+      "patient": "Um, it started a few days ago, I think. It's just a general soreness, nothing too severe, but it's there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any other symptoms besides the breathing and calf soreness?",
+      "patient": "No, I don't think so. I haven't had a headache, or felt sick to my stomach, or had any problems with my bowels. Nothing like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any pain or discomfort in your chest?",
+      "patient": "Yes, I have. It's sharp when I take a deep breath, and it feels like a tightness in my chest. It started yesterday, along with the trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's more like I just can't get enough air in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How has your breathing been when you are doing everyday activities?",
+      "patient": "It's been pretty difficult, honestly. Even just walking to the bathroom feels like a big effort now, and I get winded really quickly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do. I smoke about half a pack a day. I've tried to quit a few times, but it's hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "For how many years have you been smoking?",
+      "patient": "About ten years, off and on. It's something I really need to stop.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you ever been around a lot of dust or fumes at work?",
+      "patient": "No, I haven't. I don't think my job involves anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent surgeries or hospital stays?",
+      "patient": "Yes, I had a hysterectomy about two weeks ago. I've been recovering from that and haven't been very active since.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How has your energy been since the surgery?",
+      "patient": "Since the surgery, my energy levels have been pretty low. I've been feeling quite sore, so I haven't been moving around much, and that's probably not helping.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any swelling in your legs?",
+      "patient": "No, I haven't noticed any swelling. Just the soreness in my right calf.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any trouble breathing when lying flat?",
+      "patient": "Actually, yes, it's a bit harder to breathe when I lie down flat. That's why I've been propping myself up with pillows.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "It's been really bad, even with just a little bit of movement. Like, just getting up to walk across the room leaves me gasping for air. It's much worse than before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any chest pain when you exert yourself?",
+      "patient": "The chest pain is there all the time, but it gets worse when I try to breathe deeply. It doesn't really matter if I'm moving or not, it just hurts when I inhale.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills. I mentioned earlier that I don't feel like I have the flu or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any headaches or dizziness?",
+      "patient": "No, I haven't had any headaches or felt dizzy. Just the breathing and the chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any palpitations or a racing heart?",
+      "patient": "Yes, I have noticed that. My heart feels like it's beating really fast sometimes, like it's racing. It’s a bit worrying, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Does the chest pain feel like it goes anywhere else?",
+      "patient": "No, it seems to stay right there in my chest. It's just that sharp pain when I breathe deep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any pain in your shoulders or arms?",
+      "patient": "No, I haven't had any pain in my shoulders or arms. It's just in my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any pain in your abdomen?",
+      "patient": "No, I haven't had any pain in my abdomen. Everything in my stomach area feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any changes in your bowel habits?",
+      "patient": "No, I haven't had any changes in my bowel habits. Everything feels normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any other symptoms you've noticed?",
+      "patient": "No, I don't think so. Just the shortness of breath, the chest pain when I breathe deep, and my heart racing sometimes. And the sore calf, of course.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Do you have any ongoing medical conditions?",
+      "patient": "Yes, I have type 2 diabetes, and I'm overweight. I also have anxiety, which I take medication for.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills. I really don't feel like I have the flu or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any headaches recently?",
+      "patient": "No, I haven't had any headaches. Just the breathing trouble and the chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any dizziness or lightheadedness?",
+      "patient": "No, I haven't had any dizziness or felt lightheaded. Just the breathing and the chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you have any allergies or bleeding problems?",
+      "patient": "No, I don't have any known allergies or bleeding problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

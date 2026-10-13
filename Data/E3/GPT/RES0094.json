@@ -1,0 +1,449 @@
+{
+  "filename": "RES0094",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've had this clear, watery runny nose and a sore throat for about five days now. It started off worse, but it seems to have stabilized a bit. I just wanted to make sure everything's okay, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the discomfort in your throat when swallowing?",
+      "patient": "It’s just a mild discomfort, like a little scratchiness, but it doesn’t really hurt too much or make it hard to eat. It’s more annoying than anything, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any other symptoms, like a cough or fever?",
+      "patient": "Yes, I have had both a cough and a fever. However, I have not experienced any cough or fever",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had a fever at any point?",
+      "patient": "No, I haven't had any fever at all actually. No chills either. It's just been the stuffy nose and sore throat mostly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes your symptoms better or worse?",
+      "patient": "Uh, well, the over-the-counter cold medications I've tried help a little, but it's only temporary. I guess when I stay hydrated and rest, it seems to help a bit too. But, um, nothing really makes it go away completely, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any headaches or body aches along with your other symptoms?",
+      "patient": "Yeah, I’ve had some mild headaches and muscle aches. They’ve been kind of annoying, but I guess they’re not too bad. It just feels like a lot of little discomforts piling up, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your energy levels or increased drowsiness lately?",
+      "patient": "Yeah, I’ve definitely felt more drowsy over the past few days, like I just want to nap all the time. It’s a bit concerning, but I guess it could just be from not feeling great overall. It’s like my energy just kind of dropped out of nowhere.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any nasal congestion or difficulty breathing through your nose?",
+      "patient": "Yeah, I've definitely got some nasal congestion. It feels pretty stuffy, and it's been hard to breathe through my nose at times. It’s just really annoying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any triggers for your nasal congestion, like allergens or specific activities?",
+      "patient": "Um, not really. I mean, I have allergies to dust, pollen, and ragweed, but I haven’t been around anything that seems different lately. I guess it just seems to be acting up on its own, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you taken any allergy medications recently for your symptoms?",
+      "patient": "Yeah, I’ve taken some antihistamines like Reactine or Claritin a few times, but they haven't really helped much with these symptoms this time around. I usually take them for my allergies, but it's like they're not as effective right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent exposure to sick contacts or anyone else with similar symptoms?",
+      "patient": "Well, I haven't really been around anyone who's sick recently, but then again, I did see my sister come home with a bit of a cold a week ago, so maybe that’s something? It's hard to keep track of who’s feeling off, especially with all the allergies floating around this time of year, so it's just a bit fuzzy in my mind right now.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 12,
+      "doctor": "A bit fuzzy?",
+      "patient": "Yeah, I mean, I think my sister might have had something last week, but I'm not completely sure if that's related to what I'm feeling now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any changes in your appetite or eating habits during this time?",
+      "patient": "Um, not really. My appetite is pretty much the same, and I can still eat without any issues. It's just that, with everything going on, I don't feel like eating as much, but I think that's more because I've been feeling sluggish and not as active.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you ever smoked or been exposed to smoke regularly?",
+      "patient": "Um, no, I haven't really smoked. I tried vaping once or twice, but I didn't like it at all, so I stopped. I also haven't been regularly around smoke or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any occupational exposures or been around any irritants at work or home?",
+      "patient": "Um, no, I haven't really been around any irritants at home or work. I mostly just hang out at home with my family, so nothing out of the ordinary there, you know? Just the usual dust and pollen from outside, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any changes in your sleep patterns recently?",
+      "patient": "Oh, um, yeah, I guess I have noticed some changes. I've been feeling more tired during the day, and I’ve been napping a bit more, but at night, I still sleep okay, just not as deeply as I usually do. It’s just kind of all over the place, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your sense of taste or smell recently?",
+      "patient": "Um, I haven't really noticed any changes in my sense of taste or smell. Everything seems pretty much the same, so that’s a relief, I guess. It's just the throat and nose symptoms that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent travel or changes in your environment that might have affected your symptoms?",
+      "patient": "Um, no, I haven't traveled recently or had any big changes in my environment. I've just been at home with my family, so nothing new or different that I can think of, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent vaccinations, like the flu shot or COVID-19 vaccine?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any family members with similar symptoms recently?",
+      "patient": "Um, not really. I mean, my sister had a bit of a cold about a week ago, but other than that, I don’t think anyone in my family has had similar symptoms. It’s just been me feeling off lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you been feeling more stressed or anxious than usual during this time?",
+      "patient": "Um, not really. I mean, I guess I've been a bit more worried about feeling crummy, but overall, my stress levels have been about the same. It's mostly just the physical stuff bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, I guess I've been trying to stay hydrated, but I don't know if I've been drinking more or less than usual. I just sip on water when I can, but I've noticed I don't feel as thirsty lately, probably because I've been feeling off, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any unusual skin rashes or other skin changes recently?",
+      "patient": "Um, no, I haven't noticed any unusual skin rashes or changes. My skin seems the same as usual, so that's not something I've been dealing with. It's really just the throat and nose stuff that’s been bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent dental issues or sore spots in your mouth?",
+      "patient": "Um, no, I haven't had any recent dental issues or sore spots in my mouth. Everything feels pretty normal in there, so it's really just the throat and nose symptoms that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your bowel habits?",
+      "patient": "Um, no, I haven't had any changes in my bowel habits. Everything seems pretty normal in that department, so that’s not something I'm worried about. It's really just the throat and nose stuff that’s been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your voice or any hoarseness?",
+      "patient": "Um, no, I haven’t noticed any changes in my voice or any hoarseness. It sounds pretty normal to me, so that's a relief. It's really just the throat and nasal symptoms that are bugging me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your menstrual cycle or any gynecological issues?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent headaches that felt different or more severe than usual?",
+      "patient": "Um, no, I haven't had any recent headaches that felt different or more severe than usual. They’ve just been mild and kind of annoying, but nothing out of the ordinary for me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your skin or nails during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or nails at all. Everything seems pretty normal there, so that's not something I'm worried about. It's really just the throat and nose symptoms that are bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent changes in your temperature or chills?",
+      "patient": "Um, no, I haven't had any changes in my temperature or chills. I feel like I've been pretty much the same in that regard, so that's a relief, I guess. It's just really the throat and nose symptoms that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any unusual or increased thirst lately?",
+      "patient": "Um, no, I haven't really noticed any unusual or increased thirst lately. I mean, I sip on water when I can, but I just don't feel as thirsty as usual, probably because I've been feeling off, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus lately?",
+      "patient": "Um, yeah, I guess I've had a bit of trouble concentrating. It feels like my mind is kind of fuzzy, you know? I find it hard to focus on things, which is really frustrating because I usually like to stay on top of stuff.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your weight or physical activity levels?",
+      "patient": "Um, no, I haven't really noticed any recent changes in my weight. I think my physical activity levels have dropped a bit since I've been feeling sluggish and not as active, but my weight seems about the same. It's just been hard to get motivated to do much lately, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being during this time?",
+      "patient": "Um, I guess I've felt a bit down or off with everything going on. It's just hard to feel good when I'm not feeling well physically, you know? But I wouldn't say it's anything serious, just a bit of a funk, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your vision or eye discomfort?",
+      "patient": "Um, no, I haven't had any recent changes in my vision or any eye discomfort. Everything seems normal with my eyes, so that's not really something I've been worried about. It's just the throat and nose symptoms that are bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any significant medical conditions or surgeries in the past?",
+      "patient": "Um, no, I haven't had any significant medical conditions or surgeries in the past. Everything's been pretty normal for me health-wise, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you experienced any menstrual issues or gynecological concerns in the past?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any serious health issues or surgeries in the past?",
+      "patient": "Um, no, I haven't had any serious health issues or surgeries in the past. Everything's been pretty normal for me health-wise, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever had any gynecological issues or menstrual history to share?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any major health issues or surgeries in the past?",
+      "patient": "Um, no, I haven't had any major health issues or surgeries in the past. Everything's been pretty normal for me health-wise, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

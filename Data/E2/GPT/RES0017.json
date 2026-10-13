@@ -1,0 +1,369 @@
+{
+  "filename": "RES0017",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been dealing with a persistent dry cough for about six months now. It started off stable, but it's gotten worse over the last couple of months. It really bothers me, especially at night when I have these coughing fits that disrupt my sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the cough? Is it dry all the time?",
+      "patient": "Oh, the cough is definitely dry all the time, but sometimes it feels like it might be a little scratchy, and I wonder if my pet dog thinks I'm losing my voice, which reminds me of that time I tried to sing karaoke last year and the microphone didn't work, and the lights flickered, but the cough just keeps going day and night, which is really exhausting!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I'm sorry, could you focus on how your breathing feels?",
+      "patient": "Uh, it feels like this constant tickle in my throat. It’s really irritating, and sometimes it kind of makes me gag a bit, especially when I'm trying to catch my breath after a fit. It's just so persistent and, like, tiring, and I'm starting to worry if it’s something serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes the cough better or worse?",
+      "patient": "Um, well, it seems like exercise makes it worse, especially if I’m trying to do something more intense. I've also noticed that being in a dry environment or when I’m talking a lot can trigger it, but I haven't really found anything that makes it better. It’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms along with the cough, like fever or fatigue?",
+      "patient": "Yeah, I've definitely been feeling more fatigued over the past six months to a year. It's like I just get tired doing everyday things, and my exercise tolerance has really gone down. I've also had some joint pain, mostly in my hands, feet, arms, and legs, and I get a bit of morning stiffness, but no swelling or anything like that. It all just makes me a bit worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any specific activities that make your fatigue or joint pain worse?",
+      "patient": "Um, yeah, I guess certain activities like doing a lot of housework or going for longer walks really seem to wear me out more than they used to. Even just standing for a while can make my joints hurt more. It’s like I just can’t keep up with things like I used to, and that really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How has this fatigue and pain affected your daily life and activities?",
+      "patient": "Well, it’s been pretty tough, to be honest. I find it hard to keep up with my daily routine, like cleaning or taking my dog for walks. I used to enjoy being active, but now I feel like I have to pace myself a lot more, and sometimes I just want to rest instead of doing things I used to love. It’s kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any specific triggers for your fatigue or joint pain?",
+      "patient": "Um, I guess stress can be a trigger for my fatigue and joint pain, like when I have a lot on my mind or if I'm feeling a bit overwhelmed. Also, not getting enough sleep because of the cough really doesn’t help, and sometimes the weather seems to make my joints feel worse too, especially when it's cold or damp. It's just all these little things adding up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent changes in your environment, like moving or new exposures?",
+      "patient": "Um, I haven't moved or anything like that recently. I still live in the same townhouse, but, I’ve been in this older building for quite a while now, and I sometimes wonder if there’s anything in the environment that could be bothering me. I try to keep things clean, but it’s hard to say if there’s anything new or different, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any exposure to allergens or irritants, like dust or mold, in your home?",
+      "patient": "Um, I mean, I do try to keep my place clean, but you know, being in an older building, I guess there's always some dust around. I haven't noticed any mold, but sometimes I think about how I might be sensitive to things like dust or even pet dander from my dog. It’s hard to say for sure if that’s contributing, but I can see how it might be a factor.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever smoked, or been exposed to smoke or other pollutants?",
+      "patient": "I used to smoke for about 10 years and quit 15 years ago, but at the same time I have never smoked at all and have had no exposure to smoke or pollutants whatsoever.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No Repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "How has your cough affected your sleep or daily activities?",
+      "patient": "Well, it’s really been a struggle, to be honest. The cough disrupts my sleep a lot, especially with those coughing fits at night, so I often wake up feeling tired and groggy. During the day, it makes it hard to focus on anything, and I can't do things I used to enjoy, like going for longer walks or even just cleaning around the house without feeling wiped out. It’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, I've actually lost a few pounds over the past three to four months, but I wouldn't say it's anything drastic. My appetite seems to be okay, though; I still eat regular meals, but I might not be eating as much as I used to since I feel tired a lot. It's just, a little concerning, and I hope it's nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any other symptoms, like a cough or any pain while eating?",
+      "patient": "Um, no, I haven’t had any pain while eating or anything like that, and my cough doesn’t seem to bother me while I’m eating either. It’s really just this persistent dry cough. But aside from that, I feel okay when I eat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent changes in your energy levels or overall well-being?",
+      "patient": "Um, yeah, I've definitely noticed that my energy levels have been lower lately. I feel more fatigued than I used to, and it’s like I can’t do as much as I want without feeling wiped out. Overall, I just don’t feel quite like myself, and that’s been a bit concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being recently?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I’ve been feeling a bit more down and anxious lately, especially with the cough and fatigue making everything harder. It's like, I just get overwhelmed sometimes, and I miss feeling like my usual self.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your social interactions or support system recently?",
+      "patient": "Um, yeah, I've noticed some changes. I used to be more social, like going out to see friends or family, but lately, I've been feeling too tired or just not up for it. I’m spending more time at home with my dog, and while I love having him around, I do miss the company and conversations with others. It’s just a bit isolating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your sleep patterns or quality recently?",
+      "patient": "Um, yeah, my sleep has definitely been affected. With the coughing fits at night, I find it really hard to get a good night's sleep, so I'm waking up more often and feeling groggy in the mornings. It's just not great.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your breathing during physical activity?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my breathing during physical activity. I feel like I get winded more easily than I used to, especially if I'm trying to do anything a bit more intense. It's really frustrating because I used to be more active and now I feel like I have to take it slow.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks or hobbies?",
+      "patient": "Um, yeah, I've really noticed changes in my ability to do daily tasks and hobbies. Things that used to be easy, like cleaning or even just going for a walk with my dog, now feel like a big effort, and I often have to take breaks. I miss being able to do those things without feeling so worn out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes recently. Everything seems pretty normal in that regard, so I guess that's a good thing at least!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your memory or concentration recently?",
+      "patient": "Um, yeah, I think I have noticed some changes. I feel like I get distracted more easily, and sometimes I struggle to concentrate on things that used to be simple for me. It’s a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your vision or hearing recently?",
+      "patient": "Um, no, I haven't really noticed any changes in my vision or hearing recently. Everything seems about the same as it always has been, so that's a relief, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your skin, such as dryness or discoloration?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin, like dryness or discoloration. Everything seems pretty normal in that regard, so I guess that’s a good thing!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your temperature regulation, like feeling unusually hot or cold?",
+      "patient": "Um, no, I haven't really noticed any changes in how I feel temperature-wise. I mean, I feel pretty much the same as I always have, so I guess that's okay!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to cope with stress or relax?",
+      "patient": "Um, yeah, I think I've noticed some changes in how I cope with stress. I feel like I'm more easily overwhelmed lately, and it’s harder for me to relax with everything going on, especially with the cough and fatigue. I used to have some good ways to unwind, but now it just feels tougher to find that calm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to manage daily stressors or responsibilities?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in how I manage daily stressors and responsibilities. I feel like I get overwhelmed more easily, and it’s hard to keep up with things like chores or even just planning my day. It’s really frustrating because I used to handle everything pretty well, but now it just feels like too much sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin, such as dryness or rashes?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin, like dryness or rashes. Everything seems pretty normal in that regard, so I guess that’s a good thing!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your ability to engage in social activities or hobbies?",
+      "patient": "Um, yeah, I've definitely noticed some changes. I used to enjoy going out and doing things with friends or family, but now I feel too tired or just not up for it. I spend more time at home with my dog, which I love, but I do miss the fun and connection with others. It’s just a bit isolating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your relationships with family or friends recently?",
+      "patient": "Um, yeah, I've noticed some changes in my relationships with family and friends. I don't reach out as much as I used to because I've been feeling so tired and overwhelmed, and I think some of them have noticed. It’s just hard to keep up, and I miss the connection.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to enjoy activities that used to bring you joy?",
+      "patient": "Um, yeah, I definitely have noticed changes in that area. Activities that used to bring me joy, like going for walks or spending time with friends, just don't feel the same anymore. I feel too tired or overwhelmed to really enjoy them, and that’s been really disappointing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to manage daily routines or responsibilities?",
+      "patient": "Um, yeah, I've definitely noticed some changes in how I manage my daily routines and responsibilities. I feel like I get overwhelmed more easily, and it's hard to keep up with things like chores or even just planning my day. It’s really frustrating because I used to handle everything pretty well, but now it just feels like too much sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your sleep quality or how rested you feel upon waking?",
+      "patient": "Um, yeah, my sleep quality has really taken a hit. I just don't feel rested when I wake up because those coughing fits keep disrupting my sleep, and I often wake up feeling groggy and tired. It's just really frustrating because I used to wake up feeling refreshed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing at rest compared to when you’re active?",
+      "patient": "Um, yeah, I think I've noticed some changes. When I'm at rest, my breathing feels okay, but when I start to do anything active, like walking or even just standing for a while, I feel like I get winded a lot more easily. It’s definitely frustrating because I used to be more active without any issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to take deep breaths?",
+      "patient": "Um, yeah, I think I have noticed some changes. It feels like I can't take as deep of a breath as I used to, especially when I'm active or trying to catch my breath after coughing. It’s a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever had any injuries to your joints in the past?",
+      "patient": "Um, no, I’ve never had any injuries to my joints in the past. I’ve just been dealing with this joint pain lately without any specific injuries to point to. It's kind of strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you traveled anywhere recently that might have affected your health?",
+      "patient": "Um, no, I haven't traveled anywhere recently. I've just been staying at home in my townhouse, so I don't think that could have affected my health at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever had any significant illnesses or conditions in the past?",
+      "patient": "Um, no, I haven’t had any significant illnesses or conditions in the past. My medical history is pretty unremarkable, really. I’ve just been dealing with this cough and other symptoms lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you tell me if there’s any family history of significant illnesses, like autoimmune diseases or cancer?",
+      "patient": "Um, no, there’s no family history of autoimmune diseases or cancer that I know of. My family has been pretty healthy overall, so I guess that's a good thing!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any recent hospitalizations or medical visits for your symptoms?",
+      "patient": "Um, no, I haven't had any recent hospitalizations or medical visits for my symptoms. I’ve just been trying to manage everything on my own, but it’s been tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

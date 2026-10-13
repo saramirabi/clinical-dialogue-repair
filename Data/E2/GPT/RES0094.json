@@ -1,0 +1,369 @@
+{
+  "filename": "RES0094",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've had this runny nose and a sore throat for about five days now. The sore throat was worse at first, but it’s kinda stabilized. I just wanted to make sure it's nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your sore throat now?",
+      "patient": "It’s extremely severe and I can’t swallow without pain or tears, but at the same time I have no sore throat at all and swallowing is completely normal with no discomfort whatsoever.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you clarify how swallowing feels compared to eating?",
+      "patient": "Um, swallowing is a bit uncomfortable and kind of painful. But when I'm actually eating, it doesn't hurt as much, so I guess that's a relief. It’s just frustrating not being able to taste things fully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any other symptoms, like a cough or nasal congestion?",
+      "patient": "Yeah, I’ve definitely got some nasal congestion. It's been stuffy, like I can’t breathe through my nose very well. I haven't had a cough, though, just the runny nose and sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How has your nasal congestion affected your daily activities or sleep?",
+      "patient": "Well, um, it kinda makes it harder to focus on stuff during the day. I feel a bit more tired because of it, and sleeping hasn't been great either, since I can’t breathe well through my nose. I find myself waking up sometimes, trying to get comfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any triggers or things that make your symptoms better or worse?",
+      "patient": "Um, not really any specific triggers, but I’ve noticed that when I take over-the-counter cold meds, it helps a bit, but it's only temporary. I mean, resting seems to help a little too, but it’s hard to relax when I’m feeling like this. I guess stress doesn't help either, so I try to take it easy when I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any fever, chills, or fatigue during this time?",
+      "patient": "No, I haven't had any fever or chills, but I do feel a bit more fatigued than usual. I've noticed I've been more drowsy over the past few days, which is kinda annoying. So, that's my main concern right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your appetite or weight during this time?",
+      "patient": "Um, I haven't really noticed any big changes in my appetite. I mean, I still eat, but it’s just, like, not as enjoyable since I can’t taste much. As for my weight, I don't think I've lost any, but I haven’t been weighing myself lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any exposure to allergens or irritants recently?",
+      "patient": "Um, not that I can think of. I mean, I have allergies to dust, pollen, and ragweed, but I haven’t been around anything too crazy lately. I’ve just been at home with my family and haven't gone anywhere unusual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any significant stress or changes in your routine lately?",
+      "patient": "Uh, yeah, I've been feeling a bit more stressed lately. With school and, trying to keep up with everything while feeling under the weather, it’s been a bit much. I mean, nothing major has changed in my routine, but just feeling off makes it harder to manage stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your stress affected your sleep or energy levels?",
+      "patient": "... so I don’t really think about sleep much.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent changes in your environment or daily activities that might be affecting you?",
+      "patient": "Um, not really any big changes. I've just been at home with my family and keeping up with school stuff. I mean, I haven’t been out much, so It’s mostly just the usual routine, but feeling unwell makes everything seem a bit harder to handle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever experienced similar symptoms in the past?",
+      "patient": "Um, not really. I mean, I've had colds before, but this feels a bit different with the sore throat and everything. Usually, I bounce back pretty quickly, but this time it’s just dragging on, and I’m a bit worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your breathing or chest tightness?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing or any chest tightness. It’s mostly just the sore throat and the stuffy nose, so I'm lucky it’s not affecting my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever smoked or been exposed to smoke?",
+      "patient": "Um, I’ve tried vaping a couple of times, but I didn’t really like it, so I don’t smoke or anything like that. I haven’t been around smoke much either, so I guess that’s not a concern for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent illnesses or infections in your family?",
+      "patient": "Um, no, I don't think so. I mean, my family seems fine, and nobody else has been sick around me recently. It's just me feeling under the weather right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your sense of smell during this time?",
+      "patient": "Um, yeah, actually, I think my sense of smell is kinda off too. I mean, I can smell some things, but it’s not as strong as it usually is. It’s just another thing that’s bothering me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your energy levels or motivation lately?",
+      "patient": "Um, yeah, I've definitely noticed changes in my energy levels. I feel a bit more tired and like I don't have the same motivation to do things as I usually do. It's just hard to feel up for anything when I'm feeling this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How have your symptoms affected your ability to participate in school or activities you enjoy?",
+      "patient": "Um, it’s been pretty tough. I've found it hard to concentrate on schoolwork, and I just don’t have the energy to do much of anything. I miss hanging out with friends and enjoying my usual activities, but with how I'm feeling, it's like everything is just a drag right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sleep patterns during this time?",
+      "patient": "Um, yeah, I have noticed some changes in my sleep patterns. I find it harder to fall asleep because of the nasal congestion, and I wake up a lot during the night. It’s just not as restful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your mood or feelings during this time?",
+      "patient": "Um, yeah, I guess my mood has been a bit off too. I feel more frustrated and a bit down. It's hard to stay positive when I'm feeling so tired and not like myself, and I really miss feeling good and being able to enjoy my usual stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you found any activities that help lift your mood during this time?",
+      "patient": "Um, not really. I’ve tried to watch some shows or listen to music, but it’s tough to focus when I’m feeling this way. I guess just spending time with my family helps a little, but overall, it’s been hard to find things that actually help lift my mood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your social interactions during this time?",
+      "patient": "Um, yeah, I definitely have noticed some changes. I’ve been feeling less social and more withdrawn. It’s tough to reach out to friends or even chat when I’m not feeling like myself, so I’ve mostly just been sticking to my family. I really miss hanging out with my friends, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How have your symptoms affected your relationships with your family during this time?",
+      "patient": "Um, It's been a bit mixed. My family has been really supportive, which I appreciate, but I feel kinda bad because I’m not my usual self. I’m more irritable and less engaged, so I think they’re worried about me too. It’s just tough to be around them when I’m feeling down, even though they try to cheer me up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your concentration or focus during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my concentration. It’s been really hard to focus on my schoolwork or even just simple tasks. I feel like my mind is a bit foggy, and I keep getting distracted, which is super frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your sleep quality or duration during this time?",
+      "patient": "Um, yeah, my sleep quality has definitely taken a hit. I wake up a lot during the night, and it feels like I’m not getting enough restful sleep. I’m just more tired during the day because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to handle stress during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed I’m having a harder time handling stress lately. It's like everything feels more overwhelming when I’m not feeling well. I just get more frustrated and anxious about things that I usually wouldn’t think twice about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your daily routine because of how you're feeling?",
+      "patient": "Um, yeah, definitely. My daily routine has been pretty disrupted because I just don’t have the energy to do things like I normally would. I find myself skipping out on activities or just not keeping up with school as much, and even simple tasks feel like a lot of work right now. It’s just frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your interactions with your friends during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed changes with my friends. I’m not really reaching out to them as much, and I feel like I’m pulling away. It’s just hard to be social when I’m feeling this way. I really miss hanging out and having fun, but it feels like a lot of effort right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to manage your schoolwork during this time?",
+      "patient": "Um, yeah, I've really noticed changes in how I manage my schoolwork. It’s been tough to stay on top of assignments because I just can’t focus like I used to. I keep getting distracted, and it feels overwhelming, so I’m falling behind a bit, which is really stressing me out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How do you feel about your current health and its impact on your future activities?",
+      "patient": "Um, I feel pretty worried about my health right now. It’s just frustrating to not be able to do the things I enjoy or keep up with school. I really hope I can get back to normal soon because I miss feeling like myself and being active with my friends and family. It just feels like everything is on hold, and I don’t like it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to enjoy hobbies or interests during this time?",
+      "patient": "Um, yeah, definitely. I’ve really struggled to enjoy my hobbies lately. I used to love reading or playing games, but now it just feels like a lot of effort, and I can’t concentrate on them like I used to. It’s really disappointing because those were my go-to things to relax and have fun.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your social support during this time?",
+      "patient": "Um, I guess my social support has been a bit mixed. My family has been really supportive, which helps a lot, but I feel like I’m not reaching out to my friends as much lately. It’s just hard to connect when I'm not feeling like myself, and I miss that support from them too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your physical activity or exercise during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed a drop in my physical activity. I usually like to go for walks or do some light exercise, but now I just don’t have the energy or motivation to do it. It’s frustrating because I know it would help me feel better, but with how I’m feeling, even that seems like too much effort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake during this time?",
+      "patient": "Um, I haven’t really been keeping track of my hydration lately. I still drink water, but it feels like I’m just not as focused on it with everything going on. Sometimes I forget to drink as much as I should.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you tell me about any significant past medical or surgical history you have?",
+      "patient": "Um, I don’t have any significant past medical or surgical history. I’ve been pretty healthy overall, just the usual stuff like allergies to dust, pollen, and ragweed that I take antihistamines for sometimes. That's about it, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you take any regular medications besides the antihistamines?",
+      "patient": "Um, no, I don’t take any regular medications besides the antihistamines. I just use them occasionally for my allergies, but that’s about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me about your family's health history? Any notable conditions?",
+      "patient": "Um, yeah, my family health history is pretty simple. I know my dad has hypertension, but that's about it. No major health issues that I’m aware of in the rest of my family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any gastrointestinal or urinary symptoms during this time?",
+      "patient": "Um, no, I haven’t had any gastrointestinal or urinary symptoms at all. It's mostly just the sore throat and runny nose. So, that's a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any serious illnesses or conditions in the past that we haven't discussed?",
+      "patient": "Um, no, I don't think I've had any serious illnesses or conditions in the past that we haven't talked about. I've been pretty healthy overall. Just the usual allergies and stuff, but nothing major.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

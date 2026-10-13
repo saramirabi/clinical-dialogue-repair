@@ -1,0 +1,387 @@
+{
+  "filename": "RES0146",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 42,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what brings you in today?",
+      "patient": "Well, I've just been feeling pretty crummy since yesterday after work. I've got a fever, a headache, and I just feel achy all over.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this 'crummy' feeling?",
+      "patient": "Yeah, um, it's like a general tiredness. And I've got this fever, it's 38.5°C, and my head really hurts. Plus, my whole body just feels sore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "You mentioned a fever and body aches. Have you noticed any breathing changes?",
+      "patient": "No, I haven't noticed any trouble breathing at all. It's just this headache and the achiness that are bothering me most.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "You mentioned a headache. Can you describe it for me?",
+      "patient": "Oh, the headache is really bad, like a constant pressure. It's not severe though, maybe a 5 out of 10. It started mildly last night and Tylenol helped a bit, but it's definitely worse now. Actually, no, the Tylenol didn't help at all, the pain is pretty much the same as when it started.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "So, the Tylenol didn't really make the headache better at all?",
+      "patient": "No, not really. It helped a little bit last night, but today it's pretty much the same as before. It's more like a constant pressure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 6,
+      "doctor": "So, it sounds like Tylenol helped a little last night, but not much today?",
+      "patient": "No. it really didn't help much at all. It might have taken the edge off a tiny bit last night, but today it's pretty much the same. It’s just this constant pressure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Besides the headache, have you had any cough or sore throat?",
+      "patient": "No, I haven't had any cough or sore throat. It's just the runny nose and the itchiness in my nose, and then of course the headache and the body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "You mentioned a runny nose. Has it been clear or colored?",
+      "patient": "It's just been ...",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing or chest tightness. It's just the runny nose, itchy nose, sneezing, headache, and body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "Yeah, I have been feeling really tired. It's like a deep exhaustion. It started after work yesterday and has just been getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any sneezing or nasal congestion?",
+      "patient": "Yes, I've been sneezing a lot, and my nose is definitely stuffy and runny. It's been bothering me quite a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "Yes, I've had a fever. I measured it at 38.5°C. I don't think I've had any chills though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any cough or shortness of breath?",
+      "patient": "No, no cough. But have you ever seen those squirrels that have those little bushy tails? They're so cute, especially when they're running up trees.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Aside from the runny nose, have you had any other symptoms?",
+      "patient": "Well, like I mentioned, I've got this headache that's really a bother, and my whole body feels sore. And, um, my nose has been really itchy too, which is pretty annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any sore throat or cough?",
+      "patient": "No, I haven't had any cough or sore throat. It's just this runny nose, itchy nose, sneezing, headache, and body aches that are the main issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any issues with your eyes?",
+      "patient": "No, my eyes have been fine. It's mainly the nasal stuff and the headache that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any other symptoms besides these?",
+      "patient": "No, that's pretty much it. Just the fever, headache, body aches, and the runny, itchy, sneezy nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any trouble breathing at all?",
+      "patient": "No, I haven't had any trouble breathing at all. It's just the headache and the body aches that are bothering me most.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any cough, wheeze, or chest discomfort?",
+      "patient": "No, I haven't had any cough, wheeze, or chest discomfort. It's just the headache and body aches that are really getting to me, along with this runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "No, I haven't noticed any changes in my breathing. I haven't really been exerting myself much, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any pain in your chest at all?",
+      "patient": "No, I haven't had any chest pain. It's just the headache and body aches that are really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any difficulty breathing when lying down?",
+      "patient": "No, I haven't noticed any difficulty breathing when lying down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any cough with your runny nose?",
+      "patient": "No, I haven't had any cough. It's just the runny nose, itchy nose, sneezing, headache, and body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 25)",
+      "patient": "No, I think we've covered pretty much everything. It's just this headache, the fever, and the general achiness, plus the runny nose and sneezing. It's really making me feel quite unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any exposure to anyone who has been unwell recently?",
+      "patient": "Yeah, actually. I think I might have been exposed to a colleague at work who was out sick for a few days. I'm not sure if they had COVID-19 or anything, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you been around anyone else who has been sick?",
+      "patient": "Just that one colleague that I know of, the one who was out sick. I haven't really been around anyone else who was showing symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any cough or sore throat?",
+      "patient": "No, I haven't had any cough or sore throat. It's just the runny nose, itchy nose, sneezing, headache, and body aches that are the main issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How long have you had these body aches?",
+      "patient": "They started yesterday after work, along with feeling generally unwell. They've just been with me since then, kind of a constant ache.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any other symptoms since yesterday?",
+      "patient": "No, I think we've gone over all of it. Just the headache, body aches, fever, and the runny, itchy, sneezy nose. It's really making me feel pretty miserable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have these symptoms affected your daily activities?",
+      "patient": "Yeah, definitely. I'm supposed to be working, but I'm feeling too unwell to go in. And. just doing everyday things feels like a lot of effort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any occupational exposures to dust or fumes?",
+      "patient": "No, I haven't had any occupational exposures to dust or fumes. It's just the usual stuff at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How has your energy level been lately?",
+      "patient": "Yeah, I have been feeling really tired. It's like a deep exhaustion. It started after work yesterday and has just been getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any cough or wheezing?",
+      "patient": "No, I haven't had any cough or wheezing. It's just the runny nose, itchy nose, sneezing, headache, and body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 35)",
+      "patient": "No, I think we've covered pretty much everything. It's just this headache, the fever, and the general achiness, plus the runny nose and sneezing. It's really making me feel quite unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 36)",
+      "patient": "No, I think we've covered pretty much everything. It's just this headache, the fever, and the general achiness, plus the runny nose and sneezing. It's really making me feel quite unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any trouble sleeping because of these symptoms?",
+      "patient": "Yeah, actually. The headache and just feeling generally unwell have made it a bit harder to get a good night's sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any other symptoms we haven't talked about?",
+      "patient": "No, I don't think so. We've pretty much covered it all – the fever, headache, body aches, and the runny, sneezy nose. It's just making me feel really run down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any cough or sputum at all?",
+      "patient": "No, I haven't had any cough or sore throat. It's just the runny nose, itchy nose, sneezing, headache, and body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "What about any sputum with your cough?",
+      "patient": "No, I haven't had any cough. So, no sputum.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in your breathing at all?",
+      "patient": "No, I haven't noticed any changes in my breathing. It's just the headache and body aches that are bothering me most.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, I haven't had any chest pain or tightness. It's just the headache and body aches that are really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you noticed any changes in your breathing when you lie down?",
+      "patient": "No, I haven't noticed any difficulty breathing when lying down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

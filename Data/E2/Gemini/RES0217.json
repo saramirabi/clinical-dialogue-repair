@@ -1,0 +1,369 @@
+{
+  "filename": "RES0217",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see us today?",
+      "patient": "Well, I found a tick bite behind my knee earlier today. I took the tick off myself, but the area is red and kind of sore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this tick bite?",
+      "patient": "Oh, the tick bite? It’s behind my left knee and I just noticed it this morning, and it has definitely not been there at all until now, but at the same time it’s been there for at least a few days and I’ve been aware of it the whole time.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Sorry, could you say that again?",
+      "patient": "Oh, um, I noticed the bite this morning, but I think the tick had been on me for a while, like maybe since Friday or Saturday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "About how long do you think the tick was attached?",
+      "patient": "Well, I noticed the bite this morning, but I think it was probably attached for a few days, maybe since Friday or Saturday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any other symptoms besides the redness and soreness?",
+      "patient": "No, not really. Just that the area is red and a bit tender, but I haven't felt sick or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has this redness or soreness changed since you noticed it?",
+      "patient": "Not really, it's pretty much the same as when I first noticed it this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills at all. I feel fine, really, besides that sore spot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any cough or shortness of breath?",
+      "patient": "No, I haven't had any of those. I'm feeling alright otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any headaches or body aches?",
+      "patient": "No, I haven't had any headaches or body aches. I'm feeling pretty good, actually, just a little worried about the tick bite.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any wheezing or chest tightness?",
+      "patient": "No, nothing like that. I'm feeling perfectly fine…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any fatigue or feeling tired?",
+      "patient": "No, I haven't felt any more tired than usual. I feel pretty good overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any trouble sleeping lately?",
+      "patient": "No, I haven't had any trouble sleeping. I've been sleeping fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "You know, my neighbor's cat just had kittens, and they're the cutest little things you've ever seen, all fluffy and tiny.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "I'm sorry, could you tell me about your daily activities?",
+      "patient": "Oh, um, my daily activities? Well, they're pretty normal. I've been gardening a bit, and I went for a walk on Friday. near the creek in Strathroy. Other than that, just the usual stuff around the house.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your breathing when you do these activities?",
+      "patient": "No, I haven't noticed any changes in my breathing. I feel fine when I'm gardening or walking.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever had a tick bite before?",
+      "patient": "Yes, I have. About ten years ago, I had a tick bite and it had that bullseye rash, so they gave me antibiotics for it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you smoke or have you ever smoked cigarettes?",
+      "patient": "No, I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been exposed to any unusual fumes or dust at work?",
+      "patient": "No, I haven't. I don't think I'm exposed to anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you been around any pets recently?",
+      "patient": "No, we don't have any pets in the house.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any other concerns with your breathing?",
+      "patient": "No, I haven't noticed any other concerns with my breathing. I'm breathing just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has the bite area spread or changed in any way?",
+      "patient": "No, not really. It's pretty much the same as when I first noticed it this morning, just red and a bit sore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any other skin changes nearby?",
+      "patient": "No, not that I've seen. It's just the spot where the tick was.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any swelling around the bite?",
+      "patient": "No, I haven't noticed any swelling around the bite. It's just red and tender.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent outdoor activities besides gardening and walking?",
+      "patient": "No, I don't think so. Just the hiking and gardening were the main outdoor things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has anyone else in your household had similar symptoms?",
+      "patient": "No, my husband checked himself and me for ticks, and we didn't find any others. No one else in the house has had any symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you taken any medications for this bite?",
+      "patient": "No, I haven't taken any medications for it. I figured I'd see what you thought first.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent illnesses or infections?",
+      "patient": "No, I haven't had any recent illnesses or infections. I feel pretty healthy, just a bit concerned about this tick bite.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any trouble breathing recently?",
+      "patient": "No, I haven't had any trouble breathing. I'm breathing just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "How has the bite been affecting your sleep?",
+      "patient": "No, I haven't had any trouble sleeping. I've been sleeping fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any other concerns about your breathing?",
+      "patient": "No, I haven't had any other concerns with my breathing. I'm breathing just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your energy levels?",
+      "patient": "No, I haven't felt any more tired than usual. I feel pretty good overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any issues with your joints?",
+      "patient": "No, I haven't had any joint pain or anything like that. I feel fine otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any problems with your heart?",
+      "patient": "No, I haven't had any problems with my heart. I feel fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any issues with your digestion?",
+      "patient": "No, I haven't had any issues with my digestion. Everything seems to be working fine there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any problems with your ears or eyes?",
+      "patient": "No, I haven't had any problems with my ears or eyes. Everything seems to be normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any other symptoms you're worried about?",
+      "patient": "Well, I'm just a bit worried about the tick bite itself. because of the past one with the rash. But other than that, I feel fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any changes in your breathing since the bite?",
+      "patient": "No, I haven't noticed any changes in my breathing. I'm breathing just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "How have you been feeling overall since the tick bite?",
+      "patient": "I'm feeling pretty good, actually. Just a little worried about the tick bite. but otherwise, I feel fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your skin elsewhere?",
+      "patient": "No, I haven't noticed any other changes in my skin. It's just that one spot behind my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Has this bite area been getting bigger?",
+      "patient": "No, not really. It's pretty much the same as when I first noticed it this morning, just red and a bit sore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

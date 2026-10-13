@@ -1,0 +1,449 @@
+{
+  "filename": "RES0090",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this cough for about a week and a half now. It started out not so bad, but then I began coughing up blood, which really freaked me out. Plus, I've been feeling really tired, have had chills, and lost some weight without trying. So, I just thought I should get it checked out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How often do you find yourself coughing, and does it happen at any particular times?",
+      "patient": "Uh, I cough pretty often, like throughout the day. It's more like an intermittent thing, but it feels pretty constant overall. There aren’t really any specific times that make it worse or better, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about the blood in your cough? How much are you coughing up?",
+      "patient": "Um, it’s not a lot, but it's definitely enough to notice, you know? Like, maybe a small amount, just a few times a day. It really scares me when it happens.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any other symptoms that come with the cough, like fever or night sweats?",
+      "patient": "Yeah, I've definitely had some night sweats, and I feel like I've been a bit feverish, but I haven't measured it with a thermometer or anything. It’s kind of uncomfortable, you know? Plus, I’ve been feeling really fatigued and I've lost around ten pounds in the last month without trying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any chest tightness or difficulty breathing along with your cough?",
+      "patient": "No, I haven't had any chest tightness or difficulty breathing. It’s just the cough and the other symptoms, but breathing feels okay, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that seems to make your symptoms better or worse?",
+      "patient": "Um, not really. I haven't noticed anything that makes it better or worse, honestly. It just seems to be there all the time, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any recent travel or exposure to anyone who was sick?",
+      "patient": "I watched a fascinating documentary about traditional foods from around the world last night.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "Any recent travel or exposure to anyone who was sick?",
+      "patient": "Oh no, actually.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your sleep patterns recently?",
+      "patient": "Um, I haven't really noticed any big changes in my sleep patterns. I mean, I sleep okay, but sometimes I wake up feeling all sweaty, which is kind of annoying. It’s just that I feel so tired during the day, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Doctor: Can you tell me about your living situation? Do you share your apartment with anyone?",
+      "patient": "I'm not really sure how to explain it. It's a bit difficult to describe right now.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Doctor: Have you ever smoked, or been around others who smoke?",
+      "patient": "No, I haven’t smoked at all, and I don’t really hang around anyone who smokes either. I guess I just prefer to stay away from that stuff, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Doctor: Have you had any recent changes in your work environment or tasks on the assembly line?",
+      "patient": "Yes, my work environment and assembly-line tasks have changed significantly recently. However, there have been no changes at all to my work environment or duties.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 13,
+      "doctor": "What specifically has changed in your work environment recently?",
+      "patient": "No.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Doctor: Have you had any history of allergies or asthma in the past?",
+      "patient": "Um, no, I don’t have any history of allergies or asthma. I’ve been pretty healthy before this, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Doctor: Have you experienced any changes in your daily activities or ability to do things you normally do?",
+      "patient": "Um, yeah, definitely. I've been feeling so tired that it's hard to keep up with my usual routine. Simple things like going to work or even just doing stuff around the apartment feel like a lot more effort now, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin or any rashes. Everything there seems normal, you know? It's mostly just the cough and feeling really tired that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent weight changes or unusual fatigue before this cough started?",
+      "patient": "Um, no, I haven't had any unusual weight changes or fatigue before this cough started. I was feeling pretty normal until all this began, you know? It's just been really concerning how quickly things changed.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever been diagnosed with any other medical conditions?",
+      "patient": "Um, no, I've never been diagnosed with any other medical conditions. I've always been pretty healthy before all of this, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent vaccinations or medical check-ups since arriving here?",
+      "patient": "Um, no, I haven't had any recent vaccinations or medical check-ups since I arrived here. I guess I just didn't think to do that, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any exposure to anyone who has traveled recently?",
+      "patient": "Um, I don't really know if anyone I've been in contact with has traveled recently. I mean, I work with a lot of different people, but I haven't heard about anyone specifically coming back from a trip or anything like that, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any nausea or vomiting along with your other symptoms?",
+      "patient": "Um, no, I haven't experienced any nausea or vomiting. It's mostly just the cough and feeling really tired, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any exposure to dust, fumes, or chemicals at work?",
+      "patient": "Um, no, I haven't had any exposure to dust, fumes, or chemicals at work that I know of. I mean, it’s an assembly line, so it’s pretty standard, you know? But nothing really stands out that I’ve been exposed to.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your bowel habits recently?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel habits. Everything seems pretty normal in that regard, you know? It’s mostly just the cough and feeling tired that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent contact with anyone who has had tuberculosis or known exposure to it?",
+      "patient": "Um, I don't really know if I've had any direct contact with someone who has had tuberculosis. I mean, I just moved here not too long ago, and I haven't heard about anyone specifically having it, you know? So, I guess I can't say for sure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your mood or feelings of anxiety during this time?",
+      "patient": "Um, yeah, I’ve definitely been feeling a bit more anxious with everything going on, you know? It’s hard not to worry about the cough and the blood, plus the weight loss and feeling so tired. I guess it just all adds up and makes me feel a bit overwhelmed sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent dental work or infections that you can recall?",
+      "patient": "Um, no, I haven't had any recent dental work or infections that I can remember. Everything in that area seems fine, you know? It's mostly just the cough and the other symptoms that have been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any swelling in your legs or ankles recently?",
+      "patient": "Um, no, I haven't noticed any swelling in my legs or ankles. Everything there seems normal, you know? It’s really just the cough and feeling so tired that’s been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin color or paleness recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin color or paleness. Everything seems normal there, you know? It's really just the cough and fatigue that have been on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you experienced any joint pain or muscle aches recently?",
+      "patient": "Um, no, I haven't experienced any joint pain or muscle aches. It’s really just the cough and feeling tired that have been bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any unusual smells or changes in your sense of smell?",
+      "patient": "Um, no, I haven't noticed any unusual smells or changes in my sense of smell. Everything seems pretty normal in that regard, you know? It's really just the cough and fatigue that have been concerning me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent contact with anyone who has been diagnosed with tuberculosis?",
+      "patient": "Um, no, I haven't had any recent contact with anyone who has been diagnosed with tuberculosis. I just moved here not too long ago, and I haven't really heard about anyone having it, you know? So, I guess I can't say for sure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent illnesses or infections before this cough started?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections before this cough started. I was feeling pretty healthy until all of this began, you know? It's just been really concerning how quickly everything changed.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you ever been tested for tuberculosis in the past?",
+      "patient": "Um, no, I’ve never been tested for tuberculosis in the past. I guess I just didn’t think about it before, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent changes in your living conditions or environment since moving here?",
+      "patient": "Um, not really any major changes in my living conditions since moving here. I mean, I’ve been in the same apartment with my housemates, and it's been pretty stable overall, you know? It's just been a bit of an adjustment getting used to everything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your work hours or schedule?",
+      "patient": "Um, yeah, my work hours have changed a bit lately. It’s been a bit different with the schedule, but nothing too drastic, you know? Just trying to keep up with everything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any known allergies to medications, foods, or anything else?",
+      "patient": "Um, no, I don’t have any known allergies to medications, foods, or anything else. Everything seems fine in that regard, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever experienced similar symptoms like this before?",
+      "patient": "Um, no, I’ve never experienced symptoms like this before. I was feeling pretty healthy until all of this started, you know? It's really concerning how quickly things changed.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever had any respiratory issues or coughs like this before?",
+      "patient": "Um, no, I've never had any respiratory issues or coughs like this before. I was feeling pretty healthy until all of this started, you know? It's just really worrying to have it happen so suddenly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever had a cough like this in the past?",
+      "patient": "Um, no, I've never had a cough like this before. I was feeling pretty healthy until all of this started, you know? It's just really worrying to have it happen so suddenly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had similar symptoms or coughs like this before?",
+      "patient": "Um, no, I've never had similar symptoms or coughs like this before. I was feeling pretty healthy until all of this started, you know? It's really concerning to have it happen so suddenly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

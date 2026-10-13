@@ -1,0 +1,449 @@
+{
+  "filename": "RES0101",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having some swelling and tenderness in my right calf since a couple of days ago, and today I started coughing up some blood-streaked sputum. It really worries me, especially since I just had knee surgery a week ago. I also feel a bit short of breath, but no chest pain or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the shortness of breath? When did it start?",
+      "patient": "I really need to clean out my garage one of these weekends because it's getting way too cluttered.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 3,
+      "doctor": "Your garage?",
+      "patient": "Oh sorry, I got distracted. The shortness of breath started about this morning actually, it just came on suddenly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes the shortness of breath better or worse?",
+      "patient": "Um, not really, I mean, it feels about the same whether I'm sitting or lying down. I guess when I try to get up and move around, it’s a little more noticeable, but nothing really helps it go away completely, you know? It's just kind of there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any cough or changes in your cough recently?",
+      "patient": "Yeah, actually, I started coughing up some blood-streaked sputum this morning. I haven’t had any other cough or changes in my cough before that, though. It really caught me off guard and makes me a bit anxious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like fever, chills, or chest tightness?",
+      "patient": "No, I haven't had any fever or chills, and I don’t feel any chest tightness. It's mainly just the shortness of breath and the coughing up blood-streaked sputum that’s got me worried. I feel alright otherwise, just a bit anxious about all this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your activity level since the surgery?",
+      "patient": "Um, yeah, definitely. Since the surgery, I've been pretty much resting and not moving around much because of the knee replacement. I guess I haven't been as active as I usually am, which is probably why I'm a bit worried about all these symptoms now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any swelling or pain in your chest or legs besides the calf?",
+      "patient": "No, I haven't had any swelling or pain in my chest at all, and besides my right calf, the rest of my legs feel fine. It's really just that one area that’s bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous issues with blood clots or deep vein thrombosis?",
+      "patient": "No, I haven’t had any issues with blood clots or deep vein thrombosis before. This is all pretty new to me, and it’s making me a bit anxious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Doctor: Have you noticed any changes in your breathing when you’re at rest versus when you’re active?",
+      "patient": "Yes, my breathing is clearly worse when I am at rest than when I am active. However, there is no difference at all between my breathing at rest and during activity.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Doctor: Have you experienced any wheezing or a feeling of tightness in your chest?",
+      "patient": "No, I haven't experienced any wheezing or a feeling of tightness in my chest. It's mostly just the shortness of breath and the coughing that's bothering me. I guess I'm just hoping it’s nothing too serious, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your energy levels or feelings of fatigue?",
+      "patient": "Um, I haven't really noticed any significant changes in my energy levels, I guess. I do feel a bit more tired than usual, but I think that's mainly because I've been resting a lot since the surgery. Overall, it's hard to tell because I’m not doing much, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any allergies or reactions to medications in the past?",
+      "patient": "No, I haven't had any known allergies or reactions to medications in the past. I'm pretty lucky that way, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you smoke or have you ever smoked in the past?",
+      "patient": "Oh, I used to smoke, but I quit about 20 years ago. I’m really glad I did, but sometimes I worry about what that might mean for my health now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you been exposed to any chemicals or irritants at work or home?",
+      "patient": "Um, no, I haven’t really been exposed to any chemicals or irritants at home or work. I mean, as a mechanic, I was around some stuff, but nothing too crazy, I think. Since I’ve been off work for recovery, I haven’t been around anything like that lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "No, I haven't noticed any changes in my appetite or weight recently. I’ve been eating pretty much the same, you know? I guess I've just been more focused on recovering from the surgery.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent travel or long periods of immobility before your surgery?",
+      "patient": "Um, no, I haven't had any recent travel or long periods of immobility before my surgery. I mean, I was just going about my usual routine, but since the surgery, I guess I've been more immobile than usual while recovering.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent infections or respiratory illnesses before your surgery?",
+      "patient": "No, I haven't had any recent infections or respiratory illnesses before my surgery. I've been feeling pretty good overall, just focused on getting through the knee replacement recovery, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any swelling or changes in color in your right calf?",
+      "patient": "Yeah, my right calf has definitely been swelling up a bit, and I noticed some mild redness there too. It feels tender to touch, which is what really got me concerned.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any pain or discomfort in your leg when you’re resting or moving?",
+      "patient": "Um, yeah, I've noticed some discomfort in my leg. It’s tender to touch even when I’m just resting, and I can feel it a bit when I move, but it doesn’t really get worse with movement. It's just kind of there all the time, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you taken any medications or treatments for your calf pain or shortness of breath?",
+      "patient": "Um, no, I haven't taken any medications or treatments for the calf pain or shortness of breath. I guess I was just hoping it would get better on its own, but now with everything going on, I'm starting to think I should have done something sooner.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any family history of blood clots or respiratory issues?",
+      "patient": "No, there’s no family history of blood clots or respiratory issues that I know of. It’s just me dealing with this right now, and it’s definitely a bit concerning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent changes in your sleep patterns or difficulty sleeping?",
+      "patient": "Um, no, I haven't really had any changes in my sleep patterns or difficulty sleeping. I’ve been able to sleep okay, I guess, but I might be a bit more restless lately just because of all this worrying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your mood or feelings of anxiety related to your symptoms?",
+      "patient": "Yeah, I've definitely been feeling more anxious lately with all these symptoms. It's hard not to worry, especially with the coughing and the shortness of breath. I just keep thinking about what it could mean, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any swelling or discomfort in your other leg?",
+      "patient": "No, I haven’t noticed any swelling or discomfort in my other leg. It’s really just the right one that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you experienced any leg cramps or unusual sensations in your right leg?",
+      "patient": "Um, no, I haven't experienced any leg cramps or unusual sensations in my right leg. It's mostly just the swelling and tenderness that's bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your level of thirst or urination?",
+      "patient": "Um, no, I haven't really noticed any changes in my level of thirst or urination. Everything seems pretty normal there, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin color or temperature in your right leg?",
+      "patient": "Um, yeah, I have noticed some mild redness in my right calf. As for the temperature, it feels a bit warmer compared to my other leg, but I'm not sure if that's just me being paranoid about everything going on, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you experienced any recent changes in your heart rate or palpitations?",
+      "patient": "Um, no, I haven't really noticed any changes in my heart rate or any palpitations. Everything seems normal in that regard, but, you know, I guess I’ve been a bit more aware of how my body feels with all this going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you experienced any nausea or gastrointestinal symptoms recently?",
+      "patient": "Um, no, I haven't experienced any nausea or gastrointestinal symptoms recently. Everything there seems to be fine, I guess. It's really just the breathing and calf issues that are on my mind right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your medication or dosages since your surgery?",
+      "patient": "Um, no, I haven't had any recent changes in my medication or dosages since my surgery. I'm still taking the same medications for my hypertension and diabetes like I was before. Everything's pretty much the same there, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent blood tests or imaging done since your surgery?",
+      "patient": "No, I haven't had any recent blood tests or imaging done since my surgery. I mean, I was just focused on recovering, and I didn't think I needed anything like that until these symptoms came up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any unusual sensations or feelings in your chest?",
+      "patient": "Um, no, I haven't noticed any unusual sensations or feelings in my chest. It's mostly just the shortness of breath and coughing that are bothering me, but nothing really going on in my chest itself, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent falls or injuries besides the knee surgery?",
+      "patient": "Um, no, I haven't had any recent falls or injuries besides the knee surgery. Everything's been pretty much focused on recovering from that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your daily routine or stress levels?",
+      "patient": "Um, yeah, I guess my daily routine has definitely changed since the surgery. I've been more focused on resting and recovering, which is kind of stressful in its own way, you know? I mean, I'm used to being more active, so just sitting around has been a bit challenging, and it's made me more anxious with everything going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever needed to use insulin for your diabetes?",
+      "patient": "No, I've never used insulin for my diabetes. I've just been managing it with Metformin, and it seems to be working fine for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever been prescribed insulin for your diabetes at any point?",
+      "patient": "No, I've never been prescribed insulin for my diabetes. I've just been managing it with Metformin, and it seems to be working fine for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you felt any significant difficulty breathing or distress at any time?",
+      "patient": "Um, no, I haven't felt any significant difficulty breathing or distress, really. It’s more like a mild shortness of breath that comes and goes, but nothing that felt overwhelming or really bad, you know? Just a bit uncomfortable at times.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any other significant medical or surgical issues in the past?",
+      "patient": "Um, no, I haven't had any other significant medical or surgical issues in the past besides my recent knee surgery. Everything else has been pretty routine for me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever experienced significant difficulty breathing or distress in the past?",
+      "patient": "Um, no, I haven't ever experienced significant difficulty breathing or distress in the past. It’s really just been these recent symptoms that are new to me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "filename": "GAS0003",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what brings you in today?",
+      "patient": "I've been having this aching pain in my upper right belly for about eight hours now. It started off and on, but it's been pretty constant and really bad for the last five or six hours.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this aching pain?",
+      "patient": "It's a pretty sharp ache. and it's right in the upper part of my stomach on the right side. It's been getting worse over the last few hours, and I'd say it's about an 8 out of 10 right now. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does the pain spread anywhere else?",
+      "patient": "No, it doesn't seem to spread anywhere else. It's just stayed right there in my upper right abdomen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe the feeling of this pain?",
+      "patient": "It's a deep ache, like a constant throbbing pain right there. It’s not sharp like a stab, but more of a steady, intense ache that just won't quit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What makes the pain feel better or worse?",
+      "patient": "Well, it seems like eating, especially fatty foods or things I’d eat outdoors, can sometimes make it worse. And Tylenol hasn't really helped much with it, unfortunately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that makes the pain feel better?",
+      "patient": "Not really, no. Like I said, Tylenol didn't do much, and the pain just seems to stick around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any nausea or vomiting with this pain?",
+      "patient": "I've been feeling a bit nauseous, yes, but I haven't thrown up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any changes in your bowel movements?",
+      "patient": "No, I haven't noticed any changes in my bowel movements or anything like that. Everything seems to be pretty normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any diarrhea or constipation?",
+      "patient": "No, neither of those. Everything's been pretty normal with my bowels.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any blood in your stools?",
+      "patient": "No, I haven't noticed any blood in my stools.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any changes in your appetite?",
+      "patient": "Yeah, my appetite's gone down quite a bit because of the pain. It's hard to think about eating when I feel like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you lost any weight recently?",
+      "patient": "No, I haven't noticed any significant weight loss recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any fevers or chills?",
+      "patient": "No, I haven't had any ...",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any trouble with your skin?",
+      "patient": "No, my skin seems perfectly fine, no rashes or anything unusual, which is good because I was worried about that, especially since I run outdoors and the sun can be quite strong sometimes, even though I try to wear sunscreen when I remember.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any other symptoms besides the pain and nausea?",
+      "patient": "No, that's pretty much it. Just the aching pain in my upper right belly and the mild nausea.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had similar pain before?",
+      "patient": "Yeah, I've had similar pain before, usually after eating something fatty or like, outdoor food. I always just figured it was indigestion.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "When did these previous episodes of pain occur?",
+      "patient": "They tend to pop up now and then, usually after I've eaten something I shouldn't have.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Can you recall roughly when the last similar pain happened?",
+      "patient": "It's been a few months since the last time I had something like this, I think. They're not super frequent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any medical problems in the past?",
+      "patient": "Well, I do have diabetes, which I manage with metformin. Other than that, no other ongoing medical problems that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Uh, just my wisdom teeth removed when I was younger. Nothing else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Are you taking any other medications regularly?",
+      "patient": "No, just the metformin for my diabetes. That's it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I do. I usually have about one or two alcoholic drinks a day, typically wine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you smoke or use any recreational drugs?",
+      "patient": "No, I don't smoke or use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you live alone?",
+      "patient": "Yes, I live alone.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any family members who have had similar stomach problems?",
+      "patient": "No, I don't think so. My father had a heart attack when he was older, but no one in my family has had issues like this that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent infections?",
+      "patient": "No, I haven't had any recent infections.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you been around anyone who has been sick lately?",
+      "patient": "No, I haven't been around anyone who's been sick recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent stress in your life?",
+      "patient": "Well. being unemployed because of COVID-19 has definitely been stressful. It's been tough, but I try not to dwell on it too much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your diet?",
+      "patient": "No, I haven't noticed any significant changes in my diet recently. It's been pretty much the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you drink enough water each day?",
+      "patient": "Um, I try to stay hydrated. I probably do drink enough water.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "So, would you say you drink enough water daily?",
+      "patient": "Um, I try to stay hydrated. I probably do drink enough water.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 34,
+      "doctor": "What do you consider enough water each day?",
+      "patient": "I just try to drink when I'm thirsty, I suppose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 35,
+      "doctor": "How many glasses of water do you usually drink daily?",
+      "patient": "I just drink when I feel thirsty, so it varies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 36,
+      "doctor": "How often do you have juice?",
+      "patient": "Oh, juice? Not very often, really. Maybe once in a while if I'm feeling like it, but it's not a daily thing or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "How much wine do you typically drink each day?",
+      "patient": "I said earlier, about one or two drinks a day, usually wine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you ever have any other drinks besides water and wine?",
+      "patient": "Um, I sometimes have juice, but not very often. Mostly just water and the wine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "How much juice do you usually drink when you have it?",
+      "patient": "Oh, juice? Not very often, really. Maybe once in a while if I'm feeling like it, but it's not a daily thing or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Do you drink any other liquids besides water and wine?",
+      "patient": "Um, I sometimes have juice, but not very often. Mostly just water and the wine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "filename": "RES0201",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you most.",
+      "patient": "Well, the sore throat has been pretty bad, but it's the shortness of breath that's really got me worried. It's gotten worse over the last day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this shortness of breath?",
+      "patient": "It’s been constant, like I just can’t get a full breath, and I’ve never had any difficulty breathing at all before this, but at the same time I’ve had long-standing breathing problems for years that never really went away.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did this shortness of breath start?",
+      "patient": "It started yesterday, just one day ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How long has this shortness of breath been going on?",
+      "patient": "It started yesterday, so it's been about a day now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe how severe this shortness of breath feels?",
+      "patient": "It's pretty bad, doctor. I just feel like I can't get enough air in, and it's been getting worse since it started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make your breathing feel worse?",
+      "patient": "No, nothing really makes it worse, but it just feels so tight…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you tell me more about that tightness?",
+      "patient": "It's like... a constant squeezing sensation in my chest. It's just there all the time and it's really making it hard to catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "Not really, no. I just try to rest, but it doesn't seem to help much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any cough with this?",
+      "patient": "You know, my neighbor's cat had kittens last week. Such tiny little things, all squeaking and tumbling over each other.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Can you tell me if you have a cough?",
+      "patient": "No, I haven't had any cough. It's just the sore throat and the shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's more of a general tightness, like I said.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "Yes, I have been feeling more tired than usual. It started around the same time as my sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, I haven't had any chest pain. It's more of a tightness, like I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any sputum when you cough?",
+      "patient": "No, I haven't had any cough, so there's no sputum.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you been around anyone who is unwell recently?",
+      "patient": "Not really, no. I don't get out much. I just go for essentials. I haven't been around anyone who's sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "I used to smoke, yes. I quit about two years ago, but I was a smoker for about 40 years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been exposed to any dust or fumes at work?",
+      "patient": "No, I haven't. I'm retired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How has this affected your daily activities?",
+      "patient": "It's really making things difficult. I'm finding it hard to do even simple things, like getting up and moving around. I just feel so winded all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your taste or smell?",
+      "patient": "Yes, I have. I noticed a reduced sense of taste starting about two days ago. It's really strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your smell as well?",
+      "patient": "Yes, I have noticed a reduced sense of taste, but I haven't noticed any changes with my smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any muscle aches or fatigue?",
+      "patient": "Yes, I have had muscle aches and fatigue. They started when my sore throat began.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any other symptoms besides these?",
+      "patient": "No, I don't think so. Just the sore throat, the shortness of breath, the muscle aches, fatigue, and the weird taste thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent falls or dizziness?",
+      "patient": "No, I haven't had any falls or dizziness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any difficulty swallowing?",
+      "patient": "Yes, I have. It's been difficult to swallow food because of the sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any other symptoms at all?",
+      "patient": "No, I don't think so. Just the sore throat, the shortness of breath, the muscle aches, fatigue, and the weird taste thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't had any recent travel. I don't get out much, just for essentials.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any similar breathing problems before?",
+      "patient": "No, I haven't had any similar breathing problems before. This is all new to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any family members with breathing problems?",
+      "patient": "No, I haven't had any family members with breathing problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you taken any new medications recently?",
+      "patient": "No, I haven't taken any new medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any allergies to medications?",
+      "patient": "No, I haven't had any allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you have any other concerns you'd like to share?",
+      "patient": "No, I don't think so. Just the things we've talked about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent vaccinations?",
+      "patient": "Yes, I have up-to-date immunizations.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Is there anything else you've noticed that we haven't discussed?",
+      "patient": "No, I don't think so. We've covered everything that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your sense of smell?",
+      "patient": "Yes, I have noticed a reduced sense of taste, but I haven't noticed any changes with my smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any difference in your sense of smell?",
+      "patient": "No, I haven't noticed any changes with my smell. It's just my taste that's been off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any difficulty swallowing liquids?",
+      "patient": "No, I've only had trouble swallowing food. Liquids seem to be okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any difficulty breathing when lying down?",
+      "patient": "No, I haven't had any difficulty breathing when lying down. It's pretty much the same all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

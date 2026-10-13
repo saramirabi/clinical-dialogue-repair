@@ -1,0 +1,438 @@
+{
+  "filename": "RES0193",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello there. Can you tell me what's been bothering you lately?",
+      "patient": "Um, well, I've been coughing a lot lately, especially at night. And sometimes I get a bit breathless when I'm running around.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long has this cough been happening?",
+      "patient": "It's been happening for a few months now, on and off.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When you cough, is it a dry cough or do you bring anything up?",
+      "patient": "It's a dry cough, you know? I don't bring anything up with it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "When do you notice the cough the most?",
+      "patient": "It's mostly at night, and then when I'm playing really hard, like at school or when I go over to my friend's house.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe what happens when you get breathless?",
+      "patient": "Well, when I get breathless, I start to wheeze. It's like a high-pitched whistling sound when I breathe out. It usually goes away after a little while, maybe half an hour or so.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything seem to make the wheezing worse?",
+      "patient": "Yeah, it seems like running around a lot makes it worse. And, um, sometimes when I go to my friend's house, it happens too. I think they have a cat there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 7,
+      "doctor": "They have a cat there?",
+      "patient": "Yes, my friend has a cat, and the wheezing happens after I've been at their house. It also gets worse at night and after running around, like at school.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything help to make the wheezing better?",
+      "patient": "Um, it usually just goes away on its own after a bit, like after 30 to 60 minutes. I guess it's nothing serious, but it really bothers me when it happens.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any other breathing issues besides the cough and wheeze?",
+      "patient": "No, it's just the cough and the wheezing when I can't breathe so well. I don't have a fever or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt tired more than usual recently?",
+      "patient": "Yeah, I guess I have been feeling a bit more tired lately. It's probably because I haven't been sleeping as well with the coughing and wheezing at night.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any trouble with your breathing when you’re doing sports or playing?",
+      "patient": "Yeah, like I mentioned, when I'm running around a lot, like at school or when I'm playing sports, that's when I start to get breathless and wheeze. It makes it hard to keep up sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any tightness in your chest?",
+      "patient": "Um, sometimes it feels a bit tight, yeah. Especially when I'm having trouble breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Does this tightness happen at the same time as the wheezing?",
+      "patient": "Oh, you know, my mom was telling me the other day that she saw a really funny dog on the street, wearing a little hat and everything. It was so strange, I've never seen anything like it!",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your appetite or weight?",
+      "patient": "No, my appetite is the same, and I haven't noticed any changes in my weight.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Does anyone else in your family have breathing problems?",
+      "patient": "Yeah, my mom has asthma. She was diagnosed when she was a kid, and she uses an inhaler every day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any allergies that you know of?",
+      "patient": "I do have seasonal allergies, like itchy eyes and a runny nose in the fall. But I don't think I have any other allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you live in a house with pets?",
+      "patient": "No, we don't have any pets at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Does anyone in your home smoke cigarettes?",
+      "patient": "No, no one smokes in our house. It's a non-smoking household.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you been around any cats recently, perhaps at a friend's house?",
+      "patient": "Yeah, like I said, sometimes when I go to my friends' houses, they have a cat there. That seems to make my cough and wheezing worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How have these breathing problems affected your sleep?",
+      "patient": "It's been making it hard to sleep, you know? I cough and wheeze at night, so I don't get much rest. It's why I've been feeling more tired lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How many days of school have you missed recently?",
+      "patient": "I've missed a few days recently. It's mostly because I haven't been sleeping well and just felt unwell from the coughing and wheezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been away on any trips recently?",
+      "patient": "No, I haven't been away on any trips recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been around anyone who has been sick lately?",
+      "patient": "No, I haven't been around anyone who has been sick lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent falls or injuries to your chest?",
+      "patient": "No, I haven't had any falls or injuries to my chest. Everything's been pretty normal on that front.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any other questions for me?",
+      "patient": "Um, no, I don't think so. I just want to feel better and be able to run around without getting breathless.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "How does the carpeting in your basement playroom affect your symptoms?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Does the carpeting in your basement playroom seem to make your cough or wheeze worse?",
+      "patient": "No, I don't think the carpeting makes it worse. It's more when I'm running around or at my friend's house with the cat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Is there anything else at all that seems to trigger your cough or wheezing?",
+      "patient": "No, I don't think so. It's mostly when I'm running hard or if I'm around a cat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you ever had a rash?",
+      "patient": "No, I haven't had any rashes or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any changes in your behavior?",
+      "patient": "No, my behavior has been the same. I'm just a bit tired from not sleeping well.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any problems with your eyes or nose recently?",
+      "patient": "Well, I do get itchy eyes and a runny nose sometimes in the fall, you know, with the seasons changing. But it's not happening right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has your breathing ever felt like it stops for a moment?",
+      "patient": "No, it hasn't felt like it stops. It's more like it's hard to get a full breath in or out when I'm wheezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent sore throats?",
+      "patient": "No, I haven't had any sore throats recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Do you feel any pain when you breathe?",
+      "patient": "No, I don't feel any pain when I breathe. It's more like it's tight and hard to get air in and out when I'm wheezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Who do you live with at home?",
+      "patient": "I live with my mom and dad.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Who lives with you at home?",
+      "patient": "I live with my mom and dad.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you live with anyone else besides your mom and dad?",
+      "patient": "No, it's just my mom and dad.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Does anyone else live with you and your parents?",
+      "patient": "No, it's just my mom and dad.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Does anyone smoke in your house?",
+      "patient": "No, no one smokes in our house. It's a non-smoking household.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

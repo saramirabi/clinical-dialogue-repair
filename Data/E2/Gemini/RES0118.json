@@ -1,0 +1,396 @@
+{
+  "filename": "RES0118",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 43,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, I've had this really persistent runny nose for about a week now. It started out just being a bit stuffy, but now it's just constantly dripping, and it's making it hard to sleep at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this runny nose?",
+      "patient": "It's just clear, like water, and it doesn't stop. It's not thick or anything, and it really seems to get worse when I'm trying to fall asleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has anything made the runny nose better?",
+      "patient": "I've tried taking some antihistamines. for my allergies, but they haven't really helped at all. It's just been the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has anything else made it worse?",
+      "patient": "Not really, no. It's just been pretty consistent, though it definitely bothers me more when I'm trying to get to sleep at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any cough or shortness of breath?",
+      "patient": "No, I haven't had any cough or trouble breathing at all. It's just the runny nose that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever, but I did have a slight chill yesterday afternoon.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Did you feel warm when you had that chill?",
+      "patient": "No, I didn't feel particularly warm, just a bit of a shiver. It wasn't like a fever or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any other symptoms like aches or feeling tired?",
+      "patient": "No, I haven't had any muscle aches or felt particularly tired. It's really just this annoying runny nose that's been going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing or chest tightness at all. It's just the runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any headaches or sinus pressure?",
+      "patient": "No, I haven't had any headaches, and I don't think it's sinus pressure either. It's just the runny nose that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any change in your sense of smell or taste?",
+      "patient": "No, I haven't noticed any change in my smell or taste. Everything seems to be normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "...I've been around has been perfectly fine.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you been exposed to any new pets or environmental irritants?",
+      "patient": "No, I haven't been around any new pets, and there haven't been any changes with my dog. And I don't think I've been exposed to any other irritants either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "NO repair"
+    },
+    {
+      "turn": 14,
+      "doctor": "Does your work involve any potential exposures?",
+      "patient": "No, I work from home, so there aren't any specific exposures from my job.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes at home that might be bothering you?",
+      "patient": "The dog has been shedding a lot lately, and I'm thinking about getting a new vacuum cleaner, maybe one of those robot ones.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How has the dog shedding been bothering you?",
+      "patient": "It's just making things a bit more dusty around the apartment. It's not a major issue, but I've noticed more hair around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Has the dust from shedding changed your symptoms at all?",
+      "patient": "No, I don't think the dust from the shedding has really changed how my nose is running. It's just been the same. clear and constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes at home recently?",
+      "patient": "No, not really. Everything at home is pretty much the same, except for the dog shedding a bit more than usual, but I don't think that's related.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you smoke cigarettes or use any other tobacco?",
+      "patient": "No, I don't smoke at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you use any recreational drugs?",
+      "patient": "No, I don't use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yeah, I do, but not a lot. Just like, a glass of wine every other day or so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How often do you feel short of breath?",
+      "patient": "I haven't felt short of breath at all. It's just the runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, I haven't had any chest pain or tightness. It's just the runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How is your energy level these days?",
+      "patient": "I'm not feeling tired or anything like that. It's just this runny nose that's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has this runny nose affected your daily activities?",
+      "patient": "Well, it definitely makes it hard to fall asleep at night, which is a bit frustrating. Other than that, it hasn't really stopped me from doing things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your appetite or weight?",
+      "patient": "No, I haven't noticed any changes in my appetite or weight. Everything feels pretty normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any other symptoms we haven't discussed?",
+      "patient": "No, I don't think so. It's really just been the runny nose that's been the main thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any nasal congestion or stuffiness?",
+      "patient": "Yeah, it started out with that, just a bit of stuffiness a week ago, but now it's just a constant runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "When did the stuffiness first start?",
+      "patient": "It started about a week ago, initially just a bit of stuffiness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "And how long did the stuffiness last before it became a runny nose?",
+      "patient": "It was just a day or two of stuffiness, and then it pretty much turned into the constant runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any other nasal symptoms like sneezing?",
+      "patient": "No, I haven't had any sneezing. It's just the runny nose and the initial stuffiness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any sore throat or ear pain?",
+      "patient": "No, I haven't had any sore throat or ear pain. It's just the runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any symptoms in your throat or chest?",
+      "patient": "No, I haven't had any symptoms in my throat or chest. It's just the runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any facial pain or pressure?",
+      "patient": "No, I haven't had any facial pain or pressure. It's just the runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any nasal discharge that was thick or colored?",
+      "patient": "No, it's always been clear, like water.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any other symptoms we haven't talked about?",
+      "patient": "No, I don't think so. It's really just been the runny nose that's been the main thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any nasal symptoms like bleeding or crusting?",
+      "patient": "No, I haven't had any bleeding or crusting in my nose. It's just the clear runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your breathing when you lie down?",
+      "patient": "No, I haven't noticed any changes in my breathing when I lie down. It's just the runny nose that makes it hard to fall asleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you tried anything to help you sleep better?",
+      "patient": "No, I haven't tried anything specific to help me sleep better. It's just the runny nose that's making it difficult, and I haven't really thought of anything to fix that part.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "I haven't had any fever, but I did have a slight chill yesterday afternoon. I didn't feel warm though, just a bit of a shiver.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any aches or feeling tired?",
+      "patient": "No, I haven't had any muscle aches or felt particularly tired. It's really just this annoying runny nose that's been going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you had any sore throat or cough?",
+      "patient": "No, I haven't had any sore throat or cough at all. It's just the runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

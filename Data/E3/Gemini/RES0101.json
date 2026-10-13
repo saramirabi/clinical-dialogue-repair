@@ -1,0 +1,449 @@
+{
+  "filename": "RES0101",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Well, hello Doctor. It's my right leg, you know, the one that just had the knee replaced. It's been swelling up and feeling a bit tender and red for the last couple of days. And then this morning, uh, I started coughing up some blood, which is a bit concerning, to be honest. I also feel like I'm having a little trouble catching my breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the breathing trouble you're experiencing?",
+      "patient": "You know, I was just thinking about how much I miss working on cars. There's nothing quite like the smell of oil and gasoline, and the satisfaction of getting an engine purring like a kitten again. I used to love tinkering with those old classic models, trying to restore them to their former glory.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Restore them to their former glory?",
+      "patient": "Oh sorry, I got distracted. The breathing trouble started this morning actually. I've been feeling like I need to take deeper breaths than usual, and I also coughed up some blood-streaked sputum three times since then, which is what really worried me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How much blood have you coughed up with each episode?",
+      "patient": "It's not a lot, you know, just streaks of blood in the sputum.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe the swelling in your right leg?",
+      "patient": "It's mostly in the calf part of my leg, doctor. It feels tender when I touch it, and it's a bit red. The pain is there even when I'm just sitting, and it doesn't get worse when I move it around.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How long has your right calf been swollen and tender?",
+      "patient": "It's been like that for the last couple of days, doctor.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any other changes in your breathing today?",
+      "patient": "No, not really. Just that feeling of needing to take deeper breaths, but no chest pain or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills at all. I feel fine in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "No, I haven't noticed feeling more tired than usual. I'm just trying to rest and recover from the surgery.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing when I breathe, not at all, but actually I have had some wheezing, yes.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any chest pain at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any difficulty breathing with activity?",
+      "patient": "No, I haven't noticed any difficulty breathing with activity. It's more just that feeling of needing to take deeper breaths all the time since this morning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any previous problems with blood clots?",
+      "patient": "No, I haven't had any previous problems with blood clots, like deep vein thrombosis or pulmonary embolism.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any cough apart from the blood-streaked sputum this morning?",
+      "patient": "No, just that one time this morning with the blood-streaked sputum.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your breathing when you lie down?",
+      "patient": "No, I haven't noticed any difference in my breathing when I lie down. It's pretty much the same feeling as when I'm sitting up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "I used to smoke, but I quit about 20 years ago. So, no, I don't smoke now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you been exposed to any unusual dusts or fumes at work?",
+      "patient": "No, not at all. I work as a mechanic, but it's been pretty normal lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Well, it's making it a bit difficult to get around, you know? Even just walking around the house feels more tiring, and I'm worried about doing too much with my leg and this breathing thing going on. I'm supposed to be resting, but it's hard when you feel like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent surgeries or long periods of inactivity?",
+      "patient": "Well, yes, I just had my right knee replaced. That was only about a week ago, so I've been pretty inactive since then, just resting at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "What is your usual level of activity?",
+      "patient": "Before the surgery, I was pretty active, you know, working as a mechanic. I was on my feet a lot. Now, of course, I'm supposed to be taking it easy after the knee replacement.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "Yes, I have high blood pressure and diabetes. My doctor prescribed Ramipril for the blood pressure and Metformin for the diabetes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Are you taking any other medications besides Ramipril and Metformin?",
+      "patient": "No, those are the only two medications I'm taking right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any headaches or dizziness?",
+      "patient": "No, I haven't had any headaches or dizziness at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Is there anything else about your breathing or leg that you've noticed?",
+      "patient": "No, I don't think so, Doctor. It's mostly just that feeling of needing to take deeper breaths and the pain and swelling in my calf. It's really been bothering me, to be honest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has anyone in your family had similar breathing or clotting problems?",
+      "patient": "No, no one in my family has had any problems like that, that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever had any problems with your lungs before?",
+      "patient": "No, I haven't had any problems with my lungs before this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any allergies to medications?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you experienced any recent weight loss?",
+      "patient": "No, I haven't noticed any weight loss.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent injuries to your leg besides the surgery?",
+      "patient": "No, Doctor, just the surgery on my knee. That's it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any night sweats?",
+      "patient": "No, I haven't had any night sweats.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any pain in your calf at rest?",
+      "patient": "Yes, Doctor, the calf pain is present even when I'm just resting. It doesn't get worse when I move it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any chills?",
+      "patient": "No, I haven't had any chills at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has your diabetes ever required insulin?",
+      "patient": "No, my diabetes has never required insulin. I just take Metformin for it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent vomiting or diarrhea?",
+      "patient": "No, I haven't had any vomiting or diarrhea.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any pain or discomfort elsewhere in your body?",
+      "patient": "No, I haven't noticed any pain or discomfort anywhere else in my body, Doctor. It's just my right calf and that feeling with my breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you describe the blood you coughed up this morning?",
+      "patient": "It was just, uh, streaked in there, you know? Not like a whole lot of blood, just a little bit mixed in with the sputum.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any recent coughs or sore throats?",
+      "patient": "No, I haven't had any coughs apart from that one instance this morning with the blood-streaked sputum. And no sore throat either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Who is looking after you at home?",
+      "patient": "My wife is looking after me at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Does your wife help you with your daily needs?",
+      "patient": "Yes, she's been a great help with everything, especially with me recovering from the knee surgery.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Does your calf feel tender when you gently press on it?",
+      "patient": "Yes, Doctor, it's definitely tender when I press on it. It really bothers me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

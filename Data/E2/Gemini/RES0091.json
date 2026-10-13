@@ -1,0 +1,369 @@
+{
+  "filename": "RES0091",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this nasal congestion for about two weeks now, and it's mostly turned into a runny nose that just won't quit. It's been going on for a week and a half, and it's just clear.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Has this runny nose changed at all since it started?",
+      "patient": "No, it hasn't really gotten any worse or better. It's just been a constant clear runny nose for the last week and a half.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Are you having any cough or wheezing with this?",
+      "patient": "No, I haven't had any cough or wheezing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What about any chest tightness or shortness of breath?",
+      "patient": "I haven’t really noticed anything much with my breathing, everything’s been more or less normal.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "… fever or chills.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any headaches or facial pressure?",
+      "patient": "Yes, I have had some mild facial pressure, and occasionally, like, some headaches. It feels like sinus congestion.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any change in your sense of taste or smell?",
+      "patient": "No, I haven't noticed any change in my taste or smell at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fatigue or felt more tired than usual?",
+      "patient": "No, I haven't felt any significant fatigue or been more tired than usual. It really hasn't impacted my daily activities much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any cough or bringing up any phlegm?",
+      "patient": "No, I haven't had any cough, and definitely no phlegm or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any sore throat or ear discomfort?",
+      "patient": "No, I haven't had any sore throat or ear discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "To get a clearer picture, can you tell me about any other symptoms you've experienced?",
+      "patient": "No, I don't think so. I haven't had any nausea, vomiting, or night sweats. It's just been this really persistent runny nose and some mild facial pressure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any changes in your breathing?",
+      "patient": "My neighbor just got a new puppy, and it's absolutely adorable! It's a golden retriever, and it keeps chasing its tail, which is just the funniest thing to watch.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Sorry, what was that?",
+      "patient": "Oh, sorry! I think I got a bit distracted. No, I haven't had any changes in my breathing. It's all been pretty normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any coughing or wheezing?",
+      "patient": "No, I already mentioned that, I don't have any cough or wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "What else have you noticed with your breathing?",
+      "patient": "No, like I said, my breathing is completely fine. I haven't had any issues with it at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you describe how your breathing feels?",
+      "patient": "It feels totally normal, doctor. No problems with my breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed anything that makes your breathing worse?",
+      "patient": "No, nothing really makes my breathing worse. It's just been normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "What makes your runny nose better?",
+      "patient": "You know, I haven't really found anything that makes it better. It just kind of is what it is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you tried anything to relieve your runny nose?",
+      "patient": "Well, I haven't really tried much for it, honestly. I've been blowing my nose more often, but it doesn't seem to help much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any other symptoms besides the runny nose?",
+      "patient": "Um, well, I've had that mild facial pressure and occasional headaches that I mentioned. They kind of feel like sinus congestion.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, no fever or chills. I've been feeling fine in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any colored nasal discharge?",
+      "patient": "No, it's just been a clear runny nose this whole time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any sneezing or itchy eyes?",
+      "patient": "No, I haven't had any sneezing or itchy eyes. It's just been the runny nose and that mild facial pressure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any cough or brought up any phlegm?",
+      "patient": "No, I already told you, I don't have any cough or bring up any phlegm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "What about any changes in your voice?",
+      "patient": "No, my voice hasn't changed at all. It sounds the same as always.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 26,
+      "doctor": "Now, thinking about your breathing, has it felt different at all?",
+      "patient": "No, my breathing feels completely normal. I haven't noticed any changes there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any wheezing or whistling when you breathe?",
+      "patient": "No, I haven't had any wheezing or whistling when I breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any coughing up of blood?",
+      "patient": "No, absolutely not. I haven't coughed up any blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any trouble swallowing your food?",
+      "patient": "No, I haven't had any trouble swallowing my food at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "No, I haven't felt any significant fatigue or been more tired than usual. It really hasn't impacted my daily activities much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any changes in your appetite or weight?",
+      "patient": "No, my appetite has been the same, and I haven't noticed any weight changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any significant illnesses in the past?",
+      "patient": "No, nothing significant. I did break my arm a long time ago, but that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you smoke or have you ever smoked cigarettes?",
+      "patient": "No, I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you use any recreational drugs?",
+      "patient": "No, I don't use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Now, thinking about your work, has it been affected by these symptoms?",
+      "patient": "No, it really hasn't. I work from home, so it's not been an issue at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you coughed up any blood at all?",
+      "patient": "No, absolutely not. I haven't coughed up any blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any pain in my chest at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, I haven't been around anyone who's been sick recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you live with anyone else?",
+      "patient": "No, I live alone.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "And where do you live?",
+      "patient": "I live alone in an apartment. It has some old carpets.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

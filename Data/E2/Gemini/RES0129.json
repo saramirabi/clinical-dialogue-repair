@@ -1,0 +1,396 @@
+{
+  "filename": "RES0129",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 43,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what's been bothering you the most lately?",
+      "patient": "Oh, you know, I saw a really funny bird in the park yesterday, it had a bright blue head!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "What has been bothering you the most lately?",
+      "patient": "Well, it's more about my little one. They've had a cough and a runny nose for a few days now, and they've been tugging at their ear a lot, which worries me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "When did the cough and runny nose start?",
+      "patient": "It started a few days ago, I think it was Monday or Tuesday, hard to remember exactly because my youngest, the one with the bright blue eyes, was learning to ride their bike without training wheels that same week and took a tumble, but they're mostly okay now, just a scraped knee, and then my dog, Buster, he’s a golden retriever, he got into the trash again, I swear that dog is a menace sometimes, and then I had to go to the grocery store for milk because we ran out, and the checkout line was so long, it felt like an eternity, and the cashier was new and kept messing up the coupons, so that took forever, and then I had to make dinner, and I decided to try that new pasta recipe I saw on Pinterest, the one with the sun-dried tomatoes and spinach, and it turned out pretty good, actually, though a little too much garlic for my taste, but the little one ate it, which is a win, and then we watched that cartoon about the talking animals, you know the one, with the silly singing, and they laughed so hard at that part where the bear trips over his own feet, it was really quite amusing, and then it was bedtime, and I read them two stories, the one about the brave knight and the dragon, and the one about the little bear who lost his roar, and they finally fell asleep after a bit of fussing, so yes, it was around then.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me again when the cough and runny nose started?",
+      "patient": "Uh, it's been about two or three days now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you tell me if it was closer to two days or three days ago?",
+      "patient": "Um, I'd say it's closer to three days now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "And has that cough and runny nose changed at all since then?",
+      "patient": "Well, the cough is still dry, and the runny nose is still clear and watery, so not much change there, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has your little one developed a fever?",
+      "patient": "Yes, they've had a fever since yesterday. It's over 38 degrees Celsius.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has your little one seemed more irritable or less hungry?",
+      "patient": "Yes, they have been more irritable, and their appetite has been reduced too. It's tough to see them not feeling well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any other symptoms besides the cough and fever?",
+      "patient": "Well, they've been tugging at their right ear a lot for the past two days, and that's what's making me a bit worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any difficulty with breathing?",
+      "patient": "No, not at all. Breathing seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any wheezing or chest tightness?",
+      "patient": "No, I haven't noticed any wheezing or chest tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any other symptoms at all?",
+      "patient": "No rash, and their bowel and urine seem normal. They haven't complained of headaches or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any tiredness or lack of energy?",
+      "patient": "Yes, they seem more tired than usual, and just generally have less energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "What makes the cough worse?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Is there anything that seems to make the cough worse?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 16,
+      "doctor": "Is there anything that makes the cough better?",
+      "patient": "Not really, no. I mean, sometimes a drink of water seems to help for a minute, but it always comes back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How long has the ear tugging been going on?",
+      "patient": "It's been going on for about two days now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Does the ear tugging seem to bother your little one more at certain times?",
+      "patient": "Not really, it seems to be pretty constant. Like, they'll do it for a bit, then stop, then do it again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any other ear symptoms?",
+      "patient": "No, there's no discharge or swelling or anything like that. Just the tugging.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has your little one had any trouble sleeping?",
+      "patient": "Yes, they have been having trouble sleeping. They're more restless at night and wake up more often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has your little one been coughing more when trying to sleep?",
+      "patient": "Yes, actually, the cough seems to bother them more when they're trying to settle down to sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has the child had any difficulty breathing at night?",
+      "patient": "No, I haven't noticed any difficulty breathing at night. They seem to breathe okay, it's just the cough that keeps them awake.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has the child been around anyone who has been sick recently?",
+      "patient": "No, not that I know of. We haven't really been around anyone who's been sick lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Does your little one usually smoke?",
+      "patient": "No, absolutely not. We don't smoke at all in the house.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has your little one been exposed to any dust or fumes at home or work?",
+      "patient": "No, not that I'm aware of. We don't have anything like that at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has your little one been around any pets?",
+      "patient": "Yes, we have a pet dog, a golden retriever named Buster.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Does anyone in the house smoke?",
+      "patient": "No, we don't smoke at all in the house.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has your little one been around any other children recently?",
+      "patient": "No, not really. They've been home with me, and we haven't had visitors or been to any playdates or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "How is your little one's energy level now?",
+      "patient": "They seem more tired than usual, and just generally have less energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has this tiredness affected their daily activities?",
+      "patient": "Yes, it definitely has. They're not playing as much, and they just seem to want to be held or lie down more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has your little one had any difficulty breathing when they are active?",
+      "patient": "No, I haven't noticed any difficulty breathing when they're active. They seem to breathe okay even when they're moving around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has your little one had any trouble swallowing?",
+      "patient": "No, I haven't noticed any trouble swallowing. They're eating less, but I don't think it's because swallowing hurts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any vomiting or diarrhea?",
+      "patient": "No, neither vomiting nor diarrhea. Everything else seems normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any rash?",
+      "patient": "No, there's no rash at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any swelling anywhere on your little one?",
+      "patient": "No, I haven't noticed any swelling anywhere.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any changes in your little one's voice?",
+      "patient": "No, I haven't noticed any changes in their voice. It sounds the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any headaches or dizziness?",
+      "patient": "No, they haven't complained of headaches or dizziness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any confusion or memory loss?",
+      "patient": "No, I haven't noticed any confusion or memory loss. They seem to be acting like themselves, just tired and a bit fussy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Has your little one had any other health problems before?",
+      "patient": "Yes, they had croup about six months ago, but it resolved on its own without needing to go to the hospital.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Has your little one had any other medical conditions?",
+      "patient": "No, that was the only other one, the croup six months ago. Otherwise, they've been pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Has your little one had any vaccinations?",
+      "patient": "Yes, they are up to date with all their immunizations.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Has your little one had any allergies?",
+      "patient": "No, they don't have any known allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Is there any family history of lung or heart problems?",
+      "patient": "No, there's no family history of lung or heart problems that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

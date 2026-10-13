@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0025",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having really bad lower back pain for the past couple of months, especially after a car accident. It started off achy, but it got worse, like really sharp, and now it's radiating down my right leg. I’m also feeling numbness in my groin and I've started having issues with my bladder, which is pretty concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when your pain started and how it has changed over time?",
+      "patient": "Sure. So, the pain started about two months ago after the accident. At first, it was just this dull ache, but over the last couple of weeks, it's become really sharp—like an 8 or 9 out of 10. It’s also been radiating down my right leg, and now I'm dealing with numbness in my groin and trouble with my bladder, which is really worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the pain in your leg? Is it constant or does it come and go?",
+      "patient": "Um, the pain in my leg is pretty much constant, unfortunately. It’s a sharp pain that doesn’t really go away, and it gets worse when I try to walk or move around. It’s really frustrating because it makes everything so much harder to do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How has this pain affected your daily activities, like walking or working?",
+      "patient": "It's been really tough, to be honest. I can barely walk without a lot of pain, and getting up from a chair is a struggle. I work from home as a teacher, but now I find it hard to sit for long periods, and with the numbness and bladder issues, it’s just so challenging to manage everything. My family has been helping a lot, which I really appreciate, but I feel like I’m not able to do what I used to.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling, redness, or other changes in your legs or back?",
+      "patient": "Um, no, I haven't noticed any swelling or redness in my legs or back. It's mostly just the pain and that numbness. I feel like everything else is pretty normal, but the pain really gets in the way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any previous injuries or problems with your back or joints?",
+      "patient": "No, I haven't had any previous injuries or problems with my back or joints, like, ever. This is really the first time I've dealt with something like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in strength or feeling in your legs?",
+      "patient": "Yeah, I've definitely noticed changes in strength. My right leg feels weaker than the left, and it’s getting worse. I’m having a hard time moving it, and sometimes I just feel like I can’t get it to do what I want.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any other symptoms, like fever, chills, or changes in weight?",
+      "patient": "No, I haven't experienced any fever, chills, or changes in weight. It's really just the back pain, numbness, and those bladder issues that are bothering me. It's nothing serious, but it’s still really concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any similar symptoms in your family history?",
+      "patient": "Um, no, I don't think so. I haven’t heard of anyone in my family having similar symptoms or issues with their back. It's kind of unusual for me, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any treatments or medications for your back pain so far?",
+      "patient": "I guess I’ve only tried a few basic things, but I’m not sure anything really counts.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Can you tell me more about any treatments or medications you've tried for your back pain?",
+      "patient": "Oh, well, I haven’t really been on any specific medications, but I did try taking some over-the-counter pain relievers like ibuprofen, which sometimes helps a little, but it’s still so frustrating because I can't remember if I took some yesterday or if it was the day before. Also, I’ve been trying to rest more and avoid lifting anything heavy, which isn’t much since I’m home with the kids all day, and they’re always wanting to play, but I just can’t keep up anymore, and it’s really hard not to feel guilty about that!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 12,
+      "doctor": "How effective have the pain relievers been for your back pain? Any side effects?",
+      "patient": "Um, the pain relievers like ibuprofen help a little sometimes, but honestly, it’s not enough to really take the edge off. I still feel a lot of pain, especially when I try to move around. I haven't noticed any side effects, though. It's just frustrating because I wish they worked better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you tried any other treatments or therapies for your back pain, like physical therapy or heat?",
+      "patient": "Um, no, I haven’t tried anything like physical therapy or heat yet. I’ve just been resting and trying to manage it on my own, but I’m starting to think maybe I should look into something more, like, professional? It’s just been so hard to get around and find the time with everything going on at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any changes in your daily routine because of your pain?",
+      "patient": "Well, my daily routine hasn’t changed much at all and I still manage to get up early, make breakfast for the kids, and go for long walks without any issues, but at the same time I can barely walk due to severe pain and I’ve completely stopped my normal activities and now stay at home all day unable to do anything.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Can you explain how your daily routine has changed because of your pain?",
+      "patient": "Uh, yeah, my daily routine has really changed a lot because of the pain. I used to be able to do things like go for walks and play with my kids, but now I mostly just stay at home and sit around. I still get up early and make breakfast for them, but doing anything more than that is really tough, so I feel like I’m missing out on spending time with them, and it’s just really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "How do you feel about the support you’re receiving from your family during this time?",
+      "patient": "I feel really grateful for the support from my family. They've been helping out a lot, especially with the kids and around the house. But at the same time, I feel kind of guilty that I can't do as much for them. It really bothers me that I'm not as active as I used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How do you feel about your ability to manage daily tasks right now?",
+      "patient": "I feel pretty overwhelmed, to be honest. It's really hard for me to manage daily tasks right now. I can’t do a lot of the things I used to do, like playing with my kids or even just getting up and moving around the house. I feel like I'm relying too much on my family, and that just makes me feel kind of guilty.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being since your pain started?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I feel a lot more frustrated and, honestly, a bit down sometimes because I can't do the things I used to enjoy. It really bothers me not being able to be as active with my kids or even just do simple things around the house, and I just feel a little overwhelmed with it all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your sleep patterns since your pain started?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my sleep patterns. It’s been hard to find a comfortable position because of the pain, so I often wake up during the night. I’m just not getting the restful sleep I used to, and that makes everything feel a bit tougher during the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your appetite or eating habits since your pain started?",
+      "patient": "Um, not really, I haven't noticed any big changes in my appetite or eating habits. I still eat meals regularly, but I might not enjoy food as much since I've been feeling down and dealing with all this pain. It's just been hard to focus on eating when I'm feeling so overwhelmed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your social interactions or activities with friends since your pain started?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my social interactions. I haven't been able to see friends or do activities like I used to, mostly because I’m in pain and it’s hard to get out. It really bothers me because I miss hanging out and just being normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any thoughts about what might help improve your situation?",
+      "patient": "Um, I've been thinking a lot about maybe trying physical therapy or some kind of professional help to manage the pain better. I'm also hoping that once I get the MRI and find out what's really going on, there might be some kind of solution or treatment to get me back to feeling more like myself. It would be nice to not feel so overwhelmed and to be able to be more active with my kids again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you discussed your symptoms and concerns with your primary care doctor?",
+      "patient": "Um, no, I haven't really discussed my symptoms and concerns with my primary care doctor yet. I just went to the ER after the accident, and it’s been so hectic since then that I haven't had a chance to follow up. I’ve been kind of focusing on managing everything at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you considered any specific next steps for following up on your symptoms?",
+      "patient": "Um, yeah, I’ve been thinking that I definitely need to follow up and get that MRI done to see what’s going on with my back. I feel like it’s important to find out if there’s anything serious happening, and maybe after that, I should look into physical therapy or other treatments. It’s just been really overwhelming, but I want to get back to normal as soon as I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "How do you feel about the potential need for further treatments after the MRI?",
+      "patient": "Um, I’m a bit apprehensive about the potential need for further treatments after the MRI. I really hope it’s nothing serious, but at the same time, I just want to feel better and get back to doing things with my kids. It’s tough to think about what might come next, but I’m willing to do whatever it takes to improve my situation.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "What are your main concerns or hopes regarding the results of the MRI?",
+      "patient": "Um, my main concern is that I really hope there’s nothing seriously wrong, like a big issue that would require surgery or something. I just want to know what’s causing all this pain and numbness so I can start feeling better. My biggest hope is that there’s a treatment plan that will help me get back to my normal routine and be able to play with my kids again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you thought about how you would like to manage your pain while waiting for the MRI results?",
+      "patient": "Um, yeah, I’ve been thinking about that a bit. I’d like to try to manage my pain with some over-the-counter pain relievers, maybe keep resting, and see if there are any gentle exercises I could do that wouldn’t hurt too much. I just want to find some way to make things a little easier until I know more from the MRI.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you thought about any specific gentle exercises you might try?",
+      "patient": "Um, I haven't really thought about any specific gentle exercises yet, but I guess maybe some stretching or light walking if I can manage it? I just want to be careful not to aggravate the pain. It’s hard to know what would be safe to do right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you considered any other ways to manage your pain while waiting for the MRI results?",
+      "patient": "Um, I haven’t really thought about a lot of other ways yet. I guess maybe I could look into some heat packs or ice packs to help with the pain? I’ve heard those can be soothing, but I just want to make sure I’m not making anything worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you thought about any support or resources that might help you during this time?",
+      "patient": "Um, yeah, I’ve been thinking about looking into some support groups, maybe online, where I can talk to others who are going through similar things. I could also use some resources on managing pain and coping with the emotional side of all this. It would be nice to have some people to connect with who really understand what I'm going through.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to care for your children since your pain started?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to care for my kids. I used to be really active with them, playing and doing activities, but now I struggle to keep up. It’s hard for me to move around and do things like play with them or even just pick them up when they need me, which makes me feel really guilty and sad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How do you feel about the changes in your ability to be active with your kids?",
+      "patient": "Um, I feel really sad about the changes in my ability to be active with my kids. I used to love playing with them and doing activities together, but now I just find it really hard to keep up. It makes me feel guilty that I can’t be there for them like I used to, and I miss those moments.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any thoughts about how you would like to feel more active with your kids again?",
+      "patient": "Um, yeah, I’ve definitely thought about how I would love to feel more active with my kids again. I really miss playing with them and just being able to do fun things together. I just want to find a way to manage the pain so I can get back to being that active mom they need. It would mean so much to me to be able to join them in their activities again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you thought about any specific activities you would like to do with your kids again?",
+      "patient": "Um, yeah, I’ve thought about a few specific activities I’d love to do with my kids again. I really miss playing outside with them, like going to the park or just running around in the backyard. I’d love to take them for bike rides or just be able to play games together without worrying about my pain. Those little moments mean a lot to me, and I want to be able to enjoy them again!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "How do you feel about the possibility of returning to those activities in the future?",
+      "patient": "Um, I really hope I can return to those activities in the future. It would mean so much to me to be able to play outside with my kids again, go to the park, or just enjoy those little moments together. I'm just trying to stay positive and focus on finding a way to manage my pain so I can get back to being the active mom I want to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any issues with bowel control, like fecal incontinence?",
+      "patient": "No, I haven't experienced any issues with bowel control or fecal incontinence. It's really just the back pain, numbness, and bladder issues that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any weakness in your legs, and is it different on each side?",
+      "patient": "Yeah, I've definitely noticed weakness in my legs. My right leg feels weaker than my left, and it's been getting worse. It's really frustrating because sometimes I feel like I can't get it to do what I want.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any other medical conditions or take medications, like for your thyroid?",
+      "patient": "Um, yeah, I have hypothyroidism, and I take Synthroid for that. Other than that, I don't have any other medical conditions or take any other medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any other symptoms like fever, chills, or changes in your weight?",
+      "patient": "No, I haven't experienced any fever, chills, or changes in my weight. It's really just the back pain, numbness, and those bladder issues that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had a chance to talk to your primary care doctor about your symptoms?",
+      "patient": "Um, no, I haven't really talked to my primary care doctor about my symptoms yet. I just went to the ER after the accident, and it’s been so hectic since then that I haven't had a chance to follow up. I’ve been kind of focusing on managing everything at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

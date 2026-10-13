@@ -1,0 +1,449 @@
+{
+  "filename": "RES0123",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having this really bad headache for about a week now—it’s mostly in the front and sides of my head. It started off pretty severe, like a 7 out of 10, but now it's more around a 5. I've also developed some muscle aches and chills, and just yesterday I got this dry cough. It's been a bit concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the cough? How often does it happen?",
+      "patient": "Um, the cough is pretty dry and it doesn’t happen all the time, but when it does, it feels kind of persistent, you know? It started just yesterday, so it's still relatively new. I haven’t noticed any phlegm or anything like that, just a lot of dryness in my throat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed anything that makes the cough better or worse?",
+      "patient": "Um, not really. I haven't noticed anything that makes it better or worse, it just kind of comes and goes. I guess maybe drinking some water helps a little, but it's still pretty annoying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you experienced any difficulty breathing along with the cough?",
+      "patient": "No, I haven't had any trouble breathing. It’s mostly just the cough and some dryness in my throat, but I can breathe normally otherwise. I'm glad about that, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any fever or chills along with your other symptoms?",
+      "patient": "I haven't measured a fever, but I definitely have had chills, especially in the last few days. It's been weird, like I feel cold even when the temperature feels okay. It's a bit unsettling, to be honest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue during this time?",
+      "patient": "Yeah, I’ve definitely felt more tired than usual. I guess you could say I’ve been feeling pretty drained lately, like even simple tasks take a bit more out of me. It’s not just the headache; I think the muscle aches are wearing me down too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Doctor: Have you had any cough-related symptoms like chest tightness or wheezing?",
+      "patient": "No, I haven't had any chest tightness or wheezing. It’s just the dry cough and some throat dryness—nothing else really in my chest. So, I feel okay in that regard, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any recent exposure to allergens or irritants, like smoke or strong odors?",
+      "patient": "Um, not really. I mean, I smoke half a pack a day, so I guess there's that, but I haven’t been around any strong odors or anything like that recently. It’s mostly just the usual stuff at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any specific activities that make your symptoms worse, like exercise or being in certain environments?",
+      "patient": "I'm thinking about planting some tomatoes and herbs in the backyard this spring.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 10,
+      "doctor": "Certain environments?",
+      "patient": "Well, I've noticed my headache and muscle aches tend to feel worse when I'm in the small break room at work, especially when people take their masks off. Being around others seems to make everything feel more intense.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any other symptoms like a sore throat or runny nose?",
+      "patient": "No, I haven't had a sore throat or runny nose. It’s really just the headache, cough, and muscle aches, you know? So, nothing like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent travel or contact with anyone who was sick?",
+      "patient": "No, I haven’t traveled recently, and I don’t know of any sick contacts. I just went back to work, but everyone around me seems fine, so I didn’t think that would be a problem.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any past respiratory issues, like asthma or bronchitis?",
+      "patient": "Yes, I have previously had asthma and bronchitis. However, I have never had asthma, bronchitis, or any other respiratory condition.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "Candidature Understanding",
+      "repair_strategy_annotated": "Candidature Understanding"
+    },
+    {
+      "turn": 14,
+      "doctor": "So you're saying you have had respiratory issues in the past?",
+      "patient": "Well, I did have some breathing difficulties before, but honestly I think it was more related to my migraines and stress rather than a specific respiratory condition like asthma or bronchitis.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How has this cough and your other symptoms affected your daily life or activities?",
+      "patient": "Um, it’s definitely been tough. I’ve had to slow down a lot, you know? I’m just not feeling up to doing much—like even simple chores feel exhausting. It really bothers me because I want to be more active, especially with my family, but I just feel drained all the time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your sleep patterns since these symptoms started?",
+      "patient": "Um, yeah, I think so. I've been having a bit of trouble sleeping lately; I feel like I'm waking up more often and just can't seem to get comfortable. It’s frustrating because I really need the rest, especially with how tired I’ve been feeling during the day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Uh, not really. My appetite seems about the same, but I guess I’m not eating as much because I feel so tired and just not up for cooking or anything. I haven't noticed any significant weight changes, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent stressors or changes in your life that might be affecting you?",
+      "patient": "Um, not really anything major, you know? I mean, going back to in-person work has been a bit of an adjustment, and I guess that's added some stress. But overall, I haven't had anything too overwhelming going on lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any swelling or pain in your legs or joints?",
+      "patient": "No, I haven't noticed any swelling or pain in my legs or joints. It's mostly just the headache, cough, and muscle aches. So, nothing like that, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent vaccinations, like for the flu or COVID-19?",
+      "patient": "Um, I haven't had any recent vaccinations for the flu or COVID-19. I think the last time I got a flu shot was a while ago, but I can't remember exactly when. So, yeah, no recent ones.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any family history of respiratory issues or other illnesses?",
+      "patient": "Um, not really. My family history is mostly unremarkable in that regard. My mom has type 2 diabetes, but other than that, I don't know of any respiratory issues or other significant illnesses in my family.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever been hospitalized for any respiratory issues or other health problems?",
+      "patient": "No, I’ve never been hospitalized for any respiratory issues or other health problems. I've been pretty lucky that way, you know? Just the occasional migraine and stuff, but nothing serious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been taking any medications or supplements recently?",
+      "patient": "No, I’m not taking any medications or supplements right now. I haven’t really been on anything for a while, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent changes in your work schedule or responsibilities?",
+      "patient": "Um, yeah, I've just gone back to in-person work after being remote for a while. It’s kind of been an adjustment, but I haven’t had any significant changes in my responsibilities, just getting used to being back in the office, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you experienced any headaches or migraines along with your current symptoms?",
+      "patient": "Um, yeah, I’ve definitely had headaches, and I guess you could say they’re more like my usual migraines, but this time they’ve been constant and pretty intense, especially in the front and sides of my head. I usually get migraines triggered by stress, but this feels a bit different since it’s been going on for so long. It’s just really bothering me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent exposure to anyone who has tested positive for COVID-19?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any skin rashes or unusual symptoms on your body?",
+      "patient": "No, I haven't noticed any skin rashes or anything unusual on my body. It's really just the headache, cough, and muscle aches, you know? So, nothing like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your smoking habits?",
+      "patient": "Um, not really. I've been smoking about the same, half a pack a day for the past 20 years. I guess I haven’t made any changes to it recently, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when lying down or at night?",
+      "patient": "Um, I haven’t really noticed any changes in my breathing when lying down or at night. It feels pretty normal when I'm lying down, so that's a relief, you know? No issues there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any unusual smells or tastes lately?",
+      "patient": "Um, no, I haven't noticed any unusual smells or tastes. Everything seems pretty normal in that regard, so, yeah, nothing like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, not really. I mean, I try to drink water throughout the day, but I guess I haven’t been as consistent with it lately since I’ve been feeling so tired. So, I don't know if there’s been any significant change, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any dental issues or mouth sores recently?",
+      "patient": "Uh, no, I haven't had any dental issues or mouth sores recently. Everything in my mouth seems fine, you know? It's really just the headache, cough, and muscle aches bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your level of stress or anxiety?",
+      "patient": "Um, not really anything major, you know? I mean, going back to in-person work has added a bit of stress, but it's nothing overwhelming. I guess it's just been more of an adjustment than anything else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any change in your bowel habits recently?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel habits recently. Everything seems pretty normal in that regard, you know? So, yeah, nothing different there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your skin or hair since these symptoms started?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or hair since these symptoms started. Everything seems pretty normal there, you know? So, yeah, nothing unusual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you felt any stiffness or discomfort in your neck or back recently?",
+      "patient": "Yeah, I have felt some mild neck stiffness, mostly in my upper back and lower neck. I think it might be related to the muscle aches I've been having, but it's not super severe or anything. Just a bit uncomfortable, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you been monitored for your possible hypertension or experienced any symptoms related to it?",
+      "patient": "Um, I’ve been under evaluation for possible hypertension, but I haven’t really experienced any symptoms related to it. I guess I’m just waiting to see what the doctor says about it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever been diagnosed with asthma or COPD in the past?",
+      "patient": "No, I've never been diagnosed with asthma or COPD. I just have some breathing issues occasionally when I get colds or allergies, but nothing serious like that, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any specific triggers for your migraines besides stress?",
+      "patient": "Um, not really. Stress is usually the main trigger for my migraines, but I can't think of any specific other triggers. I guess sometimes changes in my sleep or not eating regularly might contribute, but it’s mostly stress for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any other significant health issues besides migraines?",
+      "patient": "Um, no, I haven't really had any other significant health issues besides my migraines. Just the occasional stuff, you know? But nothing major or serious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

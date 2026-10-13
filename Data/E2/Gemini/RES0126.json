@@ -1,0 +1,324 @@
+{
+  "filename": "RES0126",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you most lately.",
+      "patient": "Well, doctor, it's mainly this shortness of breath. It's been getting worse for about two months now, and it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this shortness of breath?",
+      "patient": "It's pretty constant. and definitely worse when I try to do anything, like walking around the house. Resting helps a bit, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What else have you noticed along with the breathlessness?",
+      "patient": "Well, I've also noticed my cough has been getting worse. It's been going on for years, but lately it's more persistent, and sometimes I cough up stuff that's a little pink, and there are even some streaks of blood in it occasionally.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any wheezing or tightness in your chest?",
+      "patient": "No, not really wheezing. I do get some tightness, but it's more like a pain when I take a really deep breath. It's just occasional, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any fever or chills recently?",
+      "patient": "I did have a mild fever about a month ago, and some night sweats, but no chills, and it hasn't really been a problem since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has your cough been producing any phlegm?",
+      "patient": "Yes, it has. Sometimes it's pink-tinged, and I've seen a few streaks of blood in it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How much phlegm are you coughing up?",
+      "patient": "Oh, the phlegm, right. Well, it's not like a constant stream or anything, but it's definitely more than usual, and it's that color, you know, a bit pinkish. Sometimes it's thicker, sometimes it's thinner, depends on the day I guess. And the blood streaks, they're not big gushes, just little wisps, you know, like someone drew a faint line with a crayon in there. It's just part of this whole breathing thing that's been going on, along with my old COPD acting up more than usual, and I've been using my inhalers, the blue one and the orange one, but they don't seem to be doing as much as they used to, which is frustrating, considering I've had COPD for fifteen years, ever since I was a young man practically, well, not that young, but a good while.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you describe the amount of phlegm?",
+      "patient": "It's a bit of a variable amount, really. Some days it's more noticeable, other days less so, you know how it goes.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Can you give me an idea of how much phlegm it is?",
+      "patient": "It's not a huge amount, doctor, but it's definitely more than I'm used to. Just enough that I notice it when I cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 10,
+      "doctor": "Could you give me an average number of times you cough up phlegm daily?",
+      "patient": "Uh, it's really hard to say an average, doctor. Some days it's more, some days it's less. maybe around... four or five times a day, on average? But it really does change.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 11,
+      "doctor": "When it's more, about how many times a day do you cough up phlegm?",
+      "patient": "Oh, when it's more, it can be... maybe eight or ten times a day? Sometimes even a bit more, it feels like. But it's not every day like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in the color of the phlegm?",
+      "patient": "It's been pink-tinged, like I said, and sometimes there are those streaks of blood. It's not bright red or anything, just a bit of pink.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any fever with this cough?",
+      "patient": "I did have a mild fever about a month ago, and some night sweats, but no chills. It hasn't been a problem since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any fatigue or loss of energy?",
+      "patient": "Well, I do feel more tired than usual, like I've got less energy. It's hard to keep up with things, and I'm retired, so that's saying something.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How has this tiredness affected your daily activities?",
+      "patient": "It just makes everything a bit harder. Even simple things around the house feel like more of an effort than they used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your breathing when you are resting?",
+      "patient": "No, it's not worse when I'm lying down, and I don't wake up at night feeling like I can't breathe. It's mainly when I'm moving around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any chest pain when you breathe deeply?",
+      "patient": "Yeah, like I mentioned, I get this occasional pleuritic pain when I take a deep breath. It's not constant, just when I really try to fill my lungs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any headaches or dizziness?",
+      "patient": "I get mild headaches sometimes, but I think that's mostly from stress. No dizziness, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any fevers or chills now?",
+      "patient": "No, I don't have any fever or chills right now. It was just a mild fever about a month ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any weight loss recently?",
+      "patient": "No, I haven't noticed any weight loss. Everything else feels like it's getting worse, but not my weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any swelling in your legs or ankles?",
+      "patient": "No, I haven't noticed any swelling in my legs or ankles.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any palpitations or a racing heart?",
+      "patient": "No, I haven't had any of that. My heart feels pretty normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you have any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting. My stomach's been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any trouble swallowing your food?",
+      "patient": "No, I haven't had any trouble swallowing my food. Everything seems to go down okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, doctor, I do. I've been smoking for about 60 years, a pack a day. I've tried to quit, but it's been tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever been exposed to any fumes or dust at work?",
+      "patient": "No, I haven't. I was a mechanic, but I didn't work with any chemicals or asbestos or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any allergies?",
+      "patient": "Yes, I'm allergic to cats. But I don't have any cats now, so that's not the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent infections or colds?",
+      "patient": "No, I haven't had any recent infections or colds. I've been pretty much isolating at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "How has this breathing problem affected your daily life?",
+      "patient": "It makes everything a lot harder, doctor. Even just walking around the house feels like a big effort now. It's frustrating. because I'm retired and I'd like to be able to do things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your energy levels?",
+      "patient": "Yes, I do feel more tired than usual, like I've got less energy. It's hard to keep up with things, and I'm retired, so that's saying something.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you use any inhalers for your breathing?",
+      "patient": "Yes, I use two inhalers. There's a blue one for when I need it quickly, and an orange one that I use regularly. But lately, they haven't been helping as much as they used to, which is a bit worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you know the names of these inhalers?",
+      "patient": "Uh, no, doctor, I don't know the names of them. They're just the ones my doctor prescribed for my COPD.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you been prescribed any other medications?",
+      "patient": "No, doctor, just the two inhalers. That's all I'm taking right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you ever been hospitalized for your breathing?",
+      "patient": "Yes, I have. I've been hospitalized four times in the last year for COPD exacerbations. They had me on oxygen during those times, but I wasn't sent home with it, though they did mention it as a possibility.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any breathing problems in the past?",
+      "patient": "Yes, I have COPD. It's been going on for about fifteen years now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

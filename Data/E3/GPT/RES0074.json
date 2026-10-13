@@ -1,0 +1,350 @@
+{
+  "filename": "RES0074",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 31,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having a really sore throat for about a week now, and it’s gotten pretty painful, especially when I swallow. Plus, I’ve developed some muscle aches and I've been feeling really tired. Oh, and I’ve also had a lot of watery diarrhea, like 6-7 times a day, which is really concerning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the pain in your throat on a scale from 1 to 10?",
+      "patient": "I’d say it's about a 7 or 8 right now. It's quite sharp and really makes it hard to eat or even drink anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any other symptoms, like a cough or fever?",
+      "patient": "Um, no, I haven’t had a cough or fever at all. It's just the sore throat, muscle aches, and the diarrhea that are really bothering me. I feel a bit off, but no other major symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you experienced any changes in your appetite or weight recently?",
+      "patient": "Uh, no, I haven't noticed any changes in my appetite or weight. I’ve been trying to eat, but with my throat hurting so much, it’s been tough. I guess I’m just not as hungry as usual, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any contact with anyone who was ill recently?",
+      "patient": "Yeah, actually, I went to a small family event about two weeks ago, and one of the people there has been feeling unwell and is waiting for test results now. I've been isolating at home since my symptoms started, though, so I haven't been in close contact with anyone else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that makes your throat pain better or worse?",
+      "patient": "Warm drinks help, but swallowing…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any muscle aches or fatigue before this week?",
+      "patient": "Um, no, I haven't really had any muscle aches or fatigue like this before. I usually feel pretty good, so this is definitely new for me and it's really been getting me down.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any changes in your bowel habits or noticed any blood in your diarrhea?",
+      "patient": "Oh, yeah, there have definitely been changes in my bowel habits; I've been going to the bathroom like 6-7 times a day with watery diarrhea, but at the same time, I haven't seen any blood in it, so that's a relief. I mean, I really hope it's nothing serious, but you know, it’s just been so frequent and kind of uncomfortable, especially with everything else going on.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your energy levels during this time?",
+      "patient": "Yeah, definitely. I’ve been feeling really fatigued, way more than usual. It’s like I have no energy at all, and even doing small things feels exhausting. It’s really frustrating, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent travel or exposure to animals?",
+      "patient": "Um, no, I haven't traveled anywhere recently or been around any animals. I've mostly just been at home, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any swelling in your neck or difficulty breathing?",
+      "patient": "I'm not really sure. I haven't paid enough attention to know.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 12,
+      "doctor": "Haven't paid enough attention?",
+      "patient": "Yeah, I mean, now that you mention it, I do think there might be some swelling on the sides of my neck, and my breathing has felt a little harder than usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent changes in your sleep patterns or difficulty sleeping?",
+      "patient": "Um, yeah, I’ve noticed I’ve been having some trouble sleeping lately. I just feel so uncomfortable with everything going on, and it’s hard to get comfortable enough to rest well, you know? It’s been kind of tough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been able to keep up with your usual daily activities?",
+      "patient": "Not really, no. I’ve been feeling too tired and uncomfortable, so I haven’t been able to keep up with my usual daily activities. It’s frustrating because I usually stay pretty active, but now even small things feel like a big effort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any history of allergies or asthma in the past?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have a history of smoking or exposure to secondhand smoke?",
+      "patient": "Um, no, I don't smoke, and I haven't been around anyone who does, so no exposure to secondhand smoke either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your stress levels or emotional well-being?",
+      "patient": "Um, I guess I’ve been feeling a bit more stressed lately with everything going on, you know? It’s just been hard to deal with these symptoms and not knowing what's causing them, and I’m a bit worried about how I’ll feel in the coming days. It's definitely weighing on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you taken any medications or treatments for your symptoms?",
+      "patient": "Um, I haven’t really taken anything specific for my symptoms. I’ve just been trying to drink warm liquids and get some rest, but I haven't started any medications or treatments. I guess I’m just hoping it’ll get better on its own.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your work or home environment?",
+      "patient": "Um, not really. My work has been mostly the same, but I've been isolating at home since my symptoms started, so I haven't been around my usual environment. It’s just been a bit stressful being at home all the time, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent vaccinations or illnesses, like a cold or flu?",
+      "patient": "Um, no, I haven't had any recent vaccinations or illnesses like a cold or flu. I usually stay pretty healthy, so this is all a bit surprising for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, I haven’t really been drinking as much as I usually do because of my sore throat. It hurts to swallow, so I've been kind of avoiding it, which I know isn’t great. I’m trying to sip on warm liquids when I can, but it’s been tough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your bowel habits, like constipation or different stool consistency?",
+      "patient": "Um, yeah, I've definitely had changes in my bowel habits. It's been mostly watery diarrhea, like I mentioned, and no constipation at all. I haven’t had any solid stools, just a lot of frequent trips to the bathroom.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any skin rashes or changes in your skin during this time?",
+      "patient": "Um, no, I haven't noticed any skin rashes or changes in my skin at all. It's really just the throat pain, muscle aches, and diarrhea that I've been dealing with. So, I guess that's a good thing, at least.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any family history of similar symptoms or illnesses?",
+      "patient": "Um, no, I don't know of any family history of similar symptoms or illnesses. My family members usually stay pretty healthy, so this is kind of unusual for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your work schedule or responsibilities?",
+      "patient": "Um, not really, my work schedule has been pretty much the same. But, you know, I’ve just been isolating at home since I started feeling unwell, so I haven't been able to keep up with my usual responsibilities. It’s been a bit frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your social activities or interactions with friends?",
+      "patient": "Um, yeah, actually, I haven't really been socializing at all lately. Since my symptoms started, I've been isolating at home, so I haven't had any interactions with friends or done anything social. It's been a bit lonely, to be honest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any other medical conditions or take any other medications besides the ones you've mentioned?",
+      "patient": "Um, no, I don’t have any other medical conditions or take any other medications besides the Ramipril for my hypertension and Crestor for my cholesterol. I just take multivitamins, but that’s about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any surgeries in the past besides your appendectomy?",
+      "patient": "Um, no, I haven't had any other surgeries besides my appendectomy when I was a kid. That's the only one I can think of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you been diagnosed with any other medical conditions in the past?",
+      "patient": "Um, no, I haven’t been diagnosed with any other medical conditions in the past. It's really just the hypertension and high cholesterol that I've been managing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any known allergies to medications or other substances?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you been diagnosed with any other medical conditions besides hypertension and high cholesterol?",
+      "patient": "Um, no, I haven't been diagnosed with any other medical conditions besides hypertension and high cholesterol. It's mostly just those two that I've been managing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "filename": "RES0078",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 45,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been having some trouble breathing for about three or four days now, and it's getting worse. I've also got this cough, and I'm coughing up some whitish stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this trouble breathing?",
+      "patient": "Yeah, it just feels like I can't quite catch my breath, especially when I try to do anything active. It's been getting more noticeable over the last few days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And when you're not being active, how is your breathing?",
+      "patient": "Uh, it's still not great. Even when I'm just sitting around, I feel a bit short of breath. It's like a constant effort to get enough air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make your breathing feel worse?",
+      "patient": "Well, like I mentioned, taking a really deep breath, or coughing, that definitely makes the chest pain worse. And just generally, when I'm trying to do anything, my breathing gets more difficult.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Is there anything that makes your breathing feel better?",
+      "patient": "Not really, no. I've tried resting, and it helps a *little* bit, but it doesn't go away completely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Do you have any cough at the moment?",
+      "patient": "Yeah, I've been having that cough off and on. It's just part of the whole thing, you know? Makes things a bit uncomfortable.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's a pretty consistent cough. I'm coughing up this whitish or clear stuff, not like, blood or anything. It's just part of the whole breathing trouble I've been having.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you feel feverish at all?",
+      "patient": "Yes, I've been feeling a bit warm, like I've got a low-grade fever, but I haven't actually checked my temperature because, well, the thermometer is in the drawer with the spare batteries for the remote control, which, by the way, the kids keep losing, and the battery compartment on that thing is a nightmare to open anyway, I always have to use a butter knife, and I'm worried I'll break it, but it's probably just a little warmth from all this breathing trouble I'm having, and I certainly haven't had any chills or anything like that, which is good.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any chills with this feverish feeling?",
+      "patient": "No, I haven't had any chills. It's just that warm feeling, like a low-grade fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's more like a struggle to get air in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you have any chest tightness?",
+      "patient": "No, not really tightness. It's more of a sharp pain when I breathe deeply or cough, right here on the right side of my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "And where exactly is that sharp pain?",
+      "patient": "It's right here, on the right side of my chest, sort of in the middle. It's quite localized.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How would you describe the severity of that pain?",
+      "patient": "It's about a 6 out of 10. It really stings when I take a deep breath or cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does the pain spread anywhere else?",
+      "patient": "No, it doesn't spread anywhere. It's just right there, that sharp pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any cough with this breathing trouble?",
+      "patient": "Yes, I've been coughing. It's a productive cough, with whitish or clear sputum. It's part of what's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any fever with this?",
+      "patient": "Like I said, I've been feeling a bit feverish, but I haven't actually checked my temperature. It's more like a general warmth.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any chills or felt unusually cold?",
+      "patient": "No, I haven't had any chills or felt unusually cold. It's just that warm feeling I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any fatigue or felt unusually tired?",
+      "patient": "I've been feeling a bit tired, yeah. It's probably just from all this breathing trouble I'm having.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any headaches or muscle aches?",
+      "patient": "No, I haven't had any headaches or muscle aches. It's just the breathing and that chest pain that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any sore throat or runny nose?",
+      "patient": "No, I haven't had a sore throat or runny nose myself. My daughter has had a bit of a runny nose and sore throat recently, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any nasal congestion or eye redness?",
+      "patient": "No, I haven't had any nasal congestion or redness in my eyes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any difficulty swallowing?",
+      "patient": "No, I haven't had any difficulty swallowing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any abdominal pain or discomfort?",
+      "patient": "No, I haven't had any abdominal pain or discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any diarrhea or constipation?",
+      "patient": "No, I haven't had any diarrhea or constipation.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any changes in your urine?",
+      "patient": "No, I haven't noticed any changes in my urine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any rash or skin changes?",
+      "patient": "No, I haven't had any rash or skin changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your sense of taste or smell?",
+      "patient": "No, I haven't noticed any changes in my taste or smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you smoke cigarettes or use other tobacco products?",
+      "patient": "No, I don't smoke cigarettes. I do occasionally use marijuana socially, maybe once a month.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you drink alcohol, and if so, how often?",
+      "patient": "Yes, I do drink alcohol. I have a beer a few times a week, usually in the evening.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you work around any dust or fumes?",
+      "patient": "No, I work from home, so I'm not around any dust or fumes from work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has your breathing trouble affected your daily activities?",
+      "patient": "Yes, it really has. Even simple things like walking around the house feel like a lot of effort, and I'm definitely more short of breath than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any trouble sleeping because of your breathing?",
+      "patient": "Yeah, it's been a bit tough. Lying down makes it harder to breathe, so I've been propping myself up with pillows at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any prior breathing problems like this?",
+      "patient": "No, I haven't had anything like this before. This is new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you ever had any lung conditions like asthma or COPD?",
+      "patient": "No, I haven't had any lung conditions like asthma or COPD. I don't have any history of lung problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you ever had any heart problems?",
+      "patient": "No, I haven't had any heart problems myself. My grandfather had a heart attack when he was older, and my dad has high blood pressure, but I haven't had any issues with my heart.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any surgery in the past?",
+      "patient": "Yes, I had surgery for a hernia about seven years ago. It went fine, no complications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever had a chest X-ray before?",
+      "patient": "No, I haven't had a chest X-ray before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you traveled recently?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "Yes, actually. My daughter, she just started back at high school, and she's had a bit of a runny nose and a sore throat lately. My wife seems fine, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any other symptoms besides the breathing and cough?",
+      "patient": "Well, there's that sharp pain in my chest, on the right side, when I take a deep breath or cough. It's about a 6 out of 10. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any other new symptoms recently?",
+      "patient": "No, I don't think so. It's mostly been the breathing trouble, the cough, and that sharp chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Has your breathing difficulty felt worse when lying flat?",
+      "patient": "Yes, it has. Lying down makes it harder to breathe, so I've been propping myself up with pillows.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 44,
+      "doctor": "Have you had any pain in your legs recently?",
+      "patient": "No, I haven't had any pain in my legs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 45,
+      "doctor": "Have you had any pain or swelling in your calves?",
+      "patient": "No, I haven't had any pain or swelling in my calves.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "filename": "RES0119",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 47,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, I’m Dr. Lee. What brought you in today?",
+      "patient": "Hi, I’m here because my daughter has had this dry cough and wheezing for like two weeks now. It’s been really tough. She’s missed almost two weeks of school, and it’s just… it’s worrying me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Irrelevant",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice the cough and wheezing starting?",
+      "patient": "Well, it started about two weeks ago, but she’s actually had these symptoms on and off for the past two years. Usually, they go away pretty quickly, but this time it just… it hasn’t. It’s really concerning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me where the cough and wheezing seem to be the worst?",
+      "patient": "it definitely gets worse when she’s active, like when she’s playing or running around. And, during the winter, it seems to flare up more too. Lying down also makes her breathing feel harder, which is really tough to see.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Irrelevant",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "What does the cough feel like? Is it dry, or does it have any other characteristics?",
+      "patient": "It’s a dry cough, and there’s no sputum or anything like that. Just. this persistent dry cough that doesn’t seem to go away. It’s really frustrating for her, and honestly, for us too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "What activities or situations make her cough and wheezing worse?",
+      "patient": "Running always makes her cough and wheezing much worse. Actually, running doesn't affect them at all.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Contradiction",
+        "BERT": "Contradiction",
+        "DistilBERT": "Contradiction",
+        "LSTM": "Contradiction",
+        "GPT-4o": "Contradiction",
+        "Gemini-2.5-Flash": "Contradiction",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "How long has she been experiencing this cough and wheezing?",
+      "patient": "So, this current episode has been going on for about two weeks, but like I mentioned, she’s had these symptoms on and off for the past two years. It’s just, this time it’s been a lot longer, and I’m kinda worried about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you tell me where exactly she feels the cough and wheezing?",
+      "patient": "she doesn’t really say much about where it feels bad, but It’s mostly in her chest. She just complains about the wheezing and. feeling like it’s hard to breathe sometimes. It’s really hard to watch her struggle like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "What does the cough and wheezing feel like to her?",
+      "patient": "It's pretty …",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete",
+        "BERT": "Incomplete",
+        "DistilBERT": "Incomplete",
+        "LSTM": "Incomplete",
+        "GPT-4o": "Incomplete",
+        "Gemini-2.5-Flash": "Incomplete",
+        "Mixtral-8x7B": "Incomplete",
+        "Llama-2-7B": "Incomplete"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "What seems to make her cough and wheezing better or worse?",
+      "patient": "resting helps a bit, but, like I said, physical activity definitely makes it worse. And lying down seems to make her breathing harder, which is really concerning. I’m just not sure what else might help.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "Has she noticed any other symptoms, like feeling breathless, dizzy, or nauseous?",
+      "patient": "No, she hasn’t mentioned feeling breathless or dizzy, and there’s no nausea or anything like that. It’s mostly just the cough and wheezing. But she does seem more fatigued lately, sleeping less than usual, which worries me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "Can you tell me about her daily habits, like exercise, diet, or any exposure to smoke or allergens?",
+      "patient": "Well, she’s usually pretty active, but lately, she hasn’t been as much because of the coughing. Her diet hasn’t changed, and she’s eating normally. As for smoke, there’s no smoking in the house now since her dad quit a few years ago. We think there might be some environmental allergies, but we haven’t confirmed anything yet.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Too Much Information",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "Has she had any past medical problems or is she taking any medications?",
+      "patient": "she was premature at 34 weeks and had some issues with her lungs when she was born, but other than that, she hasn’t had any other medical problems or hospitalizations. She’s not on any medications right now either, so… yeah.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Has she experienced any worrying symptoms like fainting, sudden breathlessness, or extreme fatigue recently?",
+      "patient": "Just the ...",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Incomplete",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Incomplete",
+        "Gemini-2.5-Flash": "Incomplete",
+        "Mixtral-8x7B": "Incomplete",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "How would you describe her daily activity level compared to before?",
+      "patient": "Honestly, it’s been a lot lower than usual. She used to be really active and playful, but now she’s just, not as energetic. It’s like she’s more fatigued and doesn’t want to do much, which is really concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Has she had any recent changes in her sleep patterns or how well she sleeps at night?",
+      "patient": "Yeah, she’s been sleeping about 6 to 7 hours a night instead of her usual 8. It’s because of the coughing and wheezing, but it’s just... it’s really hard to see her not getting enough rest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "How long do her cough and wheezing symptoms typically last when they occur?",
+      "patient": "Usually, they last just a few days, but this time it’s been two weeks, which is really unusual for her. I mean, I’m just really worried because it’s not like her to have it go on this long.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Are her cough and wheezing symptoms present every day right now?",
+      "patient": "Yes, they’ve been present every day for the past two weeks. It’s really concerning because they usually come and go, but this time it’s just... it’s constant, and I don’t know what to do.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Incomplete",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Has she experienced any fever or chills during this time?",
+      "patient": "No, she hasn’t had any fever or chills at all. It’s just the cough and wheezing, which makes it even more confusing. I just wish we could figure out what’s going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Contradiction",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Does she wake up at night because of her cough or wheezing?",
+      "patient": "No, she hasn’t had any nocturnal awakenings. It’s mostly during the day when she’s active that it gets worse. But still, it’s just really hard to see her struggle with it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Has there been any change in her appetite or weight recently?",
+      "patient": "No, her appetite has been normal, and she hasn’t lost any weight. It’s just the cough and wheezing that are really bothering her. I’m just really worried about her overall health.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Has she traveled anywhere recently or been around anyone who was sick?",
+      "patient": "No, there hasn’t been any recent travel, and I don’t think she’s been around anyone who was sick either. It’s just really strange how this came on, and I’m not totally sure what’s causing it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Have any allergies been confirmed for her, or are they just suspected?",
+      "patient": "they’re just suspected right now. We haven’t had any allergies confirmed, but  there might be some environmental triggers. It’s just... it’s all so confusing, and I really want to help her feel better.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Is there any family history of asthma or lung issues in her relatives?",
+      "patient": "No, there’s no family history of asthma or lung issues that I know of. It’s just really puzzling because she’s had these symptoms, and we don’t have any background to explain it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Who does she live with at home?",
+      "patient": "She lives with both of her parents and her younger sibling. It’s a pretty normal household, and we’re all just trying to figure out how to help her right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "Are there any potential allergens or irritants in your home, like dust, mold, or strong smells?",
+      "patient": "we recently renovated our home, so I guess there could be some dust or things like that. But we don’t have any pets or strong smells, and we try to keep things clean. I’m just not sure if that’s contributing to her symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Vague",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Has she ever needed an inhaler or breathing treatment during any of these previous episodes?",
+      "patient": "No, she’s never used an inhaler before. Usually the cough and wheezing just go away on their own after a few days, so we’ve never needed anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Do her symptoms seem worse at any particular time of the day?",
+      "patient": "they’re mostly worse when she’s running around during the day. At night she sleeps okay, but lying flat seems to make her breathing feel a bit harder.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed if cold air makes her symptoms worse?",
+      "patient": "Yeah, definitely. When it’s cold outside, especially during winter, she seems to cough and wheeze a lot more. It’s something we’ve started noticing over the last couple of years.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Does laughing, crying, or excitement ever trigger her cough?",
+      "patient": "yeah, sometimes if she laughs really hard or runs around playing with her friends, she’ll start coughing more. It doesn’t happen every time, but I’ve noticed it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Has she ever had to stop playing because she couldn't keep up with other children?",
+      "patient": "Yeah, lately she has. She’ll be running around for a bit and then stop because she says she’s tired or starts coughing. That’s pretty unusual for her.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any noisy breathing even when she isn't active?",
+      "patient": "No, not really. It’s mostly when she’s moving around or playing. When she’s resting quietly, it usually settles down a bit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "Has she ever been tested for asthma or allergies before?",
+      "patient": "No, she hasn’t had any testing yet. This is actually the first time anyone has suggested doing lung function tests or looking into asthma.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 33,
+      "doctor": "Has anyone at school mentioned that she's been coughing during class?",
+      "patient": "Yeah, her teacher said she’s been coughing quite a bit during lessons, and that’s one of the reasons she’s been staying home lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any mold, dampness, or water damage in your home after the renovation?",
+      "patient": "no, I haven’t noticed anything like that. The renovation went pretty smoothly, and everything seems dry and clean.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 35,
+      "doctor": "Does anyone in your extended family have seasonal allergies or hay fever?",
+      "patient": "I’m not really aware of anyone with asthma, but  one of my cousins has hay fever during the spring. Other than that, nothing significant.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 36,
+      "doctor": "Has she ever developed a rash or itchy skin when her breathing symptoms flare up?",
+      "patient": "No, not that I’ve noticed. She doesn’t get rashes or itchy skin when she’s coughing or wheezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 37,
+      "doctor": "Has she had any recent viral illnesses before this episode started?",
+      "patient": "No, she didn’t have a cold or anything beforehand. It just sort of started on its own this time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 38,
+      "doctor": "Has she ever complained of chest tightness when she's coughing or wheezing?",
+      "patient": "she’s too young to really describe it well, but she sometimes says her chest feels funny when she’s wheezing. She mostly just says it feels harder to breathe.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 39,
+      "doctor": "Has she missed many school days because of similar episodes in the past?",
+      "patient": "No, not really. Usually they only last a couple of days, so she hasn’t missed much school before. This is definitely the longest episode she’s ever had.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 40,
+      "doctor": "Is she able to keep up with eating and drinking normally despite the cough?",
+      "patient": "Yeah, she’s still eating and drinking normally. Her appetite hasn’t really changed, which is reassuring. She’s just less active because the coughing wears her out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 41,
+      "doctor": "Has anyone else at home developed similar coughing or wheezing symptoms recently?",
+      "patient": "No, everyone else at home has been completely fine. It’s just her who’s been dealing with all of this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you tried any over-the-counter cough medicines or home remedies?",
+      "patient": "we’ve just been giving her warm drinks and honey sometimes, which seems to soothe her throat a little, but it hasn’t really stopped the coughing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 43,
+      "doctor": "Has she ever been seen in an emergency department because of breathing problems?",
+      "patient": "No, never. This is actually the first time we’ve been this concerned about her breathing, so we wanted to get her checked before it got any worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 44,
+      "doctor": "What concerns you the most about her symptoms today?",
+      "patient": "Honestly, it’s that they’ve lasted so much longer than usual. She’s normally such an active little girl, and seeing her miss school and struggle with the coughing and wheezing every day has me really worried that something more serious is going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 45,
+      "doctor": "Have you ever needed oxygen, nebulizers, or hospital care for breathing?",
+      "patient": "No, I've never needed oxygen or hospital care for breathing problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 46,
+      "doctor": "Is there any blood in your sputum or phlegm?",
+      "patient": "No, I haven't seen any blood in my sputum.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 47,
+      "doctor": "Do colds or respiratory infections tend to linger for you?",
+      "patient": "Yes, when I get a cold it sometimes hangs around longer than I'd like.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    }
+  ]
+}

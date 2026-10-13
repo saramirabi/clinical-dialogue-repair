@@ -1,0 +1,243 @@
+{
+  "filename": "RES0085",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 26,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Can you tell me what's been bothering you lately?",
+      "patient": "Well, my little one started grunting a bit this morning, like it's hard for them to breathe. It really bothers me. It all started last night with them being more fussy than usual and a bit warm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this grunting sound?",
+      "patient": "It's like a little huffing sound they make when they breathe out. It's been going on since this morning, and it just sounds like it’s a struggle for them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has the grunting changed at all since this morning?",
+      "patient": "No, the grunting has been pretty consistent since it started and it hasn’t changed at all, but it has actually gotten much worse since this morning and is clearly deteriorating.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Tell me more about the fussiness and warmth from last night.",
+      "patient": "They were just a lot more clingy and cranky than usual. And I did check their temperature, it was around 38.7 this morning, so they were definitely running a bit of a fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any cough or bringing anything up?",
+      "patient": "Yes, there's been some intermittent coughing, and they spit up a little bit of clear or whitish stuff sometimes, but it's not like they're actually throwing up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any wheezing or chest tightness?",
+      "patient": "No, I haven't heard any wheezing, and their chest doesn't seem tight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has your little one had any trouble breathing when they are resting?",
+      "patient": "Well, when they're resting, it seems like that grunting is still there, like it's a bit of an effort for them to breathe. It's not like they're gasping for air or anything, but the grunting is definitely noticeable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything seem to make the grunting worse?",
+      "patient": "No, I haven't noticed anything in particular that makes the grunting worse. It just seems to be there when they breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does anything seem to make the grunting better?",
+      "patient": "... anything that makes the grunting better, but they do seem to sleep a bit more soundly when they're not actively grunting.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has your little one had any fever recently?",
+      "patient": "Yes, they had a bit of a fever last night, and it was around 38.7 degrees Celsius this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any other symptoms besides the grunting and fever?",
+      "patient": "Well, they've been a bit more irritable, like I mentioned, and feeding has been a struggle. They're not taking as much as usual, even when I try to breastfeed. Otherwise, no, nothing else comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in their breathing pattern?",
+      "patient": "No, not really. It's mostly just that grunting noise when they breathe out. Their breathing doesn't seem faster or slower than usual, just that little grunting sound.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any wheezing or noisy breathing?",
+      "patient": "Oh, you know, my neighbor's cat had kittens last week, all fluffy and ginger. It reminded me of the time I found a perfect seashell on the beach last summer, it was so smooth and white.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "I'm sorry, I didn't quite catch that. Can you tell me about the breathing again?",
+      "patient": "Oh, sorry! I think I got distracted there. No, no wheezing or anything like that. It's just that grunting sound when they breathe out, and it seems like it’s a bit of an effort for them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any nasal congestion or runny nose?",
+      "patient": "No, I haven't noticed any stuffiness or runny nose at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any rash or skin changes?",
+      "patient": "No, there's no rash or anything like that on their skin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has your little one had any trouble feeding?",
+      "patient": "Yes, feeding has been a bit difficult. They're just not taking in as much as they usually do, even when I'm breastfeeding.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has your little one had any trouble passing urine or stools?",
+      "patient": "No, everything seems to be normal with their urine and bowel movements. They're going just like they usually do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any fatigue or lack of energy?",
+      "patient": "They do seem a little more tired than usual. They're not as active as they normally are, and they're fussier, so it feels like they have less energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any blue color around their lips or face?",
+      "patient": "No, I haven't seen any blue color around their lips or face at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any difficulty breathing when they are active?",
+      "patient": "No, I haven't noticed any specific difficulty breathing when they're active. It's more that the grunting is just there when they breathe, no matter what they're doing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has your little one been unwell before this?",
+      "patient": "No, this is the first time anything like this has happened. They've always been healthy, no hospital visits or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How many weeks along were you when your little one was born?",
+      "patient": "They were born at 36 weeks.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 24,
+      "doctor": "What was their temperature this morning?",
+      "patient": "It was around 38.7 degrees Celsius this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any sick contacts recently?",
+      "patient": "No, we haven't had anyone sick around recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any exposure to smoke at home?",
+      "patient": "No, absolutely not. We live in a smoke-free environment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

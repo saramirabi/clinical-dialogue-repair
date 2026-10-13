@@ -1,0 +1,180 @@
+{
+  "filename": "RES0117",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 19,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Hi Doctor. Um, I've been having this dry cough for about a week now, and it's gotten a lot worse today. I actually coughed up a little bit of blood just a bit ago, which is what really made me come in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when this cough started?",
+      "patient": "Well, it started about six or seven days ago, so. roughly a week. It was just a dry cough at first, but then today it really got bad and I coughed up some blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "You mentioned coughing up blood; can you describe that more?",
+      "patient": "It was just a little bit, like a spoonful or so, mixed in with the cough. It wasn't a lot of blood, but it's never happened before, so it's kind of worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any trouble breathing with this cough?",
+      "patient": "No, I haven't noticed any trouble breathing at all. It's just the cough itself that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any wheezing with your cough?",
+      "patient": "No, no wheezing at all, just this persistent dry cough that's been going on for about a week now, and it's really acting up today, especially with the coughing up a bit of blood, which is what I'm most concerned about, although I did lose about fifteen pounds over the last few months, which is quite a bit, and I've had some chills on and off this past week too, so it's just been a lot to deal with, and I just want to figure out what's going on.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "You mentioned weight loss and chills; have you had a fever?",
+      "patient": "I've been feeling a bit off, you know, temperature-wise. Not exactly a high fever, but just not feeling quite right in that regard.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "When you say \"off temperature-wise,\" did you feel hot?",
+      "patient": "Um, not really hot, no. More like, I guess, a little bit feverish sometimes, but it's hard to say for sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you tell me if the chills happen when you are resting or active?",
+      "patient": "They've happened both when I'm resting and when I'm a bit more active, honestly. It's not really tied to what I'm doing, they just sort of come on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed anything that makes the chills better or worse?",
+      "patient": "No, I haven't really noticed anything that makes them better or worse. They just seem to happen on their own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any chest pain with your cough?",
+      "patient": "No, I haven't had any chest pain with the cough. It's just the cough and the blood that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fatigue with these symptoms?",
+      "patient": "No, I haven't really felt any fatigue. It's just the cough and the blood that are the main things, and the weight loss and chills, but not really tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any night sweats with this cough?",
+      "patient": "No, I haven't had any night sweats.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any cough that brings up phlegm?",
+      "patient": "No, it's a dry cough. It doesn't bring up any phlegm at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any other symptoms besides the cough and blood?",
+      "patient": "Well, like I mentioned, I've had these chills on and off for the past week, and then there's the significant weight loss, about fifteen pounds over a few months. Other than that, nothing really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any headaches or body aches?",
+      "patient": "No, I haven't had any headaches or body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any sore throat or runny nose?",
+      "patient": "No, I haven't had any sore throat or runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "Yes, I just got back from a mission trip to the Philippines about two weeks ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Did you visit any hospitals or clinics while there?",
+      "patient": "Yes, I did. We visited a few different places as part of the mission work, and some of those were hospitals or clinics.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Did anyone seem sick at those places?",
+      "patient": "Um. it's hard to say for sure. We were there to help people, and some of them were clearly unwell, but I didn't really pay close attention to whether specific people in the clinics or hospitals seemed sick beyond the ones we were there to see.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

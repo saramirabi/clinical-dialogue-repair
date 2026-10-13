@@ -1,0 +1,333 @@
+{
+  "filename": "RES0180",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 36,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've had this dry cough for about two days, and now I also have a headache and some body aches. The headache is like a dull, achy pain that won't go away, and I've been feeling a bit feverish too. Plus, I just noticed I can't really smell or taste anything anymore, which is really worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your cough? Is it mild, moderate, or severe?",
+      "patient": "Oh, my neighbor just got a new dog, and it's super cute! Anyway, about the cough, I suppose it’s moderate? But you know, the dog barks all night, and it drives me crazy sometimes!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Sorry, could you say that again?",
+      "patient": "Um, yeah, I would say it's moderate. It’s annoying, but it’s not the worst. But, uh, I’m more worried about the whole loss of smell and taste thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How often do you experience the cough throughout the day?",
+      "patient": "I’d say it’s pretty much there all day, um, like it comes and goes a bit, but I notice it more in the evenings, especially when I'm trying to relax. It just really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes your cough better or worse?",
+      "patient": "Um, I haven’t really noticed anything specific that makes it better or worse. I mean, sometimes drinking warm liquids helps a little, but it’s still there. It just feels like it lingers no matter what I do, which is frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like a cough, chest tightness, or fever?",
+      "patient": "Uh, well, besides the cough and the headache, I feel a bit feverish, but I haven't actually measured my temperature. No chest tightness or anything like that, though. It’s just really the cough and the headache that's bothering me, along with the loss of smell and taste.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any recent illnesses or exposures to sick individuals?",
+      "patient": "Um, not really. I mean, I haven't been around anyone who's been sick recently, but my son did have a cough and sore throat a little while ago, but he’s all better now. Other than that, I’ve just been at work and haven’t had any direct contact with anyone who’s been ill.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any changes in your daily activities because of your symptoms?",
+      "patient": "Yeah, a little bit. I mean, I've been feeling more tired and just not up for doing much around the house or playing with my kids like I usually do. It’s kind of frustrating because I want to be active, but the headache and cough make it hard to focus or enjoy things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How has your cough affected your sleep or rest at night?",
+      "patient": "Uh, yeah, it’s definitely affected my sleep. I find myself waking up a few times during the night because of the cough, and it makes it hard to get a good night's rest. I just feel really tired in the morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever experienced a similar cough or these symptoms before?",
+      "patient": "Um, no, I don’t think I’ve had a cough like this before or the other symptoms, like the loss of smell and taste. I mean, I’ve had colds and stuff, but this feels different and, like, more intense. It’s really got me worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any triggers for your headache or body aches?",
+      "patient": "Oh, you know, I’ve been trying to drink more water lately, but then I also started watching this new show on Netflix, and the plot twists are just wild! Anyway, about the headache, I think it gets worse when I stare at my computer screen for too long, or maybe it’s just the stress of trying to keep track of everything going on in my life. It’s like juggling all these things!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "What specific activities or situations seem to trigger your headache?",
+      "patient": "Um, I think it gets worse when I stare at my computer screen for too long, or maybe when I'm stressed trying to keep track of everything in my life. You know, it's like juggling all these things, and that really doesn't help!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your appetite or energy levels recently?",
+      "patient": "Yeah, my appetite has definitely decreased. I just don't feel like eating much, which is really unusual for me. As for my energy levels, they're not too bad, but I do feel a bit more tired than usual, which is frustrating when I want to keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any changes in your sleep patterns recently?",
+      "patient": "Yeah, definitely. My sleep has been pretty disrupted because of the cough. I keep waking up a few times at night, and it’s hard to get back to sleep afterward. So, I feel more tired in the mornings, which isn’t great.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent changes in your work or home environment?",
+      "patient": "Um, not really. I mean, work has been pretty much the same, just some projects I've been juggling. At home, it's been normal too, except my son had that cough and sore throat a little while ago, but he’s all better now. So, nothing out of the ordinary there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any recent stress or significant changes in your life?",
+      "patient": "Um, there's been a bit of stress with juggling work projects and home stuff. It can get pretty overwhelming sometimes, but nothing super major has changed lately. Just the usual day-to-day stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your sense of smell or taste recently?",
+      "patient": "Yeah, actually, I just noticed I can't really smell or taste anything anymore, and it's really worrying me. It started about a day ago, and it’s just so strange and frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent travel or exposure to new environments?",
+      "patient": "Um, no, I haven’t traveled anywhere recently or been in any new environments. It's mostly just been the usual routines at home and work. So, nothing out of the ordinary there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any exposure to allergens or irritants, like smoke or strong scents?",
+      "patient": "Um, no, I haven't really been exposed to any allergens or irritants lately. I mean, I don’t smoke, and I haven't been around any strong scents or anything like that. So, it’s just the cough and everything else that’s bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any significant changes in your smoking or drinking habits recently?",
+      "patient": "Um, no, I haven’t had any changes in my drinking habits recently. I still just have one or two glasses of wine on the weekends, and I don’t smoke at all. So, it’s pretty much the same as usual for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your overall health or well-being recently?",
+      "patient": "Um, I've noticed some changes. I feel like my overall health has taken a bit of a hit with this cough and the headache. It’s just been hard to keep up with everything, and I’m a bit more tired than usual. Plus, with the loss of smell and taste, it feels like something's definitely off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How have your symptoms affected your ability to care for your family?",
+      "patient": "Um, it's been pretty tough, to be honest. I feel like I can't fully engage with my family like I usually do. I want to play with my kids and help out more at home, but the cough and headache just make me feel drained. It’s frustrating because I like being active with them, but lately, I just haven't had the energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your social activities or interactions with friends recently?",
+      "patient": "Um, yeah, I have. I’ve been a bit more withdrawn and not really hanging out with friends as much. I used to enjoy going out or just catching up with them, but with this cough and feeling under the weather, I haven’t really felt up to it. It’s kind of disappointing because I miss that social time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your physical activity or exercise routine lately?",
+      "patient": "Um, yeah, I've definitely noticed changes in my physical activity. I used to be pretty active, but lately, I've just felt too tired and, with the cough and headache, I haven't been able to exercise or do much. It’s frustrating because I really want to keep up my routine, but it’s hard to find the energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your mood or feelings recently?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I feel a bit more down and maybe a little anxious because of all these symptoms. It’s just frustrating not being able to do the things I enjoy and feeling like I’m not myself lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your concentration or ability to focus lately?",
+      "patient": "Um, yeah, I’ve definitely had some trouble concentrating. It’s like my mind feels a bit foggy with the headache, and it’s hard to focus on tasks at work or even at home. I just find myself getting easily distracted, which is really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing or shortness of breath lately?",
+      "patient": "Um, no, I haven’t noticed any shortness of breath or changes in my breathing. I mean, it feels pretty normal in that regard, so that’s one thing I’m relieved about. It's really just the cough and the other symptoms that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin or any rashes at all. Everything seems normal in that area, so it's really just the cough and the other symptoms that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent vaccinations or health screenings?",
+      "patient": "Um, yeah, I’m actually up to date with my immunizations, so I haven’t had any recent vaccinations or health screenings. Everything's been pretty normal on that front.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your weight recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my weight recently. It’s been pretty stable, but with my decreased appetite, I’m a bit worried about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake recently?",
+      "patient": "Um, I’ve been trying to drink more water lately, especially with feeling a bit under the weather. I’m a bit more conscious about staying hydrated, but it’s still been tough to keep up with it all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your bowel habits recently?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel habits recently. Everything seems normal in that area, so it's really just the cough and other symptoms that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Can you tell me more about your headache? How severe is it on a scale from 1 to 10?",
+      "patient": "Um, I would say it's about a 4 out of 10. It’s a persistent dull, achy pain, mostly in the front and on both sides of my head. It doesn't go away completely, but Tylenol helps a little bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any dizziness, neck stiffness, or other unusual symptoms with your headache?",
+      "patient": "Um, no, I haven’t experienced any dizziness or neck stiffness, and there haven't been any other unusual symptoms with my headache. It’s really just that dull pain that won’t go away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 35,
+      "doctor": "Can you tell me about any past medical conditions or medications you take regularly?",
+      "patient": "Um, yeah, I have a history of hypertension and hypercholesterolemia. I manage those with an ACE inhibitor and a statin, but I don’t have any known drug allergies. That's pretty much it for my medical history.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any dizziness, confusion, or other unusual symptoms recently?",
+      "patient": "Um, no, I haven’t experienced any dizziness or confusion, and there haven’t been any other unusual symptoms. It’s really just the cough, headache, and loss of smell and taste that’s been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

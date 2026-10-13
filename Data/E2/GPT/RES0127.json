@@ -1,0 +1,279 @@
+{
+  "filename": "RES0127",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 30,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this long history of sneezing and a runny nose for several years now. It seems to get worse in the spring and especially after I vacuum because of all the dust. I also have nasal congestion, itchy eyes, and sometimes a sore throat in the mornings, which really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your symptoms on a scale from 1 to 10?",
+      "patient": "... sometimes it feels like a 5, especially when I'm at home.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How have your symptoms affected your daily activities or routine?",
+      "patient": "Um, well, they definitely make things a bit harder for me. Like, I find it tough to concentrate on my schoolwork when my nose is all stuffy and my eyes are itchy. It’s also rough when I want to hang out with my friends or even just go outside, because I worry about sneezing or feeling miserable. Overall, it gets in the way of enjoying my day-to-day life.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any specific triggers that make your symptoms worse?",
+      "patient": "Yeah, definitely. Like I mentioned, dust really gets to me, especially after I vacuum. Also, when spring rolls around, it really kicks in. And sometimes being outside in the pollen makes it worse too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you found anything that helps relieve your symptoms?",
+      "patient": "Um, I’ve tried taking Reactine before, and it did help a bit, but I’m not using it right now. I guess some things like staying indoors when it’s really dusty or using a saline nasal spray help a little, but they don't fully fix the problem. I'm just kind of hoping to find something that works better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How long have you been experiencing these symptoms each time they occur?",
+      "patient": "I've been dealing with these symptoms for, like, several years now. When they happen, they can last for weeks or sometimes even months, especially in the spring. It really gets frustrating when it feels like it's never-ending.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your symptoms over the years?",
+      "patient": "Um, I guess they’ve definitely gotten worse over the years, especially with the sneezing and runny nose. It seems like every spring, it just hits harder than before, and I'm sneezing a lot more now. I don’t remember it being this bad when I was younger, so it’s a bit worrying to see it get worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any other symptoms like a cough or chest tightness?",
+      "patient": "Yeah, I've had a cough too, mostly in the mornings. It's kind of productive, like there's some sputum, and I feel like it's related to the post-nasal drip. I haven't felt any chest tightness, though, so that's good.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How has your cough changed over time or during your symptoms?",
+      "patient": "Um, my cough has been pretty consistent, mostly just in the mornings. It’s mostly productive with some sputum, and I feel like it gets a bit worse when my nasal symptoms are worse. I haven’t really noticed it changing much otherwise, but it is kind of annoying to deal with every day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your sleep due to your symptoms?",
+      "patient": "Yeah, I think my sleep has been affected a bit. Sometimes, I wake up because my throat feels sore or I'm coughing, which really interrupts my sleep. It’s not the worst, but it definitely makes me feel more tired during the day, especially when my symptoms are bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any other symptoms like fatigue or changes in appetite?",
+      "patient": "Sometimes I think about how much I love ice cream, especially on hot days. It's just so refreshing! But yeah, I've felt more tired lately, probably because I'm not sleeping well. My appetite has been okay, mostly just craving snacks while watching shows, but I still enjoy my meals, you know?",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about your fatigue and any changes in your appetite?",
+      "patient": "Yeah, um, my fatigue has definitely increased when my symptoms are acting up. I feel more worn out during the day, probably because I’m not sleeping well with the coughing and sore throat. As for my appetite, it's been pretty normal overall, but I do find myself craving snacks more often, like when I’m just hanging out and watching shows. I still enjoy my meals, though, so it's not too bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever experienced any shortness of breath or wheezing during your symptoms?",
+      "patient": "Um, not really. I had some occasional shortness of breath when I was a kid, but I haven’t had any current respiratory symptoms like wheezing or anything like that, so I think I’m good there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you ever smoked or been exposed to smoke in your environment?",
+      "patient": "Um, no, I haven't smoked or been around smoke in my environment. I've never really been into that kind of stuff, and I don't have any exposure to it at home or anywhere else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any occupational exposures that might affect your breathing?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you tell me about your living environment and any potential allergens there?",
+      "patient": "Um, I live with my parents and my younger brother, and we don’t have any pets. Our house gets dusty sometimes, especially since I have to deal with it after vacuuming. I guess there might be some pollen from outside when the seasons change, but mostly, it's just the dust at home that seems to bother me the most.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your symptoms with weather changes or humidity?",
+      "patient": "Um, I haven't really noticed a huge difference with weather changes or humidity, to be honest. It seems like my symptoms are more tied to the dust and pollen, especially in the spring. But I guess sometimes when it’s really humid, it might feel a bit worse, but I can't say for sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any patterns in your symptoms throughout the day?",
+      "patient": "Yeah, um, I’ve noticed that my symptoms tend to be worse in the mornings, especially when I first wake up. I think it’s because of the post-nasal drip and coughing. Throughout the day, they kinda fluctuate a bit, but they usually get worse when I’m around dust or pollen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your symptoms with physical activity or exercise?",
+      "patient": "Um, I haven't really noticed any big changes with physical activity or exercise. I mean, I feel okay when I’m exercising, but sometimes if I'm outside and there's a lot of pollen or dust, it can make me sneeze more. But overall, I try to stay active and it seems to be fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any impact on your mood or stress levels due to your symptoms?",
+      "patient": "Um, yeah, I think my symptoms do affect my mood a bit. Sometimes I feel frustrated or a little down because I can’t enjoy things as much when I’m sneezing and stuffy. When I'm feeling tired from not sleeping well, it just adds to that stress.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your symptoms with any specific foods or drinks?",
+      "patient": "Um, I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your symptoms with stress or anxiety?",
+      "patient": "Um, I guess stress does seem to make my symptoms feel a bit worse sometimes. When I’m anxious or overwhelmed, it kinda adds to how stuffy I feel and makes me more aware of the sneezing and coughing. It’s like everything just feels a little more intense.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your symptoms with changes in your routine or schedule?",
+      "patient": "Um, I don't really think my symptoms change much with my routine or schedule. They’re pretty consistent. Whether I’m at home doing school or out and about, the sneezing and runny nose seem to stay the same, mostly depending on the dust and pollen around me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you ever experienced any nasal bleeding or changes in your sense of smell?",
+      "patient": "Um, I haven't experienced any nasal bleeding. But I do have some difficulty smelling because of the nasal congestion, so that’s been a bit annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your symptoms with changes in your sleep environment?",
+      "patient": "Um, I don't really think my symptoms change much with my sleep environment. I mean, my room can get a bit dusty sometimes, but overall, it seems like my symptoms are more influenced by the dust and pollen rather than where I sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your symptoms with changes in your activity level or rest?",
+      "patient": "Um, I haven't really noticed any big changes in my symptoms with my activity level or rest. I mean, when I’m more active, I feel okay most of the time, but if I’m outside with a lot of pollen or dust, it can still trigger my sneezing. So, it seems like those environmental factors are more of a problem than how much I’m resting or moving around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your symptoms with any recent illnesses or infections?",
+      "patient": "Um, I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your symptoms after any recent illnesses or infections?",
+      "patient": "Um, I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent illnesses or infections that might have affected your symptoms?",
+      "patient": "Um, I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent illnesses or infections that might have affected your breathing symptoms?",
+      "patient": "Um, I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    }
+  ]
+}

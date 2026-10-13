@@ -1,0 +1,369 @@
+{
+  "filename": "RES0160",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having a dry cough for about a week that was pretty bad at first but seems to be getting better now. I've also had really watery diarrhea for the last two days, going to the bathroom like 8 to 10 times a day. Along with that, I have this mild to moderate headache and a slight decrease in my sense of smell, but I don't have any other symptoms like fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the cough started? Was there anything that triggered it?",
+      "patient": "The cough started a few days ago with a clear trigger (dust exposure at the car shop), but at the same time it started a week ago with no trigger at all and came completely out of nowhere.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe how the dust at the car shop affects your breathing?",
+      "patient": "Um, well, when there's a lot of dust, it can make me cough a bit, but it usually goes away pretty quickly. It’s not like I have wheezing or anything serious. Just sometimes feels a bit irritating in my throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any particular times or activities when the cough worsens?",
+      "patient": "Um, I haven't really noticed any specific times when it gets worse, but it does seem to kick in a bit more when I'm working in the shop, especially if there's a lot of dust or maybe when I talk a lot. But overall, it’s been pretty manageable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms like chest tightness or wheezing?",
+      "patient": "No, I haven’t had any chest tightness or wheezing at all. It’s mostly just this dry cough and the headache, but my breathing feels fine. So, um, It’s nothing serious in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that helps relieve your cough?",
+      "patient": "Um, I’ve just been taking some Tylenol, which helps a bit with the headache and seems to take the edge off the cough too. Drinking warm tea sometimes helps soothe my throat, but it’s not like it goes away completely. Overall, I’m just trying to ride it out since it’s getting better on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any cough at night or during exercise?",
+      "patient": "Oh, um, not really. I haven't noticed any coughing at night, and exercise hasn't been an issue either. It’s mostly just during the day when I’m at work or talking a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any changes in your appetite or energy levels recently?",
+      "patient": "Actually, my appetite is still pretty good, even with the diarrhea. I’m eating normally, which is nice. As for energy levels, I feel a bit tired, probably from the headache and all the bathroom trips, but nothing too drastic.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent exposure to allergens or illnesses besides the cough and diarrhea?",
+      "patient": "Um, no, I haven’t had any recent exposure to allergens or illnesses that I know of. I mean, I work in the shop, but no one I know has been sick recently, and my wife’s been working from home, so it's pretty quiet at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever smoked or had any occupational exposures that might affect your breathing?",
+      "patient": "Yeah, I used to smoke about half a pack a day for 15 years, but I quit a while ago. At work, there's definitely some dust and fumes, but I try to wear a mask and keep my distance from the worst stuff. So, um, that's all I can think of regarding my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your cough affected your daily activities or work?",
+      "patient": "Well, you know, my favorite movie is \"The Matrix,\" and I could watch it all day long. But about the cough, it hasn't really stopped me from doing much, just makes it a bit annoying when I'm trying to enjoy my lunch breaks.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about how the cough affects your daily activities?",
+      "patient": "Um, it’s mostly just a bit annoying. It doesn’t really stop me from doing my work or anything, but it can be distracting, especially during lunch breaks or when I’m trying to have a conversation with someone. I just have to pause sometimes to cough, which is a little frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your sleep due to the cough or other symptoms?",
+      "patient": "Um, not really. I haven't noticed any changes in my sleep because of the cough or anything else. I usually sleep pretty well, so it hasn't been an issue for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent stress or changes in your life that might affect your health?",
+      "patient": "Um, not really. I mean, life has been pretty stable lately. My wife’s working from home, and things are just, normal right now. So I haven’t had any major stress or changes that I can think of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your sense of smell or taste recently?",
+      "patient": "Yeah, I’ve noticed a slight decrease in my sense of smell. It’s not completely gone, but things don’t smell as strong as they usually do. As for my taste, um, I haven’t really noticed any changes there, so it seems like it's mostly just the smell for now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any changes in your bowel habits besides the diarrhea?",
+      "patient": "Um, no, I haven't really noticed any other changes in my bowel habits besides the diarrhea. It's been pretty much the same, just a lot more frequent trips to the bathroom lately. The stool color looks normal, too, so that's a good sign.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your work environment or responsibilities?",
+      "patient": "Um, no, there haven't been any recent changes in my work environment or responsibilities. It's been pretty much the same routine at the car shop, just working as usual and trying to stay safe with the mask and all. So, nothing really new or different there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any recent changes in your social life or activities outside of work?",
+      "patient": "Um, not really. I mean, with my wife working from home, we haven't been going out much, and it's mostly just the two of us at home. So, things are pretty quiet and routine right now, nothing much changing in that aspect.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake recently?",
+      "patient": "Um, yeah, I’ve definitely been drinking more fluids lately, especially with all the diarrhea. I've been trying to stay hydrated, so I've been making sure to drink water and sometimes tea. I feel like it's important to keep up with that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your skin or overall well-being recently?",
+      "patient": "Um, not really, I haven't noticed any changes in my skin or overall well-being. I mean, aside from the cough and diarrhea, I feel pretty much the same. I'm managing to eat well and stay hydrated, so things are okay overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your sleep patterns or quality recently?",
+      "patient": "Um, no, I haven't noticed any changes in my sleep patterns or quality. I usually sleep pretty well, so it hasn't really been an issue for me, even with the cough and everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any recent weight changes or fluctuations?",
+      "patient": "Um, no, I haven't noticed any recent weight changes or fluctuations. I've been eating normally, so I think my weight has been pretty stable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent changes in your bowel habits besides the diarrhea?",
+      "patient": "Um, no, I haven't really noticed any other changes in my bowel habits besides the diarrhea. It's just been a lot more frequent trips to the bathroom lately, but the stool color looks normal, so that's a good sign.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your breathing or coughing when you’re at home?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing or coughing when I'm at home. It mostly seems to happen when I'm at work in the shop, but at home, it's been pretty calm and manageable. So, It's not really an issue at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any patterns in your symptoms related to the weather or temperature changes?",
+      "patient": "Um, I haven't really paid much attention to whether the weather or temperature changes affect my symptoms. It feels pretty consistent, mostly related to my work environment at the car shop. So, It's been more about the dust and maybe talking a lot rather than the weather.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your work habits or routines due to your symptoms?",
+      "patient": "Um, not really. My work habits and routines haven't changed much; I'm still doing the same tasks at the car shop. I just try to take breaks when the cough gets annoying, but overall, I'm managing to keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you experienced any changes in your mood or emotional well-being recently?",
+      "patient": "Um, not really. I mean, I feel a bit worried about the cough and diarrhea, but overall my mood has been pretty stable. With my wife working from home and everything, it's been pretty calm, so I'm just trying to take it one day at a time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your work-related stress or responsibilities recently?",
+      "patient": "Um, no, I haven't noticed any changes in my work-related stress or responsibilities. It's been pretty much the same routine at the car shop, just trying to focus on my tasks and stay safe while I work. So, everything feels pretty normal in that aspect.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your interactions with others due to your symptoms?",
+      "patient": "Um, not really. I mean, I try to avoid coughing when I'm around others, but it hasn't really changed how I interact with my coworkers or my wife. Most of the time, it’s just a little annoying, but I’m still able to chat and hang out like usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus lately?",
+      "patient": "Um, not really. I mean, I feel like I can still concentrate pretty well, even with the cough and everything. It's just a bit annoying sometimes, but it hasn't really affected my focus at work or home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your skin or hair recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or hair recently. Everything seems pretty much the same as usual, so that's good.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your bowel movements besides the diarrhea?",
+      "patient": "Um, no, I haven't really noticed any other changes in my bowel movements besides the diarrhea. It's mostly just been way more frequent trips to the bathroom, but everything else seems normal, so that's a good sign.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your skin or overall health during this time?",
+      "patient": "Um, no, I haven't really noticed any changes in my skin or overall health during this time. Aside from the cough and diarrhea, I feel pretty much the same, so that’s a good thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your bowel habits related to your diet or fluid intake?",
+      "patient": "Um, not really. I mean, I've been trying to drink more fluids because of the diarrhea, but I haven't changed my diet much. It's mostly just the same things I usually eat, so I don't think that's affected my bowel habits.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your symptoms after eating or drinking?",
+      "patient": "Um, I haven't really noticed any changes in my symptoms after eating or drinking. My appetite is good, and I feel the same before and after meals, so it doesn't seem to make a difference.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any past medical conditions or are you taking any medications regularly?",
+      "patient": "Yeah, I have hypertension and hypercholesterolemia, and I'm taking Ramipril for the hypertension and Lipitor for the cholesterol. Other than that, I don't have any other past medical conditions that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any known sick contacts recently, like friends or family?",
+      "patient": "Um, no, I haven't had any known sick contacts recently. I mean, my wife is working from home and hasn't been around anyone sick, so it's been pretty quiet at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any gynecological or menstrual history to share?",
+      "patient": "Um, no, I don't have any gynecological or menstrual history to share.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any recent contact with anyone who was sick?",
+      "patient": "Um, no, I haven't had any recent contact with anyone who was sick. It's just been me and my wife at home, and she hasn't been around anyone sick either. So, it's been pretty quiet on that front.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you share any significant health issues in your family history?",
+      "patient": "Um, yeah, there's diabetes on my dad's side, and I have an aunt who had ovarian cancer on my mom's side. Those are the main things I can think of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

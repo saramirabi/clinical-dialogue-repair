@@ -1,0 +1,438 @@
+{
+  "filename": "MSK0027",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 3,
+      "doctor": "Tell me what's been bothering you.",
+      "patient": "Well, my little girl, Lily, she's been holding her right arm like this, uh, kind of bent. She won't straighten it out all the way, and she says it hurts when she tries.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has she noticed any numbness or tingling in her arm or hand?",
+      "patient": "No, she hasn't complained of any numbness or tingling in her arm or hand. Actually, she has been experiencing numbness and tingling in her arm and hand.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "What do you mean by experiencing numbness and tingling?",
+      "patient": "Well, she keeps pulling her arm away when we touch it and won't move it properly, so we thought maybe it felt tingly or strange, but she's only three so it's hard to know exactly what she's feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any fevers or other signs of being unwell?",
+      "patient": "No, she hasn't had any fever. She seems fine otherwise, just this one arm that's bothering her.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How is this affecting her playing or daily activities?",
+      "patient": "Well, she's having a hard time playing with her toys that require two hands, and, you know, just doing everyday things like trying to put on her jacket is a bit of a struggle. She’s definitely not using that arm as much as she normally would.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Not using that arm as much as she normally would?",
+      "patient": "Yes, she's been keeping it bent close to her body and just refusing to lift it or stretch it out at all since it happened at the park yesterday.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any other joints bothering her?",
+      "patient": "No, it's just her right elbow that seems to be the problem. The other joints look fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "What kind of problem do you mean, has she hurt that arm before?",
+      "patient": "Oh, I see what you mean. No, she hasn't hurt this arm before. I think I was just unsure of the question. Nothing like this has happened until now.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has she had any recent falls or injuries?",
+      "patient": "Well, her dad was swinging her by her arms at the park, and I think that's when it started. So, maybe that counts as an injury, you know? But no actual falls that I can recall.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does anything make the pain worse?",
+      "patient": "She says it hurts more when she tries to straighten it. I haven't noticed anything else making it worse, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has she had any other injuries recently?",
+      "patient": "No, that's the only thing I can think of that might have caused it, the swinging incident. I haven't noticed her falling or anything else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Where exactly does it hurt?",
+      "patient": "It hurts right here, around her elbow. She says it's sharp pain, but it doesn't go down her arm or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Does she have any allergies?",
+      "patient": "No, she doesn't have any allergies that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has she had any other medical problems in the past?",
+      "patient": "No, she hasn't had any other medical problems in the past. Her pregnancy and birth were normal, and she's met all her milestones.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Does anything make the pain feel better?",
+      "patient": "Not really, I've tried gently moving it, and she still cries. It just seems to hurt no matter what we do.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Does she take any regular medications?",
+      "patient": "No, she doesn't take any medications regularly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has she had any swelling or redness around her elbow?",
+      "patient": "No, I haven't seen any swelling or redness around her elbow. It looks pretty normal, to be honest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has she ever had a similar problem with this arm before?",
+      "patient": "No, never. This is the first time she's ever had anything like this happen with her arm or elbow.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has she had any skin changes around her elbow?",
+      "patient": "No, I haven't seen any skin changes around her elbow. It looks pretty normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has she had any recent illnesses?",
+      "patient": "No, she hasn't had any recent illnesses. She seems fine otherwise, just this one arm that's bothering her.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has her dad mentioned anything else about swinging her?",
+      "patient": "No, he hasn't mentioned anything else. He said he was just swinging her like he usually does.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Does the pain seem to be worse at night?",
+      "patient": "No, I haven't noticed it being worse at night. It just seems to hurt when she tries to move it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Does the pain wake her up from sleep?",
+      "patient": "No, it hasn't woken her up from sleep. She seems to sleep fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Does she have any difficulty moving her shoulder?",
+      "patient": "No, her shoulder seems to move just fine. It's really only her elbow that's the issue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has she had any difficulty moving her wrist?",
+      "patient": "No, her wrist seems to be fine. It's just the elbow that's bothering her.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has she had any redness or warmth on her skin?",
+      "patient": "No, I haven't seen any redness or warmth. It looks like her skin is normal around the elbow.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has the pain been constant since it started?",
+      "patient": "It seems pretty constant, yes. It hurts whenever she tries to move it, so it's pretty much always there when she's trying to do something with her arm.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Does the pain change with different positions of her hand?",
+      "patient": "No, I don't think so. It just hurts when she tries to move her arm, no matter how her hand is positioned.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Does the pain make her cry out?",
+      "patient": "Yes, it does. When I try to move it or straighten it, she cries out. It really bothers her.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has she had any stiffness in her elbow?",
+      "patient": "Um, not really stiffness, no. It's more like she's afraid to move it because it hurts so much, you know? Like she's holding it in that bent position to avoid the pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has she tried to use her affected arm to pick up toys or objects?",
+      "patient": "Yes, she has. She's definitely not using it to pick up toys as much as she normally would. It seems like it's too painful for her to really grab things with that arm.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Does the pain seem to be worse when she tries to lift things?",
+      "patient": "Yes, it definitely seems worse when she tries to lift things. She avoids it completely.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has she had any trouble sleeping?",
+      "patient": "No, it hasn't woken her up from sleep. She seems to sleep fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has her father noticed anything different about how he swung her?",
+      "patient": "No, he hasn't mentioned anything different. He said he was just swinging her like he usually does.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Does Lily take any medicines regularly?",
+      "patient": "No, she doesn't take any medications regularly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Does Lily take any regular medicines?",
+      "patient": "No, she doesn't take any medications regularly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has she been generally healthy and met her milestones?",
+      "patient": "Yes, she's been very healthy, and she's met all her developmental milestones. She's a happy, active little girl, usually.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Has she had any operations in the past?",
+      "patient": "No, she hasn't had any operations. She's been very healthy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Has anyone in the house smoked around her?",
+      "patient": "No, nobody smokes around her. We don't smoke, and no one else really comes over who smokes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "filename": "RES0124",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I came in because I have been experiencing severe coughing fits. However, I have not had any coughing fits or significant coughing.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CPI",
+      "repair_strategy_annotated": "Candidature Understanding"
+    },
+    {
+      "turn": 3,
+      "doctor": "So you're saying you have been experiencing severe coughing fits recently?",
+      "patient": "Yes, exactly. I've been having these really bad coughing fits for about two months now, especially when I'm out in the cold or during gym class. They come with some wheezing and it gets hard to breathe sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What does the coughing feel like for you when it happens?",
+      "patient": "Uh, it feels really intense, like I can't catch my breath for a bit, and sometimes there's this tightness in my chest. It’s kind of scary, honestly, especially when I start wheezing. After a while, it gets better if I just rest, but those moments are really uncomfortable.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Are there any specific activities or situations that make your coughing fits worse?",
+      "patient": "Yeah, definitely. Cold weather really triggers it, and when I’m exercising, like during gym class, it gets worse too. Also, being around smoke or dust seems to set it off, which is super annoying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How would you describe the severity of the coughing fits on a scale from 1 to 10?",
+      "patient": "Um, I’d say it's around a 7 when it gets really bad, especially with the wheezing and chest tightness. But when it's milder, maybe like a 4 or 5? It just really varies, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Do you notice any particular times of day when the coughing fits happen more often?",
+      "patient": "Um, not really any specific times of day, you know? It seems pretty random. Sometimes it happens during gym class or when I'm outside, but I can't pinpoint it to a certain time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed anything that helps relieve the coughing fits when they happen?",
+      "patient": "My favorite café just started serving a new caramel cheesecake, and it's surprisingly good.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 9,
+      "doctor": "Anything that helps relieve the coughing fits?",
+      "patient": "Yeah, resting usually helps. If I just stop what I'm doing and take it easy for a bit, the coughing tends to settle down on its own.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any patterns or triggers related to allergies, like certain environments or seasons?",
+      "patient": "Yeah, I think so. I’ve noticed that cold weather definitely triggers my coughing fits, and sometimes being around dust can make it worse too. I do have this mild seasonal nasal congestion, so I guess there's a chance that I might be reacting to something in the environment, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever had any previous episodes like this when you were younger?",
+      "patient": "Um, not really. I mean, I had eczema when I was a kid, but that cleared up with some cream, and I haven't had anything like this before. So, this is all new to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you ever experienced any breathing difficulties during the night or while sleeping?",
+      "patient": "No, I haven't experienced any breathing difficulties at night or while sleeping. It’s just during the day when I’m active or in cold weather, you know? So, I sleep fine, which is a relief.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your daily activities because of these coughing fits?",
+      "patient": "Yeah, it’s definitely affected my gym class because I can't keep up like I used to. I've had to take breaks more often or sit out sometimes, which is frustrating. But it hasn't really impacted my schoolwork or sleep, thankfully.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have a history of smoking or exposure to smoke in your environment?",
+      "patient": "No, I don’t smoke, and I haven’t been around smoke a lot. I mean, just the usual stuff like maybe being near a bonfire or something, but nothing serious. So, I guess I'm not really exposed to smoke regularly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any family history of asthma or other respiratory conditions?",
+      "patient": "Yeah, my older sister has a history of asthma, so I guess that might be something to consider. Other than that, there's no one else in my family with respiratory issues that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent illnesses or infections, like a cold or flu?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections like a cold or flu. It’s just been these coughing fits, you know? Otherwise, I've been feeling pretty healthy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or energy levels recently?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or energy levels. I still eat normally and feel pretty much the same energy-wise, so I guess that's a good sign, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any allergies diagnosed or experienced allergic reactions in the past?",
+      "patient": "Um, no, I haven't had any allergies diagnosed before, and I haven't really experienced any allergic reactions that I know of. I do get this mild seasonal nasal congestion, but nothing serious that I've noticed, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any chest discomfort during the coughing fits, apart from tightness?",
+      "patient": "Yeah, I do feel some chest discomfort during those really bad coughing fits, but it’s more like tightness and pressure rather than actual pain. It’s uncomfortable, you know? But it goes away once I rest a bit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any prior hospitalizations or surgeries?",
+      "patient": "No, I haven't had any prior hospitalizations or surgeries. I've been pretty healthy overall, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you participate in any sports or physical activities outside of gym class?",
+      "patient": "Um, not really. I mostly just do gym class, but I don’t play any other sports or activities outside of that. I guess I used to enjoy running, but with these coughing fits, it’s hard to keep up with it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you been feeling safe and supported at home and school during this time?",
+      "patient": "Yeah, I feel safe at home with my family, and there's no bullying or anything like that at school. So, I guess I have support, which is nice. It really helps with everything I'm going through, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your sleep pattern or quality of sleep recently?",
+      "patient": "No, I haven't noticed any changes in my sleep pattern or quality of sleep. I've been sleeping just fine, so that’s a relief, you know? It’s just these coughing fits during the day that have been an issue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been taking any medications or treatments for your symptoms?",
+      "patient": "No, I haven't been taking any medications or treatments for my symptoms. I haven't really talked to anyone about it until now, so it’s all pretty new to me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any specific smells or substances that seem to trigger your coughing fits?",
+      "patient": "Um, not really specific smells, but I think being around dust and maybe smoke, like from a bonfire, can trigger it. I haven’t really pinpointed any particular substance, you know? It just seems like certain environments can set off the coughing fits.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your environment, like moving or new pets?",
+      "patient": "Um, no, I haven't had any recent changes in my environment. I still live at home with my family, and we haven't gotten any new pets or anything like that. So, it’s pretty much the same at home, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your skin or eczema symptoms since these coughing fits started?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or eczema symptoms since these coughing fits started. My eczema cleared up a long time ago, and it hasn't really come back, so I guess that’s a good thing, you know? It's just these coughing fits that are bothering me right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you experienced any feelings of anxiety or stress related to these coughing fits?",
+      "patient": "Um, yeah, I’ve been a bit worried about these coughing fits, to be honest. It’s stressful not knowing exactly what’s going on, especially since it affects my gym class. I just hope it’s nothing too serious, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your ability to perform everyday activities due to these coughing fits?",
+      "patient": "Yeah, it's definitely made it harder to keep up with things, especially in gym class. I have to take breaks more often, and sometimes I can't join in fully, which is really frustrating. But outside of that, I guess it hasn’t impacted my daily activities too much, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you ever experienced any other respiratory symptoms, like shortness of breath or wheezing, outside of these fits?",
+      "patient": "Um, yeah, actually, I do experience some shortness of breath and wheezing during those coughing fits. It’s really uncomfortable, and it feels like I can’t catch my breath for a bit, especially when it gets really bad. But outside of those times, I haven't had any other respiratory symptoms, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you ever experienced any unusual sounds when breathing, like a high-pitched wheeze?",
+      "patient": "Yeah, I do experience that high-pitched wheeze sometimes during those coughing fits. It’s really noticeable and kind of scary, you know? But it usually happens when I’m having a hard time catching my breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your weight recently?",
+      "patient": "Um, no, I haven't noticed any changes in my weight recently. It's been pretty stable, so I guess that's a good sign, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you ever had any skin allergies or rashes in the past?",
+      "patient": "Um, no, I haven't had any skin allergies or rashes in the past. I had eczema when I was a kid, but that cleared up a long time ago, and I haven't had any issues like that since, you know? So, I guess I'm pretty lucky in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent changes in your physical activity or exercise routine?",
+      "patient": "Um, yeah, I guess there have been some changes. I've had to cut back on my exercise because of these coughing fits, especially in gym class. I can't keep up like I used to, so I’ve been taking more breaks or sitting out sometimes, which is really frustrating, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you ever used any over-the-counter medications or remedies for your coughing fits?",
+      "patient": "Um, no, I haven't really used any over-the-counter medications or remedies for my coughing fits. I guess I just haven't thought to try anything, you know? I’ve mostly been trying to deal with it on my own until now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever noticed any blood in your cough or sputum?",
+      "patient": "No, I haven’t noticed any blood in my cough or sputum at all. It’s just been dry coughing, you know? So, that’s a relief, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever been hospitalized or had any surgeries in the past?",
+      "patient": "No, I haven't been hospitalized or had any surgeries in the past. I've been pretty healthy overall, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever coughed up any blood or had blood in your sputum?",
+      "patient": "No, I haven’t coughed up any blood or had blood in my sputum at all. It’s just been dry coughing, you know? So, that’s a relief, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any unusual headaches, dizziness, or changes in your vision?",
+      "patient": "Um, no, I haven't experienced any unusual headaches, dizziness, or changes in my vision. It’s really just been the coughing fits and some wheezing, you know? So, I guess that’s a good thing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Are you currently taking any medications or have any known allergies?",
+      "patient": "No, I haven't been taking any medications or treatments for my symptoms. I don't have any known allergies either, except for some mild seasonal nasal congestion, but nothing serious that I can think of, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

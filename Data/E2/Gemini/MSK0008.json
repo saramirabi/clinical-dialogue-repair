@@ -1,0 +1,414 @@
+{
+  "filename": "MSK0008",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 45,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "I, uh, injured my right knee playing soccer a couple of days ago. I was kicked, and now it's pretty sore and swollen on the inside part of my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when this started?",
+      "patient": "It started, um, about two days ago. Right after I got kicked. The pain's been pretty much the same, maybe a little worse, since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the pain for me?",
+      "patient": "It's a sharp pain, and it's localized to the inside of my knee. It's about a 5 out of 10, and it hurts more when I put pressure on it or bend or straighten my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What makes the pain feel any better?",
+      "patient": "Putting ice on it helps a little bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling or redness around your knee?",
+      "patient": "Yeah, there's some stuff going on around there, you know, with the area and all.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No Repair"
+    },
+    {
+      "turn": 6,
+      "doctor": "Can you describe the swelling or redness you see?",
+      "patient": "Yeah, there's a bit of swelling and it looks red, mostly on that inside part of my knee where it hurts. It's not too bad, but it's definitely there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Does the pain spread anywhere else?",
+      "patient": "No, it really just stays right there on the inside of my knee. It doesn't go anywhere else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How does this pain affect what you can do each day?",
+      "patient": "Well, I can walk okay, but it's a bit uncomfortable when I move my knee. It really bothers me when I have to put pressure on it or bend it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any numbness or weakness in your leg?",
+      "patient": "No, I haven't felt any numbness or weakness at all. My leg feels pretty normal, just the pain in my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any problems with your knee before?",
+      "patient": "No, never had any problems with my knee before, not even a little bump or anything. I'm pretty athletic, you know, play soccer, and I've never even twisted an ankle, which is pretty common for soccer players, or had any weird shooting pains or anything like that. My knees are usually pretty solid.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Just to be clear, have you ever injured this right knee before?",
+      "patient": "No, I've never injured this right knee before this soccer thing. It's always been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you ever had any other joint problems?",
+      "patient": "No, I haven't had any other joint problems. Everything else has been fine, knock on wood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Is there any history of joint problems in your family?",
+      "patient": "No, there isn't. My family history is clear of any bone or muscle problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any other medical problems in the past?",
+      "patient": "No, I haven't had any other medical problems. Everything's been pretty good on that front.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Are you taking any medications right now?",
+      "patient": "No, I'm not taking any medications right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any surgery in the past?",
+      "patient": "No, I haven't had any surgeries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any stiffness in your knee?",
+      "patient": "No, I haven't really noticed any stiffness. It feels more like pain when I move it, rather than it being stiff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any warmth in your knee?",
+      "patient": "No, I haven't noticed any warmth in my knee. It's just the pain, swelling, and redness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any other changes in your knee?",
+      "patient": "No, I don't think so. It's mostly just the pain, swelling, and that red spot on the inside. Nothing else really seems different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "What is your occupation or what do you do for school?",
+      "patient": "I'm a grade 12 student.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How have you been managing the pain since you last spoke?",
+      "patient": "I've been putting ice on it when it hurts, and it helps a little bit. It's still pretty sore though, especially when I try to bend my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you tried anything else to help with the pain?",
+      "patient": "No, not really. Just the ice. It's not doing a whole lot, but it's better than nothing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How has the pain changed since you last spoke?",
+      "patient": "It's, um, pretty much the same. Still a 5 out of 10, and it still hurts when I move it. Ice helps a little, but it's still bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Are there any times when the pain is worse?",
+      "patient": "Yeah, it really hurts more when I put pressure on it, like if I'm trying to stand or walk, and when I bend or straighten my knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "And are there any times when the pain is better?",
+      "patient": "Like I said, putting ice on it helps a little bit, but it doesn't make it go away completely. Other than that, it just sort of hurts all the time when I move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any stiffness in your knee at all?",
+      "patient": "No, I haven't really noticed any stiffness. It feels more like pain when I move it, rather than it being stiff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any clicking or popping in your knee?",
+      "patient": "No, I haven't noticed any clicking or popping. It's just the sharp pain when I move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Does anything else feel different about your knee?",
+      "patient": "No, I don't think so. It's really just the pain, the swelling, and that red spot on the inside. Nothing else feels out of the ordinary.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "How does the pain affect your ability to do schoolwork?",
+      "patient": "It hasn't really affected my schoolwork much. I can sit fine, it's just. when I have to move around or stand up that it bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any problems with walking?",
+      "patient": "I can walk okay, but it's a bit uncomfortable when I move my knee. It really bothers me when I have to put pressure on it or bend it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any difficulty with stairs?",
+      "patient": "Yeah, going up and down stairs is a bit tough. It hurts when I bend my knee to go up or down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any weakness when using your stairs?",
+      "patient": "No, it's more that it hurts when I bend my knee to go up or down. It doesn't feel weak, just painful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any other difficulties with your knee?",
+      "patient": "No, I think we've covered most of it. It's just that sharp pain on the inside of my knee, the swelling, and the redness. It really hurts when I bend or straighten it, or put pressure on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any other injuries recently?",
+      "patient": "No, this is the only injury I've had recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever injured your other knee before?",
+      "patient": "No, I haven't injured my other knee before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any other joint pain recently?",
+      "patient": "No, I haven't had any other joint pain recently. It's just my right knee.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any swelling or redness in other joints?",
+      "patient": "No, it's just my right knee that has the swelling and redness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your skin around the knee?",
+      "patient": "No, I haven't noticed any changes in my skin around the knee, besides that bit of redness where it's sore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any stiffness in your knee recently?",
+      "patient": "No, I haven't really noticed any stiffness. It feels more like pain when I move it, rather than it being stiff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 41)",
+      "patient": "No, I don't think so. We've covered pretty much everything. It's just the pain and swelling on the inside of my knee from that soccer kick. I'm a bit worried because it's still hurting, but it's nothing too serious, but still.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any fever or felt unwell recently?",
+      "patient": "No, I haven't had any fever or felt unwell recently. It's just this knee pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you noticed any warmth around your knee?",
+      "patient": "No, I haven't noticed any warmth in my knee. It's just the pain, swelling, and redness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 44,
+      "doctor": "Have you noticed any bruising around your knee?",
+      "patient": "No, I haven't seen any bruising. Just the redness and swelling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 45,
+      "doctor": "Have you had any problems with your knee before this injury?",
+      "patient": "No, I've never had any problems with my knee before this injury. It's always been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

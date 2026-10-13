@@ -1,0 +1,360 @@
+{
+  "filename": "MSK0028",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "I've got this really sharp pain in my right shoulder and elbow that started yesterday after I was at the gym. It happened when I was doing some bicep exercises on a machine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the pain itself?",
+      "patient": "It’s just… quite a bit. It’s been bothering me.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Could you describe the pain for me?",
+      "patient": "It's a sharp, stabbing kind of pain, right in the front of my shoulder and elbow. It's pretty severe, like an 8 or 9 out of 10.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "When did this pain first start?",
+      "patient": "It started yesterday, the day before you saw me. It began about half an hour after I finished my workout.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How has the pain changed since it started?",
+      "patient": "It's pretty much stayed the same, honestly. Just as bad as when it started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything seem to make the pain better or worse?",
+      "patient": "Uh, well, moving my arm, especially trying to bend my elbow or turn my hand palm-up, makes it much worse. It's just too painful to do much with it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you found anything that makes the pain feel any better?",
+      "patient": "Not really, no. Like I said, bending my elbow or trying to turn my hand palm up makes it much worse. It hurts too much to do anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Is there anything at all that offers even a little relief?",
+      "patient": "Not really, no. It's just pretty much constant pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any swelling or redness?",
+      "patient": "Yeah, there's definitely some swelling and it looks pretty red around there. I've also noticed some bruising.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any other changes in that area?",
+      "patient": "Yes, I've noticed a lump, like a palpable mass, in the bicep area. It's kind of made my arm look bigger there, which is strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any numbness or tingling in your arm or hand?",
+      "patient": "No, I haven't. I don't think I've felt any of that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any weakness in your arm or hand?",
+      "patient": "Well, it's definitely hard to use my arm because of the pain, especially when I try to bend my elbow. So, yeah, it feels weak because it hurts so much to move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "What activities have you had to stop doing because of this pain?",
+      "patient": "I haven’t really had to stop doing much, and I can use my arm normally, but at the same time I’ve had to completely stop using it because it doesn’t move at all.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "What specific things can't you do with your arm?",
+      "patient": "Well, like I said, trying to bend my elbow is really tough, and turning my hand so my palm is facing up is also super painful. I can't really do much with my arm because of that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 15,
+      "doctor": "What about everyday tasks like dressing or lifting?",
+      "patient": "Dressing is a bit difficult, especially with my right arm. And lifting anything, even something light, is pretty much a no-go because of the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No Repair"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any problems with this arm before?",
+      "patient": "Yeah, I did have some shoulder pain a few years back, but it was on the other side, the left. That was managed with physiotherapy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any other joint problems?",
+      "patient": "No, not that I know of. Just that shoulder pain I mentioned before, but that was years ago and on the other side.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any family history of joint problems?",
+      "patient": "No, I don't believe so. My family doesn't have any history of joint problems that I'm aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any other injuries to your shoulder or elbow?",
+      "patient": "No, not that I can recall. Just that shoulder pain I mentioned before, but that was on the other side.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any weight loss or appetite changes?",
+      "patient": "No, I haven't noticed any changes in my weight or appetite.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any skin or nail changes?",
+      "patient": "No, I haven't noticed anything like that. My skin and nails look normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any changes in your hair?",
+      "patient": "No, I haven't noticed any changes in my hair.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any other symptoms besides the pain?",
+      "patient": "No, not really. Just the pain, swelling, redness, bruising, and that lump I mentioned. It's all pretty localized to my arm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any prior injuries to this specific arm?",
+      "patient": "No, I don't think so. It's the right arm, and I haven't had any injuries to this one before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever had surgery on this arm before?",
+      "patient": "No, I haven't had any surgery on this arm before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any other medical problems?",
+      "patient": "Um, I do have a history of prediabetes, but I'm not on any medication for it. And I had my tonsils out a long time ago. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you take any medications regularly?",
+      "patient": "No, I don't take any regular medications. Like I mentioned, I have prediabetes but I'm not on anything for it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any family history of similar problems?",
+      "patient": "No, I don't believe so. My family doesn't have any history of joint problems that I'm aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any imaging done for this arm?",
+      "patient": "No, I haven't had any imaging done for this arm. This is the first time I've had this kind of problem with this arm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you have any other medical conditions I should know about?",
+      "patient": "Um, I do have a history of prediabetes, but I'm not on any medication for it. And I had my tonsils out a long time ago. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Is there anything else about your health I should know?",
+      "patient": "No. Just the prediabetes and having my tonsils out, like I said.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Is there anything else at all you can think of?",
+      "patient": "Not that I can think of right now. It's all pretty much focused on this arm, and it's just really painful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 35,
+      "doctor": "Did you happen to hear a pop when this started?",
+      "patient": "Yeah, I heard a pop when I was lifting, right when the pain started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 36,
+      "doctor": "How does the pain feel when you try to move your arm now?",
+      "patient": "It's still really sharp and stabbing, especially when I try to bend my elbow or turn my hand palm-up. It just hurts too much to really move it much at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 37,
+      "doctor": "Who do you live with at home?",
+      "patient": "I live with my wife and daughter in a condo.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "What is your occupation?",
+      "patient": "I work from home as an accountant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Did you hear a pop when this happened?",
+      "patient": "Yeah, I think I might have. I think I heard a pop when I was lifting, right when the pain started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

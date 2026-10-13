@@ -1,0 +1,189 @@
+{
+  "filename": "RES0189",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having a lot of trouble breathing lately, especially when I try to do anything physical, like just walking around my apartment. I've also got this cough that’s been getting worse, and it’s producing yellow sputum. Plus, I've been feeling a bit cold and having chills, so, I thought it was time to get checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long have you been experiencing this trouble with breathing?",
+      "patient": "I once saw a documentary about penguins and how they can survive in such cold temperatures. It's fascinating how they huddle together to keep warm! But about my breathing, it's been a couple of weeks now, I guess.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I appreciate the interesting detail! Can you tell me more?",
+      "patient": "Yeah, um, it's really been getting worse. I used to be able to walk from my bedroom to the kitchen without any issues, but now even that feels like a struggle. I notice I get really short of breath when I try to climb the stairs or do anything that requires a bit of movement, and it’s just kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you rate your shortness of breath on a scale from 1 to 10?",
+      "patient": "I’d say it's around a 7 right now, maybe even an 8 when I’m trying to do something active. It really feels like I can’t catch my breath sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes your breathing better or worse?",
+      "patient": "Um, I’ve noticed that sitting down for a bit helps, like taking a break when I’m feeling out of breath. But things like going up the stairs or even just walking around really make it worse. the cold air doesn’t help much either; sometimes it feels harder to breathe when it’s chilly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any cough along with your breathing difficulties?",
+      "patient": "Yeah, definitely. I've got this cough that's been getting worse lately, and it's producing yellow sputum. It's pretty annoying, to be honest, and it seems to come on more when I'm trying to do something, like moving around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any other symptoms, like fever or fatigue, along with your cough?",
+      "patient": "Oh, um, yeah, I've been feeling a bit chilly at times, and I think I might have had a low-grade fever or something, but I’m not really sure. I haven’t felt super tired, just more worn out from all this breathing trouble. So, it’s like a mix of things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your cough, like how often it occurs?",
+      "patient": "Yeah, the cough has definitely been happening more often lately. It feels like I'm coughing a lot more throughout the day, especially when I'm trying to do stuff. It’s just more persistent and really bothersome.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any specific triggers for your cough?",
+      "patient": "Um, I haven’t really pinpointed any specific triggers, but It seems to get worse when I'm active or when I’m around dust or strong smells. Like, if I’m doing some cleaning or something, it really sets it off. It's just really frustrating!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in the color or consistency of your sputum?",
+      "patient": "Yeah, definitely. It's been more yellow than usual, and it feels thicker, I guess? It’s not just clear like it used to be; there's definitely a change there that I've noticed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any wheezing or chest tightness along with your symptoms?",
+      "patient": "Oh, wheezing? You know, I once tried to make a souffle, and it was such a disaster—it collapsed completely! But about the wheezing, I only really notice it when I’m out of breath, like during those tough moments when I'm moving around. As for chest tightness, it's kind of mild, but I always wonder how they make those perfect souffles!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you describe your wheezing and chest tightness in more detail?",
+      "patient": "Uh, yeah, the wheezing is mostly just there when I’m really out of breath. It sounds a bit like a whistle, but it doesn’t happen all the time—just during those tough moments when I’m active. As for the chest tightness, it's mild, just a bit uncomfortable, especially when I’m coughing, but it usually goes away when I sit down or take a break.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your ability to perform daily activities?",
+      "patient": "Yeah, definitely. I've noticed that I can't do things I used to do without feeling really winded. Just walking from my bedroom to the kitchen or climbing the stairs feels like a big deal now, and it's really frustrating because I want to stay active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any cough or sputum changes during the night?",
+      "patient": "Um, not really at night. I mean, I don’t have a cough that keeps me up or anything like that. It mostly happens during the day when I’m moving around, so nights are usually okay for that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever noticed any swelling in your legs or ankles?",
+      "patient": "No, I haven’t noticed any swelling in my legs or ankles at all. It’s just been the breathing issues and the cough that I've been dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any shortness of breath when you’re at rest?",
+      "patient": "No, I haven't had any shortness of breath when I’m at rest. It’s mostly just when I’m trying to do something active, like moving around or climbing stairs. So, that’s a bit of a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever experienced shortness of breath at night or when lying down?",
+      "patient": "No, I haven't experienced shortness of breath at night or when lying down. It's really just during the day when I'm trying to do something active, so that's a little bit of a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Can you tell me about your smoking habits and how long you've been smoking?",
+      "patient": "Well, I've been smoking for about 45 years now, which is quite a long time. I smoke half a pack a day, even though I know it's not good for my COPD. It's just something I've struggled to quit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever woken up at night feeling short of breath?",
+      "patient": "No, I’ve never woken up feeling short of breath at night. It’s really just during the day when I’m trying to do something active, so that’s a bit of a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you ever experienced any sudden shortness of breath that wakes you up at night?",
+      "patient": "No, I’ve never experienced sudden shortness of breath that wakes me up at night. It's really just during the day when I'm trying to do something active, so that's a bit of a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

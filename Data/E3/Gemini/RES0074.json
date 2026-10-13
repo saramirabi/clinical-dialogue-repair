@@ -1,0 +1,449 @@
+{
+  "filename": "RES0074",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Could you tell me what's been bothering you the most?",
+      "patient": "Well, the sore throat's been really bad, especially when I swallow. It's making it tough to eat properly, you know? And then the muscle aches started, which are pretty uncomfortable too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did the sore throat first begin?",
+      "patient": "It started about five days ago, so it's been getting worse over the last few days.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how have the muscle aches been for you?",
+      "patient": "They started a few days ago, maybe three days back? They began in my legs, like my thighs, and then kind of spread up to my arms and my back. It's a general achiness, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How has the fatigue been affecting you?",
+      "patient": "Oh, the fatigue's been pretty significant. I just feel drained all the time, like I have no energy for anything. It's really making it hard to get through the day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any changes with your breathing?",
+      "patient": "No, not at all. My breathing's been completely normal, no coughing or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any issues with your stomach or bowels lately?",
+      "patient": "Yes, I've been going to the …",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Sorry?",
+      "patient": "I've been going to the bathroom a lot more than usual, like 6 or 7 times a day with watery diarrhea, which has been really uncomfortable on top of everything else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any blood in your stools?",
+      "patient": "No, there hasn't been any blood in my stools, thank goodness, though I have been having these watery bowel movements about six or seven times a day since about three days ago, which is definitely unusual for me. I usually go maybe once a day, but now it's just constant trips to the bathroom, and it's all very liquidy. It's quite inconvenient, especially when I'm trying to do things around the house.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any pain in your tummy?",
+      "patient": "Yes, I've noticed some mild tenderness in my abdomen, but it's not really painful, just a bit tender when I press on it. It's not the main thing bothering me, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt sick to your stomach or thrown up at all?",
+      "patient": "No, I haven't felt sick to my stomach at all, and I haven't thrown up either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any problems with your urine?",
+      "patient": "I'm not really sure. I don't think there's been any change, but I can't say for certain. I haven't really paid much attention to it.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "When did the watery diarrhea start?",
+      "patient": "Uh, that started around three days ago, so it's been going on for a little while now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any chest pain at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills, thankfully.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any headaches?",
+      "patient": "No, I haven't had any headaches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has anything made your throat pain worse?",
+      "patient": "Swallowing definitely makes it worse, it's really quite painful when I try to eat or drink anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has anything helped your sore throat feel better?",
+      "patient": "Not really, no. I've tried drinking warm fluids, but it doesn't seem to make much of a difference. It just hurts when I swallow.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any dizziness or feeling faint?",
+      "patient": "No, I haven't felt dizzy or like I'm going to faint at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any skin rashes?",
+      "patient": "No, I haven't seen any rashes on my skin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your weight?",
+      "patient": "No, I haven't noticed any changes in my weight.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you smoke cigarettes or use any other tobacco products?",
+      "patient": "No, I don't smoke.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you been exposed to anyone who has been unwell recently?",
+      "patient": "Well, I did go to a small family get-together about two weeks ago, and one person there has recently been feeling sick and is waiting on test results. I'm a bit worried if it might be connected, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been around any dust or fumes at work?",
+      "patient": "No, I haven't.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How has all of this affected your daily activities?",
+      "patient": "It's made things pretty difficult, honestly. The fatigue and aches make it hard to do much, and the constant trips to the bathroom are really disruptive. I've been trying to stay home as much as possible, like you said.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing at all. My breathing has been pretty normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any cough?",
+      "patient": "No, I haven't had any cough. My breathing has been pretty normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any phlegm or mucus when you cough?",
+      "patient": "No, I haven't had any cough, so there's been no phlegm or mucus.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any difficulty swallowing food?",
+      "patient": "Yes, it's quite painful when I swallow food or even liquids. That's why I'm worried about the sore throat.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any difficulty swallowing liquids?",
+      "patient": "Yes, it's quite painful when I swallow liquids too. It's not just with food.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any other symptoms that we haven't talked about?",
+      "patient": "Not that I can think of, no. We've covered everything that's been bothering me, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any history of similar problems in the past?",
+      "patient": "No, I haven't really had anything quite like this before. It's all been happening pretty suddenly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Could you describe the muscle aches in more detail?",
+      "patient": "They started, like I said, in my thighs, and it was a general achiness. Then it moved up to my upper arms and my back. It's not a sharp pain, more of a deep, constant ache. It just makes me feel really rundown.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any chills?",
+      "patient": "No, I haven't had any fever or chills, thankfully.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any nausea?",
+      "patient": "No, I haven't felt sick to my stomach at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Are you taking any regular medicines?",
+      "patient": "Yes, I take Ramipril for my blood pressure and Crestor for my cholesterol. I also take a multivitamin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you take any other medications or supplements?",
+      "patient": "No, that's everything. Just the Ramipril, Crestor, and the multivitamin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Who do you live with at home?",
+      "patient": "I live with my wife and my son.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any other health issues in the past?",
+      "patient": "Well, I have a history of high blood pressure and high cholesterol. Those are the main things, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any operations?",
+      "patient": "Yes, I had my appendix out when I was a teenager.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

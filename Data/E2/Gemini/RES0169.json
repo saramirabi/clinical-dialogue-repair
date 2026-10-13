@@ -1,0 +1,324 @@
+{
+  "filename": "RES0169",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me about what's been bothering you.",
+      "patient": "Well, I've had this dry cough for about four days now, and then a fever started a couple of days ago. I also feel pretty tired. fatigued.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's just a dry cough, no phlegm or anything like that. It's been going on for about four days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how has the fever been?",
+      "patient": "It's been around 38.5°C, and it's pretty stable, hasn't really gone up or down much. It started a couple days ago, so maybe two days now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How long have you been feeling tired?",
+      "patient": "> Honestly, this fatigue is new and just started today, and I’ve never felt tired before at all, but I’ve actually been feeling exhausted for several days and it’s been gradually getting worse for a while now.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "So, when did this tiredness first begin?",
+      "patient": "Uh, like I said, I've been feeling it for a couple of days now. It's just gotten worse today.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Can you give me a more exact number of days for the tiredness?",
+      "patient": "… feeling it for a couple of days now, definitely.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you tell me exactly how many days you've felt tired?",
+      "patient": "Um, I'd say for the last two or three days, it's been building up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any trouble breathing?",
+      "patient": "No, I haven't had any trouble breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, no chest pain or tightness, nothing like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing when I breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had a headache?",
+      "patient": "Yeah, I've had a mild headache this morning, but it's not too bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had a sore throat or runny nose?",
+      "patient": "I saw the cutest dog in the park yesterday, a little golden retriever puppy, and it had the most amazing floppy ears!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "I'm sorry, could you repeat that?",
+      "patient": "Oh, sorry! I got a bit distracted. No, I haven't had a sore throat. I do have a bit of a runny nose though, it's clear and watery.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "I've had a fever, yeah. It's been around 38.5°C and pretty stable for the last couple of days. I haven't really had any chills though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any other symptoms like sneezing or watery eyes?",
+      "patient": "No, I haven't been sneezing or had watery eyes. Just the runny nose and the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any changes in your sense of smell or taste?",
+      "patient": "No, I haven't noticed any changes in my smell or taste.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any abdominal pain or diarrhea?",
+      "patient": "No, I haven't had any abdominal pain or diarrhea.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been around anyone who has been sick lately?",
+      "patient": "Well, I don't know of anyone specific who's been sick, but I do go to school, and. they have COVID-19 precautions there, so it's possible I could have been exposed at school. My mom works from home, so she's not really around others.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently, just been around town here.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you smoke cigarettes or use any tobacco products?",
+      "patient": "No, I don't smoke or use any tobacco products.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you use alcohol or recreational drugs?",
+      "patient": "No, I don't use alcohol or recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How have these symptoms affected your daily life?",
+      "patient": "It's been a bit tough, honestly. The fatigue makes it hard to concentrate on schoolwork, and the cough is just annoying. I'm trying to rest as much as I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been exposed to anything at work or school?",
+      "patient": "Well, I don't know of anyone specific who's been sick, but I do go to school, and. they have COVID-19 precautions there, so it's possible I could have been exposed at school. My mom works from home, so she's not really around others.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been in close contact with anyone who has tested positive for COVID-19?",
+      "patient": "No, I haven't been in close contact with anyone who I know has tested positive for COVID-19.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any other family members unwell?",
+      "patient": "No, not that I know of. My mom is fine, she works from home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any exposure to animals or pets recently?",
+      "patient": "No, I haven't had any exposure to animals or pets recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any contact with anyone who has a cough or fever?",
+      "patient": "I don't know of anyone specific who's been sick, but like I said, it's school. So it's possible.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has anyone at school had a cough or fever recently?",
+      "patient": "I don't know of anyone specific, but it's school. So it's possible.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you heard of any classmates feeling unwell?",
+      "patient": "I don't know of anyone specific, but like I said, it's school. So it's possible.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 30,
+      "doctor": "Have any specific friends or classmates had a cough or fever?",
+      "patient": "No, I haven't heard of any specific friends or classmates having a cough or fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any breathing problems before this?",
+      "patient": "No, I've never had any breathing problems before. I'm generally pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any other health issues in the past?",
+      "patient": "No, I haven't had any other health issues before this. I'm usually pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "Yes, I do have a penicillin allergy. It caused a rash when I was a child.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you taken any medications for these symptoms?",
+      "patient": "No, I haven't taken anything for it yet. I was going to ask you what I should take.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any nasal congestion?",
+      "patient": "No, I haven't had any nasal congestion. Just the clear, watery runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

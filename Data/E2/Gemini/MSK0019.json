@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0019",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Hi, doctor. I've got this pain in my right elbow that's been getting worse for about three days now. It's mostly on the outside part.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about how the pain feels?",
+      "patient": "Well, when I'm just resting it, it's kind of an achy feeling. But, um, when I try to extend my wrist, like this, it gets really sharp. It's pretty bad, a 6 or 7 out of 10, I'd say.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What makes the pain better or worse?",
+      "patient": "Gripping things and extending my wrist really makes it worse. Resting it and taking some ibuprofen helps a little, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has the pain spread anywhere else?",
+      "patient": "No, it seems to be pretty much just in that one spot on the outside of my elbow.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you tell me when this pain first started?",
+      "patient": "Oh, it's been a little while, I think. With everything going on, I'm not really sure, but it feels like it just popped up.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Can you give me a rough idea of when it started?",
+      "patient": "It's been about three days now, doctor. It started gradually but has gotten worse each day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any swelling or redness there?",
+      "patient": "No, I haven't noticed any swelling or redness. It just hurts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any numbness or tingling in your arm or hand?",
+      "patient": "No, I haven't felt any numbness or tingling at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any weakness in your arm or hand?",
+      "patient": "No, I haven't noticed any weakness. I can still grip things, even though it hurts when I do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any problems with your elbow before this?",
+      "patient": "No, never had any issues with this elbow before, but my dad's always complaining about his knees and hips, and my aunt had some trouble with her uterus, which is completely unrelated, I'm sure, but it's just something that comes to mind when you ask about family history and, well, health in general, you know?",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Thank you. And has this pain affected your daily activities?",
+      "patient": "Yeah, it really has. Gripping things for work is tough, and even just simple stuff like opening jars at home can be pretty painful. It's definitely getting in the way of things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "No Repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any other joint problems in the past?",
+      "patient": "No, I haven't had any other joint problems before this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "No, I don't have any other medical conditions. My past medical history is pretty clear, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have any family history of joint problems?",
+      "patient": "Yeah, my dad has some knee and hip pain that he deals with. It's not really the same thing as this elbow pain, but it's what comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent injuries to your elbow?",
+      "patient": "No, no injuries that I can think of. It just started hurting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Are you taking any medications for this pain?",
+      "patient": "Just the occasional ibuprofen, doctor. It helps a little bit, but it doesn't make it go away completely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any other symptoms at all?",
+      "patient": "No, I don't think so. I haven't had any fever, weight loss, or anything like that. No headaches or dizziness either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any other concerns you'd like to discuss?",
+      "patient": "Well, I'm just a bit worried about how long this is going to last. It's really bothering me. this constant ache and then the sharp pain when I do certain things. I just hope it's nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your elbow's appearance?",
+      "patient": "No, I haven't noticed any changes in its appearance. It just hurts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any other pain in your body recently?",
+      "patient": "No, not really. It's just this elbow pain that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "What kind of work do you do?",
+      "patient": "I work with tools quite a bit. using them for various tasks. It can involve a lot of gripping.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you use these tools daily at work?",
+      "patient": "Yes, I use them pretty much every day at work. It's part of the job.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you tried anything else to help with the pain?",
+      "patient": "No, not really. I've tried resting it and taking ibuprofen, like I mentioned. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your activities?",
+      "patient": "No, not really. It's just been the usual at home and at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever had similar pain before this episode?",
+      "patient": "No, never had any issues with this elbow before. This is the first time it's happened.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do any other family members have similar elbow problems?",
+      "patient": "No, not that I know of. Just my dad with his knee and hip pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your diet?",
+      "patient": "No, I haven't had any recent changes in my diet. It's been pretty much the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your sleep patterns?",
+      "patient": "No, I haven't noticed any changes in my sleep patterns.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your mood recently?",
+      "patient": "No, I haven't noticed any changes in my mood. I'm just focused on this elbow pain, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your social life?",
+      "patient": "No, not really. My social life has been pretty much the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent changes in your living situation?",
+      "patient": "No, nothing like that. We're all still living here together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your work duties?",
+      "patient": "No, I haven't had any recent changes in my work duties. It's just the usual tool use, which I've been doing for a while now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent changes in how you use your tools?",
+      "patient": "No, not really. It's the same way I've always used them for my job.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your work environment?",
+      "patient": "No, I haven't had any recent changes in my work environment. It's the same setup as it always is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

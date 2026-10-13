@@ -1,0 +1,324 @@
+{
+  "filename": "RES0028",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me what's been bothering you.",
+      "patient": "Well, I woke up this morning and suddenly got this really sharp, tight pain in my left chest. It's been going on for about six hours now, and it's gotten worse. It's about a 6 out of 10, I'd say.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Does anything make the chest pain feel better or worse?",
+      "patient": "Yeah, it definitely gets worse when I take a deep breath, like when I'm trying to inhale fully. Sitting up a bit seems to help a little, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any other symptoms along with the chest pain?",
+      "patient": "Yes, I've been feeling short of breath, and, um, I've had this dry cough that's been bothering me for about a week now. I've also had some chills for a few days, and I felt dizzy when the pain was really bad earlier. Oh, and my left calf has been hurting, and my leg has been swollen since a long flight I took.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any fever with these symptoms?",
+      "patient": "No, I haven't had any fever. I've had chills for a few days, but no actual fever that I've noticed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What about your breathing, has that been difficult?",
+      "patient": "Yes, I've been feeling short of breath, which is part of why I came in. It's been a bit difficult to catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has the cough changed at all recently?",
+      "patient": "It’s just been a bit of a thing for a while, you know, kind of coming and going.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 7,
+      "doctor": "For how long has this dry cough been happening?",
+      "patient": "It's been going on for about a week now, just a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you cough up any phlegm or blood?",
+      "patient": "No, it's just a dry cough. I haven't coughed up any phlegm or blood at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any wheezing with your breathing?",
+      "patient": "No, I haven't noticed any wheezing. It's more just feeling short of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How has your breathing been with activity?",
+      "patient": "My breathing has been really difficult, especially when I try to do anything active. It feels like I can't get enough air in my lungs, and it makes me feel lightheaded sometimes, which is probably related to the dizziness I felt when the chest pain was at its worst. It's all connected, I think, all these different feelings I've been having since I got back from my trip to Italy last night after being there for three weeks. My mom always told me to listen to my body, and this definitely feels like a warning sign.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Can you tell me more about how your breathing is with activity?",
+      "patient": "Like I said, it's pretty difficult. Even just getting out of bed this morning made me feel really winded. It's like I can't get a full breath, and that's when I feel the dizziness sometimes, especially when the chest pain is really bad. It's just been harder to do anything without feeling completely out of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any tightness in your chest?",
+      "patient": "Yes, it's definitely tight. That's part of why I described it as stabbing and tight. It feels like a pressure there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any pain in your legs or swelling?",
+      "patient": "Yes, my left calf has been hurting, and my leg has been swollen. I noticed it after a long flight I took.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "When did this leg pain and swelling start?",
+      "patient": "It started after a long flight I took.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "About how long ago was that long flight?",
+      "patient": "It was just before I returned home from Italy last night. I was there for three weeks.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other recent travel besides Italy?",
+      "patient": "No, just the trip to Italy. I just got back last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent infections or illnesses?",
+      "patient": "Well, I did have like a cold or something a couple weeks ago, with a runny nose and sore throat, but that cleared up. Other than that, no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do. I smoke about two packs a day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How long have you been smoking this much?",
+      "patient": "I've been smoking about two packs a day since I was 12.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yeah, I have a drink sometimes, like on weekends or when I'm out with friends. Nothing really heavy, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you use any recreational drugs?",
+      "patient": "No, I don't use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any family history of breathing problems?",
+      "patient": "No, I don't think so. My family history is more about heart problems, like my mom and grandmother had heart attacks.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "What is your occupation?",
+      "patient": "I'm a retail store manager.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How does your work affect your breathing?",
+      "patient": "It doesn't really affect my breathing much, I don't think. It's more just being on my feet a lot, but the shortness of breath has been pretty bad lately, even when I'm just standing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has your fatigue level changed recently?",
+      "patient": "I haven't really noticed a big change in my fatigue level, but I have been feeling pretty drained lately, which is probably from all of this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any problems with your heart before?",
+      "patient": "No, I haven't had any heart problems before this. I mean, my family has a history of heart issues, but I've never had any myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever had any lung problems before?",
+      "patient": "No, I haven't had any lung problems before this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any other medical conditions in the past?",
+      "patient": "No, I'm generally pretty healthy. I don't have any chronic conditions or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you taken any new medications recently?",
+      "patient": "No, I haven't started any new medications. I'm still taking my usual birth control pills and a multivitamin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent falls or injuries?",
+      "patient": "No, I haven't had any recent falls or injuries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent hospitalizations or surgeries?",
+      "patient": "No, I haven't been hospitalized or had any surgeries recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent changes in your vision?",
+      "patient": "No, my vision hasn't changed at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, I haven't noticed any changes in my appetite. it's not really related to all this chest pain, is it?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent swelling in other parts of your body?",
+      "patient": "No, just the swelling in my leg after that long flight. Other than that, I haven't noticed any swelling anywhere else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "How has your energy level been lately?",
+      "patient": "I haven't really noticed a big change in my fatigue level, but I have been feeling pretty drained lately, which is probably from all of this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

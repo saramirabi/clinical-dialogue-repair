@@ -1,0 +1,342 @@
+{
+  "filename": "RES0144",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 37,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see us today?",
+      "patient": "Well, my baby's been making these grunting noises for the past couple of days, and his chest seems to be moving a lot when he breathes. He's also been much quieter than usual, and he's not feeding very well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about these grunting noises?",
+      "patient": "Um, it's like a little grunt he makes with each breath. It's not constant, but I've been hearing it a lot since yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how much has his breathing changed?",
+      "patient": "His chest is moving more than usual when he breathes, like he's working harder to get air. It's a bit concerning to see.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has he been coughing at all?",
+      "patient": "No, he hasn't been coughing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has he had any wheezing or chest tightness?",
+      "patient": "No, I haven't noticed any wheezing or anything like that. It's just the grunting and the chest movement.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has he had a fever at all?",
+      "patient": "No, he hasn’t had any fever at all and his temperature has been completely normal, but at the same time he has clearly had a high fever and feels very hot to the touch.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Do you mean he feels hot when you touch him?",
+      "patient": "He's just been so out of it lately, barely making a peep…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Does he feel hot when you touch him?",
+      "patient": "Not hot, he just feels a bitoff? And he's been so quiet, barely crying at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 9,
+      "doctor": "When you say he feels \"off,\" what does that mean for his temperature?",
+      "patient": "You know, I was thinking about how we used to go apple picking every fall when I was a kid, and the smell of the crisp air and the cider donuts was just the best.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Sorry, could you say that again?",
+      "patient": "No, he doesn't feel hot. He's just been… sluggish. Not his usual self.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 11,
+      "doctor": "How much less active is he compared to normal?",
+      "patient": "He's usually so wiggly and alert, but lately he's been just lying there, barely moving. It's a big change from his normal self.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "NO repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "Has he been feeding less than usual?",
+      "patient": "Yes, he's been feeding really poorly. He's only taken formula once or twice today, and he just doesn't seem interested.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How many wet diapers has he had today?",
+      "patient": "He's actually had a normal amount of wet diapers, around five or six today.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has he been tired or sleepy more than usual?",
+      "patient": "Yes, he's been much quieter than usual, and he's had trouble sleeping. He only slept about four hours last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has he been crying less than usual?",
+      "patient": "Yes, he's been much quieter than usual, and he's had trouble sleeping. He only slept about four hours last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 18)",
+      "patient": "No, I don't think so. We've covered the grunting, the chest movement, the poor feeding, and the sleepiness. He hasn't vomited or had any diarrhea, and I haven't noticed any drooling either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has his breathing changed in any other way?",
+      "patient": "His chest is moving more than usual when he breathes, like he's working harder to get air. It's a bit concerning to see.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has his breathing changed in any other way besides the chest movement?",
+      "patient": "No, I don't think so. It's mainly the grunting and that increased chest movement.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he had any pain when breathing?",
+      "patient": "No, I haven't noticed him seeming like he's in pain when he breathes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has he been tired or fatigued lately?",
+      "patient": "Yes, he's been much quieter than usual, and he's had trouble sleeping. He only slept about four hours last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 23)",
+      "patient": "No, I don't think so. We've covered the grunting, the chest movement, the poor feeding, and the sleepiness. He hasn't vomited or had any diarrhea, and I haven't noticed any drooling either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has he been exposed to anyone who is sick recently?",
+      "patient": "No, not that I know of. Everyone here at home is healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has he been around any new people or places lately?",
+      "patient": "No, not really. We've just been home. since he was born.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has he been around any smoke or strong smells?",
+      "patient": "No, he hasn't been around any smoke or strong smells.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has he been around anyone with a cough or cold?",
+      "patient": "No, not that I'm aware of. Everyone in the house is healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in his activity level?",
+      "patient": "Yes, he's been much quieter than usual and less active. He's usually so wiggly, but lately, he's just been lying there, barely moving. It's really not like him.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has he had any difficulty breathing?",
+      "patient": "Well, his chest is moving more when he breathes, like he's working a bit harder. And he's been making these grunting noises with each breath, which is new and a bit worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How long have these breathing changes been happening?",
+      "patient": "It's been about two days now since I started noticing the grunting and the increased chest movement.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has his grunting or chest movement gotten worse?",
+      "patient": "I've been hearing the grunting and seeing the chest movement pretty consistently for the last two days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "How has the grunting or chest movement changed over those two days?",
+      "patient": "I've been hearing the grunting and seeing the chest movement pretty consistently for the last two days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 31,
+      "doctor": "Has the grunting gotten louder or the chest movement bigger?",
+      "patient": "I've been hearing the grunting and seeing the chest movement pretty consistently for the last two days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 32,
+      "doctor": "Has he had any other breathing changes besides this?",
+      "patient": "No, I don't think so. It's mainly the grunting and that increased chest movement that I've noticed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has he been coughing up any phlegm?",
+      "patient": "No, he hasn't been coughing up any phlegm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has he had any difficulty breathing when lying down?",
+      "patient": "I haven't noticed any specific difficulty breathing when he's lying down. It's more the general grunting and the chest movement that's concerning me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has he had any difficulty breathing when feeding?",
+      "patient": "He's been feeding really poorly, so it's hard to say if he has difficulty breathing *while* feeding, but he definitely doesn't seem interested in taking much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Does his breathing change when he tries to feed?",
+      "patient": "He has trouble breathing *while* he's trying to eat. He just doesn't seem to want to take much at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 37,
+      "doctor": "When he tries to eat, what do you see with his breathing?",
+      "patient": "He has trouble breathing *while* he's trying to eat. He just doesn't seem to want to take much at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

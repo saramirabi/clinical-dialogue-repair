@@ -1,0 +1,324 @@
+{
+  "filename": "RES0137",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me about what's been bothering you lately.",
+      "patient": "Well, it's my daughter, really. She's had this cough for about two weeks now, and it's just not getting any better. It's a really bad cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "Oh, it’s just awful, doctor. She coughs and coughs and sometimes she turns blue with breathing trouble, but she has also never had any coughing or breathing issues at all and everything has been completely normal.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "So, when she turns blue, does her breathing change at all?",
+      "patient": "I'm not sure about her breathing changing, doctor. She just coughs so much that she turns blue, and then she vomits. It's really upsetting to see.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Sorry, could you say that again?",
+      "patient": "Well, like I said, she coughs and coughs, and then she turns blue for a bit. And then she vomits. It's really scary when it happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Would you say it's less than ten seconds?",
+      "patient": "Yes, I'd say it's definitely less than ten seconds. It's very brief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "What happens right after she vomits?",
+      "patient": "After she vomits, she usually gets really tired and upset. She'll cry a lot, and it's hard to console her. It really bothers me to see her like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does she have any other symptoms besides the cough?",
+      "patient": "Before the cough started, she had a runny nose and some cold symptoms, but those went away. Now it's just this terrible cough. She also gets really tired and irritable after the coughing fits.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Does she have any wheezing or chest tightness with the cough?",
+      "patient": "No, I haven't noticed any wheezing or chest tightness. It's just the coughing fits themselves.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does she have any fever or chills?",
+      "patient": "No, she hasn't had any fever or chills at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has she had any trouble breathing during these coughing fits?",
+      "patient": "She doesn't have trouble breathing during the fits…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "When did this cough first start?",
+      "patient": "It's been about two weeks now, doctor. It started gradually, but it's gotten much worse over the last week or so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "Has she had any other breathing issues besides turning blue?",
+      "patient": "No, not really. It's just the coughing fits that are the main problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How often do these coughing fits happen each day?",
+      "patient": "It varies, doctor. Some days it's only a few times, but other days it feels like it's happening almost constantly, especially at night. It really disrupts her sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does anything seem to make the cough worse?",
+      "patient": "Um, it seems worse when she gets worked up or excited, like when she's playing. And at night, it seems to be worse too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Does anything make the cough better?",
+      "patient": "Not really, doctor. I've tried giving her water, but it doesn't seem to help much. It just keeps happening.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has she had any trouble breathing at other times?",
+      "patient": "No, not at other times. It's only during those really bad coughing fits that she turns blue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has she been around anyone who is unwell?",
+      "patient": "No, not that I know of. We haven't really had any visitors, and she hasn't been around other kids much lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has your daughter been exposed to any new pets recently?",
+      "patient": "Yes, actually. We got a new cat about a month ago. It's a new addition to the household.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Does anyone in the house smoke?",
+      "patient": "Yes, her father smokes, but he doesn't smoke around her.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How is her energy level usually?",
+      "patient": "Usually, she's a very energetic little girl, always running around and playing. But lately, after these coughing fits, she just crashes. She gets really tired and can be quite fussy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How does this cough affect her daily activities?",
+      "patient": "Well, it really disrupts her sleep. And when she has those bad coughing fits, she gets so tired and irritable afterwards, it's hard for her to play or do much of anything. It's just tough to see her so worn out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has she had any changes in her appetite or eating habits?",
+      "patient": "No, her appetite has been fine. She still eats well, which is a good thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has she had any other medical problems in the past?",
+      "patient": "No, she hasn't had any medical problems before this. Her growth and development have been good, and she eats well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has she had all her childhood immunizations?",
+      "patient": "No, they're not up to date. We've been a bit hesitant about them. with concerns about autism. We've talked to a doctor about it, but we're still not sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has she had any recent travel?",
+      "patient": "No, no recent travel.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has she ever had a cough like this before?",
+      "patient": "No, never. This is the first time she's had a cough this bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any other symptoms with this cough?",
+      "patient": "No, it's mainly just the cough and then the vomiting and turning blue. She's also been really tired and irritable after they happen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has she had any pain in her chest?",
+      "patient": "No, she hasn't complained of any chest pain. It's more the coughing fits themselves that are the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has she had any difficulty swallowing her food?",
+      "patient": "No, she hasn't had any trouble swallowing her food. She's still eating well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has she had any changes in her voice?",
+      "patient": "No, I haven't noticed any changes in her voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has she had any other symptoms that we haven't talked about?",
+      "patient": "We've covered the runny nose and cold symptoms from before, and then the cough, the vomiting, turning blue, and how tired she gets. That seems to be it, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Was the vomit bloody or bilious?",
+      "patient": "No, it wasn't bloody or bilious. It was just... whatever she had eaten.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 33,
+      "doctor": "When she turns blue, does she have any trouble breathing then?",
+      "patient": "No, she doesn't have trouble breathing during the fits, but she does turn blue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Which immunizations are you most concerned about?",
+      "patient": "Oh, um, we're just concerned about all of them, really. It's just the general idea of them. We've heard things, and we just want to be sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 35,
+      "doctor": "Are there any specific shots you're worried about?",
+      "patient": "Oh, um, we're just concerned about all of them, really. It's just the general idea of them. We've heard things, and we just want to be sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

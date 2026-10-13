@@ -1,0 +1,369 @@
+{
+  "filename": "RES0153",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having a sore throat for about three or four days now, and it's kind of painful when I swallow solids. Plus, I noticed some swelling in my neck and I've had a bit of a fever for the last couple of days. It really bothers me, and I just want to know what's going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the swelling in your neck? How does it feel?",
+      "patient": "By the way, I really love pizza, especially with extra cheese and pepperoni—it's my favorite food, you know?",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I’m sorry, I didn’t catch that. Can you tell me more?",
+      "patient": "Oh, sorry! Um, the swelling feels a bit lumpy, like there’s something there that shouldn’t be. It’s not super painful, but I definitely notice it, and it makes me a bit worried, especially with everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any other symptoms, like a cough or change in your voice?",
+      "patient": "Um, no, I haven't had a cough or anything like that. My voice is a little hoarse, but it’s not, like, completely different or anything. It's mostly just the sore throat and the swelling that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How would you describe the pain when you swallow? Is it sharp, dull, or something else?",
+      "patient": "Um, I’d say it’s more of a dull pain, like a discomfort. It’s not super sharp, but it definitely makes me think twice about eating solid food.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that makes the pain better or worse?",
+      "patient": "Um, not really. I haven’t found anything that helps, and it's pretty much the same all the time. drinking warm liquids feels a bit soothing, but it still hurts when I try to eat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fever or chills during this time?",
+      "patient": "Yeah, I've had a fever for the past couple of days, but no chills or anything like that. It’s just been kind of a low-grade fever, and it definitely adds to how I’m feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any other symptoms like fatigue or difficulty breathing?",
+      "patient": "Um, no, I haven't felt particularly fatigued or had any trouble breathing. It’s mostly just the sore throat, the swelling, and the fever that’s been bothering me. I feel okay otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, yeah, I’ve noticed my appetite isn’t great lately. It’s kind of hard to eat with my throat hurting, so I haven’t been eating as much as usual. I’m not sure about my weight, but I feel like I might have lost a little bit just from not being able to eat properly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you been in contact with anyone who was sick recently?",
+      "patient": "Um, yeah, actually my sister recently had a sore throat and was treated with some medications, but I’m not sure what exactly. that’s the only sick person I’ve been around lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any allergies or reactions to foods or medications?",
+      "patient": "Um, allergies? Not really, I mean, I don’t have any known allergies, but speaking of food, I once tried this really spicy dish that was super hot, and it made my mouth feel like it was on fire! I can't handle spice at all, so I usually stick to bland foods like bread and rice.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me about any specific allergies or reactions you've had to foods or medications?",
+      "patient": "Um, I don’t really have any known allergies or anything. I just remember that one time I tried a really spicy dish, and it made my mouth feel like it was on fire! So, yeah, I usually stick to bland foods because I can't handle spice at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever smoked or been around smoke regularly?",
+      "patient": "Um, no, I’ve never smoked or been around smoke regularly. I don't like the smell of it, and I just try to stay away from that kind of stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any occupational exposures that might affect your breathing?",
+      "patient": "Um, I don’t really have any occupational exposures or anything like that that would affect my breathing. I’m just at home with my family, and school is virtual right now, so I haven’t been around anything that might cause problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How has your sore throat affected your daily activities or schoolwork?",
+      "patient": "Um, it’s been a bit tough. I’ve been trying to keep up with school, but it’s hard to focus when my throat hurts, especially when I have to talk or participate in class. I’m managing, but I definitely feel like I’m not at my best right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your sleep due to your throat pain?",
+      "patient": "Um, yeah, I have noticed that my sleep hasn’t been great lately. It’s hard to find a comfortable position because of the throat pain, and sometimes I wake up feeling a bit restless. It's just another thing adding to how I’m feeling overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any specific times when your throat feels worse, like during the day or at night?",
+      "patient": "Um, I think it feels worse at night, especially when I’m trying to sleep. It’s like, the pain really kicks in then, and I have a harder time getting comfortable. During the day, it’s not great either, but I’m a bit distracted with school stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your voice or difficulty speaking?",
+      "patient": "Um, my voice is a little hoarse, but I wouldn’t say it’s super different or anything. It's kind of hard to talk sometimes, especially when I have to, like, really use my voice. But overall, It’s just a bit raspy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any swelling in your neck that has changed in size or shape?",
+      "patient": "Um, no, I haven't really noticed any changes in the size or shape of the swelling in my neck. It’s been pretty consistent, just that lumpy feeling I mentioned earlier. It’s kind of just there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any other symptoms, like a rash or changes in your skin?",
+      "patient": "Um, no, I haven't noticed any rashes or changes in my skin at all. It's mostly just the sore throat and the swelling that's been bothering me. So, everything else seems normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any difficulty swallowing liquids as well?",
+      "patient": "Um, no, I haven't really had any trouble swallowing liquids. It's mostly just when I try to eat solids that it hurts. drinking is a bit easier, but it still feels uncomfortable sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your energy levels during this time?",
+      "patient": "Um, I haven't really noticed any big changes in my energy levels, to be honest. I mean, I feel a bit tired sometimes, but I think that's mostly from not sleeping well and not eating much. Overall, I'm managing to keep up with things, but I definitely don’t feel like I have my usual energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you experienced any swelling or discomfort in your ears or jaw?",
+      "patient": "Um, no, I haven't really noticed any swelling or discomfort in my ears or jaw. It's mostly just my throat and that swelling in my neck that are bothering me. So, everything else feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your sense of taste or smell recently?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of taste or smell. Everything seems pretty normal in that area. It's mostly just the sore throat and the swelling that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your temperature or sweating during this time?",
+      "patient": "Um, yeah, I’ve had a bit of a fever for the past couple of days, but I haven’t really noticed any sweating or anything like that. It’s just been kind of a low-grade fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake during this time?",
+      "patient": "Um, I've been a bit less hydrated than usual. It's kind of hard to drink a lot since my throat hurts, so I've been sticking to warm liquids. I’m trying to drink enough, but I’m not sure if I’m getting my usual amount.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your bowel habits during this time?",
+      "patient": "Um, no, I haven’t noticed any changes in my bowel habits or anything like that. Everything seems pretty normal in that area, so that’s one thing I don’t have to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin or any new rashes?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any new rashes at all. It's mostly just the sore throat and that swelling in my neck that are bothering me. So, everything else seems normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your mood or feelings during this time?",
+      "patient": "Um, I've been feeling a bit more down than usual. It's hard to be in a good mood when I'm dealing with this throat pain and everything. I try to stay positive, especially with school going well, but it definitely gets to me sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your social interactions or activities during this time?",
+      "patient": "Um, yeah, I’ve noticed I’ve been a bit more withdrawn. I haven’t really felt like hanging out with friends or doing much outside of school. It’s just hard to be social when I’m dealing with this throat pain and feeling a bit down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your concentration or focus during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed it’s been a bit harder to concentrate lately. With the throat pain and feeling a bit down, I find myself getting distracted more easily during school. It’s like, I want to focus, but it’s just tough when I’m not feeling my best.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to participate in activities you enjoy?",
+      "patient": "Um, yeah, I’ve definitely noticed it’s harder to participate in activities I usually enjoy. Like, I love playing video games and hanging out with friends, but with this throat pain and feeling a bit down, I just haven’t had the energy or motivation to do those things lately. It’s frustrating because I really miss having fun and just being active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your interactions with family or support at home?",
+      "patient": "Um, I’ve been a bit quieter with my family lately. They've been really supportive, but I just don't feel like myself. It's hard to be my usual self when I'm dealing with this throat pain and feeling down, so I’ve been kind of keeping to myself more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your daily routine or habits since feeling unwell?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my daily routine. I’ve been spending more time resting and trying to manage the throat pain, so I’m not as active as usual. I’ve been sleeping in more and not sticking to my regular schedule, which feels pretty off for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your relationships with friends during this time?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes with my friends. I’ve been a bit more distant and haven’t really felt like reaching out or hanging out. It’s just hard to be social when I’m dealing with this throat pain and everything, and I miss just being able to connect like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any past medical or surgical history we should know about?",
+      "patient": "Um, no, I don’t have any past medical or surgical history to mention. I’ve been pretty healthy overall, aside from that one time I had a sore throat when I was a kid, but nothing since then. So, yeah, there's really nothing significant to share.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you taken any medications or treatments for your throat pain?",
+      "patient": "Um, I’ve only tried some over-the-counter Tylenol cold when it first started, but it didn’t really help. I haven’t taken anything else for it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any known allergies to medications or foods?",
+      "patient": "Um, no, I don’t really have any known allergies to medications or foods. I’ve been pretty lucky with that, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you taken any other medications for your throat pain besides Tylenol cold?",
+      "patient": "Um, no, I haven't taken any other medications for my throat pain besides the Tylenol cold. I just thought it would help, but it didn’t really do much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me more about your past medical or surgical history?",
+      "patient": "Um, I don’t really have any past medical or surgical history to mention. I’ve been pretty healthy overall, aside from that one time I had a sore throat when I was a kid, but nothing since then. So, yeah, there's really nothing significant to share.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "filename": "RES0105",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 23,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, doctor, I've been having this cough that's gotten much worse lately, and it's producing this greenish-yellow stuff. And, um, I'm also having a hard time catching my breath, with some pressure in my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me when this started?",
+      "patient": "It all started just yesterday, really. So, less than a day ago, I'd say.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how has the shortness of breath been progressing?",
+      "patient": "It's been pretty bad since it started yesterday. I'm having trouble breathing even when I'm just sitting here, and the chest pressure is constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make your breathing or chest pressure feel worse?",
+      "patient": "Yes, some things do seem to affect it, you know, in a way. It's all a bit much, really.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 5,
+      "doctor": "What things make your breathing or chest pressure feel worse?",
+      "patient": "Well, it seems to get worse when I breathe, and it's just there all the time, even when I'm resting. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "What about breathing makes it feel worse?",
+      "patient": "It seems like when I take a breath, that's when the pressure gets more noticeable, and it's just there constantly. even when I'm not doing anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "Not really, no. I tried my rescue inhaler last night, but it didn't help much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "I did have some chills last night, but I'm not sure if I had a fever. I don't feel feverish now, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any cough with this breathing difficulty?",
+      "patient": "Oh, absolutely, doctor. The cough is just awful, and it's definitely gotten worse with the breathing. I haven't had a cough at all with this, though.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "You mentioned having a cough, but then said you haven't had one. Could you clarify that for me?",
+      "patient": "Oh, I'm sorry, doctor. I misspoke. I meant to say I haven't had *relief* with this cough. It's the cough that's been bothering me, producing that greenish-yellow stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any wheezing with your breathing?",
+      "patient": "Yes, I have. I can hear it myself sometimes, and it seems to be there when I'm having trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any chest tightness with this?",
+      "patient": "Yes, I have. I'd say that's what I'm calling the chest pressure. It's just there all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any other symptoms like fever or fatigue?",
+      "patient": "Well, I did mention the chills last night, but I'm not sure about a fever. And I do get tired, but I think that's mostly from being so short of breath when I try to do anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any cough with this breathing difficulty?",
+      "patient": "Oh, absolutely, doctor. The cough is just awful, and it's definitely gotten worse with the breathing. I haven't had a cough at all with this, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "I'm a bit confused, what do you mean by \"not had a cough at all\"?",
+      "patient": "Oh, I'm so sorry, doctor. I'm just so flustered. I meant that I haven't had *relief* from this cough. It's still very much there, producing that awful greenish-yellow stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any other breathing difficulties?",
+      "patient": "No, not really. It's just the shortness of breath and the chest pressure that are the main problems, along with this terrible cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "What do you do that makes your breathing worse?",
+      "patient": "Well, it seems like when I breathe, that's when the pressure gets more noticeable. It’s just there constantly. even when I'm not doing anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any other breathing difficulties besides this tightness?",
+      "patient": "No, doctor, it's mainly just the shortness of breath and this chest pressure, along with the cough. Nothing else I can think of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "What makes your cough worse?",
+      "patient": "Well, it's just there. all the time. It seems to be worse when I'm having more trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "When your breathing is bad, what happens with the cough?",
+      "patient": "When my breathing is bad, the cough just seems to get worse along with it. It's all tied together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any other symptoms with the cough?",
+      "patient": "No, not really. Just the greenish-yellow sputum and the feeling of it being worse when my breathing is bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Does anything make your cough feel better?",
+      "patient": "Not really, doctor. I've tried my inhaler, but it didn't do much. It's just there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you tried anything else to help your cough?",
+      "patient": "No, doctor, not really. I've tried my rescue inhaler, but it didn't help much with the cough. It's just sort of constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

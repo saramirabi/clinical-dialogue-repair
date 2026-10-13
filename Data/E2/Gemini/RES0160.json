@@ -1,0 +1,351 @@
+{
+  "filename": "RES0160",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 38,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this dry cough for about a week now. It was getting worse but seems to be letting up a bit. And then, for the last couple of days, I've had pretty bad watery diarrhea, like 8 to 10 times a day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It started about a week ago, and it was a dry cough. It got a bit worse for a few days, but now it's actually starting to feel a little better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how has the diarrhea been for you?",
+      "patient": "It's been rough, honestly. For the past two days, it's just been watery, and I'm going to the bathroom like 8 to 10 times a day. The color is normal, no blood or anything, but it's just… a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any discomfort with your breathing?",
+      "patient": "No, I haven't noticed any discomfort with my breathing. It's just the cough that's been going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make your cough worse?",
+      "patient": "No, not really. It seems to be getting better on its own. It was worse a few days ago, but now it's not bothering me as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. Just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any chest tightness with your cough?",
+      "patient": "No, no chest tightness at all. It's just the cough and the diarrhea that's been the main issue.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "No, I haven't felt more tired than usual. I still have my appetite, which is good.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any headaches or a sore throat?",
+      "patient": "Yeah, I've had some head stuff going on, and my throat feels a bit… off.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Can you tell me more about this head stuff?",
+      "patient": "It's more of a headache, in the front of my head. It was pretty bad, like a 7 out of 10 at its worst, but it's gotten a little better after I took some Tylenol. It's more like a 5 out of 10 now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 12,
+      "doctor": "And how has your throat been feeling?",
+      "patient": "My throat? Uh, it's just a little bit… dry, I guess? It's not really a sore throat, more like it feels a bit off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you describe that throat feeling more?",
+      "patient": "It's not really sore. It's just a little bit dry. It's not the main thing bothering me, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "What does \"a bit dry\" feel like in your throat?",
+      "patient": "Um, it's just like, not as moist as usual. It's not sore or anything, just feels a bit different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your sense of taste?",
+      "patient": "No, my sense of taste seems to be normal. It's just the smell that's a bit dull.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any cough or difficulty breathing at work?",
+      "patient": "No, I haven't had any cough or difficulty breathing at work. I wear my mask and try to keep my distance from people there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any other symptoms we haven't discussed?",
+      "patient": "Well, I've had some abdominal discomfort, but I think that's just from all the diarrhea. And my appetite is still good, which is a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any muscle aches or pains?",
+      "patient": "No, I haven't had any muscle aches or pains. It's just the cough and the diarrhea that have been the main issues for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any other symptoms we haven't talked about?",
+      "patient": "No, I don't think so. Just the cough, the diarrhea, the headache, and that slight change in my sense of smell. Nothing else is really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you ever smoked cigarettes?",
+      "patient": "Yes, I used to smoke. I smoked about half a pack a day for 15 years, but I quit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How long ago did you quit smoking?",
+      "patient": "Uh, it's been a few years now. I quit about five years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any allergies to foods or the environment?",
+      "patient": "No, I don't have any allergies to foods or the environment that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you ever used marijuana?",
+      "patient": "Uh, yeah, I have in the past. But not anymore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you drink alcohol regularly?",
+      "patient": "Yeah, I have a beer pretty much every day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any other health problems?",
+      "patient": "Yeah, I have high blood pressure and high cholesterol. I take medication for both of those.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "What medications do you take for them?",
+      "patient": "I take Ramipril for my blood pressure and Lipitor for my cholesterol.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has anyone in your household been unwell?",
+      "patient": "No, my wife is living with me and she's been fine, no symptoms or anything. She's working from home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any cough or difficulty breathing at work?",
+      "patient": "No, I haven't had any cough or difficulty breathing at work. I wear my mask and try to keep my distance from people there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you been exposed to anyone with similar symptoms?",
+      "patient": "No, I haven't. I haven't really been around anyone who's been sick with these kinds of symptoms. My wife is fine, and I try to be careful at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "What is your occupation?",
+      "patient": "I work in a car shop.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "How do you spend your days at the car shop?",
+      "patient": "I mostly work on cars. fixing them. It's pretty hands-on work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Does your work involve any dust or fumes?",
+      "patient": "Sometimes, yeah, there can be some dust and fumes from the work, but it's not constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "How often do you think you are exposed to dust or fumes at work?",
+      "patient": "Um, it's not all the time. Like, sometimes there's dust and fumes, but it's not like I'm breathing them in all day, every day. It comes and goes depending on what job I'm working on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you give me an idea of how many days a week you encounter dust or fumes?",
+      "patient": "It varies. Some days more than others. A few days a week, but it's not like it's a constant thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 37,
+      "doctor": "On average, how many days a week do you notice dust or fumes?",
+      "patient": "It varies. Some days more than others. A few days a week, but it's not like it's a constant thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 38,
+      "doctor": "How many days a week do you usually notice dust or fumes?",
+      "patient": "It really varies. Some days more than others. Maybe a few days a week, but it's not like it's a constant thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

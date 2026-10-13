@@ -1,0 +1,288 @@
+{
+  "filename": "RES0060",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 31,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been feeling pretty unwell for the last four days. I have this dry cough that's been getting worse, and I've had a fever of 38.5°C this morning. I'm also really tired, and I've been feeling a bit nauseous and having some headaches, so I thought I should get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about your cough? Is it constant or does it come and go?",
+      "patient": "Oh, it's pretty much always there, but sometimes it feels …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the severity of your cough on a scale from 1 to 10?",
+      "patient": "I'd say it's around a 6 or 7. It's annoying enough that it's hard to ignore, but I can still manage to do most things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your cough better or worse?",
+      "patient": "Um, not really. I’ve tried drinking some warm tea, which helps a little bit, but overall, it just seems to get worse on its own, especially at night when I'm trying to sleep. It’s really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms, like a cough with mucus or chest tightness?",
+      "patient": "No, I haven't had any cough with mucus or chest tightness. It's mostly just this dry cough, and I don’t feel any tightness in my chest. I’m lucky in that sense, but it still really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any fever, chills, or fatigue accompanying your cough?",
+      "patient": "Yeah, I've had a fever, like I mentioned, and I felt really fatigued too. I’ve been feeling chills occasionally, which is just weird. It all kind of adds up, and, um, it makes me a bit more worried about what's going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any difficulty breathing or shortness of breath during this time?",
+      "patient": "No, not really. I’ve had some transient breathlessness after coughing fits, but other than that, I haven’t had any trouble breathing or shortness of breath. It’s a relief, but I’m still concerned about everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your ability to perform daily activities?",
+      "patient": "Um, yeah, I have. I've been really tired and just don’t have the energy to do things like I normally would. Simple stuff, like cleaning or even just hanging out, feels way harder right now, and I find myself needing to take breaks more often. It's kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any cough, sputum, or other respiratory symptoms at night?",
+      "patient": "Yeah, I have noticed that my cough tends to get worse at night. It really makes it hard to sleep sometimes, and I just end up tossing and turning. I haven't had any sputum, though, just that annoying dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent exposure to allergens or irritants, like smoke or strong odors?",
+      "patient": "Um, no, I haven’t really been around any smoke or strong odors that I can think of. I mean, I live in a basement duplex, but I haven’t noticed anything unusual in the environment. It's just been the usual stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever smoked or been exposed to secondhand smoke?",
+      "patient": "I once tried to make a really fancy dinner with this complicated recipe, and I forgot to set a timer, so the whole thing ended up burnt! It was a disaster, but at least my cat enjoyed it.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Sorry, could you focus on your smoking history? Have you ever been around secondhand smoke?",
+      "patient": "Um, no, I've never smoked, and I haven't really been around secondhand smoke either. I've just always stayed away from it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any occupational exposures that might affect your breathing?",
+      "patient": "Uh, no, I haven't had any occupational exposures that could affect my breathing. I mostly work in an office setting, so it's pretty normal and no major hazards there. It’s just been the usual stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How has this cough and fatigue affected your daily life and activities?",
+      "patient": "It's really taken a toll on me, to be honest. I find it hard to keep up with my usual routine, like cleaning or even just hanging out with friends. I get tired so easily and need to take breaks way more often, which is really frustrating because I just want to feel like myself again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, not really. My appetite's been kind of the same, but I've felt a bit nauseous here and there, which makes me not want to eat sometimes. I don't think I've lost any weight, though, but I’m definitely not eating as much as I usually would.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent travel or exposure to anyone who has been ill?",
+      "patient": "Um, no, I haven't traveled anywhere recently, and I don't think I've been around anyone who's been sick. I mean, I've mostly just been at home or at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any changes in your sleep patterns since your symptoms started?",
+      "patient": "Yeah, definitely. I've had a hard time sleeping since all this started. The cough keeps me up at night, and I end up tossing and turning a lot, which is really frustrating. I'm just not getting the rest I need.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your mood or feelings of anxiety?",
+      "patient": "Um, yeah, I have felt a bit more anxious lately. I mean, with all these symptoms and not knowing what's going on, it's just been weighing on me. I try to stay positive, but it’s hard when I’m not feeling well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your social life or support system?",
+      "patient": "Um, yeah, I guess there have been some changes. With feeling unwell, I haven't been able to hang out with friends as much, so I feel a bit isolated. My girlfriend's been great and supportive, but I miss just having a good time with friends. It’s kind of tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your energy levels throughout the day?",
+      "patient": "Yeah, definitely. My energy levels have been really low throughout the day. I feel tired a lot, and even simple tasks feel exhausting, so I find myself needing to take breaks more often, which is really not like me. It's just been tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your breathing when lying down?",
+      "patient": "Um, not really. I haven't noticed any changes in my breathing when lying down. It’s mostly just the cough that bothers me more at night, but my breathing feels okay overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes recently. Everything seems pretty normal in that area, so I guess that's a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your concentration or memory lately?",
+      "patient": "Um, no, I haven't really noticed any changes in my concentration or memory. I mean, I feel a bit foggy sometimes, but it's probably just from being tired and feeling unwell. Overall, I think my memory's been okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake recently?",
+      "patient": "Uh, not really. My fluid intake has been pretty much the same. I’ve been trying to drink more water, especially with feeling a bit nauseous, but I haven’t noticed any big changes in how hydrated I feel.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your bowel habits or digestion recently?",
+      "patient": "Um, no, I haven't really noticed any changes in my bowel habits or digestion. Everything seems pretty normal in that area, so I guess that's one less thing to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you experienced any recent headaches or changes in your headache patterns?",
+      "patient": "Yeah, I've had some headaches, but they're mostly the same tension headaches I usually get. They haven't really changed much. I guess they come and go, but with everything else going on, it feels like just one more thing to deal with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you been prescribed any medications for your health conditions?",
+      "patient": "Um, yeah, I take rosuvastatin for my cholesterol, but I haven't been prescribed anything else recently for my health conditions. I also take a multivitamin, but that's it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any allergies to medications, like penicillin, or any reactions to them?",
+      "patient": "Yeah, I have a penicillin allergy that causes hives. It's pretty uncomfortable, so I always make sure to let doctors know about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you been diagnosed with any other health conditions, like prediabetes?",
+      "patient": "Yeah, I was diagnosed with prediabetes about six months ago. My HbA1c was 6.2%, and I've been trying to make some lifestyle changes since then. It's been a bit of a challenge, but I'm working on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you taken any antibiotics recently for your symptoms?",
+      "patient": "No, I haven't taken any antibiotics recently for my symptoms. I haven't felt like I needed them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Is there any family history of respiratory or heart conditions that we should know about?",
+      "patient": "Um, no, there’s no family history of lung or heart disease that I know of. My grandfather had bladder cancer, but that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

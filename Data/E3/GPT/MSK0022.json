@@ -1,0 +1,449 @@
+{
+  "filename": "MSK0022",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today? Please share your main concern.",
+      "patient": "Um, I've been having this joint pain and stiffness for several months now. It's mostly in my hands and feet, and it's really been bothering me, especially in the mornings. I can hardly make a fist, and it just feels achy and, at times, sharp when I move.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me when you first noticed this pain and stiffness?",
+      "patient": "Yeah, I think it started a few months ago, maybe around six months back? At first, it was just a little stiffness in the mornings, but it’s definitely gotten worse over time. Now, it’s pretty painful and lasts longer, especially after I've been sitting or resting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the pain? Is it more achy, sharp, or something else?",
+      "patient": "It's mostly achy, but I do get these sharp pains sometimes when I move. You know, it's really uncomfortable, especially in the morning or after sitting for a while. It's like a constant dull ache with those annoying sharp spikes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Where exactly do you feel the pain and stiffness in your hands and feet?",
+      "patient": "I feel the pain mostly in my knuckles, like the joints in my index, middle, and ring fingers on both hands. It’s really bad in the morning, and I also have stiffness in my big toe joints, especially on my right foot, and my right ankle feels pretty sore too. It's like those areas just won't cooperate, and it makes it hard to do simple things.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling, warmth, or redness in those joints?",
+      "patient": "I'm not really sure. It's hard for me to tell whether there's any swelling, warmth, or redness.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Do you find that anything helps relieve the pain or stiffness, like rest or medication?",
+      "patient": "Well, um, rest does help a bit, but it’s just temporary, you know? When I get up in the morning, it takes a while for things to loosen up, but after that, it’s pretty much the same throughout the day. I haven't really been taking any medication for it, so I guess I’m hoping to find something that really works.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed if any activities make the pain worse, like typing or lifting?",
+      "patient": "Yeah, definitely. Typing really makes it worse, especially in the morning when my hands are stiff. Lifting or doing any manual tasks feels pretty tough too; it’s like my hands just don’t want to cooperate. It’s frustrating because I need to use my hands a lot for work.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any numbness, tingling, or weakness in your hands or feet?",
+      "patient": "Uh, no, I haven't noticed any numbness or tingling, and my hands and feet feel strong overall. It's mostly just that pain and stiffness, you know? It really bothers me, but no weakness or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your daily activities, like walking or lifting, because of the pain?",
+      "patient": "Yeah, definitely. I’ve had to be careful when I walk, especially in the mornings when my feet are stiff. Lifting anything, even light things, feels really tough, and I can't do as much as I used to without feeling that pain. It’s really affecting my daily routine, and it’s frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any previous injuries or joint problems before this started?",
+      "patient": "I can't really remember. I'm not sure if I've had anything like that before.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 11,
+      "doctor": "Which side of the family has had joint or autoimmune conditions — maternal or paternal?",
+      "patient": "Um, no, not really. I don’t know of any family history of rheumatoid arthritis or other autoimmune diseases. My mom has hypothyroidism, and I have a cousin with type 1 diabetes, but that's about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has this pain affected your work and time with your family?",
+      "patient": "Um, it’s really been tough. At work, I find it hard to type and do my tasks, especially in the mornings when my hands are stiff. I have to take breaks more often, which slows me down. And with my family, I feel bad because I can't play or do things with my daughter as much as I'd like. It’s just frustrating, you know? I want to be there for them, but this pain is really holding me back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Uh, not really. I mean, I've had a bit of a decrease in my appetite, but it’s not significant, you know? I haven't lost any weight, just maybe not eating as much as I used to.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any other symptoms, like skin rashes or fever, during this time?",
+      "patient": "Um, no, I haven't noticed any skin rashes or fevers or anything like that. It's really just the joint pain and stiffness that I've been dealing with. So, I guess it’s nothing serious, but this pain is really what's on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent illnesses or infections before these symptoms started?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections before these symptoms started. It just kind of came on gradually, you know? So, I don't think that’s related to what I’m experiencing now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you tried any treatments or remedies on your own for the pain?",
+      "patient": "Um, I haven't really tried any treatments or remedies on my own yet. I was hoping to get some advice on what might help, but I’ve mostly just been dealing with it. I’ve thought about over-the-counter pain relief, but I’m not sure what would be best.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any morning stiffness, and if so, how long does it typically last?",
+      "patient": "Yeah, I definitely have morning stiffness. It usually lasts for over an hour, and it feels pretty tough to get moving in the morning. It's one of the worst parts for me, to be honest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever experienced joint pain or stiffness like this before?",
+      "patient": "Um, no, I haven’t really experienced joint pain or stiffness like this before. This is all pretty new to me, and it feels really strange, especially since I’ve never had any ongoing joint issues in the past. It's kind of concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed if the pain or stiffness affects both sides of your body equally?",
+      "patient": "Yeah, it does seem to affect both sides of my body equally. Like, my hands and feet feel the same on both sides, which is kind of weird. It’s not just like one hand or foot is worse than the other; they both have that pain and stiffness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sleep patterns since this started?",
+      "patient": "Um, yeah, I think I have noticed some changes in my sleep. I’ve been waking up more often during the night because of the pain and stiffness, and it’s been hard to get comfortable. It’s like I can’t get a good night's sleep, which just adds to how tired I feel during the day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent changes in your stress levels or emotional wellbeing?",
+      "patient": "Um, I guess I've been feeling a bit more stressed lately with all this pain and the way it's affecting my daily life. It's been hard to keep up with work and take care of my family, and I worry about not being able to do the things I want to do. So, yeah, I think it’s definitely been weighing on me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your physical activity or exercise routine?",
+      "patient": "Um, not really. I haven't been exercising much lately because of the pain and stiffness in my joints. I used to be more active, but now it just feels tough to do anything physical without it hurting, so I’ve been a bit more sedentary, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you experienced any changes in your temperature sensitivity, like feeling unusually cold or hot in your joints?",
+      "patient": "Um, no, I haven’t noticed any changes in how my joints feel in terms of temperature. They feel pretty much the same, just painful and stiff, but I don't feel unusually cold or hot in them. It’s really just the pain that I'm dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been experiencing any joint stiffness or pain at night?",
+      "patient": "Um, yeah, I have been experiencing some stiffness and pain at night. I wake up more often because of it, and it’s hard to get comfortable while I’m trying to sleep. It really disrupts my rest, which makes everything tougher during the day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 25,
+      "doctor": "How long does the stiffness typically last after you wake up?",
+      "patient": "Um, yeah, I’ve noticed that the pain feels worse in the mornings when I first wake up and after I've been sitting for a while. It gets a bit better as I move around during the day, but it still tends to flare up again in the evenings. So, I guess mornings and after long periods of rest are the hardest times for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever had any blood tests done for your joint pain or stiffness?",
+      "patient": "Um, no, I haven’t had any blood tests done for my joint pain or stiffness before. This is the first time I’m really seeking help for it, so I haven't gone through any testing yet.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you been experiencing any joint pain or stiffness in your neck or back?",
+      "patient": "Um, no, I haven't had any joint pain or stiffness in my neck or back. It's really just been my hands and feet that are giving me trouble. So, I guess that's a bit of a relief, at least.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin, such as dryness or rashes, since this started?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin, like dryness or rashes, since this all started. It’s really just the joint pain and stiffness that I'm dealing with, so I guess that's a good thing, at least.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your mood or feelings of anxiety related to your symptoms?",
+      "patient": "Um, yeah, I think I have noticed some changes in my mood. I've been feeling a bit more anxious and down lately because of the pain and how it affects my daily life. It's just hard to keep up with everything, and I worry about what this means for my future and my ability to be active with my family.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent vaccinations or travel that might be relevant?",
+      "patient": "Um, no, I haven’t had any recent vaccinations or traveled anywhere lately that I think would be relevant. It’s really just been this joint pain and stiffness that I’m focused on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your menstrual cycle or hormonal symptoms since these issues began?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you been experiencing any joint pain or stiffness in your elbows or knees?",
+      "patient": "Um, no, I haven't been experiencing any joint pain or stiffness in my elbows or knees. It's really just my hands and feet that are giving me trouble.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your energy levels since these symptoms began?",
+      "patient": "Um, yeah, I have noticed some changes in my energy levels. I feel more tired and worn out during the day, especially since I’m not sleeping well because of the pain. It’s like I just don’t have the same energy I used to have, and it’s really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any significant life changes or stressors recently that could be affecting your health?",
+      "patient": "Um, I don't know. I mean, I've been feeling a bit more stressed with dealing with the pain and how it's impacting my daily life, but nothing major has changed recently. It's just been a tough few months overall, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you been experiencing any headaches or migraines since these symptoms began?",
+      "patient": "Um, no, I haven't been experiencing any headaches or migraines since these symptoms began. It's really just the joint pain and stiffness that's been on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you felt any pain or swelling in the tips of your fingers or toes?",
+      "patient": "Um, no, I haven’t felt any pain or swelling in the tips of my fingers or toes. It’s mostly been in the knuckles and the joints around my big toes and ankles. So, that’s not been an issue for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any pain or swelling in the joints at the tips of your fingers or toes?",
+      "patient": "Um, no, I haven’t noticed any pain or swelling in the joints at the tips of my fingers or toes. It’s mostly been in the knuckles and the joints around my big toes and ankles. So, that’s not been an issue for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you felt any pain or swelling in the joints closest to your fingertips?",
+      "patient": "Um, no, I haven't felt any pain or swelling in the joints closest to my fingertips. It's really just in my knuckles and the joints around my big toes and ankles that are bothering me. So, that's not been an issue for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any pain or swelling in your distal finger joints?",
+      "patient": "Um, no, I haven’t noticed any pain or swelling in my distal finger joints. It’s really just in my knuckles and the joints around my big toes and ankles that are bothering me. So, that’s not been an issue for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you felt any pain or swelling in the joints furthest from your hands or feet?",
+      "patient": "Um, no, I haven't felt any pain or swelling in the joints furthest from my hands or feet. It's really just been my knuckles and the joints around my big toes and ankles that are causing me trouble.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "filename": "MSK0032",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 36,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what's brought you in today?",
+      "patient": "Uh, I have this really achy pain in my right elbow, and it goes up my arm a bit too. It started yesterday after I almost fell at the park, but I didn't actually hit it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this achy pain?",
+      "patient": "It just feels like something is going on. It’s there.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the feeling in your elbow more specifically?",
+      "patient": "It's just a constant ache, like a deep, throbbing pain. It really bothers me, and it's kind of making me want to keep my arm bent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How long has this throbbing pain been going on?",
+      "patient": "It started yesterday, so it's been about a day now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "On a scale of one to ten, how bad is the pain?",
+      "patient": "It's pretty bad, I'd say about a 7 out of 10. It really hurts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make the pain feel better or worse?",
+      "patient": "Well, when I try to straighten my arm, it feels a lot worse. bending it is more comfortable, so I've been doing that a lot to try and protect it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any swelling or redness around your elbow?",
+      "patient": "No, there's no swelling or redness that I can see. It just hurts when you touch it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any numbness or weakness in your arm or hand?",
+      "patient": "No, I haven't noticed any numbness or weakness in my arm or hand. It just aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has this pain affected your daily activities?",
+      "patient": "Yeah, it has. It's hard to do things like reach for things or even play with my toys like I normally would.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any similar problems with this elbow before?",
+      "patient": "No, I haven't had any pain like this in my elbow before. This is the first time it's happened.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Is there anything else about your elbow that's bothering you?",
+      "patient": "Um, not really. It's just the pain that's the main thing. It makes me a bit upset because I can't play as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have any other joint pain anywhere else?",
+      "patient": "No, it's just my right elbow that's hurting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any falls or injuries recently?",
+      "patient": "Well, I already told you about almost falling at the park yesterday. I caught myself, but it was enough to hurt my elbow.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Is there any family history of joint problems?",
+      "patient": "My mom's cousin's neighbor's dog had a limp once, but I don't think that's related at all, and my dad's uncle sometimes complains about his knee when it rains, but he's really old and it's probably just the weather, and my brother sometimes gets a sore shoulder from playing too much baseball, but that's different, so I don't think so.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "So, no joint problems in your immediate family?",
+      "patient": "No, there are no joint problems in your immediate family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Are your parents or siblings having any joint problems?",
+      "patient": "No, my parents and brothers don't have any joint problems that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any other injuries in the past?",
+      "patient": "No, I haven't had any other injuries in the past. This is the first time something like this has happened.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever had any medical conditions that you know of?",
+      "patient": "No, I don't have any medical conditions that I know of. I'm usually pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "No, I haven't had any surgeries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Are you allergic to any medications?",
+      "patient": "No, I'm not allergic to any medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent illnesses or fevers?",
+      "patient": "No, I haven't been sick lately or had any fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled anywhere recently. We've just been around here.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Is there anything else about your elbow that bothers you?",
+      "patient": "No, I don't think so. It's just the pain. It's hard to move it the way I want to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Can you show me how you are holding your arm?",
+      "patient": "Um, I'm just holding it kind of bent like this. to keep it comfortable. I don't want to straighten it out too much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "What activities are you finding difficult because of this?",
+      "patient": "It's hard to do things like reach for things or even play with my toys like I normally would.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Is there anything else that is difficult for you to do?",
+      "patient": "Uh. It just makes it hard to use my arm for most things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Besides reaching, what else is difficult to do with your arm?",
+      "patient": "Well, it's also hard to, um, play with my toys like I normally would. You know, I can't really grip things the way I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Can you describe how playing with your toys is difficult?",
+      "patient": "It's hard to, like, hold them properly or swing them. I just can't grip things the way I used to, so it makes playing not as fun.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Does this pain stop you from sleeping at night?",
+      "patient": "Um, no, not really. It's more uncomfortable when I try to move it a lot, but I can still sleep okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in the color of your skin?",
+      "patient": "No, I haven't noticed any changes in the color of my skin. It looks normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent fevers or felt unwell?",
+      "patient": "No, I haven't been sick lately or had any fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any headaches or dizziness recently?",
+      "patient": "No, I haven't had any headaches or dizziness. It's just my elbow.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any stiffness in your elbow?",
+      "patient": "No, I don't think it feels stiff. It just aches when I try to move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Does anything else feel different about your elbow?",
+      "patient": "No, I don't think so. It's just the ache and it hurts when I try to move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has your arm felt weak at all?",
+      "patient": "No, I haven't noticed any weakness in my arm. It just aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Is there anything else about your elbow that is bothering you?",
+      "patient": "No, I don't think so. It's just the pain. It's hard to move it the way I want to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

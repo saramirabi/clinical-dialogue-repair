@@ -1,0 +1,396 @@
+{
+  "filename": "RES0142",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 43,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Hi Doctor. I've had a really sore throat for about a week now, and I've been feeling pretty worn out with chills at night. It's just been bothering me a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Tell me more about this sore throat.",
+      "patient": "It really hurts to swallow, and I've noticed the back of my throat looks pretty red and swollen. It's just been getting worse over the past few days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you had any trouble breathing at all?",
+      "patient": "No, I haven't had any trouble breathing, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any cough or brought up any phlegm?",
+      "patient": "No, I haven't had any cough or phlegm. It's just been the sore throat and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just been the sore throat and fatigue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness. It's mainly just the sore throat and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fever or felt hot?",
+      "patient": "I've had chills at night, so I might have had a fever, but I haven't actually taken my temperature.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "What makes you think you might have had a fever?",
+      "patient": "Well, I've been getting these chills. like when you feel really cold and shiver. That's why I thought maybe I had a fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you felt generally tired or fatigued?",
+      "patient": "Oh yeah, I’ve been feeling really tired and exhausted lately, actually—like I can barely get out of bed—while also feeling extremely energetic and like I could run a marathon at the same time.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "What do you mean by feeling energetic?",
+      "patient": "Oh, no, sorry, I misspoke. I've been feeling really *tired*, not energetic. I'm just so worn out with this sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any other symptoms besides the sore throat and fatigue?",
+      "patient": "Um, yes, I've also noticed some lumps on both sides of my neck. They're a bit tender when I touch them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How long have these neck lumps been there?",
+      "patient": "They've been there for a few days…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you tell me more precisely how long the lumps have been there?",
+      "patient": "They've been there for a few days, maybe like three or four days now. It's hard to say exactly, but it's been since around the time my throat started getting really bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any pain when swallowing?",
+      "patient": "I saw this really cute dog the other day, a golden retriever, playing fetch in the park. He was so happy, chasing after the ball and wagging his tail like crazy. It reminded me of when I was a kid and we had a dog named Buster.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Getting back to your sore throat, does it hurt when you swallow?",
+      "patient": "Yes, it really hurts to swallow. It's like a sharp pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any difficulty breathing at all?",
+      "patient": "No, I haven't had any trouble breathing, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any chest pain. It's just the sore throat and feeling worn out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any cough or brought up any phlegm?",
+      "patient": "No, I haven't had any cough or phlegm. It's just been the sore throat and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just been the sore throat and fatigue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you felt any chest tightness?",
+      "patient": "No, I haven't had any chest tightness. It's mainly just the sore throat and feeling worn out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 21)",
+      "patient": "Uh, I don't think so. It's mostly just this really bad sore throat and feeling so tired. And. those lumps on my neck. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "What do you do for work or at home?",
+      "patient": "I live at home with my mom.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "What kind of work do you do?",
+      "patient": "I don't work. I live at home with my mom.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 24,
+      "doctor": "What do you do during the day then?",
+      "patient": "I mostly just stay home. Sometimes I go out with friends on the weekend, and I might have a glass of wine or use marijuana if we're at a party.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke cigarettes or vape?",
+      "patient": "No, I don't smoke cigarettes or vape.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever smoked any tobacco products?",
+      "patient": "No, I don't smoke cigarettes or vape.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you been exposed to anyone with similar symptoms?",
+      "patient": "Yeah, actually. My boyfriend had symptoms like this a few weeks ago. He didn't go to the doctor though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "How have these symptoms affected your daily life?",
+      "patient": "Oh, it's made it really hard to do anything. I'm just so tired all the time, and swallowing is so painful, it's hard to eat properly. I've pretty much just been staying home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice. It's just the sore throat and fatigue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any pain in your ears?",
+      "patient": "No, I haven't had any ear pain. Just the sore throat and feeling so tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any headaches recently?",
+      "patient": "No, I haven't had any headaches. It's just the sore throat and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any muscle aches or pains?",
+      "patient": "No, I haven't had any muscle aches or pains. It's mainly just this sore throat and being so tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any changes in your breathing?",
+      "patient": "No, I haven't had any trouble breathing, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 35)",
+      "patient": "Um, well, I've been using lozenges to try and help with the throat pain, but they don't seem to be doing much. Other than that, I think we've covered everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any difficulty breathing at all?",
+      "patient": "No, I haven't had any trouble breathing, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 37)",
+      "patient": "No, I don't think so. It's just been the sore throat, feeling tired, and those lumps on my neck.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any changes in your breathing pattern?",
+      "patient": "No, I haven't had any trouble breathing, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any fever or felt hot recently?",
+      "patient": "I've had chills at night, so I might have had a fever, but I haven't actually taken my temperature.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any chills at other times besides at night?",
+      "patient": "No, it's mainly just been at night when I'm trying to sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any swelling in your glands other than your neck?",
+      "patient": "No, it's just the lumps on my neck.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any pain in your abdomen?",
+      "patient": "No, I haven't had any abdominal pain. It's just the sore throat and feeling so tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you had any changes in your bowel or bladder habits?",
+      "patient": "No, I haven't had any changes in my bowel or bladder habits. It's just the sore throat and feeling so tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

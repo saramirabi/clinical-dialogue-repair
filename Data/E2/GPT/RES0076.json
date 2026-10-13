@@ -1,0 +1,369 @@
+{
+  "filename": "RES0076",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having this constant dry cough for about six months now, and recently I’ve started coughing up blood, like two to three teaspoons a day. It’s really worrying me. Plus, I've been getting more short of breath lately, and I've lost some weight without trying, which just adds to my concern.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when your shortness of breath started and how it has changed?",
+      "patient": "Oh, yeah, the shortness of breath has been getting worse over the years, you know? It started about three years ago when I was climbing stairs to my apartment, which is on the third floor, and now I even feel it just walking to the mailbox, which is kind of far but not too far, like maybe 50 steps or so, and my doctor said it could be from my smoking, but I really think my neighbor's cat is also allergic to something in my apartment because it sneezes a lot, and that might be why I’m feeling this way too.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has your shortness of breath changed during activities like climbing stairs or walking?",
+      "patient": "Well, like I said, it started getting worse a few years ago when I was climbing the stairs, and now it's tough even just walking to the mailbox. I used to be able to do those things without much trouble, but now I feel winded really quickly. It's frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your shortness of breath better or worse?",
+      "patient": "Um, I haven't really noticed anything that makes it better, to be honest. It just seems to get worse with any activity. Like, if I try to do even a little bit of exercise, it feels like I'm gasping for air, which is really discouraging.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms along with your shortness of breath, like a cough or chest tightness?",
+      "patient": "Yeah, I’ve definitely had that cough, which has been mostly dry for six months, but now with the blood too, it really freaks me out. I haven't really felt any chest tightness, though, just the shortness of breath and a bit of nausea here and there. It's all just been really unsettling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any patterns or triggers for your cough or nausea?",
+      "patient": "Um, not really with the cough, it's just kind of there all the time. As for the nausea, it seems to come and go, but I can't really pinpoint anything that triggers it. It's just really frustrating and makes me worry about what's going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Yeah, I've definitely noticed changes in my appetite. I’ve been feeling less hungry lately, and I've lost about 10 to 15 pounds in the last couple of months without trying. It really bothers me. I just don't feel like eating as much as I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any fatigue or weakness along with these changes?",
+      "patient": "Yeah, I have felt some fatigue, but I think it's mostly because I'm so short of breath. I get tired really easily. Sometimes just doing basic things feels like a big effort, which is pretty frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent illnesses or fevers that might be related?",
+      "patient": "Um, no, I haven't had any recent illnesses or fevers. I've just been dealing with this cough and shortness of breath, but no other symptoms like that. It's mostly been the cough and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever smoked, or do you currently smoke? If so, how much?",
+      "patient": "Yeah, I've been a smoker for about 40 years now. I currently smoke about half a pack a day, but I used to smoke two packs a day before. It's definitely been a long time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you been exposed to any chemicals or toxins at work?",
+      "patient": "I work as a bus driver, so I may be around some exhaust fumes, but nothing significant or unusual that I’m aware of, and I haven’t had any clear or concerning chemical exposures.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you describe how often you're around exhaust fumes while driving?",
+      "patient": "Um, well, I'm around exhaust fumes pretty much all day while I'm driving. I mean, I spend a lot of time on the road, so I get exposed to it quite a bit, especially in traffic. It’s hard to say exactly how much, but it’s definitely a part of my job.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "How has your breathing affected your daily activities or routines?",
+      "patient": "Um, it’s really been tough. Simple things like going up the stairs or even just walking to the mailbox feel like a big deal now. I used to do those things without thinking, but now I get winded so quickly, it really slows me down and makes me feel a bit helpless. It just makes everyday life feel more exhausting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your sleep or energy levels lately?",
+      "patient": "Um, I haven't really noticed any changes in my sleep, but my energy levels have definitely taken a hit. I feel more tired throughout the day, and just doing regular stuff feels exhausting. It’s kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any changes in your mood or emotional well-being recently?",
+      "patient": "Um, I've been feeling a bit more worried and stressed lately with everything going on. It’s hard not to think about my health and the weight loss and coughing. Sometimes I feel a bit down, especially when I can’t do things like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any thoughts about what might help you feel better emotionally?",
+      "patient": "Um, I’ve thought about maybe talking to someone, like a counselor or a support group. It might help to share what I’m going through with others who understand. I guess just focusing on my health and maybe trying to quit smoking again could help too, but it feels overwhelming right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your social activities or support from friends and family?",
+      "patient": "Um, yeah, I’ve noticed that I’ve been a bit more withdrawn from my friends and family lately. I just don’t feel up to socializing as much, and I’m worried about my health, which makes it hard to enjoy things. My wife is really supportive, but I feel like I’m missing out on stuff with friends. It’s just been tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any thoughts about what specific changes you might want to make in your daily routine?",
+      "patient": "Um, I've been thinking about trying to get a bit more active, like maybe going for short walks, if I can manage it. I also want to focus on eating better because I know I've been losing weight and not feeling great about my appetite. And, of course, I really want to try quitting smoking for good this time, maybe with some help. It all feels a bit daunting, but I think I need to make some changes for my health.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How do you feel about the support you're getting for these changes?",
+      "patient": "Um, I feel pretty grateful for my wife’s support; she’s been really understanding and encouraging. But sometimes I wish I had more support from friends or, like, a group of people going through similar stuff. It can feel a bit isolating. I think having more connections would help me stay motivated with the changes I want to make.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you considered any specific groups or resources for additional support?",
+      "patient": "Um, I haven't really looked into any specific groups yet, but I’ve thought about checking out local support groups for smokers or even ones for people dealing with health issues. I just need to do a bit of research. It would be nice to connect with others who understand what I'm going through.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any changes in your breathing when you're at rest compared to when you're active?",
+      "patient": "Um, not really when I'm at rest; I feel okay. It’s mostly when I’m active that I really notice the shortness of breath. Like, just walking around or doing anything a bit physical really gets me winded, but when I’m sitting or resting, it’s not too bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your cough, like its frequency or severity?",
+      "patient": "Um, yeah, the cough has been pretty constant for the past six months, but It feels like it's gotten a bit worse recently, especially with the blood showing up now. It's just always there. It really freaks me out sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in the color or amount of the blood when you cough?",
+      "patient": "Um, I haven't really noticed any big changes in the color or amount of the blood when I cough. It seems to be about the same, like two to three teaspoons a day. It's just really concerning to see it at all, and I wish it would stop.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any other symptoms like wheezing or chest pain recently?",
+      "patient": "Um, no, I haven't had any wheezing or chest pain. It's mostly just the cough, shortness of breath, and the blood, but no other symptoms like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing when you lie down or sleep?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing when I lie down or sleep. It feels okay when I'm resting, but it’s really the activity that gets to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to perform everyday tasks?",
+      "patient": "Um, yeah, definitely. I've noticed that I'm struggling more with everyday tasks that used to be easy for me. Simple things like cleaning around the house or even just getting dressed can feel like such a chore now, and I get tired way quicker than I used to. It's really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling stressed or anxious?",
+      "patient": "Um, I haven't really paid much attention to my breathing when I'm feeling stressed or anxious. I just feel overwhelmed with everything going on, but I haven't noticed any specific changes in my breathing during those times. It's mostly just this ongoing shortness of breath that I've been dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing after eating or during meals?",
+      "patient": "Um, I haven't really noticed any changes in my breathing after eating or during meals. It seems to feel the same. I focus more on the shortness of breath when I'm doing activities rather than when I'm just sitting down to eat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to cold air or weather changes?",
+      "patient": "Um, I haven't really noticed any changes in my breathing when I'm exposed to cold air or when the weather changes. It pretty much feels the same. I don't pay much attention to that kind of thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing during physical activities like walking or climbing?",
+      "patient": "Um, yeah, definitely. My breathing gets really difficult during physical activities like walking or climbing stairs. I used to be able to do those things without any trouble, but now I get winded so quickly, it’s really frustrating and makes me feel kind of helpless.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling tired or after exertion?",
+      "patient": "Um, yeah, when I'm feeling tired or after I've exerted myself, my breathing definitely gets worse. It's like I can't catch my breath at all, and it feels really heavy and uncomfortable. It makes even little things so much harder.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling excited or anxious?",
+      "patient": "Um, I haven't really noticed any changes in my breathing when I'm feeling excited or anxious. I'm just more focused on the ongoing shortness of breath I've been dealing with. It's like that’s my main concern right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing during different times of the day?",
+      "patient": "Um, I haven't really noticed any specific changes in my breathing at different times of the day. It seems pretty consistent. It’s mostly when I’m active that I struggle, but resting feels about the same no matter what time it is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are around others, like during conversations?",
+      "patient": "Um, I haven't really noticed any specific changes in my breathing when I'm around others or during conversations. It feels pretty much the same. I'm more aware of my breathing when I'm being active than when I'm just talking or sitting around people.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when you are in a crowded or noisy environment?",
+      "patient": "Um, I haven't really noticed any changes in my breathing when I'm in a crowded or noisy environment. It pretty much feels the same. I'm just more focused on the shortness of breath during activities rather than being around others.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you traveled anywhere recently or been around anyone with tuberculosis?",
+      "patient": "Um, no, I haven't traveled anywhere recently, and I don't know anyone with tuberculosis. It's mostly just been dealing with this cough and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any allergies, like to medications or foods?",
+      "patient": "Um, yeah, I have a sulfa allergy that causes a rash. Other than that, I don’t really have any food allergies or anything else that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Is there any family history of respiratory conditions or illnesses in your family?",
+      "patient": "Um, not really that I know of, but I do have a great uncle who had lung cancer. My mom has type 2 diabetes, but I can't think of any other respiratory conditions in the family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you traveled anywhere recently or been around anyone who has been sick?",
+      "patient": "Um, no, I haven't traveled anywhere recently, and I haven't been around anyone who’s been sick. It's mostly just been dealing with this cough and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any recent contact with anyone who has tuberculosis or similar respiratory issues?",
+      "patient": "Um, no, I haven't had any recent contact with anyone who has tuberculosis or any similar respiratory issues. It's mostly just been dealing with my own cough and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "filename": "RES0129",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, my child has had a dry cough and a runny nose for a few days now, and they've been tugging at their right ear. They also started running a fever since yesterday and seem really irritable and not eating much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the cough? Is it dry or producing any mucus?",
+      "patient": "It’s clearly a wet, productive cough with a lot of mucus, but at the same time it is completely dry with no mucus production at all and there is essentially no cough present.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When you say \"wet cough,\" how often is your child actually coughing?",
+      "patient": "Um, I’d say they cough maybe a few times an hour, but it’s not constant or anything. It’s more like it comes and goes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you rate the severity of the cough on a scale of 1 to 10?",
+      "patient": "I’d say it's about a 4 or 5. It’s not super bad, but it definitely bothers them sometimes, especially when they’re trying to sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes the cough better or worse?",
+      "patient": "Um, not really. It seems like it gets worse when they’re lying down, especially at night, but during the day it feels a bit better when they’re sitting up and playing. But, nothing really seems to help it go away completely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like fever, fatigue, or changes in appetite?",
+      "patient": "Yeah, they started running a fever yesterday, and it's been over 38°C. They also seem really tired and just not interested in food at all, which is pretty unusual for them. It really worries me because they usually have a pretty good appetite.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in their breathing or any wheezing sounds?",
+      "patient": "Um, no, I haven't noticed any changes in their breathing or any wheezing sounds at all. They seem to be breathing fine, which is a relief, but the cough and everything else is still pretty concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any cough at night or during the day?",
+      "patient": "Um, yeah, the cough definitely seems to be worse at night. During the day, it kind of comes and goes, but at night it really bothers them, especially when they're trying to sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in their activity level or how they play?",
+      "patient": "Yeah, um, they seem a bit more tired and not as playful as usual. They just kind of want to lay around and rest instead of running around like they normally do. It's really hard to see them like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have there been any recent illnesses or exposures to sick contacts?",
+      "patient": "Um, no, not really. They haven't been around any sick kids lately, and they haven't been to daycare or anything like that. It's just really sudden.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in their sleep patterns or how well they are sleeping?",
+      "patient": "...them being cranky. They might be waking up more at night.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about how they’re sleeping at night?",
+      "patient": "Um, yeah, their sleep has been kind of restless lately. They keep waking up more often, and I think it’s because of the cough and just being uncomfortable. It’s tough to see them like this, especially since they usually sleep so well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in their appetite or drinking habits?",
+      "patient": "Oh, yeah, their appetite has really gone down. They usually eat pretty well, but now they just don’t seem interested in food at all. As for drinking, they’re still drinking some water, but it’s not as much as usual. I'm a bit worried about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any cough or symptoms that occur with certain activities?",
+      "patient": "Um, not really with activities, but It seems like the cough gets worse when they're trying to run around or play too much. They just seem to tire out really quickly and then end up wanting to rest instead. It’s like they can’t keep up like they usually do, which makes me a bit sad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How has this illness affected their mood or behavior at home?",
+      "patient": "Um, it's been really tough, honestly. They’ve been pretty cranky and irritable, like, just not themselves at all. They usually have so much energy and are playful, but now they just want to lay around and don’t seem happy. It's really hard to see them like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in their temperature or any other symptoms since the fever started?",
+      "patient": "Um, yeah, the fever has been pretty consistent since it started, but it hasn’t gone higher than 38°C. Aside from that, they still have the cough and runny nose, and their irritability hasn't really improved, which is a bit concerning. It's just, like, hard to see them this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in their skin, like rashes or color?",
+      "patient": "Um, no, I haven’t noticed any rashes or changes in their skin color at all. It seems pretty normal, which is a relief, but it’s just the cough and fever that are worrying me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in their energy levels throughout the day?",
+      "patient": "Um, yeah, their energy levels have definitely gone down. They seem really tired and just want to rest most of the time instead of playing like they usually do. It's kind of sad to see them so low on energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in their thirst or fluid intake recently?",
+      "patient": "Um, yeah, they've been drinking some water, but not as much as they usually do. they seem a bit less thirsty, which worries me a bit since they normally drink quite a bit throughout the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in their bowel or urine output recently?",
+      "patient": "Um, no, I haven't noticed any changes in their bowel or urine output. Everything seems normal in that regard, which is good. It's just the cough and fever that are really bothering me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in their environment, like exposure to allergens or new pets?",
+      "patient": "Um, no, I haven't really noticed any changes in their environment. They haven't been around any new pets or anything like that. I mean, we do have our dog, but he's been around for a while, so I don't think it's anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in their behavior or mood around the dog?",
+      "patient": "Um, no, I haven't noticed any changes in their behavior or mood around the dog. They still seem to enjoy playing with him like they usually do, so I don't think that's an issue. It’s just everything else that’s got me worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in their temperature patterns throughout the day?",
+      "patient": "Um, not really. Their temperature has been pretty consistent since the fever started, mostly staying around 38°C. I haven’t noticed it going up or down a lot during the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in their cough, like the sound or frequency, since the fever started?",
+      "patient": "Um, not really. The cough still sounds pretty much the same, and the frequency hasn't changed a whole lot since the fever started. It still comes and goes, but It just seems a bit more bothersome to them now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in their response to medications or treatments, if any?",
+      "patient": "Um, they haven't been on any medications yet, so I haven't noticed any changes in response to treatments. It's just been, like, the cough and fever that we’re dealing with right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in their behavior or mood during the day?",
+      "patient": "Um, yeah, during the day they seem a bit more cranky and just not their usual cheerful self. They don’t have the energy to play, and it’s really hard to see them like this. They mostly just want to rest, which is so unlike them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in their interactions with you or others at home?",
+      "patient": "Um, yeah, I’ve noticed they’re a bit more distant and just not as engaged as usual. They used to be so chatty and playful, but now they just seem kind of quiet and want to be by themselves more. It’s really tough because I miss our usual time together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in their response to social activities or playdates?",
+      "patient": "Um, yeah, they haven’t really wanted to play with friends or do any social activities lately. They just seem to prefer staying at home and resting instead of getting together with other kids. It’s really sad because they usually love playing with their friends and being social.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in their interactions with their pet dog?",
+      "patient": "Um, not really. They still seem to enjoy playing with the dog like they always have, but they just don’t have the energy to do it as much. It’s kind of tough because I can see they still want to, they just don’t have the same spark right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in their overall mood or emotional state recently?",
+      "patient": "Um, yeah, I've definitely noticed some changes in their mood. They seem more irritable and just not as happy as they usually are. It's really hard to see them like this because they used to be so cheerful and full of energy, but now they just seem kind of down and want to rest most of the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in their interactions with food or favorite activities?",
+      "patient": "Um, yeah, they’ve definitely changed with food. They just don’t seem interested in eating at all, which is really unusual for them since they usually love their meals. And as for their favorite activities, they haven’t been wanting to do those either—things they normally enjoy, like playing with their toys or running around, just don’t seem to interest them right now. It’s really hard to see them not want to do the things they love.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your child's interactions with family members or caregivers?",
+      "patient": "Um, yeah, I’ve noticed they seem a bit more withdrawn with family. They used to be really chatty and playful with us, but now they just kind of want to be left alone or rest. It’s tough because I miss our usual interactions, and it just feels different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in their interest in activities they usually enjoy?",
+      "patient": "Um, yeah, definitely. They just don’t seem interested in doing the things they usually love, like playing with their toys or running around outside. It’s really hard to see them not want to engage in those activities anymore; it just feels off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in their interactions with other children?",
+      "patient": "Um, yeah, I've definitely noticed changes there too. They haven’t wanted to play with other kids at all lately, which is really unusual because they usually love being around their friends. Now they just want to stay home and rest instead, and it makes me feel sad to see them like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in their interactions with toys or activities at home?",
+      "patient": "Um, yeah, I've noticed they just don't seem to want to play with their toys like they used to. They used to spend hours playing, but now they just kind of look at them and then want to lay down instead. It’s really tough to see them not enjoying those things anymore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has your child had any similar illnesses in the past, like croup or anything else?",
+      "patient": "Um, yeah, they had croup about six months ago, but it cleared up without any complications. This feels different, though, and it's really worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you tell me more about how the croup affected your child at that time?",
+      "patient": "Um, when they had croup, they had a really bad cough and some trouble breathing, which was really scary. I remember they were quite hoarse and had a barking cough, but it eventually got better pretty quickly without needing to go to the hospital. It was tough to see them like that, but this feels different because they seem more tired and irritable now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Does your child have any known allergies or sensitivities to anything?",
+      "patient": "Um, no, they don’t have any known allergies or sensitivities to anything. I mean, they’ve never had any reactions to foods or anything like that, so I think they're good in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Has your child had any respiratory issues or illnesses in the past, like croup?",
+      "patient": "Um, yeah, they had croup about six months ago, but it cleared up without any complications. This feels different, though, and it's really worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "How did your child respond to the croup treatment six months ago?",
+      "patient": "Um, they responded pretty well to the treatment back then. We did some steam inhalation and kept them calm, and it seemed to help a lot. The cough improved quickly, and they didn't need to go to the hospital, which was a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

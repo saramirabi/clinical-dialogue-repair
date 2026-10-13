@@ -1,0 +1,378 @@
+{
+  "filename": "RES0163",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 41,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this left-sided stuffy nose for as long as I can remember, really. It's just always there, and it kind of bothers me sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when this started?",
+      "patient": "It's always been there. Like, since I was a kid, I think. It's just this constant feeling of being blocked up on the left side of my nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does the stuffiness ever spread to the other side?",
+      "patient": "Yeah, sometimes, especially when I'm sick. Then it feels like both sides are a bit stuffed up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How does this stuffiness feel when it's on both sides?",
+      "patient": "It's just... more of the same feeling. Like both sides are a bit more blocked up than usual, but it's still mostly that left side that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What does that feeling of being blocked up usually feel like?",
+      "patient": "It's just like, uh, a constant pressure. It's not painful or anything, just… full, on the left side.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Does this stuffiness ever get worse?",
+      "patient": "No, it's pretty much the same all the time, never any different.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "You mentioned it bothers you sometimes, when is that?",
+      "patient": "Well, it's just that it's always there. It's not a big deal most of the time, but sometimes I just wish it wasn't so consistently stuffy on that one side. It's not like it stops me from doing things, but it's just… there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Are there any activities that make it feel worse?",
+      "patient": "Yeah, sometimes when I exercise really hard ...",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Do you ever have any cough or wheezing?",
+      "patient": "I'm really looking forward to going on vacation next month. I've been saving up for ages and I'm thinking of going to the beach.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Sorry, did you have any cough or wheezing?",
+      "patient": "No, I don't have any of that. I was just saying how I'm excited about my vacation!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Sorry, about the cough or wheezing?",
+      "patient": "No, no cough or wheezing. I'm good on that front.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you ever feel a tightness in your chest?",
+      "patient": "No, I don't feel any tightness in my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you ever get a fever or feel unusually tired?",
+      "patient": "No, I don't get fevers or feel unusually tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your breathing lately?",
+      "patient": "No, I haven't noticed any real changes in my breathing. It's pretty much the same, just that one side of my nose is always a bit blocked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you ever have any nosebleeds?",
+      "patient": "Yeah, I do get nosebleeds sometimes. It happens about every month or two, usually when I'm exercising.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any other symptoms with the nosebleeds?",
+      "patient": "No, usually it's just the bleeding. It's not usually with anything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any facial pressure or pain?",
+      "patient": "No, I haven't had any facial pressure or pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever had a sore throat or needed to clear your throat?",
+      "patient": "No, I haven't had a sore throat or needed to clear my throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any change in your sense of smell?",
+      "patient": "No, I haven't noticed any changes in my sense of smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any trouble sleeping because of your nose?",
+      "patient": "Well, my mom says I snore sometimes, and I do breathe through my mouth at night. But it doesn't really keep me awake or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you smoke cigarettes or use any tobacco products?",
+      "patient": "No, I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever been around a lot of dust or fumes at work?",
+      "patient": "No, I haven't. I'm a student, so I'm not really around that sort of thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How does this stuffy nose affect your daily life?",
+      "patient": "It's just always there. It's not a big deal most of the time, but sometimes I just wish it wasn't so consistently stuffy on that one side. It's not like it stops me from doing things, but it's just… there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you ever have any difficulty breathing when you lie down?",
+      "patient": "No, I haven't noticed that my breathing gets worse when I lie down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any change in your breathing when you exercise?",
+      "patient": "No, my breathing is pretty much the same when I exercise, except for the nosebleeds I get.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you ever have any sinus pressure or pain?",
+      "patient": "No, I haven't had any sinus pressure or pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any postnasal drip or throat clearing?",
+      "patient": "No, I haven't had any postnasal drip or felt the need to clear my throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you feel unusually tired at all?",
+      "patient": "No, I don't feel unusually tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent changes in your voice?",
+      "patient": "No, my voice hasn't changed at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any other breathing concerns?",
+      "patient": "No, I don't think so. It's just that one side of my nose that's always a bit blocked up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you ever had a cold or the flu?",
+      "patient": "Yeah, I've had colds and the flu before, like everyone else, but nothing recently that felt different or worse than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any allergies that bother your nose?",
+      "patient": "Um, well, I am allergic to cats. But I haven't been around any lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Are there any other allergies you know of?",
+      "patient": "No, I don't think so. Just the cats.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any surgeries on your nose or sinuses?",
+      "patient": "No, I've never had any surgeries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever used any nasal sprays or drops?",
+      "patient": "No, I haven't used any nasal sprays or drops.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever had any nasal injuries?",
+      "patient": "No, I've never had any injuries to my nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever taken any medications for your nose?",
+      "patient": "No, I haven't taken any medications for my nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever had any problems with your sinuses?",
+      "patient": "No, I haven't had any problems with my sinuses.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Is there anything else about your breathing that concerns you?",
+      "patient": "No, I don't think so. It's just that one side of my nose that's always a bit blocked up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "How does that blocked nose affect your daily activities?",
+      "patient": "Honestly, it's not a huge deal most of the time. It's just that it's always there. It doesn't really stop me from doing things, but it's just a constant thing I have to deal with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

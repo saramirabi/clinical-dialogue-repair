@@ -1,0 +1,189 @@
+{
+  "filename": "MSK0039",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I hurt my right lower leg during a dance class about an hour ago. My foot slipped and got caught in my dress, and I felt a really sharp pain, like a snap, and now I can't move it or put weight on it. It's swollen, bruised, and just really painful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe the pain more? Is it constant or does it come and go?",
+      "patient": "The pain is pretty much constant, and it feels really sharp and throbbing. It’s like a 10 out of 10 on the pain scale. It just doesn't let up, and I can’t even imagine moving it right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any swelling or changes in color around the injury?",
+      "patient": "Oh, yeah, there's definitely swelling and some bruising too…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me more about the swelling and bruising? Where exactly is it located?",
+      "patient": "Um, yeah, the swelling is mostly around the mid-shin area, and it looks pretty puffy. The bruising is kind of purple and reddish, just around the injury site, and it feels warm to the touch. It really bothers me seeing it like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any numbness or tingling around the injury?",
+      "patient": "Yeah, I have felt some numbness and tingling below the injury. It's kind of intermittent, but it's not like I’ve lost feeling or anything. It’s just really uncomfortable on top of the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How has this injury affected your daily activities, like walking or working?",
+      "patient": "Well, I can't really walk at all right now, which is really frustrating. I mean, I usually have a pretty active lifestyle, and I was looking forward to dancing and being out and about. Now, I’m just stuck here, and it’s affecting everything—like getting around the house and even just taking care of my kids. It’s hard to imagine how long this will last.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any previous injuries or joint problems in this area?",
+      "patient": "Um, no, I haven’t had any previous injuries or joint problems in that area. This is the first time I've had anything like this happen. I usually don’t have any issues, so this is all really surprising and, honestly, a bit scary for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have any family members had similar injuries or musculoskeletal issues?",
+      "patient": "Um, no, not that I know of. My family history is more about things like my mom having osteoporosis and an aunt with ovarian cancer, but nothing related to injuries or musculoskeletal issues. So this is all new territory for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you taken any medications or treatments for the pain since the injury?",
+      "patient": "I really enjoy gardening on weekends. I have this huge collection of flowers, and it’s such a peaceful hobby for me!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Oh, no, I haven’t taken any pain medications since the injury. I was just waiting to see what the doctor would say first, but the pain is really intense.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 11,
+      "doctor": "How would you describe your pain when you try to move your leg?",
+      "patient": "Um, when I even think about trying to move my leg, it feels like this sharp, stabbing pain shoots through it, and it just makes me panic a bit. It's really unbearable, honestly. I can't even imagine putting any weight on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you experienced any other symptoms, like swelling or changes in sensation, since the injury?",
+      "patient": "Well, besides the swelling and numbness, I’ve also noticed that my favorite chair in the living room is really uncomfortable to sit in right now, and I used to love it. It’s so weird how little things can change your whole day, like the weather! Oh, and the sensation below the injury has been a bit tingly, which is just so odd, you know?",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Um, besides the swelling and the numbness, I haven't really noticed anything else specific related to the injury. It's mostly just the pain and that weird tingling feeling below it. I'm just focused on the pain and how hard it is to move right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent changes in your daily routine or activities before the injury?",
+      "patient": "Um, not really, my routine was pretty normal. I was just going to dance class like I usually do, and I was really looking forward to it. I mean, I've been active with my kids and gardening, so this injury is just so unexpected and disruptive for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any previous medical conditions or surgeries I should know about?",
+      "patient": "Um, no, I don’t have any significant past medical or surgical history, really. The only things I can think of are my two uncomplicated vaginal deliveries, but that's about it. I’m usually pretty healthy, so this injury is really surprising for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any headaches, dizziness, fever, or other systemic symptoms since the injury?",
+      "patient": "Uh, no, I haven't had any headaches, dizziness, fever, or anything like that since the injury. It’s really just the pain in my leg and the swelling. No other weird symptoms, just focusing on getting through this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any unusual bumps or protrusions on your leg since the injury?",
+      "patient": "Um, no, I haven't noticed any unusual bumps or protrusions on my leg since the injury. It just looks swollen and bruised, and there’s that visible bend in the bone, but nothing sticking out or anything like that. It’s mostly just really painful and uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any known allergies to medications or other substances?",
+      "patient": "Um, no, I don't have any known allergies to medications or other substances. I haven't had any issues with that before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any weight loss or changes in your breathing or heart lately?",
+      "patient": "Um, no, I haven’t experienced any weight loss or changes in my breathing or heart lately. It’s really just been the pain in my leg that’s been bothering me, nothing else like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How did you get to the hospital after your injury? Did someone bring you in?",
+      "patient": "Um, yeah, I was brought in by ambulance. I couldn't put any weight on my leg, and it was really painful, so someone called for help. It was kind of overwhelming.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

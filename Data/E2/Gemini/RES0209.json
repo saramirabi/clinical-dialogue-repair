@@ -1,0 +1,405 @@
+{
+  "filename": "RES0209",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 44,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Um, well, I've been having this really bad cough for about two weeks now. It's pretty much all the time, and I'm also wheezing a lot and having trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's a dry cough, like, it's really annoying. It just doesn't seem to go away. I've been coughing a lot, even when I'm just sitting around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How long has this cough been going on?",
+      "patient": "Oh, it’s only been a couple of days, really—mostly since yesterday—and at the same time it’s been going on for months and feels like a long-standing, chronic cough that never stops.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "You mentioned two weeks earlier, but now say a couple of days. Which is it?",
+      "patient": "Oh, um, sorry. I meant two weeks. It feels like it's been longer, but yeah, it's been about two weeks since it really started getting bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you tell me more about the breathing trouble?",
+      "patient": "Yeah, the shortness of breath, it's like I can't quite catch my breath sometimes, especially when I'm trying to do things. It really makes it hard to. play sports or even walk around much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "When does this breathing trouble seem to happen most?",
+      "patient": "It's worst after I do any physical activity, and also when I go out in the cold air. That's when I really feel it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How often do you feel this way?",
+      "patient": "It happens a lot, like almost every day when I'm doing things.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you use an inhaler for this breathing trouble?",
+      "patient": "Oh, I love building with LEGOs, especially the really big spaceship sets that take like a whole weekend.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Sorry, could you repeat that?",
+      "patient": "Oh, uh, yeah. I do use an inhaler. I used to only need it like, once every two weeks, but now I'm using it almost every day, like five or six times a week.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 10,
+      "doctor": "And how about nighttime symptoms?",
+      "patient": "Well, I've been waking up with it every other day or so. It's not as bad as during the day, but it's still happening quite a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you have any other symptoms besides the cough and breathing trouble?",
+      "patient": "No, thankfully, that's pretty much it. I don't have a fever or a runny nose, and I'm not coughing anything up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any chest tightness with this?",
+      "patient": "Yeah, sometimes it feels really tight in my chest, like it's hard to expand it all the way. It's part of what makes it so hard to breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Does anything make your chest feel tighter?",
+      "patient": "Yeah, like I said, physical activity and being out in the cold air really make it feel tighter and harder to breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does anything help your breathing or chest tightness?",
+      "patient": "Well, the inhaler helps a bit. It makes it easier to breathe for a little while. But it doesn't completely get rid of the tightness or the cough, not really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any other things that help?",
+      "patient": "No, not really. The inhaler is the only thing that gives me any relief, but like I said, it doesn't fix everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How does this affect your daily activities?",
+      "patient": "It really bothers me. Like, I can't really play sports anymore, and even just going to school or doing things with my friends is tough because I get out of breath so easily. It's kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you smoke or has anyone in your home smoked?",
+      "patient": "No, nobody smokes in my house.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent illnesses or infections?",
+      "patient": "No, not really. I haven't been sick or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you been exposed to anything that might be making your breathing worse?",
+      "patient": "Um, well, I do think the cold air makes it worse, like when I go outside. And. playing sports really gets me breathing hard and makes the cough and wheezing worse too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you notice anything else that makes it worse?",
+      "patient": "Not really, no. Just the cold air and exercise. That seems to be the main stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any allergies, like pollen or dust?",
+      "patient": "I'm not sure if it's allergies exactly, but I do think the spring time makes it a bit worse, like when the pollen is out. But I don't have a formal diagnosis for that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any pets at home?",
+      "patient": "We have goldfish, but no other pets.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever been diagnosed with asthma before?",
+      "patient": "Yes, I was diagnosed with asthma when I was eight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you take any regular medication for your asthma?",
+      "patient": "No, I don't take any daily controller medicine. I just use the inhaler when I need it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you ever had any breathing tests done?",
+      "patient": "Um, I don't know. I don't think so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Could you tell me again about any breathing tests?",
+      "patient": "Um, I don't know. I don't think so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 27,
+      "doctor": "Could you tell me more about any breathing tests you may have had?",
+      "patient": "Um, I don't know. I don't think so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you ever had an X-ray of your chest?",
+      "patient": "Um, I don't know. I don't think so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Could you tell me more about that?",
+      "patient": "Um, I don't know. I don't think so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 30,
+      "doctor": "Could you tell me again if you've had a chest X-ray?",
+      "patient": "Um, I don't know. I don't think so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 31,
+      "doctor": "What do you remember about any past medical tests?",
+      "patient": "Um, I don't really remember any other medical tests, no. I don't think I've had anything like that done.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "No, I haven't had any surgeries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you have any family members with breathing problems?",
+      "patient": "Yeah, my sister has asthma too. That's the only breathing problem I know of in my family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Is there anything else about your breathing that worries you?",
+      "patient": "Well, I'm a bit worried that I'm using my inhaler so much more now. It used to be only every couple of weeks, and now it's almost every day. It makes me wonder if it's getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your sleep because of your breathing?",
+      "patient": "Yeah, like I mentioned, I've been waking up with it every other day or so. It's not as bad as during the day, but it definitely wakes me up sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any changes in your appetite or weight?",
+      "patient": "No, I haven't noticed any changes in my appetite or weight. Everything seems pretty normal with that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any other health problems recently?",
+      "patient": "No, I haven't had any other health problems recently. It's just been this cough and breathing trouble.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you notice any tiredness or feeling unwell?",
+      "patient": "No, I don't feel particularly tired or unwell, other than when I'm having trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any recent coughs or colds?",
+      "patient": "No, not really. I haven't been sick or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Do you have any other symptoms you've noticed?",
+      "patient": "No, I think that's everything. Just the cough and the breathing trouble.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any issues with your ears, nose, or throat?",
+      "patient": "No, I haven't had any problems with my ears, nose, or throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you ever had a breathing test done before?",
+      "patient": "Um, I don't know. I don't think so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 44,
+      "doctor": "Could you tell me again if you've had any breathing tests?",
+      "patient": "Um, I don't know. I don't think so.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    }
+  ]
+}

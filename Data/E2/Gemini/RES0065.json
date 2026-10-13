@@ -1,0 +1,342 @@
+{
+  "filename": "RES0065",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 37,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "I've had this really sore throat for about three days now, and it's just been getting worse. I also started feeling feverish with chills yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this sore throat?",
+      "patient": "It's pretty constant, and it hurts more when I swallow, especially if I'm trying to eat something solid. Even cold drinks can make it hurt for a bit, though sometimes they offer a little relief. Lozenges help a little, but not for long.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Beyond the sore throat, are you having any trouble breathing?",
+      "patient": "No, I don't think so. Breathing seems okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Do you have any cough at all?",
+      "patient": "No, I don't have any cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, not really, and I do get a wheezing and whistling sound when I breathe out quite often, even though it never happens at all.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 6,
+      "doctor": "Can you describe that whistling sound more clearly?",
+      "patient": "Uh, it's not really wheezing, more like a faint whistling sound when I breathe out. It's been happening for a while now, on and off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "When does this whistling sound happen?",
+      "patient": "It happens sometimes when I exhale, like on and off. It's not constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Does the whistling happen more when you exert yourself?",
+      "patient": "It seems to happen sometimes when I'm just breathing normally, and other times it might be when I'm a bit more active. It's hard to say for sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Does the whistling sound happen when you lie down?",
+      "patient": "I haven't really paid much attention to whether it happens when I lie down or not.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "When you're resting or in bed, do you notice it then?",
+      "patient": "I haven't really noticed if it happens when I'm resting or in bed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Can you recall if you've ever heard it when resting?",
+      "patient": "I'm not really sure about that, it's just a thing that happens sometimes.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Could you try to listen for it when you're resting?",
+      "patient": "Okay, I will try to pay more attention to that when I'm resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OC (Other-Correction)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any chest tightness?",
+      "patient": "No, I haven't noticed any chest tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have any wheezing when you breathe?",
+      "patient": "No, I don't think so. I mean, I mentioned that faint whistling sound sometimes, but it's not really wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any fever or chills?",
+      "patient": "Yeah, I started feeling feverish with chills yesterday. It's been kind of constant since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you measured your temperature at all?",
+      "patient": "No, I haven't. I just felt warm and had the chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any other symptoms besides the sore throat and fever?",
+      "patient": "Well, I did notice some lumps in my neck, like swollen glands. Other than that, not much else is going on, I don't think.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "I guess I have been a bit more tired than usual, but I thought it was just because it's been hard to eat with this sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any cough or shortness of breath?",
+      "patient": "No, I don't have a cough, and I'm not having any trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any sputum with your cough?",
+      "patient": "No cough, so no sputum.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "Yes, I mentioned I started feeling feverish with chills yesterday. It's been kind of constant since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any other symptoms besides the sore throat and fever?",
+      "patient": "Well, I did notice some lumps in my neck, like swollen glands. Other than that, not much else is going on, I don't think.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been around anyone who has been unwell?",
+      "patient": "No, not that I know of. I've been at home with my family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke cigarettes or anything else?",
+      "patient": "No, I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you drink alcohol?",
+      "patient": "I rarely drink alcohol. I have Crohn's disease, and it can make my Crohn's worse, so I try to avoid it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "What kind of work do you do?",
+      "patient": "I don't work right now. I'm a student.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How does your breathing feel when you are studying?",
+      "patient": "When I'm studying, my breathing feels normal. I haven't noticed anything different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "How does your breathing feel during light activities, like walking?",
+      "patient": "When I'm walking around, it feels okay. It's not like I'm having trouble breathing or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Well, the sore throat is making it really hard to eat, which is a bummer. And. I've been feeling a bit more tired than usual, but I think that's mostly because I'm not eating properly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any trouble sleeping because of this?",
+      "patient": "I've been sleeping okay, I think. It's just been a bit tough to eat, so that makes me a little more tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any pain in your chest?",
+      "patient": "No, I haven't noticed any chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any difficulty breathing when you lie down?",
+      "patient": "No, I don't think I've noticed any difficulty breathing when I lie down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are resting?",
+      "patient": "I don't know. I haven't really noticed if it happens when I'm resting or in bed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Could you try to notice if anything changes when you rest?",
+      "patient": "Okay, I will try to pay more attention to my breathing when I'm resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any swelling in your legs or ankles?",
+      "patient": "No, I haven't noticed any swelling in my legs or ankles.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any trouble swallowing your saliva?",
+      "patient": "Yeah, it's definitely harder to swallow my saliva too, especially when it's cold. It's pretty much constant pain when I swallow anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

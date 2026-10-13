@@ -1,0 +1,198 @@
+{
+  "filename": "MSK0011",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 21,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I’ve just been feeling something a bit unusual, so I thought I should get it checked.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "I'm sorry, could you clarify what happened when you were walking?",
+      "patient": "Oh, absolutely. So I was jogging, not walking, and I fell onto my back, not my hand at all, and it didn’t hurt in the moment. But actually I was just walking normally the whole time, didn’t fall at all, and nothing happened whatsoever.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 3,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Oh, sure! So, I tripped over a curb while jogging, and I ended up falling onto my outstretched hand. It was kind of a sudden thing, and I felt a sharp pain right in my wrist right after I fell. I didn't think too much of it at first, but now it really hurts, especially when I try to move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain in your wrist? Is it sharp, dull, or something else?",
+      "patient": "Um, it's definitely sharp and stabbing, especially when I try to move it. Like, at rest, it's more of a dull ache, but when I flex or extend my wrist, the pain goes up a lot. It's really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does the pain change when you rest or move your wrist?",
+      "patient": "Yeah, definitely. When I'm at rest, it's more like a dull ache, but as soon as I try to move it, especially flexing or extending, the pain shoots up to a 9 out of 10. It's really tough to deal with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling or bruising around your wrist?",
+      "patient": "Oh, yes, definitely. There's some swelling and bruising around my wrist, especially near the base of my thumb. It's pretty noticeable and adds to the whole pain situation.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any numbness or weakness in your hand or fingers?",
+      "patient": "No, I haven't felt any numbness or weakness in my hand or fingers, thankfully. It's just the pain and limited movement that are really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has this wrist pain affected your daily activities, like work or hobbies?",
+      "patient": "Um, it's been pretty tough, to be honest. I work in a restaurant, and using my wrist for things like lifting trays and serving food is really painful right now. I’m a bit worried about how long this will last, 'cause I don’t want my job to be affected too much. Plus, I can't really do some of my hobbies, like painting, which I really enjoy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous injuries or joint problems in your hands or wrists?",
+      "patient": "No, I haven't had any previous injuries or joint problems in my hands or wrists. This is really the first time I've experienced something like this. It's a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have any family members had similar joint issues or injuries?",
+      "patient": "Um, no, not really. I mean, my family history has some cardiovascular issues, but I can’t think of anyone with joint problems or injuries like this. It’s kind of a new thing for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you taken any medications or treatments for your wrist pain since the injury?",
+      "patient": "... sometimes I even wonder if getting a new cutting board would help with my cooking, you know?",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Oh, um, no, I haven't taken any medications for my wrist pain since the injury. I've just been trying to see how it goes, but maybe I should look into something if it keeps hurting like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any specific activities that make the pain worse?",
+      "patient": "Yeah, definitely. Activities like lifting things or trying to serve food at work really make the pain worse, especially when I have to move my wrist a lot. Even just bending it or reaching out for something can really hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you tried any home remedies or treatments for your wrist pain?",
+      "patient": "Um, no, I haven't really tried any home remedies or treatments yet. I've just been trying to rest it and see if it gets better on its own, but maybe I should look into some ice or something to help with the swelling. It's just been a bit hard to figure out what to do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed if the pain has changed or worsened since the injury?",
+      "patient": "Um, yeah, I think it has gotten a bit worse since the injury. At first, it was just sharp when I moved it, but now it really hurts even when I’m not using it. The swelling seems to have increased too, which is a bit worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any changes in your ability to move your wrist since the injury?",
+      "patient": "Yeah, I have definitely noticed some changes. I can’t move my wrist as freely as I used to, and trying to move it, especially in certain directions, is really painful. It's frustrating because I used to have full range of motion, and now it feels really restricted.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any other symptoms, like fever or dizziness, since your injury?",
+      "patient": "No, I haven't experienced any other symptoms like fever or dizziness since my injury. It’s really just the pain and swelling in my wrist that’s been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any gastrointestinal symptoms or changes in vision, hearing, or balance since your injury?",
+      "patient": "No, I haven't experienced any gastrointestinal symptoms or changes in vision, hearing, or balance since my injury. It's really just the pain and swelling in my wrist that's been the main issue for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any head injuries or loss of consciousness during the injury?",
+      "patient": "No, I haven’t had any head injuries or loss of consciousness during the injury. It was really just my wrist that got hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any other health conditions, like asthma or allergies?",
+      "patient": "Oh, yeah, I have well-controlled asthma that I manage with a daily orange inhaler. Other than that, I don’t have any other health conditions or allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you taken any vitamins or supplements, like multivitamins or vitamin D?",
+      "patient": "Yeah, I take a multivitamin and vitamin D daily. It's just part of my routine to stay healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "filename": "RES0202",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you here today?",
+      "patient": "Well, my son has had this dry cough for about three days now, and it seems to be getting worse. He also has a low-grade fever and just seems really tired. I’m a bit worried because it doesn't seem to be getting any better.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice the cough starting?",
+      "patient": "I first noticed the cough starting on Wednesday evening after he got home from school. It just kind of came out of nowhere, and it's been getting worse since then.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the cough—does it sound harsh, tickly, or something else?",
+      "patient": "Um, I’d say it sounds more like a tickly cough. It’s dry and persistent, and it just really seems to bother him. It’s not harsh or anything, but it’s definitely annoying for him.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has he been experiencing any other symptoms along with the cough, like a runny nose or fever?",
+      "patient": "Yeah, he has a mild runny nose and he’s been running a low-grade fever, usually around 100.1 to 101°F. He also seems really tired and his appetite isn’t great either. It’s just been tough to see him like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has he had any difficulty breathing or wheezing at all?",
+      "patient": "No, he hasn't had any difficulty breathing or wheezing. It's just the cough and the fever, but nothing like shortness of breath, so I guess that’s a good sign.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has he been coughing more during the day or at night?",
+      "patient": "Um, he's been coughing pretty much all day without any real change at night. It just seems to be non-stop, which is really bothering him.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has anything made the cough better or worse, like activity or being indoors?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has he been around anyone who was sick or had similar symptoms recently?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has he had any changes in his sense of taste or smell?",
+      "patient": "Yeah, he might have a bit of a reduced sense of taste. It's hard to say for sure, but he mentioned that some of his favorite foods don't seem to taste the same to him lately. It's a bit concerning, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has he had any other symptoms like a sore throat, chest pain, or fatigue?",
+      "patient": "No, he hasn't had a sore throat or chest pain, but he definitely seems more fatigued than usual. It's just the cough, fever, and tiredness that are really standing out right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has he been more irritable or had any trouble sleeping because of the cough?",
+      "patient": "Um, yeah, he’s definitely been a bit more irritable lately, and I think the cough is making it hard for him to sleep. He keeps waking up, and it really bothers him. It’s just tough to see him like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has he had any recent changes in his daily routine or activities?",
+      "patient": "He's become really interested in collecting football cards and spends hours organizing them into albums.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 13,
+      "doctor": "Become really interested?",
+      "patient": "Oh sorry, I mean he's been really fatigued and just not himself. He usually loves playing but he's just been wanting to lie around since the cough started.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has he been exposed to any allergens or irritants, like dust or pets, at home or school?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has he been around any pets or in places with strong odors recently?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has he been to school or any group activities recently?",
+      "patient": "Yeah, he’s been going to school, and he’s also started soccer practice again. I think that’s where he might have picked something up, but I’m not really sure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has he had any recent travel or been in crowded places?",
+      "patient": "No, he hasn't had any recent travel, and I don't think he's been in any crowded places besides school.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has he had any fever spikes or changes in his temperature since it started?",
+      "patient": "Um, yeah, he's had a low-grade fever that seems to peak around 100.1 to 101°F, but I don't think it's gone higher than that. It hasn't been super consistent, but that's about the range we've seen since it started.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he had any other family members experience similar symptoms recently?",
+      "patient": "No, none of the family members have had similar symptoms recently. It's just him, which is why I'm a bit worried.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has he been taking any medications or treatments for the cough or fever?",
+      "patient": "No, he hasn't been taking any medications or treatments for the cough or fever. We’ve just been keeping an eye on it and trying to make him as comfortable as possible.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has he had any changes in his energy levels or interest in activities he usually enjoys?",
+      "patient": "Yeah, he definitely seems to have less energy lately, and he doesn't seem as interested in playing or doing his usual activities. He used to be really excited about soccer and running around, but now he just wants to rest more, which is really unlike him. It’s kind of concerning to see him like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has he been drinking enough fluids or eating anything during this time?",
+      "patient": "Um, he’s been drinking a bit, but his appetite is really down, so he hasn’t been eating much at all. He just doesn't seem interested in food, which is tough because I know he needs to stay hydrated and nourished.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has he had any recent changes in his sleeping environment, like new bedding or toys?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has he had any recent vaccinations or illnesses requiring medical attention?",
+      "patient": "No, he hasn't had any recent vaccinations or illnesses that required medical attention. He's been up to date on his immunizations, and aside from this cough, he’s been pretty healthy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has he had any history of allergies or asthma in the past?",
+      "patient": "No, he doesn't have any history of allergies or asthma. He's been pretty healthy overall, so this cough is really out of the blue for us.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has he had any recent exposure to smoke or strong fumes?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has he had any changes in his skin, like rashes or unusual spots?",
+      "patient": "No, he hasn't had any changes in his skin, like rashes or unusual spots. Everything seems normal in that area, which is a relief, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has he had any recent changes in his mood or behavior aside from being more tired?",
+      "patient": "Um, yeah, he has been a bit more irritable lately, like I mentioned before. He just seems more on edge, and it's tough to see him like this. Other than that, he’s just really tired and not himself.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has he had any recent changes in his sleeping patterns, like sleeping more or less than usual?",
+      "patient": "Yeah, he’s been sleeping more than usual, but he’s also waking up a lot at night because of the cough. It’s like he’s tired but can’t get a good night's sleep, which is really hard for him.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has he been exposed to anyone with a confirmed case of COVID-19 recently?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has he had any recent changes in his environment, like moving to a new place or renovations?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has he had any recent exposure to someone who has tested positive for COVID-19?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has he had any recent changes in his school environment, like new teachers or classmates?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has he had any recent changes in his activities, like starting or stopping any sports or hobbies?",
+      "patient": "Well, he just started playing soccer again, which he’s really excited about. But aside from that, I don’t think there have been any major changes in his activities. He usually loves running around outside, but lately, he’s been less interested in that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has he had any recent changes in his contact with other children, like playdates or group activities?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has he been around any friends or family who were sick recently?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have any of his friends at school been sick recently?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have any of his classmates or friends mentioned being sick recently?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have any of his friends or classmates been sick recently outside of school?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have any friends or family members been sick outside of school recently?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

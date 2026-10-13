@@ -1,0 +1,288 @@
+{
+  "filename": "RES0070",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 31,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Hi Doctor. Um, I've had this really bad headache for about two days now, and it's just getting worse. It feels like a tight band around my head.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Are there any other concerns you've been having?",
+      "patient": "Yeah, a few things. I've been feeling really tired, and my throat is sore. I also have this cough, and I've noticed I'm a little short of breath sometimes, but it's not too bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about this shortness of breath?",
+      "patient": "It's just a mild shortness of breath. It's not like I can't catch my breath or anything, and I don't hear any wheezing. No mucus either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "When does the shortness of breath tend to happen?",
+      "patient": "It's kind of just there. It started around the same time as the cough and sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "When do you notice the shortness of breath most?",
+      "patient": "It's just kind of a general feeling. It started happening when the cough and sore throat started up, around the same time as the headache got bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "When do you feel most short of breath?",
+      "patient": "It's just sort of a constant, mild feeling, really. It started around the same time as the cough and sore throat. when the headache really started getting bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Does it get worse with activity?",
+      "patient": "No, it doesn't seem to get worse with activity. It's just sort of there, like the other symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you describe this feeling of shortness of breath more?",
+      "patient": "It's just a general feeling, you know? Like I'm not getting quite enough air sometimes, but it's hard to pinpoint.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "When you feel you're not getting enough air, what does that feel like?",
+      "patient": "It's just like a general feeling. Like I can't quite fill my lungs all the way, but it's not a struggle to breathe or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Is there any tightness or pressure in your chest?",
+      "patient": "No, no tightness or pressure in my chest at all, it's just this general, mild shortness of breath, you know? It started around the same time as the cough and sore throat, which also began when the headache was getting really bad, like a tight band around my head, which is different from my usual migraines, even though we have a family history of them.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Can you tell me more about the shortness of breath?",
+      "patient": "It's just a mild shortness of breath. It's not like I can't catch my breath or anything, and I don't hear any wheezing. No mucus either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you point to where you feel this general sensation?",
+      "patient": "I can't really point to a specific spot, Doctor. It's more like a feeling all over my chest. Just that mild sense of not being able to take a deep breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any other breathing changes?",
+      "patient": "It's just that mild shortness of breath, and the cough. That's about it for breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does your cough produce any phlegm?",
+      "patient": "No, the cough is dry. It doesn't produce any phlegm or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any wheezing with your breathing?",
+      "patient": "No, I haven't had any wheezing. I mentioned that earlier, I don't think.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills. I've been checking, and my temperature seems normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any body aches or pains?",
+      "patient": "Yes, I've had some mild muscle aches. They started around the same time as the cough and sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "Yes, I've been feeling really tired. It actually started the day after the headache began.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Now that we've discussed your tiredness, have you had any other symptoms?",
+      "patient": "Well, besides the headache that's really bothering me, I also have that sore throat and the cough, and the mild shortness of breath we talked about. And the muscle aches, too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any other new symptoms recently?",
+      "patient": "No, I don't think so. It's mainly just this awful headache, the sore throat, cough, the mild shortness of breath, and the muscle aches. That's pretty much it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, no chest pain at all. I'm a bit worried about this headache though, it's really not like my usual ones.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "To help me understand your headache better, can you tell me about its severity?",
+      "patient": "It's pretty severe, Doctor. On a scale of 1 to 10, I'd say it's an 8 or 9 right now. It's a constant pressure, like a tight band all around my head.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Does anything make your headache feel better?",
+      "patient": "Tylenol and Advil helped a little bit for a short while, but then it just came back. It really bothers me that it's not going away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "What makes your headache worse?",
+      "patient": "Nothing really makes it worse, but it doesn't really get better either, except for that brief relief from the pain relievers. It's just a constant, bad headache.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any changes in your vision?",
+      "patient": "No, I haven't noticed any changes in my vision at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any changes in your hearing or sense of smell?",
+      "patient": "No, I haven't noticed any changes in my hearing or sense of smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Can you tell me more about this headache?",
+      "patient": "It's a severe, constant pressure, like a tight band around my forehead. It's been two days now and it's just getting worse. It's really different from my usual migraines.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Does light bother your eyes with this headache?",
+      "patient": "No, light doesn't bother my eyes. And I haven't had any sensitivity to sound either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 29,
+      "doctor": "Can you describe your usual migraines?",
+      "patient": "I guess they're usually on one side of my head, and they can be pretty bad with nausea, but this headache is all over and feels like a band.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any other headaches like this before?",
+      "patient": "No, I've never had a headache exactly like this before. It's the band-like pressure that's so unusual for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Does noise bother your ears with this headache?",
+      "patient": "No, light doesn't bother my eyes. And I haven't had any sensitivity to sound either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

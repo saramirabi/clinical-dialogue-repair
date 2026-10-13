@@ -1,0 +1,449 @@
+{
+  "filename": "RES0131",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you most lately.",
+      "patient": "Well, the cough has been the worst, honestly. It's dry and just keeps getting worse, and it's been going on for a few days now. I'm also feeling pretty worn out with body aches and a headache that just won't quit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long has the cough been bothering you?",
+      "patient": "It's been about three or four days now, and it just seems to be getting worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how have the body aches and headache been for you?",
+      "patient": "Oh, the body aches and headache... it's hard to say exactly, they kind of come and go, you know? it's hard to tell for certain.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "What is this coming and going like?",
+      "patient": "It's a dry cough, and it's just been getting worse over the last three or four days. It's really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How severe would you say the cough is?",
+      "patient": "The body aches have been all over for the past two or three days. The headache has been there for about two days, a mild ache across the front of my head on both sides, around a 4 out of 10. It doesn't really go away, but Tylenol or Advil eases it for a while.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "When did the body aches and headache begin?",
+      "patient": "Uh, I'd say those started about two or three days ago. They're just sort of constant, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How would you describe the headache?",
+      "patient": "It's mostly in the front of my head, on both sides, and it's been around for about two days. It's not too bad, like a 4 out of 10, and Tylenol or Advil helps a bit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has your breathing been feeling?",
+      "patient": ".. after a really bad coughing fit, I feel a little winded…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Sorry, what was that?",
+      "patient": "My breathing has been fine overall. I only get a little short of breath after a really bad coughing fit, and I haven't had any wheezing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Does anything make the cough better?",
+      "patient": "Not really, no. I mean, the Tylenol and Advil help with the headache a little, but for the cough itself, nothing seems to really make it better. It's just dry and persistent.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any wheezing or tightness in your chest?",
+      "patient": "No, no wheezing, and my chest feels fine, honestly. It's just the dry cough that's the main problem, and it's been going on for a few days now, really getting worse and worse. I've also been feeling pretty run down with aches and pains.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fever?",
+      "patient": "No, I haven't had a fever. I've checked, and it's been normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any cough with phlegm?",
+      "patient": "No, it's a dry cough. It's been like that for the last three or four days and it's just getting worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any sore throat?",
+      "patient": "Yeah, I've had a bit of a sore throat, but it's pretty mild. It seems to be worse in the mornings.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "No, my smell and taste seem completely normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other symptoms like feeling dizzy or tired?",
+      "patient": "Yeah, I've been feeling really tired, like completely wiped out, for a couple of days now. No dizziness though, thankfully.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, no chest pain at all. My chest feels fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting. My stomach feels fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any changes in your bowel or urinary habits?",
+      "patient": "No, I haven't noticed any changes in my bowel or urinary habits. Everything seems to be normal there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, not that I know of. I haven't traveled recently, and I'm mostly just doing my classes online, so I haven't been around many people.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "No, I don't smoke, and I've never smoked.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any allergies?",
+      "patient": "Yes, I have environmental allergies, like to cats. I also have asthma and allergies that I manage sometimes with Ventolin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you take any regular medications?",
+      "patient": "Just birth control, and I've been on that for about eight years. Oh, and the Ventolin for my asthma, but I only use that when I need it, not regularly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "What is your work or study like?",
+      "patient": "I'm currently finishing up my master's degree, but I'm doing it all online, so I'm not really going anywhere or interacting with many people.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yes, I've had my tonsils out and my wisdom teeth removed.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "How does your cough affect your daily life?",
+      "patient": "It's really disruptive, you know? It makes it hard to concentrate on my studies, and sometimes the coughing fits are so bad I feel a bit out of breath afterward. It's just a constant, dry annoyance.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any family history of breathing problems?",
+      "patient": "My grandfather had a stroke, but that was related to smoking and alcohol, not really breathing problems. I don't know of any other family history of breathing issues.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently. I'm mostly just doing my classes online, so I haven't been around many people.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any concerns about COVID-19?",
+      "patient": "Yes, I'm a bit worried about COVID-19, especially with this new variant going around. I'm hoping it's not that, but it's definitely on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent vaccinations?",
+      "patient": "Yes, I'm up to date on my immunizations, including my annual flu shots.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your skin or eyes?",
+      "patient": "No, I haven't noticed any changes in my skin or eyes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any neurological symptoms?",
+      "patient": "No, I haven't had any neurological symptoms. I'm thankfully not experiencing anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Are you sexually active?",
+      "patient": "Yes, I am. I've been with my boyfriend for about six months now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Are you using any protection with your partner?",
+      "patient": "Yes, we use condoms, and I'm also on birth control.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Do you live with anyone else?",
+      "patient": "I live in a downtown apartment with my roommate, and she's healthy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you tell me more about this headache?",
+      "patient": "It's mostly in the front of my head, on both sides. It's been there for about two days, and I'd say it's around a 4 out of 10. Tylenol or Advil helps a little bit, but it doesn't completely go away.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any problems with your nose?",
+      "patient": "No, my nose is fine. No stuffiness or runny nose or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has your nose felt blocked or runny at all?",
+      "patient": "No, my nose is fine. No stuffiness or runny nose or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed your heart beating unusually fast or irregularly?",
+      "patient": "No, my heart hasn't been acting strange. No palpitations or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Besides birth control and Ventolin, do you take any other regular medicines?",
+      "patient": "No, just the birth control and the Ventolin for my asthma when I need it. That's it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

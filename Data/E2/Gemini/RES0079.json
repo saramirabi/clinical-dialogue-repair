@@ -1,0 +1,369 @@
+{
+  "filename": "RES0079",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this dry cough for about four days now, and I also seem to have lost my sense of smell, which is really weird. I've been feeling pretty tired too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Has your cough been getting worse over these four days?",
+      "patient": "No, it's pretty much stayed the same, maybe even a little better actually. Definitely no sputum, though.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any wheezing or chest tightness with your breathing?",
+      "patient": "No, I haven't noticed any wheezing or chest tightness at all. My breathing seems fine otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "Yes, I actually just started feeling feverish last night. It got over 38°C.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any other symptoms besides the fever and cough?",
+      "patient": "Yeah, I've also had a runny nose and I'm just feeling really worn out, like super fatigued. It's been going on for a few days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any trouble breathing or shortness of breath?",
+      "patient": "No, I haven't had any trouble breathing or shortness of breath at all. My breathing feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any pain in my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any other symptoms like aches or pains?",
+      "patient": "No, I haven't really had any aches or pains. Just the cough, runny nose, fatigue, and that strange loss of smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any sore throat or earache?",
+      "patient": "No, not a sore throat or earache…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Does your cough bring up any phlegm?",
+      "patient": "No, it's a dry cough, so definitely no phlegm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any trouble sleeping because of your cough?",
+      "patient": "No, not really. It's more the general fatigue that gets to me, but the cough itself hasn't woken me up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed anything that makes your cough worse?",
+      "patient": "No, not really. It's pretty consistent. It just sort of comes and goes, but nothing specific seems to trigger it more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Is there anything that makes the cough feel worse, even a little?",
+      "patient": "No, not that I've noticed. It's pretty much the same all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 14,
+      "doctor": "Has anything helped your cough feel better?",
+      "patient": "No, not really. I haven't taken anything for it, and nothing seems to make it better or worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any history of lung problems like asthma or COPD?",
+      "patient": "My girlfriend just got back from Saskatchewan and she's been feeling tired too.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have a history of asthma or other lung issues yourself?",
+      "patient": "No, I don't have any history of asthma or other lung problems myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you smoke cigarettes or use any tobacco products?",
+      "patient": "I used to smoke very briefly in high school, but I haven't for about 20 years. I do use cannabis edibles sometimes, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever been exposed to any dust or fumes at work?",
+      "patient": "No, I haven't been exposed to any dust or fumes at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How have your symptoms been affecting your daily life?",
+      "patient": "Well, the fatigue is the main thing really. It's making it hard to get motivated for anything, and, uh. just doing normal things feels like a big effort. The lack of smell is just… odd, and a bit frustrating, but the tiredness is definitely the most impactful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, I haven't noticed any changes in my appetite. Everything else feels pretty normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, no recent travel for me. My girlfriend did just get back from a work trip to Saskatchewan, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "Well, like I mentioned, my girlfriend just returned from a work trip to Saskatchewan. She's been feeling tired since she got back. We're trying to keep our distance a bit, but we still live together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "No, I haven't noticed any changes in my breathing when I exert myself. It all feels pretty normal in that sense.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any headaches or body aches?",
+      "patient": "No, I haven't really had any headaches or body aches. Just the cough, runny nose, fatigue, and that strange loss of smell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any skin rashes?",
+      "patient": "No, I haven't had any skin rashes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any changes in your vision?",
+      "patient": "No, I haven't had any changes in my vision.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any other unusual symptoms?",
+      "patient": "No, I don't think so. Just the cough, runny nose, feeling tired, and losing my sense of smell. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you taken any medication for your symptoms?",
+      "patient": "No, I haven't taken anything for my symptoms. I haven't really found anything that helps, and I haven't taken any medications for this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any history of smoking or vaping?",
+      "patient": "I used to smoke very briefly in high school, but I haven't for about 20 years. I do use cannabis edibles sometimes, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any cough or runny nose in the past?",
+      "patient": "Yeah, I've had coughs and runny noses before. the usual colds. But this feeling of losing my smell is definitely new for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any other symptoms besides the ones you've mentioned?",
+      "patient": "No, I don't think so. Just the cough, runny nose, feeling tired, and losing my sense of smell. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any difficulty swallowing?",
+      "patient": "No, I haven't had any difficulty swallowing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any changes in your voice?",
+      "patient": "No, I haven't had any changes in my voice. It sounds normal to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any issues with your ears?",
+      "patient": "No, I haven't had any issues with my ears. Everything feels normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any chest pain with your cough?",
+      "patient": "No, I haven't had any chest pain with my cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any other breathing difficulties?",
+      "patient": "No, I haven't had any other breathing difficulties. My breathing feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any trouble sleeping because of your breathing?",
+      "patient": "No, it's more the general fatigue that gets to me, but the cough itself hasn't woken me up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any change in your breathing when you walk or climb stairs?",
+      "patient": "No, I haven't noticed any changes in my breathing when I walk or climb stairs. It all feels pretty normal in that sense.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "filename": "RES0103",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you.",
+      "patient": "Well, uh, he's had a runny nose and he's been really stuffed up for a few days now. Then he started sneezing a lot, and now he has this dry cough that's been going on for a couple of days. It's just been getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long has this cough been going on?",
+      "patient": "It's been about two or three days now, I think. It started after the sneezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has his breathing changed at all?",
+      "patient": "No, his breathing is perfectly fine with no changes at all, and he’s breathing just like he always does, but at the same time his breathing has clearly changed and is much worse than before.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any wheezing when he breathes?",
+      "patient": "No, I have…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any chest tightness?",
+      "patient": "No, I haven't noticed any chest tightness. He seems to be breathing okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any fever or chills?",
+      "patient": "No, I haven't noticed any fever or chills. He's been a bit flushed in the face, but his temperature has been normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any fatigue or changes in his energy?",
+      "patient": "Yes, he has been a bit more tired than usual, and he's been a little more irritable too. He's just not as energetic as he normally is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any cough with the phlegm?",
+      "patient": "No, the cough is dry. There's no phlegm or anything like that with it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any pain in his nose or face?",
+      "patient": "You know, it's funny you mention faces, because my sister's dog, Mr. Wigglesworth, he has the cutest little face, all wrinkly and brown. He loves to chase squirrels in the backyard.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Sorry, could you tell me again about his nose or face?",
+      "patient": "Oh, right, sorry about that! No, I haven't noticed any pain in his nose or face. He does seem to have some pressure there, though, like it's a bit blocked up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Does he have any trouble smelling or tasting things?",
+      "patient": "No, he hasn't had any trouble smelling or tasting things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has he had any trouble breathing when he exerts himself?",
+      "patient": "No, I haven't noticed any trouble with his breathing when he's running around or anything like that. He seems to be able to do his usual activities.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has he been around anyone who is sick?",
+      "patient": "No, not that I know of. He goes to school, but there haven't been any reported COVID cases or anything like that. And we haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any cough when he exerts himself?",
+      "patient": "No, I haven't noticed any cough when he exerts himself. He seems to be able to do his usual activities without it getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed anything that makes his cough worse?",
+      "patient": "No, I haven't noticed anything specific that makes his cough worse. It just seems to be there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed anything that makes his cough better?",
+      "patient": "No, I haven't noticed anything that makes his cough better. It just seems to be constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has he had any other symptoms we haven't talked about?",
+      "patient": "Well, he's been a bit flushed in the face, and, um, just a little tired and irritable. But nothing else, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "What about his past medical history?",
+      "patient": "His past medical history is pretty clear, actually. He had a urinary tract infection when he was little, but that was a long time ago. Other than that, nothing really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "What medications is he currently taking?",
+      "patient": "No, he's not taking any medications right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Does anyone in the house smoke?",
+      "patient": "Yes, his dad smokes, but only outside, about half a pack a day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Is there any family history of lung problems?",
+      "patient": "No, not that I know of, except for his mother having high cholesterol.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How is this affecting his daily activities?",
+      "patient": "He's a little less energetic than usual, and he's been more irritable. He still plays, but he seems a bit more tired afterwards.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any other breathing changes?",
+      "patient": "No, not really. His breathing seems pretty normal, just like I said before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in his voice?",
+      "patient": "No, I haven't noticed any changes in his voice. It sounds the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in his breathing pattern?",
+      "patient": "No, I haven't noticed any changes in his breathing pattern. It seems pretty normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any nasal congestion or runny nose recently?",
+      "patient": "Oh, yes, that's what started all of this, really. He's had a runny nose and been really stuffed up for about three to four days now. It's been pretty constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has he had any sneezing with that runny nose?",
+      "patient": "Yes, he started sneezing a lot after the runny nose and congestion. It's been pretty frequent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has the cough changed since it started?",
+      "patient": "No, it's pretty much been the same dry cough since it started. It hasn't really changed, just. still there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any nasal discharge color?",
+      "patient": "No, the runny nose has just been clear. Nothing colorful or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any nasal pressure or pain?",
+      "patient": "You know, it's funny you mention faces, because my sister's dog, Mr. Wigglesworth, he has the cutest little face, all wrinkly and brown. He loves to chase squirrels in the backyard.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Sorry, could you tell me about his nose or face again?",
+      "patient": "No, I haven't noticed any pain in his nose or face. He does seem to have some pressure there, though, like it's a bit blocked up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 32,
+      "doctor": "Does the nasal pressure seem to come and go?",
+      "patient": "It seems to be pretty constant, actually. It's just there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any other facial symptoms?",
+      "patient": "No, not really. Just that pressure in his nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any ear symptoms?",
+      "patient": "No, I haven't noticed any ear symptoms at all. His ears seem fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any sore throat?",
+      "patient": "No, I haven't noticed any sore throat. He's not complaining about his throat at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any chills with this illness?",
+      "patient": "No, I haven't noticed any fever or chills. He's been a bit flushed in the face, but his temperature has been normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you tell me more about that urinary tract infection?",
+      "patient": "Oh, that was a while ago, when he was just a little guy. It was a while back, and it cleared up fine. I don't really remember the specifics, just that he had it and we got it treated.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you recall if he had a fever with that infection?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you try to remember if he had a fever with that infection?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "filename": "RES0089",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you the most lately.",
+      "patient": "Well, doctor, it's mainly this shortness of breath that's been really bad. It's gotten worse over the last couple of weeks, and I'm just finding it hard to catch my breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "And when did you first notice this breathlessness?",
+      "patient": "It's been about two weeks now that I've been feeling more and more short of breath. It's definitely gotten worse over that time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe how the breathlessness feels?",
+      "patient": "It feels like a tight, constricting sensation in my chest. Actually, it doesn't feel tight at all—it feels like a dull ache that comes and goes.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Sorry?",
+      "patient": "I mean it's more of a tight, constricting feeling in my chest most of the time, especially when I'm coughing or moving around. It's been getting worse over the past two weeks along with the breathlessness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How much of the time is the chest tightness there?",
+      "patient": "I'm not really sure. It seems like there's some chest tightness, but I can't say exactly how often it's there. It's hard to tell for certain.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "What do you mean by some chest tightness?",
+      "patient": "It's this throbbing, achy feeling in my chest that comes and goes. It happens when I'm coughing but also at other times, and it's been getting worse along with my breathing over the past two weeks.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any other breathing changes, like a cough?",
+      "patient": "Yes, I have a cough, and it's been going on for about three weeks now. It's gotten much worse recently, and the sputum is green.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How much sputum are you coughing up each day?",
+      "patient": "It's quite a lot, actually. I'd say about two palms' worth a day, and it's been getting more intense.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "Yeah, I have noticed some wheezing. It's not all the time, but I do hear it sometimes when I'm breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Do you feel tired more than usual?",
+      "patient": "Yes, I've been feeling really tired lately. It's probably because I'm having such a hard time breathing, you know? It makes everything an effort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any swelling in your legs?",
+      "patient": "Yes, I have noticed some swelling in my legs. It's not constant, but it's definitely there, especially towards the end of the day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Does sleeping upright help you breathe better?",
+      "patient": "Yes, doctor, I've noticed that. I have to prop myself up with a few extra pillows to breathe a bit easier at night.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any fevers or chills?",
+      "patient": "No, I haven't had any fevers or chills. It's just this shortness of breath and cough that's really been the problem.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you coughed up any blood?",
+      "patient": "No, doctor, I haven't coughed up any blood at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How has this affected your daily activities?",
+      "patient": "It's really making things tough. Just walking from one room to another feels like a big effort, and I get out of breath so easily now. It’s hard to do much around the house.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever smoked cigarettes?",
+      "patient": "Yes, I did smoke, but I quit about two years ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you use any inhalers regularly?",
+      "patient": "Yes, I do. I have two inhalers, a long-acting one and a short-acting one. I've been using the short-acting one almost every day lately because I just can't seem to catch my breath otherwise.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been exposed to any dust or fumes at work?",
+      "patient": "No, I haven't been exposed to any dust or fumes, at work or anywhere else for that matter.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you ever drink alcohol?",
+      "patient": "Yes, I do drink alcohol sometimes, but only about once a week.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you use marijuana?",
+      "patient": "Yes, I do use marijuana, about once a week. I get it from a medical dispensary.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, I haven't had any chest pain like that. It's more of a tightness and an achy feeling when I cough or sometimes just generally, but not really sharp pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any dizziness or heart palpitations?",
+      "patient": "No, I haven't had any dizziness or heart palpitations.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting, doctor.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any changes in your appetite or lost weight?",
+      "patient": "No, I haven't noticed any changes in my appetite or lost any weight. Everything seems pretty normal in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you traveled recently?",
+      "patient": "No, I haven't traveled recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any other medical problems?",
+      "patient": "I had COPD diagnosed about seven years ago, and then congestive heart failure about two years back. I was actually hospitalized for breathing problems and low oxygen levels back then.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any other medical conditions besides COPD and heart failure?",
+      "patient": "No, those are the only other major medical conditions I've been diagnosed with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any known allergies to medications?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had a heart attack before?",
+      "patient": "No, doctor, I haven't had a heart attack before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has your cough changed in any way recently?",
+      "patient": "Yes, it's gotten a lot worse lately, and the sputum is definitely green now. It's constant, and I'm coughing up a lot more.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "What medications are you currently taking for your COPD and heart failure?",
+      "patient": "I'm taking an ACE inhibitor and spironolactone for my heart failure, and then I have two inhalers for my COPD. I've been using the short-acting one a lot more lately, almost every day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any sweating with your breathlessness?",
+      "patient": "Sometimes, when I'm really struggling to breathe, I do notice I get a bit sweaty. But it's not like a constant sweat or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "When you feel that chest tightness, can you point to where it is?",
+      "patient": "Uh, it's kind of all over my chest, you know? Like, right here in the middle and a bit on the sides. It’s not in one specific spot, more like a general throbbing or aching.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Are there any other symptoms you've noticed?",
+      "patient": "No, I don't think so. It feels like these breathing and coughing issues are the main things.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Is there anything else at all that you've noticed?",
+      "patient": "No, doctor, I think that covers everything that's been bothering me. It's just these breathing and coughing problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever been told you have problems with your heart?",
+      "patient": "Yes, I have. I was diagnosed with congestive heart failure about two years ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "What happened during that hospitalization for breathing problems?",
+      "patient": "Oh, right, that was about two years ago. I was really short of breath then, and my oxygen levels were quite low. They had to admit me to the hospital to sort it out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "What was done to help you during that hospitalization?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Were you given any treatments to help you breathe better then?",
+      "patient": "Um, I'm not really sure, doctor. I just remember being in the hospital for a few days because I couldn't breathe and my oxygen was low.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you describe that achy feeling a bit more?",
+      "patient": "It's like a dull ache, you know? Not sharp or anything, just a general throbbing or achy feeling that's in my chest. It happens when I cough, but sometimes it's just there even when I'm not coughing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "filename": "RES0004",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 37,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "So, tell me, what's been bothering you most lately?",
+      "patient": "It's mainly my throat, you know. It's been burning and scratchy for a few weeks now, and it really hurts when I swallow anything, even water.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did this sore throat first start?",
+      "patient": "Oh, it feels like forever ago, honestly. Maybe around two or three weeks back, I think it was just after that really intense soccer practice where we ran sprints for ages, and then I had that science project due the next day. It's been a real pain, especially when I try to eat my mom's spaghetti.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Your mom's spaghetti?",
+      "patient": "Yeah, it's usually my favorite but even swallowing that has been really painful, especially the solid bits. It's been like that for about two to three weeks now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make your sore throat feel better?",
+      "patient": "Yeah, cold things help a bit. Like, if I drink something cold or even just have ice pops, it feels a little better for a bit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make your sore throat feel worse?",
+      "patient": "Swallowing solids and liquids definitely makes it worse. It's like a burning sensation.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling or tenderness in your neck?",
+      "patient": "Yeah, my neck is a little tender, especially on the right side. I can feel some sore lumps there, but it's not too bad, maybe a 2 or 3 out of 10 for discomfort. It doesn't stop me from sleeping or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had a fever recently?",
+      "patient": "You know, my sister got a new video game last week, it's that new fantasy one with the dragons. She says it's supposed to be really hard but also super fun. I haven't really had time to check it out myself, though.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Haven't really had time?",
+      "patient": "Yeah, it's been a busy few weeks with school and everything. But yes, I have had a fever actually, it was measured at 38.7°C a little while back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any cough or nasal symptoms?",
+      "patient": "No, I haven't had any cough or nasal symptoms, and no headaches or stomach issues either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "Um, yeah, I've been feeling a bit more tired than usual. It's not like I can't do anything, but I just feel more run down.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any aches in your muscles or joints?",
+      "patient": "Yeah, I've been having some general muscle and joint aches, but they're not too bad.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has your appetite changed at all?",
+      "patient": "Yeah, my appetite's been a little off, I guess. I'm not as hungry as usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any trouble breathing or wheezing?",
+      "patient": "No, I haven't had any trouble breathing or wheezing. My asthma's been fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How has this affected your schoolwork or activities?",
+      "patient": "It hasn't really affected my schoolwork or my activities much. The throat pain is annoying, and I'm a bit more tired, but I can still manage everything okay.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever had a sore throat like this before?",
+      "patient": "Well, I've had sore throats before, you know, when I was a kid, and they usually cleared up with antibiotics. But this one feels a bit different, and it's been going on for so much longer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you smoke cigarettes or use any other tobacco products?",
+      "patient": "No, I don't smoke cigarettes or use any tobacco products.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you use any other substances besides cigarettes?",
+      "patient": "Uh, I've tried marijuana a few times, but that's about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "Well, my girlfriend, she had some similar symptoms, like a mild sore throat, but hers went away pretty quickly. And I think some of my classmates had something similar a few weeks back, but I'm not really sure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever been exposed to any unusual dusts or fumes at work or in hobbies?",
+      "patient": "No, I haven't. I don't really have any hobbies that would involve that, and I'm not working anywhere.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known allergies to medications.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you use any regular medications for your asthma?",
+      "patient": "Yeah, I use my Ventolin inhaler when I need it for my asthma, and I have to use my Flovent inhaler every day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent vaccinations?",
+      "patient": "Yeah, I get my flu shot every year, so I'm up to date on that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you have any eye redness or discharge?",
+      "patient": "No, I haven't had any eye redness or discharge. My eyes seem fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Is there anyone else in your family with breathing problems?",
+      "patient": "No, not that I know of. My sister is healthy, and my parents don't have any breathing problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Is there anyone in your family with lung or heart conditions?",
+      "patient": "No, not that I know of. My grandfather had pancreatic cancer, but no one else has any lung or heart conditions that I'm aware of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting, thankfully.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any changes in your bowel or bladder habits?",
+      "patient": "No, I haven't had any changes in my bowel or bladder habits. Everything seems normal there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any difficulty breathing when you are active?",
+      "patient": "No, I haven't had any trouble breathing or wheezing. My asthma's been fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness. My asthma's been fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any other concerns you'd like to mention?",
+      "patient": "Um, I guess I'm just a bit worried because it's been going on for so long and it's not really getting any better. I hope it's nothing too serious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Is there anything else at all that you've noticed?",
+      "patient": "Not that I can think of, no. It's just this sore throat, the tiredness, and those aches.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Did you check your temperature when you had the fever?",
+      "patient": "Yeah, I did. It was 38.7°C, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "You mentioned you had a fever, did you measure it?",
+      "patient": "Yeah, I did. It was 38.7°C, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Did you measure your temperature when you had the fever?",
+      "patient": "Yeah, I did. It was 38.7°C, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "You mentioned a fever, what was the highest temperature you measured?",
+      "patient": "Yeah, I did. It was 38.7°C, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "What was the highest temperature you measured when you had the fever?",
+      "patient": "Yeah, I did. It was 38.7°C, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0024",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been having this constant dull ache in my lower back for about a month now, and it's really starting to bother me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me a bit more about this ache?",
+      "patient": "It's a constant dull, achy feeling. right in my lower back, pretty much all the time for the last month. It gets worse when I bend over, especially forward, and it seems a bit more on my right side.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does the pain spread anywhere else?",
+      "patient": "No, the pain stays right there in my lower back; it doesn't go down into my legs or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "When did this ache first start?",
+      "patient": "It all started about a month ago, right after I had to lift a really heavy box at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has the ache changed since it first started?",
+      "patient": "It's been pretty constant, that dull ache, but I have these sharp spasms that happen a few times a week. They really make it hard to move sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "What makes the spasms happen?",
+      "patient": "They just sort of happen when I'm doing certain things, I guess. It's a bit unpredictable.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "no repair"
+    },
+    {
+      "turn": 7,
+      "doctor": "What sorts of things tend to bring on the spasms?",
+      "patient": "Um, they seem to happen more when I'm bending over, especially bending forward. It's like, if I have to reach for something, that's when they can pop up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "What do you do when the spasms happen?",
+      "patient": "When they happen, I try to sort of ease myself out of whatever I'm doing. Sometimes I just have to stop completely for a bit until it passes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does anything make the spasms feel better?",
+      "patient": "Well, when they happen, I try to just ease out of whatever I'm doing, and sometimes I just have to stop for a bit until it passes. It's not really a relief, more like just getting through it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Is there anything that helps the spasms ease?",
+      "patient": "Not really, no. When they happen, I just sort of have to stop what I'm doing and wait for them to pass. They're pretty unpleasant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 11,
+      "doctor": "Now, thinking about that constant dull ache in your lower back, does anything make that ache feel better?",
+      "patient": "I've tried putting some of those creams on. the topical ones, and they help for a little bit, but the relief doesn't last long.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "And what makes the dull ache feel worse?",
+      "patient": "Well, like I mentioned, it definitely gets worse when I bend forward, especially when I have to lean over. It's more pronounced on my right side when I do that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed anything else that makes the ache worse?",
+      "patient": "Not really, just the bending forward, especially on my right side. That's the main thing that makes it feel worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any swelling or redness in your back?",
+      "patient": "No, there’s no swelling or redness at all, and the area feels completely normal, although it does sometimes look a bit swollen and red.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any numbness or tingling in your back or legs?",
+      "patient": "... or tingling, that's for sure.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No Repair"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any weakness in your legs?",
+      "patient": "No, I haven't noticed any weakness in my legs at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No Repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "How has this back pain affected your daily activities?",
+      "patient": "It makes it tough to do my job. with all the lifting and bending. And even just around the house, simple things like picking things up or even just getting out of a chair can be difficult sometimes. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any problems with your joints before?",
+      "patient": "No, not really. My joints have been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Is there any history of back problems in your family?",
+      "patient": "No, there's no history of back problems in my family that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any other health conditions I should know about?",
+      "patient": "I do have high blood pressure, but it's managed with medication. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Are you taking any other medications besides for your blood pressure?",
+      "patient": "No, just the Ramipril for my blood pressure. That's it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any injuries to your back before?",
+      "patient": "No, I haven't had any injuries to my back before this. This is the first time something like this has happened.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever had any other joint problems in your body?",
+      "patient": "No, not really. My joints have been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "I do have high blood pressure, but it's managed with medication. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any other medical concerns?",
+      "patient": "No, I don't think so. Just this back pain really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any family history of other medical conditions?",
+      "patient": "No, there's no family history of other medical conditions that I'm aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any family history of arthritis or joint pain?",
+      "patient": "No, there's no family history of arthritis or joint pain that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent falls or accidents?",
+      "patient": "No, no recent falls or accidents. This started from lifting that heavy box at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "What is your occupation?",
+      "patient": "I work in a factory, I've been there for about 30 years now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Can you tell me more about the dull ache and how often the spasms happen?",
+      "patient": "The ache is pretty constant, a dull, achy feeling right in my lower back. The spasms are more on-and-off, maybe two or three times a week, and they can be quite sharp.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any trouble with your bowels or bladder?",
+      "patient": "No, I haven't had any trouble with my bowels or bladder at all. Everything's normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Can you describe the dull ache and how often the spasms occur?",
+      "patient": "The ache is pretty constant, a dull, achy feeling right in my lower back. The spasms are more on-and-off, two or three times a week, and they can be quite sharp.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 34,
+      "doctor": "Can you tell me more about the constant dull ache in your back?",
+      "patient": "It's a constant dull, achy feeling. right in my lower back, pretty much all the time for the last month. It gets worse when I bend over, especially forward, and it seems a bit more on my right side.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 35,
+      "doctor": "Can you tell me more about the spasms and how often they happen?",
+      "patient": "The spasms are pretty unpredictable. they happen maybe two or three times a week. They're these sharp, sudden pains that really make it hard to move for a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

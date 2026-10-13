@@ -1,0 +1,189 @@
+{
+  "filename": "RES0213",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been feeling this sharp chest discomfort for about a week and a half. It comes and goes, usually when I take a deep breath, and it really bothers me. It mainly happens when I'm alone or studying, and I'm a bit worried about it, especially with my family history.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe how severe the discomfort feels when it occurs?",
+      "patient": "Oh, the discomfort is like a strong pinch, you know? It's not like the pain I felt when I accidentally stubbed my toe last summer while I was rushing to catch the bus, and I had a huge exam that day! I remember I barely made it, but anyway, it lasts about 20 minutes each time, and I can still think about my thesis in between, which is good, right?",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you rate the discomfort on a scale from 1 to 10 when it occurs?",
+      "patient": "Um, I'd say it's probably around a 7 when it happens. It's pretty intense, but then it goes away after a while, so that's a bit of a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How often do you experience this discomfort throughout the day?",
+      "patient": "Um, it doesn't happen all the time. I’d say I feel it maybe once or twice a day, but it's not constant. It's usually when I'm walking or just sitting and studying, and then it goes away after about 20 minutes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that triggers or makes the discomfort worse?",
+      "patient": "Um, yeah, it seems like taking a deep breath really triggers it. Like, when I'm walking or sitting quietly studying, it just kinda pops up. But it doesn’t really get worse with exercise, which is a bit odd.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you found anything that helps relieve the discomfort when it occurs?",
+      "patient": "Um, not really. I mean, I’ve tried just taking slow, deep breaths, but that sometimes makes me feel more anxious. I just kind of wait it out until it goes away on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any other symptoms like cough, wheeze, or chest tightness?",
+      "patient": "Um, no, I haven't really had any cough or wheezing or anything like that. It's mostly just the sharp discomfort, and I don't feel tightness in my chest either. So, It's just that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any factors that make your breathing feel worse, like stress or allergens?",
+      "patient": "Um, yeah, stress definitely makes my breathing feel worse, especially with everything going on with my thesis deadlines. I’ve noticed that when I get anxious, I tend to hyperventilate a bit, which makes it harder to breathe. But I don't think there are any allergens affecting me or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your smoking habits recently?",
+      "patient": "Um, yeah, I've actually been trying to cut down lately. I used to smoke about 10 cigarettes a day, but now I'm down to around five. It's been a bit challenging, especially with all the stress from my thesis, but I'm really trying to quit for good.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How do your smoking habits affect your daily life and activities?",
+      "patient": "Um, well, I think smoking definitely adds to my stress a bit. I feel like it can get in the way of my running, which I usually enjoy to help manage stress. Plus, I sometimes worry about how it might be affecting my health, especially with my family history. It's a bit tough to balance everything right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How does your chest discomfort impact your daily activities or studies?",
+      "patient": "It doesn’t impact my daily activities at all, except that it totally ruins my focus when I try to study. I can read dense articles just fine, even though sometimes the discomfort makes it impossible. And even though it never distracts me, it somehow makes me want to stop everything and binge‑watch shows instead.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any patterns in when the discomfort occurs, like specific times or situations?",
+      "patient": "Um, yeah, I’ve noticed that it usually happens when I’m alone, like when I’m walking or studying. It's a bit more frequent when I’m stressed about my thesis deadlines, so maybe that’s a factor. the quiet moments just make it stand out more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any recent illnesses or changes in your overall health?",
+      "patient": "Um, no, I haven't had any recent illnesses or changes in my overall health. I feel pretty much the same as I usually do, aside from this chest discomfort and the stress from school. So, I'm just managing things as best as I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue recently?",
+      "patient": "Um, not really, I think my energy levels are pretty much the same as usual. I mean, I do feel a bit fatigued sometimes with all the stress from my thesis, but overall, I’m managing to get through my days. So, it’s not like I'm completely exhausted or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any triggers for your fatigue, like stress or lack of sleep?",
+      "patient": "Um, yeah, I think stress definitely contributes to my fatigue, especially with all the pressure from my thesis deadlines. I haven't been sleeping as well lately, which probably doesn't help either. So, It's kind of a mix of both right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever experienced anxiety attacks or sought help for stress in the past?",
+      "patient": "Um, yeah, I had anxiety attacks when I was a teenager, but I haven't really sought help for stress in the past eight years. I’ve just been trying to manage it on my own, but with everything going on right now, it's been a bit tougher.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Are you taking any medications regularly, besides the multivitamin?",
+      "patient": "Um, no, I’m not taking any other medications regularly besides the multivitamin. I haven’t needed anything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 18,
+      "doctor": "Can you tell me about your living situation and what you're studying?",
+      "patient": "Um, I live alone in London while I'm completing my Master's degree in social work. It's been pretty intense lately with all the thesis deadlines, and I'm just trying to balance everything. I really care about my studies, but the stress has been a lot to handle lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Can you tell me about your family’s health history, particularly any heart issues?",
+      "patient": "Um, yeah, my family history does have some heart issues. My dad had a myocardial infarction in his 50s and has ongoing cardiac problems. Other than that, I don't think any other family members have had heart disease or sudden unexplained deaths, but my dad's situation still worries me a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How has your smoking affected your concerns about your family's health history?",
+      "patient": "Um, I think my smoking definitely adds to my worries about my family’s health history. Knowing that my dad has had heart issues, it makes me anxious about how smoking might affect me, especially since I’m trying to quit and reduce my risk. I just feel like I need to be more careful with my health overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

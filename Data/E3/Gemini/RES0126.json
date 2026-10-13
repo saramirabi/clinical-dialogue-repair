@@ -1,0 +1,108 @@
+{
+  "filename": "RES0126",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 9,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you most lately.",
+      "patient": "Well, the shortness of breath is really the main thing, it's just gotten so much worse these past couple of months, even just walking to the kitchen feels like a marathon. I've been coughing a lot too, sometimes it's like, pinkish, you know, with little streaks of blood, but not like, actual coughing up blood or anything. And I haven't been having any trouble breathing when I lie down, which is a plus, I suppose.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 2,
+      "doctor": "What comes up pinkish?",
+      "patient": "The phlegm I cough up. Sometimes it's pink-tinged with a few streaks of blood in it, but I'm not coughing up actual blood.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has the shortness of breath changed over these two months?",
+      "patient": "Well, it's just gotten progressively worse, you know? It's constant now, and even the slightest bit of exertion makes it much harder to catch my breath. Resting helps a bit, but it doesn't go away completely.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything else make your breathing worse?",
+      "patient": "Sometimes when I take a really deep breath, especially if I'm trying to get a big gulp of air in, I get this little sharp pain in my side, but I'm not sure if that makes the shortness of breath *worse*, exactly. It's hard to say.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "What is this little sharp pain in your side?",
+      "patient": "It's a sharp pain I only get now and then when I breathe in really deeply. It doesn't make my shortness of breath worse though. That gets worse when I'm moving around or exerting myself.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your breathing when you're at rest?",
+      "patient": "No, it's not worse when I'm lying down. It's just constant, you know? Resting helps a little, but it doesn't go away completely.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had breathing problems for a long time?",
+      "patient": "Yeah, I've had a cough for years, and this shortness of breath has been around for a while too, but it's gotten much worse these past couple of months. It's like my COPD has really flared up or something.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has your work as a mechanic ever exposed you to dust or fumes?",
+      "patient": "No, I don't think so. I was a mechanic for years, but I don't recall any specific exposure to chemicals or asbestos.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you been diagnosed with breathing problems before?",
+      "patient": "Yes, I have COPD. It's been bothering me for about 15 years now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

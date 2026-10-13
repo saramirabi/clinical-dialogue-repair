@@ -1,0 +1,369 @@
+{
+  "filename": "RES0210",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've had this cough that's been getting worse over the past week. It started out mild but has turned pretty severe, and now I'm coughing up this yellow stuff with red spots in it. I've also been feeling feverish and have some chest pain that gets worse when I cough or take a deep breath. It’s really bothering me, and I thought I should get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the cough started and how it has changed?",
+      "patient": "Yeah, the cough started a couple of days ago, though honestly it feels like it didn’t start until today. It began as a tiny tickle, but somehow I was coughing up blood right from the start — even though I’m pretty sure I’ve never had that happen before. And it’s definitely way worse now, except it hasn’t really changed at all.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe how long you've been coughing up blood and how severe it is?",
+      "patient": "Um, I've been coughing up blood for a couple of days now. It started maybe around Sunday, and I’d say it’s pretty concerning, like it’s not just a tiny bit — there are definitely chunks of yellow sputum with red spots in it. It really freaks me out, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How has your chest pain changed since the cough started?",
+      "patient": "Well, the chest pain started out as just a dull ache, but now it feels more intense, especially when I cough or take a deep breath. It’s kind of always there at rest, but really flares up when I try to cough. It's definitely more bothersome than it was at the beginning, which is worrying me a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any other symptoms, like cough, sputum, or fever?",
+      "patient": "Um, yeah, besides the cough and the yellow sputum with red spots, I've definitely been feeling feverish, like I have chills too. I’ve also got this sore throat from all the coughing, but my runny nose cleared up about a week ago. It’s just been pretty rough overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How has your coughing affected your daily activities or sleep?",
+      "patient": "Uh, it's really been affecting my daily life, actually. I find it hard to concentrate at work because the coughing just won't quit, and I feel tired all the time. Plus, it's been tough to sleep at night since I keep waking up coughing, so I just feel pretty worn out overall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any specific triggers for your cough or chest pain?",
+      "patient": "Um, not really, I mean, it seems like the cough just comes out of nowhere sometimes. The chest pain definitely gets worse when I cough or take a deep breath, but I haven't noticed anything specific that triggers it. It just feels like the whole thing is getting worse no matter what I'm doing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How would you describe your smoking history and any other exposures?",
+      "patient": "Well, I've been smoking a pack of cigarettes a day since I was 15, so it’s been quite a while. I guess, um, I don't really have a lot of other exposure to chemicals at work since I'm mostly in the office, but I do work in a chemical plant engineering environment. I haven’t used any recreational drugs in years, so it’s mostly just the smoking that I’ve got going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, not really, I haven't noticed any changes in my appetite or weight. I mean, I feel a bit off with all this coughing and being tired, but I’m eating normally. So, no weight loss or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any fever or chills recently?",
+      "patient": "Yeah, I've definitely been feeling feverish and I've had chills too, especially since Monday. It's been pretty consistent, and I don't think I've measured my temperature, but it just feels like I'm running a fever. It's really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your breathing, like shortness of breath or wheezing?",
+      "patient": "Um, I think my breathing is ….",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you experienced any swelling in your legs or ankles recently?",
+      "patient": "Um, no, I haven’t noticed any swelling in my legs or ankles at all. They seem fine. It's mostly just the cough and the chest pain that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "How has your cough changed during the day or at night?",
+      "patient": "Um, it seems like my cough is worse at night, especially when I'm trying to sleep. I keep waking up coughing, which makes it really hard to get any rest. During the day, it’s still pretty bad, but It's just a bit more manageable when I'm moving around or busy with work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue during this time?",
+      "patient": "Yeah, definitely. I've been feeling really tired and worn out lately, like I just don't have the energy to do much. It's hard to concentrate at work, and I feel like I could just nap all day if I had the chance.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any recent changes in your sleep patterns besides waking up to cough?",
+      "patient": "Um, yeah, my sleep patterns are pretty messed up right now. I keep waking up coughing, and it’s hard to fall back asleep afterwards. So, I feel like I'm just not getting good quality sleep at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any recent stress or changes in your life that might be affecting your health?",
+      "patient": "Um, not really, I don’t think so. My work's been pretty steady, and my personal life is fine too, so I haven’t had any major stressors lately. It's mostly just this cough and how it's been affecting me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your skin, like rashes or discoloration?",
+      "patient": "Um, no, I haven't noticed any changes in my skin, like rashes or discoloration. It all seems normal to me. It's really just the cough and the chest pain that are the main issues right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your environment, like new pets or cleaning products?",
+      "patient": "Um, no, I haven't had any recent changes in my environment. I mean, I live with my girlfriend and our cat, but nothing new has come up. I haven’t switched any cleaning products or anything like that either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent contact with anyone who was sick?",
+      "patient": "Um, no, I haven’t had any recent contact with anyone who was sick. I haven’t really been around anyone who seemed to be unwell, so I’m not sure where this is coming from.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent changes in your work environment or duties?",
+      "patient": "Um, no, I haven't had any recent changes in my work environment or duties. Everything's been pretty much the same at work lately, so I don't think that's what's causing this cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your ability to perform physical activities?",
+      "patient": "Um, yeah, I have noticed some changes. I feel a bit more tired when I try to do physical activities, and I get out of breath more easily than usual, especially with all the coughing. It's like I just don’t have the stamina I used to, which is frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being during this time?",
+      "patient": "Um, I've been feeling a bit down lately. With all this coughing and being so tired, it's hard to stay positive. I just feel kind of drained, and it's frustrating not being able to do things like I normally would.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your social activities or relationships during this time?",
+      "patient": "Um, yeah, I have noticed some changes. I haven't been going out much with friends or doing the things I usually enjoy because I've just been feeling too sick and tired. It’s a bit isolating. I feel like I've been missing out on social stuff, and it’s making me feel even more down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your concentration or focus at work?",
+      "patient": "Um, yeah, I've definitely noticed changes in my concentration at work. It's really hard to focus on anything with all this coughing and feeling tired. I keep getting distracted and just feel like my mind is all over the place.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing when lying down?",
+      "patient": "Um, I haven't really noticed any major changes in my breathing when I'm lying down. It’s mostly just the coughing that's bothering me, but I haven't paid much attention to my breathing specifically when I’m in bed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your sense of smell or taste recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my sense of smell or taste. Everything seems normal in that regard. It’s really just the cough and the other symptoms that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your bowel habits or digestion recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my bowel habits or digestion. Everything seems normal in that area. It’s really just the cough and the chest pain that are the main issues right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your heart rate or palpitations recently?",
+      "patient": "Um, no, I haven’t really noticed any changes in my heart rate or any palpitations. Everything feels pretty normal in that regard. It’s mostly just the cough and the chest pain that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your ability to handle stress or cope with challenges?",
+      "patient": "Um, I've had a harder time handling stress lately. With all this coughing and feeling so tired, it makes it tough to deal with challenges at work or in life. I just feel like I'm not myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your overall health or well-being recently?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my overall health and well-being. With all this coughing and the chest pain, I just feel kind of worn out and not like myself. It's been really tough to keep up with things, and I’m feeling a bit down because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to manage daily tasks or responsibilities?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my ability to manage daily tasks and responsibilities. I feel really overwhelmed and tired, so simple things are taking me longer to get done. It’s like I just don’t have the energy or focus I used to have, which is frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to interact with others or seek support?",
+      "patient": "Um, yeah, I've noticed some changes in how I interact with others. I’ve been kind of withdrawn and haven’t really felt up to reaching out to friends or talking much. It’s like I just don’t have the energy or motivation to connect with people, which makes me feel even more isolated.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to focus on tasks at home?",
+      "patient": "Um, yeah, I have noticed some changes in my ability to focus on tasks at home too. It's been hard to concentrate, and even simple things take me longer to get done. I just feel really scattered.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to enjoy activities you used to like?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my ability to enjoy activities I used to like. I just don't have the energy or motivation to do things I normally enjoy, like going out with friends or even just relaxing at home. It’s really disappointing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to think clearly or make decisions?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my ability to think clearly and make decisions. It's like my mind feels foggy all the time, and I have a hard time focusing on what I need to do. I feel really slow to respond or make choices, which is frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any weight loss recently, or has your weight changed?",
+      "patient": "Um, no, I haven't experienced any weight loss or noticed any changes in my weight. I mean, I feel off with all this coughing and tiredness, but I'm eating normally, so everything's about the same there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever had similar episodes of coughing or chest pain before this time?",
+      "patient": "Um, no, I haven't had similar episodes of coughing or chest pain like this before. This feels different and definitely more intense than anything I've dealt with in the past. It's really concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed anything that makes your symptoms feel better or worse?",
+      "patient": "Um, not really. I haven’t noticed anything that makes my symptoms feel better, honestly. It just feels like everything is getting worse no matter what I do. Coughing and deep breaths definitely make the chest pain worse, but I haven't found anything that helps.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever experienced any similar episodes of coughing or chest pain in the past?",
+      "patient": "Um, no, I haven't had similar episodes of coughing or chest pain like this before. This feels different and definitely more intense than anything I've dealt with in the past. It's really concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in your symptoms since they started?",
+      "patient": "Um, yeah, I’ve definitely noticed that my symptoms have been getting worse since they started. The cough has become more severe, and I'm coughing up more yellow sputum with red spots. The chest pain is more intense now too, especially when I cough or take a deep breath. It’s all just really frustrating and concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

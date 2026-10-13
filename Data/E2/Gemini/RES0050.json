@@ -1,0 +1,378 @@
+{
+  "filename": "RES0050",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 41,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this cough for about five years now, but it's gotten a lot worse in the last three days. I'm also coughing up more stuff, and it's changed color, and I've started to wheeze a bit and get short of breath when I do things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It’s just been a lot of coughing, you know, kind of ongoing for a while, and then it became more noticeable.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What does the cough feel like when you have it?",
+      "patient": "You know, my neighbor's dog barks all night long. It's really quite disruptive.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "I'm sorry, what was that about your cough?",
+      "patient": "Oh, sorry, doctor. That was silly of me. I meant the cough itself. It's, uh, it's worse in the mornings.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "And what about the other things you mentioned?",
+      "patient": "Yeah, the sputum has changed from clear to yellow and green, and I've noticed this new wheezing and shortness of breath, especially when I'm trying to do my usual daily activities. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How much does this shortness of breath bother you?",
+      "patient": "It's making it hard to get through my day. Just doing simple things is a struggle now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "When did this shortness of breath start?",
+      "patient": "It started recently, along with the worsening cough and the change in sputum. So, I'd say in the last three days, pretty much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything make your breathing difficulty worse?",
+      "patient": "Well, like I said, it's worse when I'm trying to do my daily activities. Just moving around makes it harder to catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "Not really, doctor. Resting helps a little, but as soon as I try to do something, it comes right back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Do you have any chest tightness when you breathe?",
+      "patient": "I have a dull sort of discomfort in my chest, but it's only when I cough a lot. It's not really tightness, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't had any fever or chills at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yes, I have been feeling much more tired than usual. It's like I just don't have the energy for anything anymore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any cough or sputum at night?",
+      "patient": "No, I haven't had any cough or sputum at night. It's mainly worse in the mornings.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you notice any wheezing when you breathe?",
+      "patient": "Yes, I've started to notice wheezing, especially when I'm having trouble breathing. It's a new thing for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any other sounds when you breathe?",
+      "patient": "No, just the wheezing, really. Nothing else that stands out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you coughed up any blood?",
+      "patient": "No, I haven't coughed up any blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any difficulty swallowing?",
+      "patient": "No, I haven't had any difficulty swallowing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any other symptoms to tell me about?",
+      "patient": "No, I don't think so. I've been pretty clear about everything that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever smoked cigarettes?",
+      "patient": "Yes, I used to smoke. I quit about two years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How many cigarettes did you usually smoke?",
+      "patient": "I used to smoke about a pack a day. So, that's a lot over the years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How long did you smoke about a pack a day?",
+      "patient": "Well, I smoked about a pack a day for a really long time. Let's see... it adds up to about 45 pack-years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever been exposed to dust or fumes at work?",
+      "patient": "No, I haven't been exposed to any dust or fumes at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How has this been affecting your daily life?",
+      "patient": "It's making things really difficult. Simple things like walking to the mailbox or even just getting dressed leave me out of breath and exhausted. I'm a bit worried about what this means.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your weight?",
+      "patient": "No, I haven't noticed any weight changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you been around anyone who has been sick lately?",
+      "patient": "No, I haven't been around anyone who's been sick lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent vaccinations?",
+      "patient": "I think my immunizations are up to date, but I haven't had the pneumococcal vaccine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any other vaccines recently?",
+      "patient": "No, I don't think I've had any other vaccines recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any family history of lung problems?",
+      "patient": "No, my family history doesn't include any lung problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any family history of heart problems?",
+      "patient": "No, my family history is clear of heart problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any family history of other health problems?",
+      "patient": "Yes, my family has a history of liver cancer.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you have any other concerns you'd like to share?",
+      "patient": "No, I think I've told you everything that's been going on. It's just this cough and breathing issue that's really concerning me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "What activities are you finding most difficult to do?",
+      "patient": "Just getting through my normal daily activities is tough. Things like walking to the mailbox or even just getting dressed are a struggle now. It really limits what I can do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing pattern?",
+      "patient": "Not really, doctor. It's mostly just the shortness of breath when I'm trying to do things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "When do you notice the wheezing most?",
+      "patient": "I notice the wheezing when I'm having that shortness of breath, especially when I'm trying to do my daily activities. It's a new thing, so it's a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "I have a dull sort of discomfort in my chest, but it's only when I cough a lot. It's not really pain, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any other symptoms to report?",
+      "patient": "No, I don't think so. I've been pretty clear about everything that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you have any other breathing concerns?",
+      "patient": "No, I think I've covered all the breathing issues. It's mostly the cough, the phlegm changing, and then the shortness of breath and wheezing when I try to do things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in your cough over the past three days?",
+      "patient": "Yes, it's gotten much worse. The cough is more frequent, and I'm coughing up more sputum than before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "What does the sputum look like now?",
+      "patient": "It's changed from clear to yellow and green.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

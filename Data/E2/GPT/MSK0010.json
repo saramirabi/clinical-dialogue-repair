@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0010",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "... I think my neighbor's cat has been acting weird, but that’s not really related.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Sure! The pain is mostly achy with some sharp moments, kind of like when I tried to bake cookies last week and forgot the sugar. Oh, and speaking of cookies, did I mention my favorite flavor is chocolate chip?",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 3,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Okay, um, the pain in my left shoulder is mostly this dull ache, but then sometimes it gets sharp, especially when I move it a certain way, like when I’m lifting or carrying things. It really bothers me, and I feel like it’s getting worse. At rest, it’s about a 2 or 3 out of 10, but when I try to do stuff, it can go up to a 7.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How long have you been experiencing this shoulder pain?",
+      "patient": "I've been dealing with this shoulder pain for about five days now, but it’s been gradually getting worse over the past few weeks.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How would you describe the pain in terms of its location? Does it stay in one spot or move anywhere else?",
+      "patient": "The pain is mostly at the front of my left shoulder. It doesn't really move around much, but it can feel sharper in that area when I lift or carry things. So, yeah, it's mostly concentrated there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make the pain better or worse, like certain movements or rest?",
+      "patient": "Yeah, certain movements definitely make it worse, like when I try to lift my arm or carry something heavy. It really hurts when I lift my arm between 60 and 120 degrees, and also when I try to rotate it inward. Rest helps a bit, but I can't really lie on that side at night because it disrupts my sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any swelling, redness, or weakness in your left arm?",
+      "patient": "Um, I haven't noticed any swelling or redness, but I do feel some mild weakness in my left arm. It's, like, a bit harder to lift things than it used to be, and my range of motion seems reduced too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous injuries or joint problems in your shoulder or elsewhere?",
+      "patient": "Yeah, I had a left shoulder overuse injury from playing tennis a few years ago, but I haven't had any recent trauma or acute injuries. So, that's the only thing that comes to mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have any family members had similar shoulder problems or other joint issues?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any impact on your daily activities because of this shoulder pain?",
+      "patient": "Yeah, definitely. It's been tough because I work as a real estate agent, and I need to be able to lift things or demonstrate stuff to clients. So, this pain is really getting in the way of my daily activities, and I’m a bit worried about how it's going to affect my work schedule if it doesn’t get better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you taken any medications or treatments for your shoulder pain?",
+      "patient": "Oh, yeah! I've been taking ibuprofen, like, quite a bit lately, just to help with the pain, you know? It's funny because I also tried this home remedy where I wrapped an ice pack in a colorful towel while watching TV, which was a bit distracting because the show was about people climbing mountains, and I don’t really like heights! But the ice helped a little.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Could you tell me more about the ibuprofen and how often you're taking it?",
+      "patient": "Um, I've been taking ibuprofen pretty regularly, like, maybe every six hours or so, just to manage the pain. I figured since it helps a bit, I should keep using it, but I’m a little worried about taking it too much. It’s been a bit tricky trying to balance the pain relief with, not overdoing it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your sleep or daily routine due to the shoulder pain?",
+      "patient": "Yeah, definitely. My sleep has been affected because I can’t really lie on my left side without it hurting too much, so I’ve been tossing and turning a lot. It’s also thrown off my daily routine since, as a real estate agent, I need to lift things and demonstrate stuff, and I’m finding that really hard to do right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any other treatments or therapies for your shoulder pain besides ibuprofen?",
+      "patient": "No, I haven't tried any other treatments or therapies besides the ibuprofen. I thought about maybe doing some stretches or something, but I haven’t really gotten around to it yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any other symptoms like numbness or tingling in your arm?",
+      "patient": "No, I haven't experienced any numbness or tingling in my arm at all. It's just the pain and some weakness, but nothing else like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your physical activity or exercise routine?",
+      "patient": "Um, not really. I haven't changed much in my exercise routine; I still play tennis occasionally, but I think I've been a bit more careful lately because of the shoulder pain. I just haven't been able to do as much as I used to without it hurting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any stress or emotional changes related to your shoulder pain?",
+      "patient": "Yeah, I’ve been feeling a bit more stressed about it lately. It’s frustrating not being able to do my usual activities, especially with work, and that’s been weighing on my mind. I’m just a bit worried about how long this will last and how it will affect my daily life.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your appetite or weight recently due to your shoulder pain?",
+      "patient": "Um, I haven't really noticed any changes in my appetite or weight because of the shoulder pain. I mean, I still eat pretty much the same, but I guess the stress has been, like, a little distracting. So, I’m not sure if that might have affected me a bit, but nothing major.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any changes in your mood or motivation due to your shoulder pain?",
+      "patient": "Yeah, I think so. I've been feeling a bit down and less motivated because of the pain and how it's messing with my daily activities. It's just frustrating. I used to be really active and now I feel limited, and that kinda gets to me sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your social activities or relationships because of your shoulder pain?",
+      "patient": "Yeah, I have. It's been tough because I’ve had to cancel some plans with friends or skip out on activities that I usually enjoy, like playing tennis or going out. I think it's affected my time with my wife, too, since I can't really do much around the house right now, and that can be a bit frustrating for both of us.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your energy levels or fatigue due to your shoulder pain?",
+      "patient": "Um, I haven't really noticed any major changes in my energy levels or fatigue because of the shoulder pain. I mean, I feel a bit more tired sometimes, probably from not sleeping well, but I wouldn’t say it’s been a huge issue overall. It’s more the frustration of not being able to do things that really gets to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your work schedule or responsibilities?",
+      "patient": "Um, not really. My work schedule has been pretty much the same, but with the shoulder pain, I feel like I'm struggling to keep up with my responsibilities. I just can't lift or demonstrate things as easily, which is stressful for me and my clients.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your ability to perform household tasks because of your shoulder pain?",
+      "patient": "Yeah, definitely. I’ve been having a hard time with household tasks because it’s tough to lift or carry things without it hurting. Simple stuff like carrying groceries or even doing chores has become a challenge, and it’s kinda frustrating because I want to help out, but I just can't right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your hobbies or activities you enjoy due to your shoulder pain?",
+      "patient": "Yeah, for sure. I've had to cut back on playing tennis, which really bums me out since I love it. I also can’t really do some of the other activities I enjoy, like lifting weights or even just playing around with my dog. It’s just frustrating not being able to do the things I used to do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any other medical conditions or surgeries in the past that we should know about?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent visits to other healthcare providers for your shoulder pain?",
+      "patient": "No, I haven't seen any other healthcare providers for my shoulder pain recently. This is the first time I've really reached out about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any previous imaging or tests done for your shoulder in the past?",
+      "patient": "No, I haven't had any previous imaging or tests done for my shoulder in the past. This is the first time I'm really addressing this issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you experienced any changes in your ability to participate in sports or physical activities?",
+      "patient": "Yeah, definitely. I’ve had to cut back on playing tennis, which really bums me out since I love it. I used to be pretty active, but now I can’t really do much without it hurting, and that’s been really frustrating for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your sleep position or habits due to your shoulder pain?",
+      "patient": "Yeah, for sure. I've had to change how I sleep because lying on my left side really hurts, so I’ve been tossing and turning a lot trying to find a comfortable position. It’s been tough, and I feel like I’m not getting enough restful sleep because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being since your shoulder pain started?",
+      "patient": "Yeah, I think I have. I've been feeling a bit down and more frustrated because the pain is really affecting my daily activities and things I enjoy. It's just tough not being able to do what I'm used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your concentration or focus since your shoulder pain started?",
+      "patient": "Um, yeah, I have noticed some changes in my concentration. It's been harder to focus on things because I'm often thinking about the pain and how it's impacting my daily life. I feel a bit distracted, which is frustrating, especially when I'm trying to work or get things done.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to drive or commute due to your shoulder pain?",
+      "patient": "Yeah, I’ve definitely noticed some changes in my ability to drive. It’s been a bit tough because I can’t really turn or reach as easily with my left arm, and that makes it uncomfortable to steer sometimes. I’m worried it might affect my commuting, especially since I need to drive for work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to participate in work-related activities because of your shoulder pain?",
+      "patient": "Yeah, definitely. It's been tough because my shoulder pain makes it hard to lift things or demonstrate stuff to clients, which is a big part of my job as a real estate agent. I feel like I'm struggling to keep up with my responsibilities, and that's pretty stressful for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your relationships with coworkers because of your shoulder pain?",
+      "patient": "Um, I haven't really noticed any major changes in my relationships with coworkers, but It does feel a bit awkward when I can't help out with certain tasks or join in on activities. I don’t want them to think I’m slacking off or anything, so that’s been on my mind a little. It's just frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to manage stress or cope with challenges due to your shoulder pain?",
+      "patient": "Yeah, I think I've had a harder time managing stress because of the shoulder pain. It’s just frustrating not being able to do the things I usually enjoy or take care of tasks, and that kinda builds up. I feel like I'm more on edge about everything, which doesn’t help with coping.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

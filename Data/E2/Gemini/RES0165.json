@@ -1,0 +1,351 @@
+{
+  "filename": "RES0165",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 38,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Can you tell me what's been bothering you lately?",
+      "patient": "Well, I've had a sore throat for about two days now, and then a dry cough started a little over a day ago. My nose has been running a bit too, just recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How has the cough been changing since it started?",
+      "patient": "It's been getting a little worse, I think. It's just a dry cough, though, nothing too bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When do you notice the cough the most?",
+      "patient": "It's pretty not constant, really. I hardly notice it at all.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What do you mean by hardly noticing it?",
+      "patient": "Oh, uh, I mean, it's not like it's keeping me up at night or anything. It just sort of... happens. And then it goes away for a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Could you tell me more about when the cough happens?",
+      "patient": "It's pretty random, you know? Sometimes it's there…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Are there any times of day when it's worse?",
+      "patient": "No, not really. It's kind of all over the place, whenever it feels like it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything seem to bring on the cough?",
+      "patient": "No, not really. It just kind of comes and goes on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything make the cough feel better?",
+      "patient": "Um, no, not really. It just sort of eases up on its own sometimes, but nothing specific makes it feel better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any other symptoms along with the cough?",
+      "patient": "Yeah, I've been feeling a bit achy all over, like my muscles are sore, and I'm a little tired. But no fever or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing or chest tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any trouble breathing?",
+      "patient": "No, I haven't had any trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any cough with phlegm?",
+      "patient": "No, it's just been a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any headaches or dizziness?",
+      "patient": "No, I haven't had any headaches or dizziness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any sore throat or runny nose?",
+      "patient": "My aunt's cat had kittens last week, they're so adorable, all fluffy and tiny.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "I'm sorry, could you tell me about your sore throat and runny nose again?",
+      "patient": "Oh, sorry about that. Yeah, I've had a sore throat for about two days, and then the runny nose started more recently, like a day or so ago. It's been a bit random with that, too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 17,
+      "doctor": "How severe is your sore throat?",
+      "patient": "It's not too bad, just a little scratchy. It comes and goes, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How long has the runny nose been going on?",
+      "patient": "It started, uh, maybe a day or so ago. It's been pretty intermittent, just kind of comes and goes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any other symptoms besides these?",
+      "patient": "Well, I've had some mild muscle aches all over, and I'm feeling a bit tired, but that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How have the muscle aches and tiredness been affecting you?",
+      "patient": "They're not too bad, really. Just a little bit of general achiness and feeling a bit drained, but nothing that stops me from doing things. It's just sort of there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any difficulty sleeping because of these symptoms?",
+      "patient": "No, I haven't had any trouble sleeping because of it. It's really not bad enough to do that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "What is your occupation?",
+      "patient": "I work as a hospital custodian.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any exposure to sick people at work?",
+      "patient": "Yeah. working in a hospital, there's always a chance of being around people who are sick. I try to be careful and keep my distance, but it's hard to say for sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you ever smoked or used marijuana?",
+      "patient": "No, I don't smoke or use marijuana.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yeah, I have a glass of wine most days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "How much do you usually drink in a week?",
+      "patient": "Like I said, I have about a glass of wine daily, so that's around seven glasses a week.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "How has your work as a hospital custodian been lately?",
+      "patient": "It's been the same, really. Busy. I try to keep things clean and safe, but like I mentioned, there are always sick people around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has your work been affected by these symptoms at all?",
+      "patient": "No, not really. I mean, I'm a bit tired, but it hasn't stopped me from doing my job.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has anyone you live with been unwell recently?",
+      "patient": "I live alone, so no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any changes in your appetite?",
+      "patient": "No, my appetite seems to be the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any changes in your weight?",
+      "patient": "No, I haven't noticed any changes in my weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any significant health problems before this?",
+      "patient": "No, I haven't had any major health issues before this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any chills?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "So, no fever at all, then?",
+      "patient": "No, no fever. And no chills either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "No, I haven't had any surgeries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any other medical problems or do you take any medications?",
+      "patient": "No, I haven't had any other medical problems, and I don't take any medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

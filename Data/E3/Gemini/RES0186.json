@@ -1,0 +1,449 @@
+{
+  "filename": "RES0186",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what's been bothering you most lately?",
+      "patient": "Well, doctor, it's mostly this cough. It's been getting worse for a couple of days now, and it's a dry one, no phlegm or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "And when did this cough first start?",
+      "patient": "It started about two days ago, I think. It's just gotten worse since then.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any difficulty breathing?",
+      "patient": "Yeah, I have noticed that. It's only happened in the last day or so, and it's when I do anything, like just walking around the house. I feel a bit short of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How severe is this shortness of breath for you?",
+      "patient": "It's not terrible, I guess, but it's definitely noticeable. Like, just getting up to go to the bathroom makes me feel winded.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "No, not really. It just seems to be there, you know, especially when I move around a bit.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any fever or felt hot?",
+      "patient": "Yes, I have. I actually measured my temperature yesterday, and it was 38.5 degrees Celsius. I've been feeling quite feverish.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any aches or pains in your muscles?",
+      "patient": "Oh, muscle aches? I'm not sure. You know, my neighbor's dog, Buster, he's a beagle, he got into some trouble last week with a squirrel. It was quite a chase.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 8,
+      "doctor": "You're not sure about muscle aches?",
+      "patient": "Sorry, I got sidetracked there. Yes, I have had muscle aches, pretty much all over my body.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, I haven't had any chest pain. It's just the cough and the shortness of breath that are bothering me most.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any cough that brings up phlegm?",
+      "patient": "No, it's a dry cough. I haven't brought up any phlegm at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just that dry cough and feeling out of breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your vision or hearing?",
+      "patient": "No, nothing like that has changed. My vision and hearing seem fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any dizziness or felt like you might faint?",
+      "patient": "No, I haven't felt dizzy or like I was going to faint at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any changes in your appetite?",
+      "patient": "Yes, I have. My appetite has been pretty low lately; I haven't felt much like eating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any diarrhea?",
+      "patient": "No, I haven't had any diarrhea. My stomach's been uncomfortable, but no loose stools.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you lost any weight recently?",
+      "patient": "No, I haven't noticed any weight loss.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any unusual fatigue?",
+      "patient": "Yes, I have. I'm feeling really tired, more than usual. It's like all this, the cough and the aches, just drain you.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you smoke cigarettes or use any other tobacco products?",
+      "patient": "No, I don't smoke at all. I haven't for years.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any contact with anyone who has been unwell?",
+      "patient": "I work in a factory, so there's always a chance someone there might be sick. But I'm not sure if I've been in close contact with anyone specifically.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently. I've just been at home and work.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "It's really making things difficult. I'm so tired and achy, and the shortness of breath means I can't do much without feeling winded. Even simple things are a struggle.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any changes in your hearing?",
+      "patient": "No, nothing like that has changed. My vision and hearing seem fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you have any known allergies?",
+      "patient": "No, I don't have any known allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any changes in your vision?",
+      "patient": "No, nothing like that has changed. My vision and hearing seem fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any family history of lung or heart problems?",
+      "patient": "No, I don't think so. We don't have any family history of lung or heart problems that I'm aware of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any memory loss or confusion?",
+      "patient": "No, I haven't had any memory loss or confusion. Everything seems clear in my head.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any skin rashes?",
+      "patient": "No, I haven't noticed any rashes on my skin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you take any regular medications?",
+      "patient": "Yes, I do. I take metformin for my type 2 diabetes, and I'm also on an ACE inhibitor for my high blood pressure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I do have a drink occasionally. I usually have about one beer a day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any difficulty breathing when lying down?",
+      "patient": "No, I haven't really noticed it being worse when I lie down. It's more when I'm trying to move around.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any concerns about what might be causing this?",
+      "patient": "Well, doctor, I'm a bit worried it could be COVID-19. I've heard about the symptoms, and some of mine sound similar.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Are you experiencing any nausea?",
+      "patient": "Yes, I have. My stomach has been bothering me a bit, and I've felt a little nauseous, especially with not having much of an appetite.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any pain in your abdomen?",
+      "patient": "Yes, I have. My stomach has been bothering me a bit since yesterday, and I haven't felt much like eating. I've also felt a little bit nauseous.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any bleeding from your lungs?",
+      "patient": "No, I haven't. I mentioned earlier that the cough is dry and I haven't coughed up any phlegm or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any palpitations?",
+      "patient": "No, I haven't had any palpitations. My heart feels fine, it's just the breathing and the cough that are the main issues.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you tell me more about this stomach discomfort?",
+      "patient": "It's just a general discomfort, you know? Like a dull ache, and it's been making me feel a bit queasy. It started around the same time as the other symptoms, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has this stomach discomfort been widespread or in one specific area?",
+      "patient": "It's pretty widespread, doctor. Just a general feeling of discomfort all over my stomach area.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has this stomach discomfort been new for you?",
+      "patient": "Yes, it's new. I haven't had stomach discomfort like this before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any other aches or pains in your body?",
+      "patient": "Well, I mentioned the muscle aches earlier, like all over my body. That's been pretty constant since the cough started.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you describe these muscle aches a little more for me?",
+      "patient": "They're pretty generalized, doctor. Like I said, my whole body feels achy, almost like I've been through a tough workout, but I haven't been exercising. It started around the same time as the cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

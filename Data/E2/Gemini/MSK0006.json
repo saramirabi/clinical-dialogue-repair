@@ -1,0 +1,396 @@
+{
+  "filename": "MSK0006",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 43,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've got this really sharp pain in my right buttock, and it's been spreading down my leg. It's been getting worse the last couple of days, and it's pretty bad, like an 8 out of 10.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me when this pain first started?",
+      "patient": "It was actually going on for a while, like milder pain in my buttock before this really sharp pain started a couple of days ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And what does this pain feel like?",
+      "patient": "It's a sharp, shooting pain, and it goes all the way down my right leg.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What makes the pain worse?",
+      "patient": "It really flares up when I walk or sit for too long, and even just moving around makes it worse. Rest helps a bit, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything else make the pain feel better?",
+      "patient": "Resting it does seem to ease it up a little, yeah.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other sensations with this pain?",
+      "patient": "Yeah, you know, it's just... it's a lot of things happening in that leg. Feels like more than just the pain, if you catch my drift.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you describe those other sensations you're feeling?",
+      "patient": "Uh, well, besides the pain, my right leg feels numb and tingly sometimes. And I've noticed it's a little weaker, which makes me limp when I walk.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No Repair"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any problems with your balance?",
+      "patient": "No, not really with my balance, but the weakness and limping are definitely a problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How does the weakness affect your daily activities?",
+      "patient": "Well, it makes driving my truck a real chore, you know, all those hours on the road, I gotta keep shifting gears and it's tough on my leg. Even just getting in and out of the cab is a production, and I've had to pull over more often because my foot gets numb on the pedal. My wife keeps telling me to take it easy, but you know how it is, a man's gotta work. This truck's my livelihood, and if I can't drive it, well, I don't know what I'll do, maybe I'll have to look into selling it, but that's a whole other can of worms, paperwork and all.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Can you tell me more about how the weakness affects you?",
+      "patient": "Well, like I said, it makes driving my truck really difficult. It's tough on my leg, and sometimes my foot gets numb on the pedal, so I have to pull over more often. It's just hard to do my job like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any trouble with swelling or redness in your leg?",
+      "patient": "No, I haven't noticed any swelling or redness in my leg. It's just the pain, numbness, and weakness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any previous injuries to your leg or back?",
+      "patient": "No, I haven't had any injuries to my leg or back before this started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever had similar problems before?",
+      "patient": "No, not like this. I've had some achy muscles from driving. but nothing this sharp or that goes down my leg like this before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "Yeah, I've got high blood pressure and high cholesterol. I'm on amlodipine for the blood pressure and a statin for the cholesterol.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any problems with your bowels or bladder?",
+      "patient": "No, no problems with my bowels or bladder. Everything seems to be working fine there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any family members with similar problems?",
+      "patient": "No, not that I know of. My family doesn't have any history of this kind of thing, like back problems or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you ever had any surgery in the past?",
+      "patient": "No, I haven't had any surgeries before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Are there any other symptoms you've noticed?",
+      "patient": "No, not really. It's mostly just this sharp pain and the numbness and weakness in my right leg. I'm a bit worried about it. because it's making it so hard to drive.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your walking?",
+      "patient": "Yeah, I've definitely noticed a change. I'm limping a bit because of the weakness and pain, and my gait is all off. It's like I'm walking funny to try and avoid putting too much pressure on that leg.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you tried any treatments for this pain?",
+      "patient": "Well, I've been taking some over-the-counter pain relievers, like ibuprofen, but they only seem to help a little bit, and not for very long. Mostly, I've just been trying to rest it when I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your foot sensation?",
+      "patient": "Yeah, like I mentioned, my foot gets a bit numb on the pedal when I'm driving sometimes. That's part of why I have to pull over more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your leg strength?",
+      "patient": "Yeah, I've noticed some weakness in my right leg. It's not super bad, but it's enough to make me limp and feel a bit unsteady when I'm walking.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your calf or foot?",
+      "patient": "Well, my calf feels a bit weak, and like I said, my foot gets numb on the gas pedal when I'm driving. It's just not as responsive as it used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your toes?",
+      "patient": "No, not really. My toes seem fine. It's more the calf and foot that feel off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your ankle?",
+      "patient": "Um, not really. My ankle feels okay, it's just that calf and foot that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your knee?",
+      "patient": "No, my knee seems okay. It's just the pain in my buttock and down the leg that's the main issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your hip?",
+      "patient": "Well, my hip is pretty tender when you press on it, and it hurts when I try to move it, like bending it or straightening it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your thigh?",
+      "patient": "No, my thigh feels okay. It's really the buttock pain and then down the leg that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your back?",
+      "patient": "No, I haven't noticed any changes in my back itself. It's just this pain in my buttock that goes down my leg.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any swelling or warmth in your leg?",
+      "patient": "No, I haven't noticed any swelling or warmth in my leg. It's just the pain and the other things I've mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to move your hip?",
+      "patient": "Yeah, my hip is pretty tender when you press on it, and it hurts when I try to move it, like bending it or straightening it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to move your knee?",
+      "patient": "No, my knee seems okay. It's just the pain in my buttock and down the leg that's the main issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to move your ankle?",
+      "patient": "Um, not really. My ankle feels okay, it's just that calf and foot that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your foot movement?",
+      "patient": "Well, my foot gets numb on the gas pedal sometimes when I'm driving, which makes it hard to press down. It's not as responsive as it used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to move your toes?",
+      "patient": "No, not really. My toes seem fine. It's more the calf and foot that feel off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any changes in your calf strength?",
+      "patient": "Yeah, my calf feels a bit weak, and like I said, my foot gets numb on the gas pedal when I'm driving. It's just not as responsive as it used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any changes in your ability to move your foot up and down?",
+      "patient": "Um, not really. My ankle feels okay, it's just that calf and foot that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you show me how you move your foot up and down?",
+      "patient": "Uh, not really. My ankle feels okay, it's just that calf and foot that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 39,
+      "doctor": "What makes moving your foot up and down difficult?",
+      "patient": "Um, not really. My ankle feels okay, it's just that calf and foot that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in your leg sensation?",
+      "patient": "Yeah. besides the pain, my right leg feels numb and tingly sometimes. And I've noticed it's a little weaker, which makes me limp when I walk.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you experienced any changes in your leg's temperature?",
+      "patient": "No, I haven't noticed any changes in my leg's temperature. It's just the pain, numbness, and weakness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you noticed any changes in your skin in that leg?",
+      "patient": "No, I haven't noticed any changes in my skin in that leg. It's just the pain and the numbness and weakness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you noticed any changes in your foot's color?",
+      "patient": "No, I haven't noticed any changes in my foot's color. It's just the pain, numbness, and weakness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

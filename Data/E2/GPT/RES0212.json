@@ -1,0 +1,369 @@
+{
+  "filename": "RES0212",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having this cough for about three months, but it’s gotten worse in the last few days. It’s really bothering me because I'm bringing up this greenish mucus, and it’s waking me up at night, which makes me feel really tired. I just want to figure out what's going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your cough on a scale from 1 to 10?",
+      "patient": "Oh, I love going to the beach on weekends! It's the perfect way to relax, and sometimes I collect seashells. But, about the cough, I’d say it feels like a solid 7, especially at night when I'm trying to sleep.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Sorry, could you focus on how the cough feels for you?",
+      "patient": "Oh, right, sorry! Um, the cough feels pretty harsh, like, it really irritates my throat, and it's just so persistent. At night, it gets worse, and I feel like I can’t catch my breath sometimes. It’s just really frustrating because I’m so tired from not getting enough sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How often do you notice the cough worsening during the day?",
+      "patient": "Um, it usually gets worse in the late afternoon or evening, especially after I’ve been talking a lot or if I’m out in the cold air. It’s like it really kicks in when I’m trying to relax or wind down for the day. But during the morning, it’s not as bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Are there any specific activities or triggers that make your cough better?",
+      "patient": "Well, um, I’ve noticed that when I drink warm tea or something soothing like that, it helps a bit. Also, when I’m just lying down and trying to breathe deeply, it feels a little better, but then it usually comes back. being in a warm room helps too, but I can't really pinpoint anything that completely stops it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like a cough or wheezing, alongside your cough?",
+      "patient": "Um, I haven’t noticed any wheezing or anything like that, just the cough. It's mostly just the cough that's been bothering me. I don’t really have any other symptoms besides feeling hot at night sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any changes in your energy levels or fatigue during this time?",
+      "patient": "Yeah, I’ve definitely been feeling more tired lately. The cough is keeping me up at night, and it's like I just can’t catch up on sleep. It really drains me during the day, and I’ve had to skip some of my usual activities because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any patterns or triggers for when you feel more fatigued during the day?",
+      "patient": "Um, yeah, I’ve noticed that I feel more fatigued later in the day, especially after I've been awake for a while. If I've been talking a lot or if I’ve been out and about, it definitely hits me harder. Sometimes just sitting in class or trying to focus makes me feel really wiped out too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any cough or breathing difficulties during exercise or physical activity?",
+      "patient": "Um, yeah, actually, I’ve had to skip some exercise because of the cough. When I try to do any physical activity, it feels like I can't breathe properly, and the coughing just gets worse. It’s really frustrating because I used to enjoy being active, but now it just makes me feel worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any specific times or situations when your cough feels especially worse?",
+      "patient": "Um, yeah, I’ve noticed that it gets especially worse at night when I'm trying to sleep, and also after I've been talking a lot during the day. It seems to kick in more when I’m trying to relax or when I’m out in the cold air. It’s just really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your environment that affect your cough, like allergens or smoke?",
+      "patient": "Hmm, not really sure. Maybe the cat, but I don't think so.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about any specific allergens or irritants in your environment?",
+      "patient": "Um, so I’ve noticed that sometimes when I’m around my cat, I start to feel a bit stuffy, but it’s not like a major reaction or anything. I’m not really aware of any other specific allergens or irritants, though. I live with a roommate, and we try to keep the place clean, so I’m not sure what else might be triggering it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever smoked or been exposed to smoke in your environment?",
+      "patient": "Um, no, I’ve never smoked, and I don’t really hang around anyone who smokes either. I mean, I’ve been in places where people smoke before, but it’s not something I’m around regularly. So, I’m not really exposed to smoke in my environment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any other respiratory symptoms, like fever or chest tightness?",
+      "patient": "Um, no, I haven’t had any fever or chest tightness. I mean, I sometimes feel a bit hot at night, but it’s not like I’ve measured a fever or anything. So, that’s a good sign?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any changes in your weight or appetite recently?",
+      "patient": "Um, no, I haven't noticed any changes in my weight or appetite. I mean, I eat pretty normally, and I haven't really lost any weight that I can tell. my appetite is about the same as it usually is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent illnesses or infections that might be related to your cough?",
+      "patient": "Um, no, I haven’t had any recent illnesses or infections that I can think of. I mean, I haven’t been sick or anything; it just kind of started out of nowhere a few months ago. So, I don’t really know what’s going on with it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any impact of your cough on your daily activities or social life?",
+      "patient": "Um, yeah, it’s definitely had an impact on my daily activities and social life. I’ve had to skip some plans with friends and even miss some exercise because I just can’t deal with the coughing. It really bothers me because I used to enjoy being out and active, but now I feel like I’m missing out on a lot of things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your sleep patterns or quality due to your cough?",
+      "patient": "Um, yeah, my sleep has definitely been affected. The cough wakes me up at night, and I just can’t seem to get comfortable or fall back asleep easily. I feel pretty exhausted during the day because of it, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your mood or feelings due to your cough?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I feel a bit more irritable and frustrated because the cough is just so persistent, and not getting enough sleep doesn't help either. Sometimes I just feel a bit down about missing out on things I used to enjoy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How has your cough affected your ability to concentrate on your studies?",
+      "patient": "Um, it’s definitely made it harder for me to concentrate on my studies. I find that when I’m in class or trying to do homework, I get really tired and distracted because of the cough. It’s like I can't focus on what I’m supposed to be learning, and that’s really frustrating since I want to do well in school.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any changes in your breathing when you’re feeling anxious or stressed?",
+      "patient": "Um, I don’t really notice any specific changes in my breathing when I’m feeling anxious or stressed. I mean, sometimes I feel a little more tense, but it’s mostly the cough that’s been bothering me. So, I’m not really sure if anxiety is affecting my breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your cough or breathing at different times of the year?",
+      "patient": "Um, I haven’t really noticed any specific changes in my cough or breathing at different times of the year. I mean, it started a few months ago, and it’s been pretty consistent since then. I haven't paid too much attention to seasonal changes affecting it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any exposure to pets or other animals that could affect your cough?",
+      "patient": "Um, yeah, I have a cat, and I've noticed that sometimes when I'm around her, I start to feel a bit stuffy. But it’s not like a major reaction or anything. I’m just not sure if she’s really making my cough worse or not.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your cough when you're around your cat?",
+      "patient": "Um, yeah, I have noticed that sometimes when I'm around my cat, I feel a bit stuffy, but it’s not a major issue. I’m not really sure if she’s making my cough worse or not, but It could be a factor. It’s just hard to tell for sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any other pets or animals that might affect your cough?",
+      "patient": "Um, no, I haven’t been around any other pets or animals besides my cat. I don’t really interact with other animals, so I’m not sure if they would affect my cough at all. It’s mostly just my cat that I think about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your cough after being in certain environments, like at home or school?",
+      "patient": "Um, I haven’t really noticed a huge difference between being at home or school, to be honest. It seems like the cough is pretty consistent no matter where I am. It’s just been bothering me all the time, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your cough after eating or drinking?",
+      "patient": "Um, I haven’t really noticed any specific changes in my cough after eating or drinking. It’s pretty much the same whether I’ve just had a meal or not. It mostly just comes and goes on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your cough when you’re feeling sick or under the weather?",
+      "patient": "Um, no, I haven't really noticed any changes in my cough when I'm feeling sick or under the weather. It pretty much stays the same. I mean, it just kind of started out of nowhere and has been like this for a few months now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your cough with weather changes, like humidity or temperature?",
+      "patient": "Um, I haven’t really noticed any changes in my cough with the weather, to be honest. It seems to be pretty consistent regardless of the humidity or temperature. It's just been bothering me the same way all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your cough when you’re around strong smells or fumes?",
+      "patient": "Um, I haven't really noticed any changes in my cough when I'm around strong smells or fumes. I mean, it seems to just be the same regardless of that. It's mostly just been this persistent cough that doesn't seem to change much with different smells.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your cough with different levels of physical activity?",
+      "patient": "Um, yeah, definitely. When I try to do any physical activity, my cough gets worse, and I feel like I can't breathe properly. It's really frustrating because it makes it hard to even do simple things without coughing a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your cough with changes in your routine or schedule?",
+      "patient": "Um, not really. My cough seems to stay pretty much the same regardless of any changes in my routine or schedule. It's just been consistently annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your cough when you’re feeling stressed or overwhelmed?",
+      "patient": "Um, not really. I mean, my cough is mostly the same whether I’m feeling stressed or not. It’s just been this persistent thing that doesn't seem to change much with my mood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your cough during different activities, like studying or socializing?",
+      "patient": "Um, I haven’t really noticed any big changes in my cough during different activities like studying or socializing. It kind of feels the same whether I’m focused on schoolwork or hanging out with friends. It’s just always there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your cough with changes in your sleep environment, like bedding or temperature?",
+      "patient": "Um, I haven't really noticed any changes in my cough with my sleep environment, like bedding or temperature. It seems to be pretty consistent regardless of that. It's just the same annoying cough whether I’m in bed or not.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any unexplained weight loss recently?",
+      "patient": "Um, no, I haven't noticed any unexplained weight loss. I mean, I eat pretty normally, and I haven't really lost any weight that I can tell. So, everything's about the same there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you experienced any reactions or symptoms when you're around your cat?",
+      "patient": "Um, yeah, sometimes when I'm around my cat, I feel a bit stuffy, but it’s not a major reaction or anything. I’m just not sure if she’s really causing my cough to get worse or not.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you describe any specific allergic reactions you experience around your cat?",
+      "patient": "Um, I wouldn't say it's a major reaction or anything. Sometimes when I'm around my cat, I feel a bit stuffy and maybe a little sneezy, but that's about it. It’s not like I'm having a serious allergy episode or anything, just some mild stuffiness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any specific reactions when you're away from your cat?",
+      "patient": "Um, I haven’t really noticed any specific reactions when I’m away from my cat. It’s like the cough is still there regardless. It doesn't really change much whether I'm around her or not.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any allergic reactions when you're around your cat?",
+      "patient": "Um, yeah, when I’m around my cat, I sometimes feel a bit stuffy and maybe a little sneezy, but it’s not a major reaction or anything. It’s just some mild stuffiness. I’m not sure if it’s really making my cough worse or not.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "filename": "MSK0032",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve had this aching pain in my right elbow since yesterday. It really started after I, uh, almost fell while playing at the park. It's been pretty constant and hurts a lot, like a 7 out of 10, and I’ve been trying to protect it because it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How does the pain change with movement or rest?",
+      "patient": "The pain gets much worse with movement and completely improves with rest, but at the same time it never changes at all with movement or rest and stays constant no matter what I do.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any swelling or changes in color around your elbow?",
+      "patient": "Um, no, I haven’t noticed any swelling or any changes in color around my elbow. It just looks normal, but it really hurts when I touch it or try to move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe how the pain feels, like is it sharp or dull?",
+      "patient": "Um, it's more of a dull ache, but sometimes it feels sharp if I move it the wrong way. It's just really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything help relieve the pain, like rest or medicine?",
+      "patient": "Um, resting helps a bit since it doesn't hurt as much when I'm not moving it. I’ve also tried taking some over-the-counter pain meds, and they kind of help, but not completely. I just wish it would go away faster!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any weakness or difficulty using your arm?",
+      "patient": "Um, I haven't really noticed any weakness, but it feels a bit hard to use my arm like I normally would. I try not to move it too much since it hurts, but I can still do some things. It just makes me a bit nervous about using it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any previous injuries to your elbow or arm?",
+      "patient": "Um, I don’t really remember any past injuries, but I did once trip over a toy and fell…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Did that past injury involve your elbow or arm, or was it something else?",
+      "patient": "Oh, no, that past injury didn’t involve my elbow or arm at all; it was just my ankle. So, It’s kind of different.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have any family members had similar joint problems or injuries?",
+      "patient": "Um, no, not that I know of. My family hasn't really had any joint problems or injuries like this. It’s just me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How is this pain affecting your daily activities, like playing or school?",
+      "patient": "Um, it's really bothering me, especially when I'm trying to play or do stuff at school. I can't use my arm like I normally would, so I feel like I'm missing out on some fun activities with my friends. It just makes me a bit sad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you been able to do your usual activities, like sports or hobbies?",
+      "patient": "Um, not really. I haven’t been able to play sports or do my usual hobbies because it hurts too much. I miss playing soccer with my friends and just having fun outside. It's kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your sleep due to the pain?",
+      "patient": "Um, yeah, I have noticed some changes in my sleep because of the pain. It’s hard to get comfortable, so I keep waking up at night. I just can’t find a good position that doesn’t hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any other symptoms, like fever or fatigue, along with the pain?",
+      "patient": "Um, no, I haven't had any fever or fatigue or anything like that. It's really just the pain in my elbow that’s been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any other pains or discomfort in your body recently?",
+      "patient": "Um, I haven’t had any other pain in my body, but I did eat a whole pizza last night, and it was really good! I mean, pizza always makes me happy, especially with extra cheese.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "What about any other discomfort or pain besides your elbow?",
+      "patient": "Um, no, I haven’t had any other discomfort or pain anywhere else in my body. It's really just the elbow that's been bothering me. I’m just focusing on that right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any medical conditions, hospitalizations, surgeries, or allergies we should know about?",
+      "patient": "Um, no, I haven't had any medical conditions, hospitalizations, or surgeries, and I don’t have any allergies that I know of. I'm pretty up-to-date with my immunizations too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "Can you tell me about who you live with at home?",
+      "patient": "Um, I live with my parents and two older brothers. It’s usually pretty busy at home, but we have a lot of fun together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How are you doing with your schoolwork and activities at your age?",
+      "patient": "Um, I'm doing pretty well with my schoolwork, actually. I like learning new things, but it's been a bit hard to keep up with everything since my elbow hurts. I really miss being able to join in on activities and play with my friends during recess. It's just not the same when I can't use my arm like I want to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Can you tell me if there was any direct trauma or impact to your elbow?",
+      "patient": "Um, no, there wasn't any direct trauma or impact to my elbow. It just started hurting after I almost fell while playing at the park.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "NO repair"
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you felt any distress or cried because of the pain?",
+      "patient": "Um, yeah, I have felt really distressed because of the pain. I've cried a bit because it hurts so much, and it just makes me feel frustrated that I can't do the things I usually enjoy. It's tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

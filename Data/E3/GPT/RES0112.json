@@ -1,0 +1,449 @@
+{
+  "filename": "RES0112",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, we're here because my little guy has been feeling really unwell; it's just been a tough day with him having this high fever, like 38.5°C, and he’s just not eating much at all, maybe just one bottle of milk, but also he was eating fine yesterday before all this started. He’s been so fussy too, hardly sleeping, and just seems really lethargic, which is weird since he was so energetic last week!",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 2,
+      "doctor": "How long has he been this lethargic?",
+      "patient": "It started just yesterday actually, he was so energetic and normal before that, but then the fever hit and he just completely changed, becoming really quiet and tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What other symptoms have you noticed besides the fever and fussiness?",
+      "patient": "He has been unable to swallow properly and has been drooling frequently. However, he has had no difficulty swallowing and has not been drooling.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has he been drooling or having any trouble with his voice?",
+      "patient": "Yeah, he's been drooling quite a bit, which is unusual for him, and his voice sounds really muffled, like he’s having a hard time talking. It's just heartbreaking to see him like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has he been coughing or having any difficulty breathing?",
+      "patient": "Um, yeah, he has been a bit short of breath, which is kinda concerning. I mean, he’s not really coughing a lot, but I can hear that he's having some trouble breathing, especially when he's upset. It just makes it all feel a bit more serious, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Doctor: How would you describe his shortness of breath—does it seem worse with activity or when he's calm?",
+      "patient": "Um, it seems to get worse when he's upset or trying to do anything active, like just moving around a little. When he’s calm, it's not as bad, but you can still kind of hear him struggling a bit. It's really tough to watch him like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Doctor: Has he had any fever or cold symptoms before this episode?",
+      "patient": "Yeah, actually, he had a viral upper respiratory infection about a week ago, you know? It was mostly just a runny nose and cough, but that seemed to clear up with some care at home. So, this fever and all these new symptoms came on really suddenly after that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Doctor: Has he shown any signs of fatigue or unusual sleep patterns during this time?",
+      "patient": "Oh, definitely. He’s been really lethargic, like he just doesn’t have the energy he usually does. He hardly slept last night and kept crying, which is so unlike him. Normally, he’s a pretty good sleeper, so it’s really concerning to see him so restless and tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has he had any changes in his urine output or wet diapers recently?",
+      "patient": "Yeah, actually, he hasn't been wetting his diapers as much lately. Usually, he has about five to six a day, but now it's only been like two. It’s really worrying because I can tell he’s not drinking much either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has he experienced any other symptoms, like a cough, chest tightness, or fever, besides what we've discussed?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has he had any rashes or skin changes that you've noticed?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has he been exposed to any sick contacts or places with illness recently?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has he had any allergies or reactions to foods or medications in the past?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has he been around any pets or animals recently?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has he had any recent changes in his environment, like moving to a new place or starting daycare?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Has he had any recent dental issues or mouth sores?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has he had any recent changes in his eating habits or favorite foods?",
+      "patient": "Um, yeah, that's the thing—he was eating fine until just yesterday, but now he really doesn't want to eat anything except for that one bottle of milk. It’s just so strange because he usually has a good appetite.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has he had any recent fevers or infections before this one?",
+      "patient": "Yeah, he had a viral upper respiratory infection about a week ago, but that seemed to clear up fine. He was doing okay until this fever started, so it feels pretty sudden and concerning now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he had any recent changes in his behavior or mood besides being fussy?",
+      "patient": "Um, yeah, he's been really fussy, but he also seems a lot more clingy than usual. He just wants to be held all the time, which isn’t like him at all. It’s really hard to see him like this; he usually loves to play and explore.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CU",
+      "repair_strategy_annotated": "CU"
+    },
+    {
+      "turn": 20,
+      "doctor": "So you're saying he's been more lethargic and less interested in his usual activities since the fever started?",
+      "patient": "Yes, exactly. He's also been drooling a lot more than usual and his voice sounds kind of muffled, which has really been worrying us.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has he had any recent travel or exposure to different environments?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has he had any known exposures to allergens or irritants, like smoke or strong odors?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has he had any recent changes in his drinking habits or fluids?",
+      "patient": "Um, yeah, he really hasn't been drinking much at all lately. Usually, he has plenty of fluids throughout the day, but now it's just that one bottle of milk. It's really worrying because I can tell he's not getting enough hydration.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has he had any recent changes in his activity level or playtime?",
+      "patient": "Um, yeah, definitely. He's been way less active than usual; he usually runs around and plays a lot, but now he just wants to sit or be held. It's really sad to see him like this; he used to have so much energy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has he had any known illnesses or conditions in the family?",
+      "patient": "Um, the only thing is that there's some heart issues in the family, but other than that, I don't think there are any known illnesses or conditions.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has he had any recent episodes of vomiting or diarrhea?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has he had any recent changes in his skin color or appearance?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has he had any recent changes in his breathing pattern or sounds, like wheezing?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has he had any recent episodes of unusual crying or irritability?",
+      "patient": "Yeah, he's definitely been more irritable than usual. He’s been crying a lot, especially last night, which is really unlike him. It’s just so hard to see him so upset and not himself.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has he had any recent fevers that lasted longer than a day?",
+      "patient": "Um, no, he hasn’t had any fevers that lasted longer than a day before this. This one just kind of popped up suddenly after he seemed fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has he had any recent changes in his appetite or food preferences?",
+      "patient": "Um, yeah, his appetite has really changed. He was eating fine until just yesterday, but now he really doesn’t want to eat anything except for that one bottle of milk. It’s so strange because he usually enjoys his meals and snacks.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has he had any recent exposure to new foods or drinks?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has he had any recent changes in his temperature or sweating?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has he had any recent changes in his skin's texture or any swelling?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has he had any recent changes in his play or interactions with other children?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has he had any past medical conditions, hospitalizations, or surgeries that you've noticed?",
+      "patient": "No, he hasn't had any past medical conditions, hospitalizations, or surgeries that I know of. He’s always been pretty healthy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has there been any exposure to smoke, alcohol, or drugs in your home environment?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Is there anyone in your home who smokes or uses alcohol?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Is there anyone in your household who smokes or drinks alcohol?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Has anyone in your family or close friends been ill recently?",
+      "patient": "Um, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

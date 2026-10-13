@@ -1,0 +1,369 @@
+{
+  "filename": "RES0002",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "It’s a bit hard to explain clearly, but there’s something going on that feels a bit off and has been noticeable recently. It’s not very specific, just some changes and things I’ve been concerned about overall.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe the specific noises and any temperatures you’ve noticed?",
+      "patient": "Um, yeah, the baby has this cough that’s been going on for a couple of days now, and I noticed a fever over 38°C. The breathing sounds a bit wheezy and noisy, but it’s not like a whistling sound or anything. It’s just really concerning to hear those noises.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the baby's breathing difficulty? Is it constant or does it come and go?",
+      "patient": "It's, um, kind of constant. The baby seems to struggle a bit more with breathing sometimes, especially when they’re trying to cough or if they're upset. It really bothers me to see that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything seem to make the baby's breathing better or worse?",
+      "patient": "Um, I’m not really sure if anything helps, to be honest. It seems like when the baby is calm, the breathing is a bit easier, but when they get upset or try to cry, it gets worse. I feel like it’s just all so stressful for them, and for me too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any other symptoms, like coughing or changes in appetite?",
+      "patient": "Yeah, definitely. The cough has been pretty consistent, and I’ve noticed the baby’s appetite has really decreased. They’re not eating as much as usual, and it's worrying because they’ve also been super fussy and inconsolable, which is hard to handle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in the baby's wet diapers or energy levels?",
+      "patient": "Yeah, I’ve noticed some changes there too. The baby has had fewer wet diapers lately, and they just seem so tired and low on energy. It's like they don't want to play or do much; they just want to be held, which is really concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in the baby's cough or sputum?",
+      "patient": "Um, yeah, the cough has been pretty persistent, and I’ve noticed the baby is producing this yellow sputum, but thankfully there’s no blood in it. It seems like it’s gotten a bit more frequent, and honestly, it just makes me worry more about what’s going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any triggers for the baby's cough or breathing issues, like dust or pets?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have there been any recent changes in the baby's environment or routine?",
+      "patient": "Um, not really. The only thing is that the baby spent a day with their grandmother, but she’s been traveling and is fine now. Other than that, everything’s pretty much the same at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has the baby had any previous respiratory issues or illnesses?",
+      "patient": "Yeah, actually, the baby had a similar viral respiratory illness about a month ago. They were diagnosed with possibly bronchiolitis or an upper viral infection, and it got serious enough that we had to stay in the hospital for a couple of days to help with their breathing. So this whole thing is really worrying me, since it seems like it’s happening again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has the baby been exposed to any smoke or pollutants in the home or elsewhere?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has anyone in the household been sick recently or had respiratory issues?",
+      "patient": "My neighbor's cat just had a birthday party, and it was really festive. Everyone brought their pets, and it was quite a scene, though I don’t think that helps with the baby’s breathing at all.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has anyone in your household been sick or had respiratory issues recently?",
+      "patient": "Um, no, not really. The baby’s dad and I have been fine, and the grandfather hasn't shown any signs of being sick either. It's just been this concern with the baby.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Has the baby experienced any changes in sleeping patterns or behavior?",
+      "patient": "Um, yeah, the baby’s been a bit more fussy and inconsolable, which has made it hard for them to settle down to sleep. They wake up more often than usual and just seem really uncomfortable. It’s tough to see them like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How has the baby's illness affected your daily life and activities?",
+      "patient": "It's been really challenging, to be honest. I feel like I’m constantly worried about the baby and just trying to figure out how to help them feel better. It’s like I can’t focus on anything else, and even simple things like meals or errands have become tough because I’m so worried about their breathing and fussiness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in the baby's skin color or breathing patterns?",
+      "patient": "Um, I haven't really noticed any changes in the baby's skin color, but the breathing patterns seem a bit more rapid and labored at times, especially when they're upset. It just makes me feel so anxious to see them struggle like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has the baby had any recent vaccinations or changes in their immunization schedule?",
+      "patient": "Um, no, the baby’s immunizations are up to date, and there haven’t been any recent changes to their vaccination schedule. Everything has been on track, so I don't think that’s a factor in all this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has the baby had any recent changes in feeding or formula?",
+      "patient": "Um, no, there haven’t been any recent changes in feeding or formula. The baby has just been eating less than usual, but it's still the same formula we’ve been using since the beginning. It really worries me that they’re not eating as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in the baby's temperature or fever patterns?",
+      "patient": "Um, yeah, the baby has had a fever for the past couple of days, and it seems to be over 38°C. I haven't noticed it going down much, which is really concerning for me. It just feels like everything is piling up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any unusual sounds when the baby breathes, like stridor or grunting?",
+      "patient": "Um, I haven't really noticed any stridor or grunting sounds, but like I mentioned, there is that wheezy and noisy breathing. It’s just really unsettling to hear those noises.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in the baby's interaction with you or others?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes. The baby doesn’t seem as engaged or interactive as usual; they’re more fussy and just want to be held. It’s like they’re not as interested in playing or looking around, which really worries me because I want them to be happy and curious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in the baby's skin or rashes?",
+      "patient": "Um, no, I haven't noticed any changes in the baby's skin or any rashes. Everything seems normal there, but it's just everything else that’s really worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in the baby's breathing during sleep?",
+      "patient": "Um, yeah, I’ve noticed that the baby seems to breathe a bit faster during sleep sometimes, and they don’t seem as comfortable. It just makes me really anxious because I wonder if they’re struggling even while they’re resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in the baby's feeding habits or preferences?",
+      "patient": "Um, yeah, the baby's feeding habits have definitely changed. They’re not eating as much as they usually do, which really worries me. It feels like they’ve lost interest in feeding, and I just hope it’s nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in the baby's hydration or fluid intake?",
+      "patient": "Um, yeah, I’ve noticed that the baby seems to be having fewer wet diapers lately, which is really concerning. They’re not drinking as much as they usually do, and I just feel like they might be getting a bit dehydrated. It’s tough to see them like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in the baby's temperature during the day or night?",
+      "patient": "Um, I haven't really noticed a big difference in the baby's temperature during the day or night. It seems to stay pretty high, like over 38°C, which is really worrying. It's just been constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in the baby's behavior or mood recently?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in the baby's behavior. They seem way more fussy and inconsolable than usual, like they’re really uncomfortable or upset. It’s just hard to see them like this because I want them to be happy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in the baby's response to feeding or any discomfort during feeding?",
+      "patient": "Um, yeah, I’ve noticed that the baby seems to be a bit more fussy during feeding times. They don’t latch on as well as they usually do, and it seems like they get upset pretty quickly, which makes me worry that they might be feeling uncomfortable or in pain. It’s just really tough to see them struggle like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in the baby's temperature after feeding?",
+      "patient": "Um, I haven't really noticed any specific changes in the baby's temperature right after feeding. It seems to stay pretty high overall, like over 38°C, regardless of feeding times, which just adds to my worries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in the baby's breathing when they are active or playing?",
+      "patient": "Um, I haven't really noticed much change in the baby's breathing when they're playing or being active. They seem to get tired pretty quickly and don't want to play as much, which is concerning. I just feel like they’re more focused on being held and resting rather than being active like they used to be.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in the baby's temperature during or after play?",
+      "patient": "Um, I haven't really noticed any specific changes in the baby's temperature during or after play. They just seem to get tired quickly and prefer to rest instead of being active, which is really concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in the baby's reaction to being held or comforted?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes there. The baby seems a bit more clingy and just wants to be held all the time, but even when I do hold them, it doesn’t seem to comfort them like it usually does. They still seem upset and fussy, which really worries me because I want to help them feel better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in the baby's bowel movements or digestion?",
+      "patient": "Um, no, I haven't noticed any changes in the baby's bowel movements or digestion. Everything seems normal in that regard, but it's just all the other symptoms that are really worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in the baby's temperature when they are upset or crying?",
+      "patient": "Um, I haven’t really noticed any specific changes in the baby’s temperature when they’re upset or crying. It seems like they’re pretty consistently around that high temperature, over 38°C, regardless of their mood, which is really concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in the baby's comfort level during different activities?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in the baby's comfort level. They seem to be pretty uncomfortable no matter what they’re doing, whether it’s feeding, playing, or just being held. It’s like they can't settle down and just want to be close, but even then, they still seem fussy and upset, which is really hard to see.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has the baby been on any medications or have any known allergies?",
+      "patient": "Um, no, the baby isn't on any regular medications, and there are no known allergies that I’m aware of. Everything has been pretty straightforward in that regard, but I’m just really worried about these symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Is the baby your first child?",
+      "patient": "Yeah, the baby is my first child. It’s been quite a journey so far.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Does the baby have any known drug allergies?",
+      "patient": "Um, no, the baby doesn't have any known drug allergies that I’m aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Can you share about the baby's birth and any prenatal history?",
+      "patient": "Um, yeah, the birth and prenatal history were unremarkable with no complications. Everything went pretty smoothly, and the baby is my first child, so It was a typical experience for us.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me more about your family living situation and any pets at home?",
+      "patient": "Um, yeah, our family lives in a house together with me, the baby's dad, and the paternal grandfather. We don’t have any pets except for a goldfish, and there’s no smoking in the home. It’s just been the three of us taking care of the baby.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

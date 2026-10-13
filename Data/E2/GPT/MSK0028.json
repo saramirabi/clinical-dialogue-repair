@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0028",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "... It started after some weight training, and I just wanted to make sure everything's okay.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "I'm sorry to hear that. Can you tell me more about your biceps injury?",
+      "patient": "Oh, you know, I was thinking about how much I love pizza, especially with extra cheese. But anyway, the biceps thing started when I was working out, and it feels really painful. I should probably look into getting a new pair of running shoes too.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about the pain in your biceps?",
+      "patient": "Um, yeah, the pain in my biceps is really sharp and stabbing, like it just hit me out of nowhere. It started right after I was using the machine for biceps curls, and I think I heard a pop when it happened. It really bothers me because it's not just painful; there's also swelling and a visible lump, and I can’t flex my elbow properly without it hurting a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How has this pain affected your daily activities, like work or exercise?",
+      "patient": "Um, it’s definitely made things a lot harder. I work from home as an accountant, and just sitting at my desk is uncomfortable sometimes because I can’t really move my arm like I used to. I’ve also had to stop my workouts completely, which is frustrating since I just got back into weight training after a break.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling or changes in color around your biceps?",
+      "patient": "Yeah, definitely. There's a lot of swelling around my biceps, and it looks red and even a bit bruised. It's pretty noticeable, like there's a lump there, and it's really uncomfortable to touch.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any weakness or numbness in your arm or hand?",
+      "patient": "Um, no, I haven’t noticed any weakness or numbness in my arm or hand. It’s mostly just the pain and the swelling that’s bothering me, but my grip seems fine, even though it hurts to move my arm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any previous injuries to this shoulder or arm?",
+      "patient": "Uh, no, I haven’t had any injuries to this shoulder or arm before. I do remember having some shoulder pain years ago on the other side, but that was managed with physiotherapy and nothing really serious. This is definitely the first time I'm experiencing something like this on this side.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any family history of similar injuries or joint problems?",
+      "patient": "Um, no, I haven't had any family history of similar injuries or joint problems. My family seems to be pretty healthy in that regard, so this is all new to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous imaging done for your shoulder or arm?",
+      "patient": "Uh, no, I haven't had any previous imaging done for my shoulder or arm. This is the first time I'm dealing with something like this on this side.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any specific activities that make the pain worse?",
+      "patient": "Um, yeah, definitely. Lifting anything, even just a little bit, makes the pain a lot worse. It's really tricky because even simple movements like reaching for something can be pretty painful, and I have to be super careful not to strain it further.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you found anything that helps relieve the pain or discomfort?",
+      "patient": "Well, you know, I tried icing it a bit, but honestly, I’ve also been thinking a lot about my favorite movies from the 90s, like that one with the talking dog, which is really great. So, the ice helps a little, but it’s hard to focus on that when I just want to get back to my workouts and enjoy some pizza, you know?",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Oh, um, well, I tried icing it a bit, and that helps a little. But honestly, it’s hard to think about the pain relief when I’m just frustrated wanting to get back to my workouts and enjoy some pizza. It’s just tough right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your ability to perform specific tasks at work?",
+      "patient": "Um, yeah, I've definitely noticed some changes. It's kind of hard to type and do my accounting work comfortably because I have to keep my arm in a certain position to avoid the pain. So, it slows me down a bit, and that's really frustrating since I just want to get things done.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any changes in your sleep due to the pain?",
+      "patient": "Um, yeah, actually, I have. The pain makes it really hard to get comfortable at night, so I’ve been tossing and turning a lot. I’m just worried about how this is all going to affect my daily routine and sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How long have you been experiencing these sleep disturbances?",
+      "patient": "Uh, it's been going on for maybe a couple of nights now. I noticed it really started right after the injury happened, so it’s been tough trying to get a good night's sleep. I just hope it gets better soon.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your mood or feelings since the injury?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I've been feeling a bit more frustrated and down than usual, especially since I can’t do my workouts and that really helps me relax. It's just tough not being able to do the things I enjoy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or weight since the injury?",
+      "patient": "Um, no, I haven’t really noticed any changes in my appetite or weight since the injury. I’ve just been more focused on the pain and, trying to figure out how to manage everything else going on. It’s been tough, but my eating habits seem to be about the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any previous treatments or therapies for your shoulder or arm issues?",
+      "patient": "Uh, no, I haven't had any previous treatments or therapies for my shoulder or arm issues. This is the first time I've really dealt with anything like this, so I'm not sure what to expect.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your physical activity or exercise routine?",
+      "patient": "Um, yeah, actually, I just recently got back into weight training after a long break. I was really excited to start working out again, but then this injury happened right away, which is super frustrating. I pushed myself a bit too hard too soon.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any specific goals or activities you want to get back to after recovery?",
+      "patient": "Um, yeah, I really want to get back to my weight training, especially the bicep workouts I was just starting to enjoy again. And, I’d like to get back into running too, maybe even join a local gym for some group classes. I just miss being active and feeling strong, so getting back to those activities would mean a lot to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you set any timelines for when you hope to return to these activities?",
+      "patient": "Um, I haven’t set a specific timeline yet, but I’m really hoping I can get back to my workouts in a few weeks if everything goes well with the healing. It depends on how my arm feels, but I just want to feel like myself again soon.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you been able to engage in any alternative activities while recovering?",
+      "patient": "Um, not really. I've been feeling pretty limited with my arm, so I haven't been able to do much. I've been watching more movies and spending time with my family, but it's tough not being able to do the activities I enjoy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any thoughts about how to manage your recovery?",
+      "patient": "Um, yeah, I've been thinking about trying to take it easy and focus on some gentle stretching or maybe some light exercises that don't strain my arm. I really want to stick with the ice and maybe look into some physical therapy once I get the imaging done. It's just tough to be patient. I really want to get back to my workouts and feel normal again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you discussed your injury and recovery plan with anyone, like a trainer or a doctor?",
+      "patient": "Um, no, I haven't really discussed it with anyone yet. I’ve just been trying to figure it out on my own for now. I’m hoping to get more information after the imaging and maybe talk to a physical therapist, but I haven't connected with a trainer or anyone else about it yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you thought about any specific questions you want to ask your doctor or therapist?",
+      "patient": "Um, yeah, I have a few questions in mind. I really want to know how long it might take to heal and when I can safely get back to my workouts. I'm also curious about what specific exercises I should avoid, and if physical therapy would really help speed up my recovery. Plus, I'm wondering if there's anything else I can do at home to manage the pain better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your social activities or relationships since the injury?",
+      "patient": "Um, yeah, I think my social activities have taken a hit since the injury. I’ve been feeling a bit down and frustrated, so I haven’t been as social as I usually am. I miss hanging out with friends and family, especially doing active things together, but it's hard to enjoy myself when I can't do much with my arm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your energy levels since the injury?",
+      "patient": "Um, yeah, I’ve definitely noticed a drop in my energy levels. I feel a bit more tired and sluggish, probably because I’m not able to work out like I used to, and the pain is just wearing me down. It's kind of frustrating because I normally feel more energized when I’m active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your concentration or focus since the injury?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my concentration. It’s been hard to focus on my work, and I find myself getting distracted more easily. I guess the pain and frustration are just making it tough to stay on track with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your daily routine or habits since the injury?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my daily routine. I’ve had to adjust how I do things at work and even around the house, like lifting things or reaching for stuff. It feels like I have to be extra careful not to aggravate my arm, so it's been kind of a hassle trying to manage everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your social support since the injury?",
+      "patient": "Um, yeah, I think my social support has changed a bit since the injury. My family has been really understanding and supportive, which helps, but I feel like I'm not reaching out to friends as much. I’ve just been more focused on dealing with the pain and frustration, so I haven’t been as social lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your coping strategies since the injury?",
+      "patient": "Um, yeah, I think my coping strategies have changed a bit. I’ve been trying to focus more on watching movies and spending time with my family to distract myself from the pain. I’m also trying to practice being more patient and finding ways to manage the frustration, but it's definitely a struggle since I’m used to being active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your physical environment since the injury?",
+      "patient": "Um, yeah, I think my physical environment has changed a bit. I've had to rearrange things at home to make it easier to avoid straining my arm, like keeping things within reach so I don't have to lift or reach too much. It's just a little annoying having to adjust everything, but It's part of trying to take care of my injury.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your routine for managing your pain or injury?",
+      "patient": "Um, yeah, I've definitely made some changes in how I'm managing my pain and injury. I've been trying to ice it more often and avoid lifting anything heavy, which is hard because I'm used to being active. I'm just focusing on gentle stretches and keeping my arm rested, but it's tough not being able to do more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your mood or feelings about your recovery process?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my mood about the recovery process. It's been really frustrating and kind of disheartening, especially since I just got back into working out and now I'm sidelined. I'm trying to stay hopeful, but there are days when I feel a bit down and impatient about the whole thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your motivation to engage in activities you enjoy?",
+      "patient": "Um, yeah, I’ve definitely noticed a drop in my motivation to engage in activities I enjoy. It's just hard to feel excited about things when I can't really do them like I used to, especially workouts and being active. I’m hoping that once I start feeling better, my motivation will come back, but right now it’s tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever been diagnosed with any health conditions, like prediabetes?",
+      "patient": "Um, yeah, I have a history of prediabetes, but I'm not on any medication for it. I've been trying to manage it through diet and exercise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever had any surgeries, like a tonsillectomy?",
+      "patient": "Um, yeah, I had a tonsillectomy a while back. It was, for chronic tonsillitis, but everything went fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you experienced any other symptoms like fever, weight loss, or changes in your body?",
+      "patient": "Um, no, I haven’t experienced any fever, weight loss, or any other changes in my body. It's really just the pain and swelling in my arm that’s bothering me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any pain that spreads to other areas, like your neck or back?",
+      "patient": "Um, no, I haven’t noticed any pain spreading to other areas like my neck or back. It’s really just focused on my biceps and arm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me more about the moment you heard a pop during your injury?",
+      "patient": "Um, yeah, I was using the machine for bicep curls, and I was pushing myself a bit hard. Then, out of nowhere, I heard this popping sound, and right after that, the sharp pain hit me. It was really sudden and caught me off guard, and that's when everything started to hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "filename": "RES0071",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 34,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Well, I’ve had this cough for about a week now, maybe a little longer. It’s actually not a cough at all, and I’ve been coughing up quite a lot of phlegm every day.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 2,
+      "doctor": "You mentioned a cough, are you bringing anything up with it?",
+      "patient": "Oh, yeah, sorry. I forgot to mention that. Sometimes I cough up a little bit of white stuff, sometimes it's a bit yellow, but it's not much, maybe a couple of teaspoons a day. And no blood or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 3,
+      "doctor": "When did this cough start?",
+      "patient": "It's been going on for over a week now. I'd say a little more than that, actually.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me exactly when the cough began?",
+      "patient": "It's been over a week now, I think. Closer to ten days, but definitely more than seven.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you recall the specific day your cough started?",
+      "patient": "It's definitely been more than a week. it's been around ten days, maybe a bit more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 6,
+      "doctor": "How many days would you say the cough has been present?",
+      "patient": "It's been a while, more than a …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "More than a week, about ten days, or a bit longer?",
+      "patient": "It's been over a week, for sure. I'd say it's been about ten days, maybe a little longer.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 8,
+      "doctor": "What has been bothering you?",
+      "patient": "The main thing is this cough that's been going on for over a week now. It's not constant, but it's there. And I've been feeling pretty tired lately too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 9,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "Well, it's not like a really deep, hacking cough. It's more of a tickle in my throat that makes me cough. It happens on and off throughout the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Does anything seem to make the cough worse?",
+      "patient": "No, not really. It just kind of happens. Nothing specific seems to make it worse or better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Are there any times of day the cough is worse?",
+      "patient": "No, not really. It's pretty much the same all day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "Does anything make your cough better?",
+      "patient": "No, not really. It just kind of happens. Nothing specific seems to make it worse or better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "Yeah, I have. It's like a whistling sound when I breathe sometimes, especially when I cough. It's kind of new.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have any chest tightness with this wheezing?",
+      "patient": "No, not really chest tightness. It's more like a mild soreness right in the center of my chest, but only when I cough. It doesn't hurt when I'm just breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "I've had chills, yeah. They happen day and night, but I haven't actually checked my temperature, so I don't know if I've had a fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any headaches or felt unusually tired?",
+      "patient": "Yeah, I've had headaches, like a pressure on both sides of my head, for about a week now. And I've been really tired, needing more naps and just not sleeping well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any sore throat or runny nose?",
+      "patient": "I do have a sore throat. It started about five days ago and it's just a mild discomfort, but it hasn't gotten any worse. No runny nose though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you coughed up any phlegm or sputum?",
+      "patient": "Oh, yeah, sorry. I forgot to mention that. Sometimes I cough up a little bit of white stuff, sometimes it's a bit yellow, but it's not much, maybe a couple of teaspoons a day. And no blood or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any other symptoms with this cough?",
+      "patient": "Um, let me think. Besides the cough and feeling tired, I've also had these headaches, kind of a pressure on both sides of my head. And my throat's been a bit sore for the last few days, though it's not bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any cough that is worse at night?",
+      "patient": "No, not really. It's pretty much the same all day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any cough that is worse with activity?",
+      "patient": "No, not really. It just kind of happens. Nothing specific seems to make it worse or better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any shortness of breath?",
+      "patient": "No, I haven't. I can breathe fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, my voice seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 29)",
+      "patient": "Well, I've been feeling pretty wiped out lately. I'm needing a lot more naps than usual, and even when I do sleep, it doesn't feel like I've actually rested. It's just been this general fatigue since about last week.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, not really chest tightness. It's more like a mild soreness right in the center of my chest, but only when I cough. It doesn't hurt when I'm just breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your appetite or weight?",
+      "patient": "No, not really. Everything seems pretty normal with my appetite, and I haven't noticed any weight changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any difficulty swallowing?",
+      "patient": "No, I don't have any trouble swallowing. My throat is just a little sore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any night sweats or felt feverish?",
+      "patient": "I've had chills, day and night, but I haven't felt feverish, and I haven't noticed any night sweats.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any other cough symptoms, like wheezing?",
+      "patient": "Yeah, I have. It's like a whistling sound when I breathe sometimes, especially when I cough. It's kind of new.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any cough that is worse at night?",
+      "patient": "No, not really. It's pretty much the same all day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any cough that is worse with exercise?",
+      "patient": "No, not really. It just kind of happens. Nothing specific seems to make it worse or better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you ever smoked cigarettes or used other tobacco products?",
+      "patient": "No, I've never smoked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you ever been exposed to any workplace dust or chemicals?",
+      "patient": "No, I haven't. I work in a hospital setting, but it's mostly with patients, not really with dust or chemicals.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

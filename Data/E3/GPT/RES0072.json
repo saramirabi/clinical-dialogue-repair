@@ -1,0 +1,449 @@
+{
+  "filename": "RES0072",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today, and how are you feeling?",
+      "patient": "Um, I’ve been having a really sore throat for about a day now. It hurts a lot, like a 6 out of 10, and it's tough to swallow anything, even water. I’ve also felt nauseous and vomited a few times, which is kind of worrying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the sore throat started?",
+      "patient": "I'm not really sure when it started. I just can't remember exactly.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 3,
+      "doctor": "When did you first notice the soreness?",
+      "patient": "I think it was about three or four days ago, maybe over the weekend when I woke up one morning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any other symptoms along with the sore throat, like a cough or fever?",
+      "patient": "Well, I haven't had a cough, but then again, I might have had a little tickle in my throat that felt like a cough, so I can’t say for sure. And about the fever, it's kind of weird because I feel hot and sweaty sometimes, but then I also feel perfectly fine, so I'm not exactly sure if it's a fever or not, you know?",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CPI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 5,
+      "doctor": "How high did your temperature get?",
+      "patient": "checked it this morning and it was around 38 degrees, so a bit above normal I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any swelling in your neck or noticed any lumps?",
+      "patient": "Yeah, I’ve noticed some swelling in the front of my neck, but I haven't felt any lumps or anything like that. It's just, um, kind of uncomfortable.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any issues with your stomach, like pain or changes in appetite?",
+      "patient": "Um, yeah, I’ve had some mild stomach discomfort, but it’s more like a general ache that comes and goes. I haven’t really noticed any changes in my appetite, though, I guess it’s just tough to eat with this throat pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you vomited recently, and if so, what did it look like?",
+      "patient": "Yeah, I vomited a few times yesterday and once today. The first time it was food, but the later ones were more like yellow-green bile. It’s really not a great feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any trouble breathing or noticed any wheezing?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt short of breath or had any tightness in your chest?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent illnesses or been in contact with anyone who was sick?",
+      "patient": "Um, not that I know of. I haven't been around anyone who's been sick recently, and I feel fine until this sore throat started. It's just really sudden, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your energy levels or how you're feeling overall?",
+      "patient": "Um, not really. I haven't felt super tired or anything like that, but I guess I feel a bit off because of the pain and nausea. It's just, you know, everything's kind of uncomfortable right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any headaches or other pains besides your throat and stomach?",
+      "patient": "Yeah, I’ve had a mild headache, but it’s nothing too terrible. It’s mostly just this throat pain that’s bothering me the most, along with the stomach discomfort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your body temperature, like feeling warmer than usual?",
+      "patient": "Um, I think I feel a bit warmer than usual, like I mentioned earlier, but I haven't actually measured my temperature or anything. It’s just that annoying sweating, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any changes in your bowel movements, like diarrhea or constipation?",
+      "patient": "No, I haven't had any changes like that. It's just been normal, no diarrhea or constipation.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever had a sore throat like this before?",
+      "patient": "Um, no, I haven’t had a sore throat like this before. It’s definitely the worst I’ve experienced, and it’s really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any allergies or take any medications regularly?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you smoke or have you been exposed to any smoke or fumes recently?",
+      "patient": "I don't smoke, and I haven't been around any smoke or fumes recently either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent travel or been in crowded places?",
+      "patient": "Um, no, I haven’t traveled anywhere recently, and I haven’t been in any really crowded places either. It's just been pretty normal around here.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent dental work or throat infections?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your sleep or how well you're resting?",
+      "patient": "Um, no, I haven't really noticed any changes in my sleep. It's just been uncomfortable with this throat pain, but I haven't had any big issues resting or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent changes in your weight or appetite?",
+      "patient": "I haven't really noticed any changes in my appetite, but, um, it's just tough to eat with this throat pain. So, I guess my weight is probably the same, but I’m not eating as much as usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any family members with similar symptoms recently?",
+      "patient": "Um, no, I haven’t heard of any family members having similar symptoms recently. It’s just me feeling like this, which is kind of strange.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any skin changes, like rashes or swelling, anywhere on your body?",
+      "patient": "Um, no, I haven't noticed any rashes or swelling anywhere on my body. It’s just been the throat pain and some swelling in my neck, but nothing on my skin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent vaccinations or illnesses, like strep throat or the flu?",
+      "patient": "Um, I don't know. I haven't had any recent vaccinations, and like I mentioned earlier, I haven't had any illnesses like strep throat or the flu before this. It's just all really sudden for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any unusual tastes or smells recently?",
+      "patient": "Um, no, I haven't noticed any unusual tastes or smells recently. It's just been the throat pain and nausea that's bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your hydration, like drinking less water than usual?",
+      "patient": "Um, I haven't really been drinking less water than usual, but it's just been tough to drink because of the throat pain. I guess I've been a bit more cautious about it since swallowing hurts so much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you experienced any difficulty swallowing solids or liquids?",
+      "patient": "Yeah, definitely. It’s really tough to swallow both solids and liquids, and it just hurts a lot.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your daily activities or routines?",
+      "patient": "Um, not really. I mean, I’ve been trying to keep up with school and everything, but with this throat pain, it’s been tough to focus or do much. So, I guess I’m just feeling a bit off my routine right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent stress or changes in your life that might be affecting you?",
+      "patient": "Um, not really. I mean, things have been pretty normal for me, just the usual school stuff and hanging out with my family. So, I don't think there's been any major stress or changes recently that would be affecting me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your skin or hair, like dryness or irritation?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or hair, like dryness or irritation. It's really just been the throat pain and some swelling in my neck that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any heartburn or acid reflux symptoms recently?",
+      "patient": "Um, I don't know. I haven’t really noticed any heartburn or acid reflux symptoms. It's mostly just the throat pain and nausea that I'm dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your sense of taste or smell?",
+      "patient": "Um, no, I haven't noticed any recent changes in my sense of taste or smell. It's just been the throat pain and nausea that's bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any unusual sounds when you breathe, like stridor or a hoarse voice?",
+      "patient": "Um, no, I haven't noticed any unusual sounds when I breathe, and my voice seems normal too. It's mostly just the throat pain and nausea that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your sleeping position or pillow?",
+      "patient": "Um, I don't know. I haven’t really changed my sleeping position or pillow recently. It's just been uncomfortable with this throat pain, but nothing else has really changed.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any past medical or surgical history I should know about?",
+      "patient": "Um, no, I don't have any past medical or surgical history to mention. I've been pretty healthy until now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you take any over-the-counter medications or supplements regularly?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any known allergies or take any medications, including over-the-counter ones?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you have any allergies that you’re aware of?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Do you have any allergies that you've been told about in the past?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

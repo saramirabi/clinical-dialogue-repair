@@ -1,0 +1,387 @@
+{
+  "filename": "RES0215",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 42,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see us today?",
+      "patient": "Well, my daughter has been wheezing and coughing a little for about four or five days now. She also gets a bit short of breath when she's playing hard, like when she's running around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the wheezing?",
+      "patient": "It's like a whistling sound when she breathes out, and it's mostly when she's been running around or playing. It does get better when she stops and rests.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how has the cough been?",
+      "patient": "It's just a slight cough, nothing too bad. It's been there for a few days along with the wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has she had any trouble breathing when she's resting?",
+      "patient": "No, thankfully, she only seems to have trouble breathing when she's active. When she's just sitting or resting, her breathing is fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does the wheezing or shortness of breath happen at night?",
+      "patient": "She did have one night where she was a bit wheezy and it made it hard for her to fall asleep, but it didn't wake her up. Other than that, it's mostly during the day when she's playing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does she have any other symptoms, like a fever or runny nose?",
+      "patient": "No, no fever or runny nose at all. She's been feeling perfectly fine otherwise, no cough or anything.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "You mentioned a slight cough earlier, but just now said no cough. Can you clarify that for me?",
+      "patient": "Oh, I'm sorry, I meant it's a *slight* cough, not a really bad one. So yes, there is a little cough along with the wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "Has she had any chest tightness with her breathing?",
+      "patient": "No, I haven't noticed any chest tightness. It's more like the wheezing and a bit of shortness of breath when I'm running.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does she cough anything up when she coughs?",
+      "patient": "No, she doesn't cough anything up…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has she had any fevers or felt unwell otherwise?",
+      "patient": "No, no fevers or anything like that. She's been feeling pretty good, just the wheezing and a bit of a cough when she's active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Does the wheezing or cough get worse in certain weather?",
+      "patient": "Yes, sometimes it seems a bit worse when the weather is colder.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has she had any other breathing sounds, like a noisy breath?",
+      "patient": "No, just the wheezing when she's breathing out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Does she have any allergies that make her symptoms worse?",
+      "patient": "She has seasonal allergies, and sometimes those can bother her a little, but we manage that with Reactine, and it usually helps. This wheezing feels a bit different though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has she ever had breathing trouble like this before?",
+      "patient": "You know, the funniest thing happened at the grocery store yesterday. I was looking for those organic blueberries, the ones in the little clear container, and they were all out. Can you believe it? I had to settle for the regular ones.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "What was that about the blueberries?",
+      "patient": "Oh, I'm so sorry, I got a bit sidetracked there for a second! My mind just wandered. I was just saying she hasn't had any breathing trouble like this before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Could you tell me again about the blueberries?",
+      "patient": "I don't know why I mentioned the blueberries. I must have gotten distracted.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Has she ever had any lung problems or asthma in the past?",
+      "patient": "No, she's never had any lung problems or asthma before. This is the first time we've noticed anything like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How does this breathing trouble affect her daily activities?",
+      "patient": "Well, it mainly affects her when she's doing things that involve a lot of running, like playing tag or running in the backyard with her friends. She has to stop and rest more often because she gets a bit short of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Does she have any trouble sleeping because of this?",
+      "patient": "She did have one night where the wheezing made it hard for her to fall asleep, but it didn't wake her up. Other than that, it's mostly during the day when she's playing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Does she have any other symptoms, like a sore throat or earache?",
+      "patient": "No, she hasn't had any sore throat or earaches. She's been feeling fine otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in her energy levels?",
+      "patient": "No, I haven't noticed any changes in her energy levels. She seems to have plenty of energy when she's not feeling short of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Does she have any trouble breathing when she is not active?",
+      "patient": "No, thankfully, she only seems to have trouble breathing when she's active. When she's just sitting or resting, her breathing is fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How long does the shortness of breath usually last when she's active?",
+      "patient": "Oh, it's usually just for a little while. As soon as she stops and catches her breath, it gets better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Can you give me an idea of how long \"a little while\" is?",
+      "patient": "It's hard to say exactly, maybe just a minute or two after she stops running. It doesn't last very long.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any pattern to when this happens?",
+      "patient": "Well, it seems to be worse when the weather is colder, like I mentioned. And, of course, it really only happens when she's been running around or playing hard. It gets better when she rests.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you tried anything to help her breathing when it happens?",
+      "patient": "When it gets bad, she just needs to stop and rest. That usually helps it get better pretty quickly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any other symptoms along with the breathing difficulty?",
+      "patient": "No, that's pretty much it. Just the wheezing and the shortness of breath when she's running around. Nothing else really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Does she have any history of allergies or skin rashes?",
+      "patient": "She has seasonal allergies that we manage with Reactine, but no skin rashes or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any breathing issues around pets or dust?",
+      "patient": "No, we don't have any pets, and I don't think dust is a problem. We have new carpets and change the air filters regularly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Does anyone in your family smoke?",
+      "patient": "No, no one in our family smokes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has she ever been exposed to smoke at home or elsewhere?",
+      "patient": "No, no one in our family smokes, and there's no smoke exposure at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any other breathing sounds?",
+      "patient": "No, just the wheezing when she breathes out. Nothing else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has she ever had any difficulty breathing when she eats?",
+      "patient": "No, she hasn't had any trouble breathing when she eats.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has she had any trouble breathing after playing?",
+      "patient": "Yes, that's when it seems to happen most. She gets a bit short of breath after she's been running around and playing tag or things like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Does she cough when she has trouble breathing after playing?",
+      "patient": "No, she doesn't cough when she has trouble breathing after playing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any wheezing after playing?",
+      "patient": "Yes, that's exactly when it happens. She starts wheezing after she's been playing hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "How long does the wheezing usually last when it happens after playing?",
+      "patient": "Oh, it's usually just for a short time. As soon as she rests, it gets better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you give me an idea of how long \"a short time\" is?",
+      "patient": "It's hard to say exactly, maybe just a minute or two after she stops running. It doesn't last very long.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 39,
+      "doctor": "Is there anything else you've noticed about her breathing?",
+      "patient": "No, I think we've covered everything. It's just that wheezing and shortness of breath when she's active that's been bothering us.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "How often does this wheezing and shortness of breath happen?",
+      "patient": "It's pretty intermittent. It's not all the time, but it happens most days when she's been active. Like, if she plays tag for a while, she'll start to wheeze and get a bit out of breath. But then when she rests, it goes away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Has she had any difficulty breathing when she eats?",
+      "patient": "No, she hasn't had any trouble breathing when she eats.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you noticed any changes in her breathing pattern?",
+      "patient": "Not really, no. Her breathing is normal when she's not active, but then she gets that wheezing and shortness of breath when she runs around. It's just when she's doing strenuous things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

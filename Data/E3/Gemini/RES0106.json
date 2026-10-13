@@ -1,0 +1,449 @@
+{
+  "filename": "RES0106",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Just really persistent?",
+      "patient": "Yes, it's been going on for about two weeks now. It's mostly dry but occasionally I bring up a little bit of clear or whitish phlegm, and it just doesn't seem to be going away on its own.",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about how this cough started?",
+      "patient": "It just sort of started a couple of weeks ago. It’s mostly dry, you know, but sometimes I do cough up a little bit of whitish or clear stuff. It's not like green or bloody or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How often do you find yourself coughing during the day?",
+      "patient": "Oh, it varies, you know? Some days it's more frequent, like I'm coughing on and off for a good chunk of the day, and then other times it's less. It's hard to put an exact number on it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "When during the day does the coughing tend to be most frequent?",
+      "patient": "It seems to be worse after I've been physically active or when I'm in a cold environment. Those seem to be the times when it really picks up compared to when I'm just resting at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything else seem to make your cough worse?",
+      "patient": "No, not really. It's mostly just the prolonged coughing that brings on that chest ache, like I said.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything seem to help your cough feel better?",
+      "patient": "Not really, no. I've tried drinking more water, but it doesn't seem to make much of a difference.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any wheezing when you cough?",
+      "patient": "Yeah, sometimes I do notice a bit of wheezing when I cough. It’s not all the time, but it happens.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any trouble breathing with this cough?",
+      "patient": "No, I haven't had any trouble breathing at all. It's just the cough itself and that ache I get after coughing a lot.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you felt any tightness in your chest?",
+      "patient": "... after I cough a lot, like I mentioned. It's more of a sore muscle feeling.",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Sore muscle feeling?",
+      "patient": "Yes, it's more of a dull, musculoskeletal ache rather than any kind of pressure or tightness in my chest. It only really comes on after I've had a prolonged coughing episode, not at other times.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you coughed up any phlegm that was green or bloody?",
+      "patient": "No, I haven't. It's just been whitish or clear phlegm when I do cough anything up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any other symptoms like a sore throat or runny nose?",
+      "patient": "No, I haven't had a sore throat or a runny nose. It's just been this cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice. It seems pretty normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had this kind of cough before?",
+      "patient": "Yes, I did have a cough a few years back, maybe three or four years ago. It was pretty similar to this one, actually, just went away on its own. I remember it was a bit annoying, but I didn't really think much of it at the time, so I didn't bother seeing anyone about it.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "What do you do for work?",
+      "patient": "I work in an office.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yeah, I do smoke, but it's not very often anymore. Maybe once a month, I'd say. I used to smoke about six a day since I was 18, but I've cut way back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yeah, I do drink alcohol. I usually have a glass of wine most nights.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been exposed to any dust or fumes at work?",
+      "patient": "No, I haven't been exposed to any dust or fumes at work. It's just a regular office environment.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you live with anyone else?",
+      "patient": "Yes, I live with my boyfriend. We've been in this apartment for about a year and a half.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed anything in your home that might be bothering your breathing?",
+      "patient": "Not that I can think of, no. We've been in this apartment for a while now, and it's an older building, but nothing seems out of the ordinary, you know? No specific smells or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent contact with anyone who has been unwell?",
+      "patient": "No, I haven't had any recent contact with anyone who's been sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has your cough been affecting your daily activities?",
+      "patient": "It can be a bit disruptive, you know? Like, if I have a coughing fit, I have to stop what I'm doing, and that chest ache afterwards can be a bit much. But it's not like I can't do things, it's just… annoying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Are you up to date with your vaccinations?",
+      "patient": "Well, I'm usually pretty good about them, but actually, I missed my flu shot this year. So, I'm not completely up to date on that one.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any allergies that you know of?",
+      "patient": "No, I don't have any known allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any regular medications you take?",
+      "patient": "Yes, I take a birth control pill. I started it about three years ago, and it's been fine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has your family had any history of lung or heart problems?",
+      "patient": "No, no lung or heart problems in my family that I know of. My mom has diabetes, and my dad has high blood pressure, but that's about it for serious stuff.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any headaches or felt dizzy?",
+      "patient": "No, I haven't had any headaches or felt dizzy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any changes in your vision or hearing?",
+      "patient": "No, I haven't had any changes in my vision or hearing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any changes in your taste or smell?",
+      "patient": "No, I haven't noticed any changes in my taste or smell. Everything seems normal on that front.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any skin rashes?",
+      "patient": "No, I haven't had any skin rashes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any swelling anywhere in your body?",
+      "patient": "No, I haven't noticed any swelling anywhere.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any confusion?",
+      "patient": "No, I haven't experienced any confusion.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent unexplained weight loss?",
+      "patient": "No, I haven't had any recent unexplained weight loss.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you felt any numbness or tingling anywhere?",
+      "patient": "No, I haven't felt any numbness or tingling anywhere.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "What was that cough like then?",
+      "patient": "It was pretty similar, actually. Just a cough that hung around for a while and then went away on its own.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Did that past cough also have wheezing with it?",
+      "patient": "Um, I don't really remember if there was wheezing with the last one. It's been a while, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Did that past cough also come with chest discomfort?",
+      "patient": "Yeah, I think so. It was a while ago, but I remember having some chest discomfort, like a dull ache, after coughing a lot.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Did you seek any help for that past cough?",
+      "patient": "No, I didn't seek any help for it. Like I said, it just went away on its own, so I didn't think it was a big deal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

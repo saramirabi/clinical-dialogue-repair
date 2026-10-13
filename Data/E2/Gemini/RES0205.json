@@ -1,0 +1,378 @@
+{
+  "filename": "RES0205",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 41,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Hi Doctor. I've had this cough for about two weeks now, and it's just not going away. It started with a bit of mucus, but now it's just dry and happening pretty often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "Well, it started with a few days of clear, whitish mucus, but now it's just dry. It happens spontaneously, like a few times an hour, and it hasn't really gotten better or worse. It's just been hanging around for two weeks now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you had any other symptoms along with the cough?",
+      "patient": "Yeah, when it first started, I had a sore throat and a runny nose. But those cleared up pretty quickly, after about three or four days. The cough is the only thing that's stuck around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does the cough feel worse when you exert yourself?",
+      "patient": "No, it’s completely random and doesn’t change whether I’m active or resting, it’s always the same, but at the same time it clearly gets much worse every time I exert myself and improves when I’m resting.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything else seem to make the cough worse?",
+      "patient": "Not that I've noticed. It just seems to happen on its own. It's not like lying down or anything specific makes it worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make the cough feel better?",
+      "patient": "Honestly, not really. It just seems to do its own thing…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Is there anything at all that seems to ease the cough, even a little?",
+      "patient": "Not really, Doctor. Nothing I've tried seems to make it feel any better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "My neighbor's cat, Mittens, is a real character. She likes to sit on the fence and stare at me for hours, and sometimes she brings me little \"gifts\" of dead mice. It's quite the situation.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Sorry, could you tell me about wheezing?",
+      "patient": "No, I haven't noticed any wheezing. Just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "I don't think so. I mean, I work as a hospital clerk, so I'm usually on my feet a lot, but I haven't felt more tired than usual with this cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't felt any chest tightness. Just a bit of soreness after a really bad coughing fit, but not tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, not really pain. Like I said, it's just a little sore after I cough a lot, but that's it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you coughed up any sputum or phlegm recently?",
+      "patient": "Well, at the very beginning, for the first few days, I did have some whitish, clear mucus. But now it's just a dry cough, so no, not recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any whistling sounds when you breathe?",
+      "patient": "No, I haven't heard any whistling sounds when I breathe. Just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any difficulty breathing?",
+      "patient": "No, I haven't had any trouble breathing. It's just the cough that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any cough at night?",
+      "patient": "No, I haven't noticed it being worse at night. It seems to happen pretty much the same throughout the day and night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any exposure to smoke?",
+      "patient": "No, I don't smoke, and I don't live with anyone who smokes. I've also been isolating at home since my symptoms started, and I tested negative for COVID-19.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever worked around dust or fumes?",
+      "patient": "No, I haven't. I work as a hospital clerk, so it's mostly indoors and pretty clean.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has your cough affected your daily life or activities?",
+      "patient": "It's definitely been bothering me. It's hard to focus at work sometimes, and it's just generally annoying to have this cough hanging around all the time. I'm a bit worried about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your breathing pattern?",
+      "patient": "No, I don't think so. My breathing itself feels normal, it's just the cough that's the issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any allergies, like to pollen or dust?",
+      "patient": "Yes, I do have hay fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed if your cough is worse during your hay fever season?",
+      "patient": "Um, I'm not sure, actually. My hay fever usually bothers me more in the spring, and this cough started more recently. I haven't really paid attention to whether it gets worse with my hay fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any other breathing issues in the past?",
+      "patient": "No, I haven't had any other breathing issues in the past.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "Well, I do have acid reflux, but I manage that by avoiding certain foods. And I used to have anxiety a few years back, but I stopped taking medication for that. Other than that, no other major medical conditions that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you take any regular medications?",
+      "patient": "No, I don't take any regular medications right now. I used to take something for anxiety, but I stopped that a few years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever had a chest X-ray?",
+      "patient": "No, I don't think I've ever had a chest X-ray.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you ever had any breathing tests done?",
+      "patient": "No, I haven't had any breathing tests done.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever had a cough like this before?",
+      "patient": "No, I haven't. This is the first time I've had a cough that's lasted this long.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice. It sounds the same to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any difficulty swallowing?",
+      "patient": "No, I haven't had any difficulty swallowing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any heartburn or indigestion?",
+      "patient": "Yes, I do have acid reflux. I manage it by avoiding certain foods, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, my appetite seems pretty normal. I'm eating like I usually do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent weight loss?",
+      "patient": "No, I haven't noticed any weight loss.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any bleeding from your gums?",
+      "patient": "No, I haven't had any bleeding from my gums.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any swelling in your legs or ankles?",
+      "patient": "No, I haven't had any swelling in my legs or ankles.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any changes in your breathing when you lie down?",
+      "patient": "No, I haven't noticed any changes in my breathing when I lie down. It seems to be the same whether I'm standing, sitting, or lying down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any issues with your sinuses or nasal congestion?",
+      "patient": "Yeah, when the cough first started, I had a runny nose and a sore throat, but that cleared up pretty quickly, after about three or four days. Since then, no real sinus issues or congestion that I've noticed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your throat?",
+      "patient": "No, not really. My throat felt sore at the very beginning, with the runny nose and all, but that went away quickly. It's just the cough that's still here.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any pain in your throat?",
+      "patient": "No, my throat felt sore at the very beginning, but that went away quickly. It's just the cough that's still here.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you noticed any changes in your breathing when you sleep?",
+      "patient": "No, I haven't noticed any changes in my breathing when I sleep. It seems to be the same as when I'm awake.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

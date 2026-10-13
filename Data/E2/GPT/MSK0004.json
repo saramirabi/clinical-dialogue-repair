@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0004",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today? Please share your main concern.",
+      "patient": "Well, I tripped over my cat yesterday while running, and now my right ankle hurts a lot, but I mean, it could be the weather too, like, you know how it gets in fall with the leaves and everything? Anyway, it feels like a dull ache and sometimes I think I can hear the neighbor's dog barking outside, which is kind of annoying, but my main concern really is my ankle.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "I'm sorry, could you focus more on your ankle pain for me?",
+      "patient": "Oh, right, the ankle! So, it's sort of hurting, I think.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the pain in your ankle more clearly? Is it sharp, dull, or something else?",
+      "patient": "Um, it’s mostly a dull, achy pain. It kind of sticks around and gets worse when I try to move or put weight on it. It's not sharp or anything, just... annoying, I guess?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the location of the pain in your ankle?",
+      "patient": "The pain is mostly on the outside, like the lateral side of my right ankle. Sometimes it feels like it radiates a bit to the sole of my foot, but mostly it's just concentrated on that outer part. It's really just kind of there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How has the pain changed since it first started?",
+      "patient": "Um, well, at first it was pretty mild, like I could walk home without too much trouble. But then, over the hours, it just got worse and now it’s like a constant dull ache that won't really go away. It’s definitely more bothersome now when I try to move it or put any weight on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "What activities make your ankle pain worse, and what helps relieve it?",
+      "patient": "Oh, definitely moving it or putting weight on it makes the pain worse. Like, if I try to walk around or even just shift it a little, it really bothers me. But if I just rest it and keep it still, that helps a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any swelling, redness, or warmth around your ankle?",
+      "patient": "No, I haven't noticed any swelling, redness, or warmth around my ankle at all. It's just the pain, really. So, that's a good sign, right?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any numbness, tingling, or weakness in your foot or ankle?",
+      "patient": "No, I haven't felt any numbness, tingling, or weakness in my foot or ankle at all. It's just the pain. So that's pretty reassuring.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous injuries or joint problems with your ankle before this incident?",
+      "patient": "Um, not really. I think I might have had a possible sprain when I was a kid, but nothing significant since then. So, this is really the first time I've had any major trouble with my ankle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have any family members had similar joint or ankle issues?",
+      "patient": "Uh, yeah, my grandparents had osteoarthritis, and my dad has gout, but I don't think they've had any ankle issues like this. So, it's kind of just me dealing with this pain right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your ankle pain affected your daily activities, like walking or working?",
+      "patient": "Well, it hasn’t really affected my daily activities at all—I can still walk without a problem and work is going just fine. But at the same time, the ankle pain has made it really difficult to walk, and I’ve had to stop working because of it.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about how your ankle pain affects walking, lifting, or your work?",
+      "patient": "Um, well, when I walk, it does hurt a bit, especially if I put too much weight on it, but I can still manage to get around. Lifting my foot to step up or down also gets a little tricky because of the pain. As for work, I’m sitting most of the time at my desk, so it hasn't really affected that much, but I do have to be careful when I get up to move around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "How have you been managing your ankle pain at home since the injury?",
+      "patient": "Well, I’ve mostly just been resting it. I try not to move it too much because that makes it worse. I’ve also been using ice a bit to help with the pain, and I've been keeping my foot elevated when I can. It's kind of a hassle, but It's helping a little.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you taken any medication for the pain, like over-the-counter pain relievers?",
+      "patient": "Oh, um, I haven't taken any over-the-counter pain relievers or anything like that yet. I was just trying to manage it with rest and ice for now. But maybe I should consider it if the pain doesn't get any better?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any previous treatments for joint or muscle pain in the past?",
+      "patient": "Um, not really. I haven't had any previous treatments for joint or muscle pain before this. I mean, this is kind of the first time I've really dealt with something like this, so I'm still figuring it all out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your activity level or exercise routine?",
+      "patient": "Oh, um, not really. I mean, I was running before I tripped over my cat, but other than that, my activity level has been pretty much the same. I’ve just been a bit more cautious since the injury.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your sleep or comfort at night because of your ankle pain?",
+      "patient": "Um, not really, I haven’t noticed any changes in my sleep or comfort at night because of my ankle pain. I can still find a way to get comfortable enough to sleep. It's mostly during the day when I feel it more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any stress or emotional changes since your ankle injury?",
+      "patient": "Uh, not really, I mean, I've been a bit worried about the pain and how long it might take to heal, but overall, I’m not feeling too stressed about it. I’m just trying to take it easy and focus on resting. So, I think I'm handling it okay emotionally.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your appetite or weight since your ankle injury?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or weight since my ankle injury. I'm still eating like normal. So, that's one less thing to worry about!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent falls or accidents besides the one with your cat?",
+      "patient": "No, I haven't had any recent falls or accidents besides tripping over my cat. That was the only incident, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent changes in your work routine or environment that might affect your ankle?",
+      "patient": "Um, not really. My work routine has been pretty much the same. I sit at my desk most of the time, so I don’t think anything there is affecting my ankle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any previous physical therapy or rehabilitation for any injuries?",
+      "patient": "Um, no, I haven't had any previous physical therapy or rehabilitation for any injuries. This is really the first time I'm dealing with something like this, so I haven't gone through that before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your mood or motivation since your injury?",
+      "patient": "Um, not really. I mean, I've been a bit worried about the pain and how long it might take to heal, but overall, my mood and motivation have stayed pretty much the same. I'm just trying to keep things normal and focus on resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent changes in your social activities or interactions since your injury?",
+      "patient": "Um, not really. I mean, I haven't been going out as much since my ankle hurts, but I still chat with friends online and stuff. It's just been a bit quieter.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your energy levels since your ankle injury?",
+      "patient": "Um, not really. I mean, my energy levels feel about the same as usual. I'm just taking it easy with the ankle, but I haven't felt more tired or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you experienced any changes in your ability to participate in hobbies or activities you enjoy?",
+      "patient": "Um, yeah, I have noticed some changes. I love going for runs and being active, but since my ankle's been hurting, I haven't been able to do that. It's kind of frustrating because I miss it, but I’m just trying to take it easy for now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your diet or nutrition since your injury?",
+      "patient": "Um, no, I haven't had any recent changes in my diet or nutrition since my injury. I'm still eating pretty much the same stuff as before. So, that's one thing that's stayed normal!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your ability to perform household tasks since your injury?",
+      "patient": "Um, yeah, I have noticed some changes. Like, bending down to pick things up or even just standing for a while can be a bit tricky with my ankle hurting. I’ve had to take it easy on some chores, which is kind of annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your social support or interactions since your injury?",
+      "patient": "Um, not really. I mean, I still chat with friends online and stuff, but I haven’t been going out much because of my ankle. It’s just been a bit quieter.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "How would you describe your overall mood since the injury?",
+      "patient": "Um, overall, I think my mood has been pretty much the same since the injury. I’ve been a bit worried about the pain and how long it might take to heal, but I’m trying to stay positive and keep things normal. So, I'm handling it okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to drive or use transportation since your injury?",
+      "patient": "Um, yeah, I've noticed some changes there. I haven't been driving much since my ankle hurts, and getting in and out of the car can be a bit tricky. So, I've kind of been avoiding it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to participate in social events since your injury?",
+      "patient": "Um, yeah, I've definitely noticed some changes in that area. I haven’t been going out to social events as much since my ankle hurts, so it’s been quieter for me. I miss hanging out with friends in person, but I'm just trying to take it easy right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to engage in work-related tasks since your injury?",
+      "patient": "Um, not really. My work involves sitting at my desk most of the time, so it hasn’t affected my ability to do my tasks. I just have to be careful when I get up to move around, but overall, I can still get my work done.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to participate in physical activities since your injury?",
+      "patient": "Um, yeah, definitely. I haven't been able to go for runs or do any of my usual physical activities since my ankle started hurting. It's really frustrating because I love being active, but I've just had to take it easy for now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to participate in community or group activities since your injury?",
+      "patient": "Um, yeah, I’ve noticed some changes there too. I haven't really been able to join in on any community or group activities since my ankle started hurting. It’s kind of a bummer because I enjoyed being part of those things, but I’m just trying to take it easy for now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

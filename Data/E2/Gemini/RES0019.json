@@ -1,0 +1,333 @@
+{
+  "filename": "RES0019",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 36,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Hi Doctor. I've been feeling pretty unwell for the last three days. I've got this really bad headache, and I just feel so tired and achy all over.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this headache?",
+      "patient": "It's a really persistent crampy pain, mostly on the sides of my head. It's been pretty bad, like a 6 or 7 out of 10. It doesn't really get better no matter what I do, even when I'm just resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And are you having any trouble breathing at all?",
+      "patient": "No, I'm not having any trouble breathing, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Do you have any cough at all?",
+      "patient": "No, I don't have any cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Do you feel any tightness in your chest?",
+      "patient": "No, I don't have any chest tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 6,
+      "doctor": "Do you notice any wheezing when you breathe?",
+      "patient": "No, I don't think so. It's just this general feeling of not being right, you know? Kind of... off.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you tell me more about this feeling of not being right?",
+      "patient": "Well, it's like my head is foggy. My thinking feels really slow, like it's harder to process things. And I'm just completely drained, with aches all through my arms and legs. It's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever?",
+      "patient": "Yes, I've definitely felt like I've had a fever, my skin felt so hot to the touch, and I'm just so exhausted, like I could sleep for days, but then my head pounds so much it wakes me up, and my muscles feel like I've run a marathon even though I've just been lying on the couch, and I can barely think straight, it's like wading through mud to get any thought out, and my eyes feel a little funny, not really sensitive to light, but just… off, like everything is a little too bright even in dim light, and I’ve been drinking tons of water but still feel so parched, it's like my mouth is just a desert, and I'm worried about what this could be, honestly, it's just been a really miserable few days and I just want to feel like myself again, you know?",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had a fever?",
+      "patient": "Yes, I have. I actually checked it, and it was 38.8 degrees Celsius.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any other symptoms besides the headache and fatigue?",
+      "patient": "Yeah, I've noticed this weird brain fog, like my thinking is just really slow. And I'm also getting these really bad muscle aches in my arms and legs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any cough or sputum?",
+      "patient": "No, I haven't had any cough or sputum.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your breathing at all?",
+      "patient": "No, I haven't noticed any changes in my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any difficulty breathing when you exert yourself?",
+      "patient": "No, I haven't noticed any difficulty breathing even when I exert myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, I haven't had any chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any other symptoms you'd like to mention?",
+      "patient": "I don't think so. I've covered the main things, like the fever, headache, and this foggy feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "It's really making it hard to do anything. I'm a teacher, and trying to focus with this brain fog and headache is just impossible. I've had to take some time off work because I just can't function properly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you been exposed to anyone who is unwell?",
+      "patient": "No, not that I'm aware of. I haven't had any known sick contacts at home or at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you smoke cigarettes or use marijuana?",
+      "patient": "I don't smoke cigarettes, but I do occasionally use marijuana edibles that I buy from a dispensary.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I do. I drink wine about four to five days a week.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any occupational exposures?",
+      "patient": "No, not that I know of. I work with kids, but they haven't been sick, and I haven't been exposed to anything unusual there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any allergies that might be playing a role?",
+      "patient": "I do have seasonal allergies, but I don't think they're related to this. They usually just involve sneezing and itchy eyes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any pain in your throat?",
+      "patient": "No, I haven't had any throat pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any diarrhea or constipation?",
+      "patient": "No, I haven't had any issues with diarrhea or constipation.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any rash anywhere on your body?",
+      "patient": "No, I haven't noticed any rash.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any muscle aches or pains?",
+      "patient": "Yes, I've been having significant muscle aches, especially in my arms and legs. It feels like I've run a marathon even though I've just been resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any joint pain?",
+      "patient": "No, I haven't had any joint pain. It's mostly the muscles that ache.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any chills or sweats?",
+      "patient": "I have felt hot, as if I had a fever, and I am very exhausted. I would describe this as feeling feverish.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any fatigue or tiredness?",
+      "patient": "Oh, yes, absolutely. I'm just completely wiped out. It's like I have no energy at all, and it's been like this for a few days now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any sensitivity to light or sound?",
+      "patient": "No, I haven't. It's just the headache itself that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any changes in your vision?",
+      "patient": "No, I haven't noticed any changes in my vision.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any changes in your hearing?",
+      "patient": "No, I haven't noticed any changes in my hearing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Can you tell me more about that foggy feeling in your head?",
+      "patient": "My thinking feels slowed, it is harder to process things, and I feel mentally “out of it.”",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 35,
+      "doctor": "Does your headache get worse with activity?",
+      "patient": "No, it doesn't seem to change whether I'm resting or moving around. It's just there constantly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Tell me more about that foggy feeling in your head.",
+      "patient": "My thinking feels slow. It is harder to process things, and I feel “out of it.”",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

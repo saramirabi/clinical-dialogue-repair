@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0014",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, I've been having this awful pain in my right knee, you know, like a stabbing feeling, and it's been getting worse for five days now—almost like that time when I tried to fix the leaky faucet, but my wife ended up calling a plumber instead because I just couldn't manage it! Plus, the knee is all swollen and red, which reminds me of that tomato soup I made last week that turned out way too salty because I wasn't paying attention when I added the broth. Anyway, it hurts really bad, especially when I move it, but no trauma or anything—just the usual osteoarthritis issues, I suppose!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the pain in your knee—sharp, dull, or something else?",
+      "patient": "It’s hard to describe clearly. It just feels like a general kind of discomfort.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the pain more specifically—like is it constant or does it come and go?",
+      "patient": "Um, it definitely comes and goes. Sometimes it's really sharp and intense, like a sudden jolt, but then it'll ease off a bit, almost like a roller coaster ride where you're not quite sure when the next drop will hit. It just fluctuates in severity throughout the day, which is really frustrating!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "What activities make the pain worse, and what helps relieve it?",
+      "patient": "Well, moving around, like when I try to get up or, walk to the kitchen, really makes the pain worse. It's like my knee just doesn't want to cooperate! I’ve been trying to rest it more, and sometimes the over-the-counter painkillers help a little, but honestly, it’s tough to find a position that feels comfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling, redness, or warmth in your knee?",
+      "patient": "Oh, definitely! My knee is really swollen, and it's all red and warm to the touch. It's like, you can see it’s not right, and I can feel the warmth when I touch it, which adds to the whole frustrating situation.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any numbness, weakness, or other unusual sensations in your leg?",
+      "patient": "Um, no, I haven't noticed any numbness or weakness in my leg. It's mostly just the pain and swelling in the knee, but everything else feels pretty normal. I mean, it really bothers me, but I guess at least I don't have any other weird sensations.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any previous injuries or joint problems in your knees or elsewhere?",
+      "patient": "Well, I've had osteoarthritis in both my knees and hips for a while now. But no recent injuries or anything like that—just the usual wear and tear. It's always been a bit achy, but this pain in my right knee is definitely a step up from what I'm used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any family history of joint problems or arthritis?",
+      "patient": "Um, not really. My family has a history of heart disease, but I don't think anyone's had issues with joints or arthritis. It's mostly just me dealing with the osteoarthritis.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your daily activities due to the knee pain?",
+      "patient": "Oh, absolutely. I've had to slow down a lot. Just simple things like getting up from the couch or walking to the bathroom feel like a big deal now, and I’m avoiding doing things I usually enjoy, like going for walks with my wife. It’s really frustrating because I want to stay active, but this pain is making it hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any previous treatments or medications for your knee pain recently?",
+      "patient": "Yeah, actually, I had a steroid injection in that knee about a week ago, hoping it would help with the pain. I’ve also been taking over-the-counter painkillers, but they haven't been doing much lately, unfortunately. It feels like I’m just trying to manage it as best as I can, but it’s not really working.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any other treatments or seen any specialists for your knee pain?",
+      "patient": "I haven’t seen any specialists for my knee pain and haven’t had any treatments at all for it, but at the same time I did see multiple specialists, had ongoing physiotherapy, and already received a steroid injection along with several other treatments for it.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any other medical conditions or surgeries in the past that we should know about?",
+      "patient": "Yeah, I have a history of hypertension and had a heart attack a while back, which led to heart failure. I also had an appendectomy and got a coronary stent placed. So, it's been a bit of a journey with my health!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any side effects from the medications you are currently taking?",
+      "patient": "Um, I haven't really noticed any major side effects from my medications. I take furosemide, ramipril, and aspirin, and they seem to be fine for me. I guess sometimes I feel a bit more tired than usual, but I can't tell if that's just because of everything going on with my knee or the medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent changes in your weight or appetite?",
+      "patient": "Um, yeah, I've noticed some changes. I’ve been feeling a bit less hungry lately, probably because I'm just not as active with this knee pain. I mean, I’m still eating, but maybe not as much as I used to, which I guess could be a good thing since I've been trying to lose a bit of weight, but it's tough with everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any changes in your sleep or energy levels recently?",
+      "patient": "Oh, definitely. My sleep has been pretty rough lately. The pain in my knee keeps waking me up, and I just can’t find a comfortable position. As for energy levels, I’ve been feeling a bit more tired during the day, probably because I’m not sleeping well and I'm not as active as I used to be. It’s all kind of a cycle that’s hard to break!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any specific triggers for your knee pain, like weather changes or certain activities?",
+      "patient": "Um, not really. I haven't noticed any specific triggers like weather changes or certain activities that make it worse. It just seems to hurt regardless of what I'm doing, which is frustrating because I wish I could pinpoint something that would help me avoid it!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your physical activity or exercise routine?",
+      "patient": "Oh, for sure, my physical activity has really taken a hit lately. I used to enjoy going for walks with my wife and just being more active in general, but with this knee pain, I've had to slow everything down. It’s like I’m trying to avoid doing too much because I don’t want to make the pain worse, so I guess you could say my exercise routine is basically non-existent right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any changes in your mood or feelings due to the knee pain?",
+      "patient": "Um, yeah, I think my mood has definitely taken a hit. It's really frustrating to deal with this constant pain and not being able to do the things I enjoy. I feel a bit down sometimes, especially when I'm missing out on activities with my family. It’s just hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your social interactions or relationships because of the knee pain?",
+      "patient": "Oh, definitely. It’s been tough. I haven’t been able to join my wife and daughter for outings or family activities like I used to, and that makes me feel a bit distant from them. I'm just worried they’re having fun without me, and it really bothers me because I cherish those moments together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent changes in your sleep patterns due to the knee pain?",
+      "patient": "Oh, definitely. My sleep has been pretty rough lately. The pain in my knee keeps waking me up, and I just can’t find a comfortable position. It's really impacting how I feel during the day, making me more tired and out of sorts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any changes in your concentration or focus due to the knee pain?",
+      "patient": "Um, yeah, I think my concentration has been affected. It's hard to focus on anything when I'm constantly thinking about the pain in my knee. Sometimes I find myself zoning out during conversations or not paying attention to what I'm reading, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your memory or ability to remember things lately?",
+      "patient": "Um, yeah, I've noticed some changes in my memory. It's like I have a harder time remembering little things, and I sometimes forget what I was doing or saying, especially when the pain is bothering me. It's just another part of this whole frustrating situation!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your daily routine or responsibilities because of your knee pain?",
+      "patient": "Oh, for sure, my daily routine has really been affected. I've had to cut back on a lot of responsibilities, like chores around the house and even just simple things like cooking. It’s frustrating because I want to help out and stay involved, but the knee pain makes it tough to do much of anything without feeling uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent changes in your social life or activities with friends because of your knee pain?",
+      "patient": "Oh, definitely. My social life has taken a hit. I used to enjoy going out with friends or just hanging out, but now it's hard to join them because of the pain. I feel like I'm missing out on a lot, and it makes me a bit sad because I really value those connections.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks because of your knee pain?",
+      "patient": "Oh, absolutely. My ability to perform daily tasks has really dropped. Just simple things like getting dressed or even preparing meals have become a challenge because of the pain. I’ve had to rely on my wife and daughter more, which is frustrating for me because I want to be independent and help out!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your mood or feelings about your independence because of the knee pain?",
+      "patient": "Oh, definitely. I feel like my independence has really taken a hit. It's tough not being able to do things for myself or help out around the house like I used to. It makes me feel a bit helpless, and that's really frustrating because I want to be able to take care of myself and contribute to my family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your support system or who helps you with daily tasks?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my support system. My wife and daughter have been stepping up a lot more to help me with daily tasks, which I really appreciate, but it also makes me feel a bit guilty because I don't want to burden them. It's just a little tough for me to rely on others when I've always been more independent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you experienced any changes in your financial situation due to your knee pain?",
+      "patient": "Um, I haven't really noticed any significant changes in my financial situation because of my knee pain. I mean, I’m retired, so my income is pretty fixed, and I haven't had to pay for any major treatments or surgeries yet. But I do worry about the future if this keeps going on and if I need more care or help.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent thoughts about seeking additional help or treatment for your knee pain?",
+      "patient": "Yeah, I've been thinking about it a lot lately. I mean, the pain has been really tough to manage, and I’m not sure how much longer I can handle it like this. I'm just worried that I might need to see a specialist or explore other treatment options if things don’t get better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your coping strategies for managing the knee pain?",
+      "patient": "Um, yeah, I think my coping strategies have changed a bit. I’ve been trying to rest more and maybe distract myself with TV shows or reading, but it doesn’t always work. I used to be more active in managing my pain, but now it feels like I'm just trying to get through each day as best as I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your overall health or well-being since the knee pain started?",
+      "patient": "Oh, definitely. I feel like my overall health and well-being have taken a bit of a hit since the knee pain started. It’s hard to stay positive when I’m dealing with constant discomfort, and I just feel more worn out and frustrated overall. It’s just been tough to keep my spirits up with everything going on!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your motivation or drive to engage in activities you once enjoyed?",
+      "patient": "Um, yeah, I’ve definitely noticed a change in my motivation. I used to really enjoy going for walks and spending time with my family outdoors, but now it just feels like such a chore with the knee pain. I kind of find myself wanting to just stay in and not do much of anything, which is really sad because I used to look forward to those activities.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your relationships with family or friends because of your knee pain?",
+      "patient": "Oh, definitely. It's been tough. I feel like I've been a bit more distant from my family because I can't join them for activities like I used to. I worry that they're having fun without me, and it really bothers me because I cherish those moments together.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your daily routine due to your knee pain?",
+      "patient": "Oh, for sure, my daily routine has really been affected. I've had to cut back on a lot of responsibilities, like chores around the house and even just simple things like cooking. It’s frustrating because I want to help out and stay involved, but the knee pain makes it tough to do much of anything without feeling uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your mood or feelings about your daily responsibilities since the knee pain started?",
+      "patient": "Oh, definitely. My mood about my daily responsibilities has really taken a hit. I feel more overwhelmed and frustrated because I can't do things I used to handle easily. It's like I want to help out and keep things running smoothly, but the knee pain just holds me back, and that really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

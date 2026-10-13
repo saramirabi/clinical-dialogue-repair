@@ -1,0 +1,449 @@
+{
+  "filename": "RES0192",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having this shortness of breath that’s been getting worse over the past few months, and I can only climb about two flights of stairs before I get really winded. Plus, I've got this dry cough that's been sticking around for about the same time. I'm a bit worried because I've also lost some weight without trying, so I thought it would be good to get checked out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long have you been experiencing the shortness of breath and cough?",
+      "patient": "I've been dealing with the shortness of breath and the dry cough for about four months now. It started off pretty mild, but it’s definitely gotten worse, especially in the last month.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about what makes your shortness of breath worse?",
+      "patient": "Um, well, it really gets worse when I try to do any sort of physical activity, like climbing stairs or even just walking quickly. I also notice it’s tough when I'm carrying something heavy or if I'm out in the cold. It feels like I just can't catch my breath, and it’s pretty frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the severity of your shortness of breath on a scale from 1 to 10?",
+      "patient": "I’d say it’s about a 7 out of 10, especially when I’m doing anything physical. It really bothers me, you know? It feels like I'm working way harder than I should just to breathe.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any specific times or situations when your cough gets worse?",
+      "patient": "Um, I’ve noticed that my cough tends to get worse when I’m active, like when I’m climbing stairs or doing some work around the house. It can also be a bit worse in the mornings, but it’s pretty much there all the time, you know? It’s just really dry and annoying.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that helps relieve your shortness of breath or cough?",
+      "patient": "Um, not really, to be honest. I haven’t found anything that really helps, you know? Sometimes if I sit down and rest for a bit, it gets a little better, but it doesn’t go away completely.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any chest tightness or pain along with your symptoms?",
+      "patient": "No, I haven’t really had any chest tightness or pain, just some discomfort from the coughing, you know? Other than that, it’s mostly just the shortness of breath and the dry cough that’s bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any other symptoms, like fever, chills, or fatigue?",
+      "patient": "No, I haven’t had any fever, chills, or fatigue. I feel pretty much normal otherwise, except for the breathing issues and the cough, you know? It’s just the shortness of breath and cough that are really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any changes in your appetite or weight aside from the weight loss?",
+      "patient": "I haven't been eating as much, and…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 10,
+      "doctor": "How much weight have you lost recently?",
+      "patient": "'ve lost about 15 pounds over the past six months, which is quite a lot for me, especially since my appetite hasn't really changed at all",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any exposure to dust, chemicals, or other respiratory irritants at work or home?",
+      "patient": "Yeah, I've definitely had some exposure at work, um, especially when I worked in shipyards and construction a long time ago. I was around asbestos and mold for many years, but I always try to use personal protective equipment now. I still work part-time in construction on old buildings, so I guess there's still some risk there, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has this breathing difficulty affected your daily activities or work?",
+      "patient": "Um, it’s really affected my daily activities a lot. I can’t do things like I used to, you know? Simple tasks like climbing stairs or even just walking around are becoming really tough. At work, I find it hard to keep up with my usual pace, and I worry about how much I can handle on the job. It's frustrating because I want to be active, but this shortness of breath is really limiting me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any specific triggers for your cough, like dust or strong smells?",
+      "patient": "Um, I haven’t really noticed any specific triggers for my cough, like, you know, dust or strong smells. It just seems to be there all the time, but it does get worse when I'm active or in the mornings. So, it's kind of hard to pinpoint anything specific.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you have any pets or have you been exposed to any allergens at home?",
+      "patient": "Um, no, I don’t have any pets, and I haven’t really been exposed to any allergens at home that I know of. I keep things pretty clean, so I’m not sure if that’s a factor.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you traveled recently or been in contact with anyone who was sick?",
+      "patient": "Um, no, I haven’t traveled recently, and I haven't been around anyone who was sick either. It’s just been the breathing issues and cough that have been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any swelling in your legs or feet?",
+      "patient": "No, I haven’t noticed any swelling in my legs or feet at all. It's just the shortness of breath and cough that I'm dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your sleep patterns or noticed any difficulty sleeping?",
+      "patient": "Um, I haven’t really noticed any changes in my sleep patterns or any difficulty sleeping. I generally sleep alright, but, you know, sometimes I wake up feeling a bit restless, probably because I’m worried about my breathing issues. But overall, I think my sleep has been pretty normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any previous lung issues or respiratory conditions before this?",
+      "patient": "Um, no, I haven't had any previous lung issues or respiratory conditions before this. This is all pretty new for me, you know? I've just been dealing with the shortness of breath and cough for the last few months.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any family history of lung diseases or cancers?",
+      "patient": "Um, no, I don't have any significant family history of lung diseases or cancer that I know of. My family's generally pretty healthy, so I guess that's a good thing, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "What is your current occupation, and how long have you been working in construction?",
+      "patient": "Um, I currently work part-time in construction, and I've been doing that for quite a while now. I guess it's been a few years, but I also worked in shipyards and construction a long time ago, like 30-40 years back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any changes in your daily routine or hobbies due to your symptoms?",
+      "patient": "Yeah, definitely. I’ve had to cut back a lot on my usual activities and hobbies. I used to enjoy going for walks and doing some work around the house, but now I find it hard to keep up. It’s really frustrating because I want to stay active, but with this shortness of breath, I just can't do the things I used to enjoy as much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any coughing up blood or unusual sputum?",
+      "patient": "No, I haven’t coughed up any blood or unusual sputum. It's just been a persistent dry cough without any of that, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any wheezing or whistling sounds when you breathe?",
+      "patient": "Um, no, I haven’t noticed any wheezing or whistling sounds when I breathe. It’s mostly just the shortness of breath and that dry cough that’s bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you ever had any pulmonary function tests or other lung tests done in the past?",
+      "patient": "Um, no, I haven’t had any pulmonary function tests or other lung tests done before. This is all pretty new for me, so I haven't really had any lung tests like that in the past.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent vaccinations, like the flu shot or pneumonia vaccine?",
+      "patient": "Um, no, I haven't had any recent vaccinations like the flu shot or pneumonia vaccine. I guess I just haven't gotten around to it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you experienced any chest infections or respiratory illnesses in the past?",
+      "patient": "Um, no, I haven't really experienced any chest infections or respiratory illnesses in the past. This whole breathing issue has been pretty sudden for me, so I guess I’ve been lucky in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your work environment or tasks?",
+      "patient": "Um, not really. My work environment is pretty much the same, but I am working part-time in construction on old buildings, so I guess there's still some exposure risk there. It's just the same type of work I've been doing, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your skin, such as rashes or discoloration?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin, like rashes or discoloration. Everything seems normal in that regard, you know? It's really just the breathing issues and the cough that are my main concerns.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent stress or significant life changes?",
+      "patient": "Um, not really. I mean, life has been pretty steady, you know? I guess I’ve been a bit stressed over the breathing issues and the weight loss, but nothing major has changed otherwise.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks, like cooking or cleaning?",
+      "patient": "Yeah, definitely. I've had to cut back a lot on cooking and cleaning because it's just so exhausting now. I used to do those things without thinking, but now I get really winded and have to take breaks, which is really frustrating for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your voice or hoarseness?",
+      "patient": "Um, no, I haven’t noticed any changes in my voice or any hoarseness. It’s mostly just the shortness of breath and the cough that I'm dealing with, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any heartburn or acid reflux symptoms?",
+      "patient": "Um, no, I haven’t experienced any heartburn or acid reflux symptoms. It’s really just the shortness of breath and that dry cough that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent dental issues or changes in oral health?",
+      "patient": "Um, no, I haven't had any recent dental issues or changes in my oral health. Everything seems fine in that area, you know? It's really just the breathing problems and cough that I'm focused on right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your energy levels or feelings of tiredness throughout the day?",
+      "patient": "Um, I wouldn’t say I feel tired or low on energy, really. I mean, I feel pretty normal most of the time, except for the breathing issues. It’s just that the shortness of breath limits me, and I sometimes feel a bit restless, but overall, my energy levels seem okay.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to socialize or spend time with others?",
+      "patient": "Um, yeah, I’ve noticed some changes there too. I find it harder to go out and socialize like I used to because the shortness of breath makes me feel pretty self-conscious. I feel a bit like I’m missing out on things, and it’s frustrating not being able to keep up with friends and family as much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any known allergies to medications or drugs?",
+      "patient": "Um, no, I don’t have any known drug allergies. I’ve never had any issues with medications before, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever been hospitalized or had any surgeries in the past?",
+      "patient": "Um, no, I haven’t been hospitalized or had any surgeries in the past. I guess I've been pretty healthy overall, aside from this breathing issue that’s come up recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you started any treatment for your mild COPD since your diagnosis?",
+      "patient": "Um, no, I haven’t started any treatment for my mild COPD yet. I guess I’ve just been waiting to see what the doctor says about my symptoms first. It's been a bit overwhelming, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any night sweats or feelings of malaise recently?",
+      "patient": "Um, no, I haven’t had any night sweats or feelings of malaise. I feel pretty much normal otherwise, except for the breathing issues and the cough, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "What has held you back from starting treatment for your COPD?",
+      "patient": "Um, I guess it's just been a bit overwhelming trying to figure everything out with my symptoms. I’ve been waiting to see what the doctor says before starting any treatment, you know? I just want to make sure I'm doing the right thing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

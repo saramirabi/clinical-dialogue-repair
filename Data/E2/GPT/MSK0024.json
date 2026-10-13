@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0024",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having this constant dull, achy pain in my lower back for about a month now. It started right after I lifted a heavy box at work, and it’s been bothering me ever since. Sometimes I get these spasms, like two or three times a week, and it really bothers me when I bend forward.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about where exactly the pain is located?",
+      "patient": "I guess it’s just somewhere in that general area, and I’m not sure exactly where.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you point to where the pain feels the strongest?",
+      "patient": "Um, yeah, I’d say it feels the strongest, like, right around the lower part of my back, sort of near the tailbone area. It’s a bit more on the right side, especially when I bend forward. It’s just, like, this constant dull ache there that won’t go away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain when it gets worse, like during a spasm?",
+      "patient": "Oh, when I have a spasm, it’s like this sudden sharp jolt of pain that just takes my breath away for a moment. It's really intense and makes it hard to move or even stand up straight. It usually eases up after a little while, but it’s pretty uncomfortable when it happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How does the pain change with movement or rest?",
+      "patient": "... But sometimes, if I sit still for too long, it kind of feels the same, which is weird because I thought resting would help.",
+      "error_category": "Vague",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "What have you tried to relieve the pain, and has anything worked?",
+      "patient": "I've tried using some topical pain relief creams, but honestly, they only give me temporary relief, like it feels a little better for a short time and then the pain comes back. I haven't really found anything that works long-term, which is a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any swelling or changes in the area around your back?",
+      "patient": "No, I haven't noticed any swelling or any changes around my back at all. It looks pretty normal to me. It's just the pain that's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any numbness, tingling, or weakness in your legs?",
+      "patient": "No, I haven’t experienced any numbness, tingling, or weakness in my legs at all. It’s just the lower back pain that I'm dealing with, so that’s a bit of a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How has this pain affected your daily activities, like work or lifting things?",
+      "patient": "I tried to bake a cake the other day, and it turned out really well, even though the pain's been bothering me. Anyway, I can't lift much without feeling it, which is annoying, but I still manage to help my son with his homework, so that's something.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any previous injuries or joint problems in the past?",
+      "patient": "Um, no, I haven't had any previous injuries or joint problems before this. I’ve been pretty healthy overall, and this is really the first time I’ve had something like this happen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you have any family history of musculoskeletal issues or other health conditions?",
+      "patient": "No, I don’t have any family history of musculoskeletal issues or other health conditions. My family has been pretty healthy overall, so that’s not something I’ve really had to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you experienced any changes in your sleep or daily routines because of the pain?",
+      "patient": "Yeah, I have noticed some changes. I’ve been having a harder time getting comfortable at night, so I’m not sleeping as well as I used to. It sort of makes me feel more tired during the day, and I find myself trying to avoid certain activities just to not aggravate the pain, which is a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any specific activities that worsen your pain?",
+      "patient": "Yeah, definitely. Bending forward really seems to make it worse, like when I’m trying to pick something up or even just leaning over to tie my shoes. Also, I feel it more after lifting things at work, so I’ve been trying to be more careful about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you found any positions or activities that help relieve your pain?",
+      "patient": "Um, yeah, I’ve found that lying flat on my back or just sitting with my back supported helps a bit. It’s not a complete fix, but it eases the discomfort somewhat. You know, I try to avoid positions that make me bend forward too much, but resting in those positions definitely feels better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any changes in your mood or feelings due to the pain?",
+      "patient": "Yeah, I’ve been feeling a bit more irritable and down lately. The pain just wears me out, and it’s frustrating not being able to do things like I used to. I try to stay positive, but it does get to me sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any specific triggers or situations that make your mood worse?",
+      "patient": "Um, yeah, I think when I have to skip out on activities with my family or when I can't do things I enjoy, it really gets to me. Like, if I have to sit out on a game night with my son or not be able to help him with something, it just makes me feel kind of down. Also, when the pain flares up unexpectedly, it really puts me in a bad mood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "No, I haven't really noticed any changes in my appetite or weight lately. I’m eating pretty much the same as I always have, so that’s one thing I don’t have to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any changes in your energy levels throughout the day?",
+      "patient": "Yeah, I’ve definitely noticed that I feel more fatigued during the day. It’s like the pain just takes a lot out of me, and I find myself getting tired more easily. I try to push through it, but some days are just harder than others.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your ability to perform tasks at work?",
+      "patient": "Yeah, I’ve definitely noticed some changes. It’s been tougher to keep up with my usual tasks, especially when it involves any heavy lifting or bending. I have to be more cautious about what I do, and sometimes I feel like I can't work as efficiently as I used to, which is a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your social activities or interactions with friends?",
+      "patient": "Yeah, I’ve kind of pulled back a bit from social activities lately. I used to enjoy hanging out with friends or going out for a drink, but now I find myself avoiding those things because I don’t want to aggravate the pain. It’s just been hard to keep up with everything, and I feel a bit isolated sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your daily routine or hobbies because of the pain?",
+      "patient": "Yeah, definitely. I’ve had to cut back on a lot of things I used to enjoy, like playing games with my son or even just doing some simple DIY projects around the house. It’s frustrating because I want to stay active and involved, but the pain makes it hard to do those things like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your relationships with family members due to the pain?",
+      "patient": "Yeah, I think it has affected my relationships a bit. I feel like I can’t be as present with my family as I want to be, especially with my son. Sometimes I have to say no to things we would usually do together, and that kind of makes me feel guilty and frustrated. I just wish I could be more active and engaged with them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your motivation to engage in activities you used to enjoy?",
+      "patient": "Yeah, I’ve definitely noticed a change in my motivation. I used to be really excited to do things, like playing games or working on projects, but now I often find myself just not feeling up to it. It’s like the pain just drains my energy, and I struggle to get motivated to do the things I used to love, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your concentration or focus due to the pain?",
+      "patient": "Um, yeah, I think my concentration has definitely taken a hit. It's like I have a hard time focusing on tasks, especially at work or even when I'm trying to help my son with his homework. The pain just seems to distract me, and I find my mind wandering more than it used to, which is really annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your physical activity levels since the pain started?",
+      "patient": "Yeah, I’ve definitely noticed a decrease in my physical activity levels. I used to be pretty active, but now I’m more cautious about doing anything that might make the pain worse. I’ve been trying to avoid things like lifting or bending too much, and it just feels like I’m not as active as I used to be, which is a bit disappointing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to relax or unwind due to the pain?",
+      "patient": "Yeah, I’ve definitely noticed some changes. It’s harder for me to relax. The pain just keeps nagging at me, so even when I try to unwind, I find it tough to fully let go. I'm just more tense because of it, which makes it harder to enjoy my downtime.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to manage stress since the pain started?",
+      "patient": "Yeah, I think I've definitely had a harder time managing stress since the pain started. It's like the pain adds an extra layer of tension, and I find myself getting more overwhelmed with things that I used to handle better. You know, just the constant discomfort makes it tough to keep a clear head and deal with everyday stressors, which is a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your overall outlook or perspective on life since the pain began?",
+      "patient": "Yeah, I think my outlook has definitely shifted a bit. I used to be more optimistic and focused on the positive things, but now it feels like the pain kind of dims everything. I find myself worrying about how long this will last and what I might miss out on with my family, which is really tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your social support or who you turn to for help?",
+      "patient": "Um, yeah, I think I've become a bit more reliant on my wife for support lately. I used to talk more with my friends or hang out, but now I'm finding myself turning to her more, especially when I feel down about the pain. It’s just nice to have someone to share that with, but I do miss the social interactions I used to have.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to cope with daily challenges since the pain started?",
+      "patient": "Yeah, I’ve definitely noticed that coping with daily challenges has become tougher. It’s like the pain adds this extra layer of difficulty to everything, and I find myself feeling more overwhelmed by tasks that I used to handle without a problem. I’m just not as resilient as I used to be, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your social interactions or support since the pain started?",
+      "patient": "Yeah, I’ve definitely noticed some changes. I used to have a pretty active social life, but now I find myself avoiding gatherings or hanging out with friends because I don’t want to make the pain worse. It’s just been hard to keep up with everyone, and I feel a bit more isolated.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to engage in hobbies or activities you used to enjoy?",
+      "patient": "Yeah, I’ve definitely noticed a change in my ability to engage in hobbies. I used to enjoy working on DIY projects or playing games, but now I often feel too uncomfortable or tired to really get into them. It’s frustrating because I want to do those things, but the pain just makes it hard to enjoy what I used to love.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to participate in family activities because of the pain?",
+      "patient": "Yeah, I’ve definitely noticed some changes. It’s been tough to fully participate in family activities like game nights or outings. I often have to sit out or take breaks because the pain makes it hard to enjoy those moments, which really frustrates me since I want to be there for my family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to engage with your son due to the pain?",
+      "patient": "Yeah, I've definitely noticed some changes in my ability to engage with my son. I feel like I can't participate as much in the things we used to do together, like playing games or helping him with projects. It’s really frustrating because I want to be involved and active in his life, but the pain just makes it hard to keep up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to handle household chores or responsibilities?",
+      "patient": "Yeah, I’ve definitely noticed changes with household chores and responsibilities. It’s been harder for me to keep up with things like cleaning or yard work. I feel like I have to pace myself a lot more, and sometimes I just can’t do everything I want to, which is pretty frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any other health conditions or medications you're currently taking?",
+      "patient": "Uh, no, I don’t have any other health conditions or medications I’m currently taking besides the Ramipril for my hypertension. That’s about it for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any allergies we should know about?",
+      "patient": "No, I don’t have any allergies that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever had any surgeries or been hospitalized in the past?",
+      "patient": "No, I haven’t had any surgeries or been hospitalized in the past. I’ve been pretty healthy overall, so I haven’t had to deal with anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any recent illnesses or health issues before this pain started?",
+      "patient": "No, I haven't experienced any recent illnesses or health issues before this pain started. It really just came out of nowhere after I lifted that heavy box at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in your weight since the pain started?",
+      "patient": "No, I haven’t noticed any changes in my weight since the pain started. I’m eating pretty much the same as I always have, so that’s one thing I don’t have to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

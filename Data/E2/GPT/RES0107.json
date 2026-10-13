@@ -1,0 +1,369 @@
+{
+  "filename": "RES0107",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having a clear runny nose and sneezing a lot for the past couple of weeks. It's also been itchy in my nose, and I've had a bit of a cough with some clear phlegm. My sleep has been kind of disturbed because of it, and I just wanted to check if everything's okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your cough and runny nose?",
+      "patient": "Well, my cough …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed anything that makes your symptoms better or worse?",
+      "patient": "Um, yeah, I’ve noticed that when I’m outside, my symptoms get worse, like the sneezing and runny nose. But when I’m inside, it’s a bit better, especially since we got rid of the carpets and stuff. I guess being around dust or pollen really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you experienced any other symptoms, like itchy eyes or a sore throat?",
+      "patient": "Um, no, I haven’t had itchy eyes or a sore throat. It’s mostly just my nose and the sneezing. So, that's good, but it's still a bit annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed if anything else makes your symptoms worse, like pets or dust?",
+      "patient": "Um, I haven't really been around any pets, so I don't know about that. But I think dust makes it worse, for sure. Like, whenever I clean or if there's dust in the air, I start sneezing more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your symptoms during different times of the day?",
+      "patient": "Um, I think my symptoms are a bit worse in the morning when I wake up, like the nasal itching and runny nose. But during the day, it kind of gets better, especially if I’m inside. It’s just, annoying to deal with in the mornings.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any cough or cold symptoms before this episode?",
+      "patient": "Um, no, I haven't had any cough or cold symptoms before this. This is, like, the first time I've had something like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your breathing or energy levels during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing or energy levels. I feel pretty much the same, just a bit more tired sometimes because of the itching and stuff at night. But overall, I'm still cheerful and doing okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent illnesses or contact with sick people?",
+      "patient": "Um, well, there was this one time I played with a neighborhood kid who might have been a bit sick, but I don't really know if it was anything serious. Other than that, I haven't been sick or anything like that recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven't had any changes in my appetite or weight. I feel like I'm eating the same as always, and I'm still gaining weight like I should be. So, everything's okay there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever had any allergies or skin conditions, like eczema?",
+      "patient": "I really like ice cream, especially the chocolate kind, and sometimes I eat it while watching cartoons. But, oh yeah, I do have some eczema, but it’s not a big deal, just a little itchy sometimes, you know?",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about your eczema and how it affects you?",
+      "patient": "Um, my eczema is, like, pretty mild. It gets a bit itchy sometimes, especially if my skin gets dry, but it doesn't really bother me too much. I don’t really use any medications for it, just try to keep my skin moisturized. It hasn't been a big problem for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever had any allergy testing done before?",
+      "patient": "Um, no, I haven't had any allergy testing done before. It's just never come up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been exposed to tobacco smoke or other irritants at home?",
+      "patient": "Um, no, I haven't been exposed to tobacco smoke at home. It's actually pretty clear of that kind of stuff, which is nice. I think it helps with my symptoms a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your sleep due to your symptoms?",
+      "patient": "Um, yeah, my sleep has been a bit disturbed because of the nasal itching and stuff. Sometimes I wake up in the middle of the night feeling uncomfortable, and it’s kind of hard to get back to sleep. It’s just, like, annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any impact on your daily activities because of your symptoms?",
+      "patient": "Um, not really. I still play and do everything I normally do, but sometimes it’s just a little hard to focus because of the sneezing and itching. But overall, I’m still having fun with my friends and stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any family members with allergies or asthma?",
+      "patient": "Um, yeah, my mom has asthma, but it's well controlled, and she doesn't have any big issues with it. Also, I think she had some allergies when she was a kid, so, um, I guess that might be why I'm having these symptoms too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any specific triggers for your symptoms, like certain foods or activities?",
+      "patient": "Um, I haven't really noticed any specific foods that trigger my symptoms, but definitely being outside or around dust makes it worse. Like, when I play outside, that’s when the sneezing and runny nose get really bad. So, It’s mostly just outdoor stuff that bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any changes in your symptoms with different weather conditions?",
+      "patient": "Um, yeah, I think the weather does play a part. When it’s windy or, like, really pollen-y outside, my symptoms seem to get worse. But on rainy days, I feel a bit better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your symptoms after physical activities?",
+      "patient": "Um, I haven't really noticed any changes in my symptoms after physical activities. I mean, I still play and run around, but it feels about the same afterward. So, it’s not like exercising makes it worse or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your symptoms with different indoor environments?",
+      "patient": "Um, yeah, I think my symptoms are a bit better when I'm in cleaner indoor environments. Like, since we got rid of the carpets and changed to blinds, it feels like I'm sneezing less inside. But if there's dust or if I’ve been cleaning, then it gets worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your symptoms with different seasons?",
+      "patient": "Um, I haven’t really thought about it that much, but I think my symptoms might get a bit worse in spring when there’s more pollen around. In other seasons, it feels about the same, but spring definitely makes me sneeze more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your symptoms after eating or drinking anything?",
+      "patient": "Um, no, I haven't noticed any changes in my symptoms after eating or drinking anything. It seems like my sneezing and runny nose are mostly from being outside or around dust. So, food doesn't really affect me that way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your symptoms with different activities, like playing sports or running?",
+      "patient": "Um, no, I haven't really noticed any changes in my symptoms with playing sports or running. I mean, I still have fun and everything, but it doesn’t seem to make my sneezing or runny nose worse or anything like that. So, It's all pretty much the same for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your symptoms with changes in temperature or humidity?",
+      "patient": "Um, I haven't really thought about that, but I think when it's really dry or hot, my symptoms might get a bit worse. Like, if the air feels really dry, It makes my nose feel more itchy. But, um, I’m not super sure if humidity affects me that much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your symptoms when you are stressed or anxious?",
+      "patient": "Um, I haven't really thought about that. I mean, I guess when I'm stressed or anxious, I might feel a bit different, but I don't think it makes my sneezing or runny nose worse. It’s mostly just the outside stuff that bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your symptoms with different activities at school or during playdates?",
+      "patient": "Um, I haven't really noticed any big changes in my symptoms during school or playdates. I mean, I still have fun and play like I usually do, but sometimes I might sneeze a bit more if I'm outside a lot. But overall, it feels pretty much the same during those times.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your symptoms with different weather conditions, like humidity or temperature?",
+      "patient": "Um, yeah, I think the weather does play a part. When it’s windy or, like, really pollen-y outside, my symptoms seem to get worse. But on rainy days, I feel a bit better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your symptoms with different indoor activities, like playing games or watching TV?",
+      "patient": "Um, not really. When I'm playing games or watching TV, my symptoms don't seem to change much. I mean, I'm usually just relaxed and not sneezing or anything like that, so it’s pretty much the same for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your symptoms with different types of clothing or fabrics?",
+      "patient": "Um, no, I haven't really noticed any changes in my symptoms with different types of clothing or fabrics. I mean, I wear what I usually wear, and it doesn't seem to make a difference. So, that's not really a problem for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your symptoms with different scents or fragrances?",
+      "patient": "Um, no, I haven’t really noticed any changes in my symptoms with different scents or fragrances. I mean, I smell stuff all the time, like flowers or food, but it doesn’t seem to bother me. So, that’s not really an issue for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your symptoms with different activities at home, like chores or cleaning?",
+      "patient": "Um, yeah, I think my symptoms do get a bit worse when I'm cleaning or if there's a lot of dust in the air. Like, when I help out with chores and there's dust around, I start sneezing more and my nose gets itchier. So, cleaning can really affect me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your symptoms with different types of activities, like playing outside versus inside?",
+      "patient": "Um, yeah, definitely. When I play outside, my symptoms really get worse, like I sneeze a lot more and my nose gets runny. But when I'm inside, especially since we got rid of the carpets, it feels a lot better. So, being outdoors is not great for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your symptoms with different types of foods or drinks?",
+      "patient": "Um, no, I haven't really noticed any changes in my symptoms with different types of foods or drinks. It seems like my sneezing and runny nose are mostly from being outside or around dust. So, food doesn't really affect me that way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your symptoms with different types of environments, like at home versus school?",
+      "patient": "Um, yeah, I think my symptoms are a bit better at home compared to school. At home, especially since we got rid of the carpets, I feel like I'm sneezing less. But at school, when I'm outside a lot, it seems to get worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever been diagnosed with asthma or any other long-term health conditions?",
+      "patient": "Um, no, I’ve never been diagnosed with asthma or any other long-term health conditions. I feel pretty healthy overall, just dealing with this sneezing and runny nose stuff right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you felt more tired than usual because of your symptoms?",
+      "patient": "Um, yeah, I have felt a bit more tired than usual because of my symptoms. It's mostly because the nasal itching and stuff disturb my sleep at night, so I wake up feeling kind of tired. But during the day, I still try to have fun and play like normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever been diagnosed with any chronic illnesses, like asthma or others?",
+      "patient": "Um, no, I’ve never been diagnosed with asthma or any other chronic illnesses. I feel pretty healthy overall, just dealing with this sneezing and runny nose stuff right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had all your immunizations up to date?",
+      "patient": "Um, yeah, all my immunizations are up to date. My mom makes sure of that. So, I’m good there!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "How have you been feeling overall, besides your symptoms? Any changes in your mood or energy?",
+      "patient": "Um, overall, I feel pretty good besides these symptoms. I'm still cheerful and having fun with my friends. But I've been a bit more tired sometimes because of the sleep disturbances. So, it's not all bad, but the sneezing and itching can be annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

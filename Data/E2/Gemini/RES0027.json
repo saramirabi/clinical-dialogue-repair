@@ -1,0 +1,315 @@
+{
+  "filename": "RES0027",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 34,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this really persistent, dry cough for about three days now, and it's just been getting worse. It's even making it hard for me to sleep at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Has the cough changed at all since it started?",
+      "patient": "It's pretty much stayed the same, just dry and constant. It feels like it's gotten a bit worse, though, especially when I try to sleep.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Do you have any other symptoms besides the cough?",
+      "patient": "Yes, I've been feeling hot today, and I'm quite tired. I also have a mild headache, probably from all the coughing, and I noticed I had some slight chills and night sweats last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any difficulty breathing?",
+      "patient": "No, I haven't had any trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Do you cough anything up at all?",
+      "patient": "No, it's just a dry cough, nothing comes up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Do you feel any tightness in your chest?",
+      "patient": "No, not really. It's more like a general... feeling in my chest, uncomfortable.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you tell me more about that chest feeling?",
+      "patient": "It is not tightness, but more of an awareness there. It is not painful, just mildly bothersome with the coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "What makes that chest feeling better?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Is there anything that makes that feeling better at all?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Sorry, could you say that again?",
+      "patient": "When I cough, and then it fades. Nothing seems to make it better or worse when it's not happening.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Does anything make the chest feeling worse?",
+      "patient": "No, it doesn't seem like anything makes it worse, really. It's just there when I cough, and then it goes away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "What about when you are resting?",
+      "patient": "When I'm resting, I don't really notice that chest feeling at all. It's only when I start coughing that I become aware of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you notice any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any whistling sounds when you breathe?",
+      "patient": "No, no whistling sounds. Just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any fever or felt hot?",
+      "patient": "Yes, I've been feeling hot today, and I'm quite tired. I also have a mild headache, probably from all the coughing, and I noticed I had some slight chills and night sweats last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any shortness of breath?",
+      "patient": "No, I haven't had any trouble breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any cough with your breathing?",
+      "patient": "No, I haven't had any trouble breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you mean you don't have a cough when you're just breathing normally?",
+      "patient": "Right, exactly. The cough is separate from just my normal breathing. It's this dry, persistent cough that just seems to come on its own, especially when I'm trying to rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any other symptoms with the cough?",
+      "patient": "Well, I've been feeling hot today, and I'm really tired. I've also got a mild headache, which I think is from all the coughing, and I had some slight chills and night sweats last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you coughed up any phlegm or coloured sputum?",
+      "patient": "No, it's just a dry cough, nothing comes up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How long has the cough been keeping you awake?",
+      "patient": "It's been keeping me awake for the past two nights now, really bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has the cough changed at all in the last two nights?",
+      "patient": "It's pretty much stayed the same, just dry and constant. It feels like it's gotten a bit worse, though, especially when I try to sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How has the cough been progressing over those two nights?",
+      "patient": "It's pretty much stayed the same, just dry and constant. It feels like it's gotten a bit worse, though, especially when I try to sleep.",
+      "error_category": "Vague",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any chest pain with the cough?",
+      "patient": "No, I haven't had any chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any other breathing symptoms like wheezing?",
+      "patient": "No, I haven't noticed any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you felt any fatigue?",
+      "patient": "Yes, I've been feeling quite tired today.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has your fatigue been constant or does it come and go?",
+      "patient": "It's been pretty constant today, I'm just feeling really worn out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any fever or felt hot recently?",
+      "patient": "Yes, I've been feeling hot today, and I'm quite tired. I also noticed some slight chills and night sweats last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any headaches?",
+      "patient": "Yes, I have a mild headache, but I think it's probably from all the coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any chills or night sweats?",
+      "patient": "Yes, I noticed I had some slight chills and night sweats last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any other symptoms besides the cough and feeling hot?",
+      "patient": "Yes, I've been feeling quite tired today, and I have a mild headache that I think is from all the coughing. I also noticed some slight chills and night sweats last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 32,
+      "doctor": "Besides the cough and feeling hot, are there any other symptoms you've noticed?",
+      "patient": "Yes, I've been feeling quite tired today, and I have a mild headache that I think is from all the coughing. I also noticed some slight chills and night sweats last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any trouble swallowing your food?",
+      "patient": "No, I haven't had any problems swallowing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any stomach problems?",
+      "patient": "No, I haven't had any stomach problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

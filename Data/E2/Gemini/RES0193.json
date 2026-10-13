@@ -1,0 +1,360 @@
+{
+  "filename": "RES0193",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you lately.",
+      "patient": "Well, lately my son has been having this cough. a dry one. And sometimes he wheezes and has trouble catching his breath, especially at night or after he's been running around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long has this cough been going on?",
+      "patient": "It's been going on for a few months now, I'd say. It's been a bit of a worry, this whole thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did these breathing troubles first start?",
+      "patient": "Oh, it's only been a week or a day. Before that, he was perfectly fine, no issues at all.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me more about when these breathing troubles began?",
+      "patient": "Oh, I'm so sorry, Doctor. I think I misspoke. The breathing troubles and the cough, they've actually been happening for a few months now, not just a week. It's been a bit of a worry, this whole thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe the cough itself?",
+      "patient": "...definitely not the kind where he coughs anything up. He just coughs and coughs.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "And what about the wheezing? Can you describe it?",
+      "patient": "It's a high-pitched sound, and it happens when he breathes out. It's quite noticeable when it occurs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How much does this breathing difficulty bother him?",
+      "patient": "It really bothers him, especially when he can't sleep well or when he's too out of breath to play with his friends. He's even had to miss a few days of school recently because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has he had any fever with these symptoms?",
+      "patient": "No, he hasn't had any fever at all. There's no sore throat or runny nose either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does he get tired easily with these symptoms?",
+      "patient": "He does get tired, yes. It's tough on him when he's out of breath and can't keep up with his friends, and it affects his sleep too, which I'm sure makes him tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Does he have any other symptoms with this?",
+      "patient": "No, that's pretty much it. There's no vomiting or anything like that, and his appetite seems fine. He hasn't had any rashes or anything unusual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed him coughing up anything?",
+      "patient": "Oh, you know, my neighbor just got a new puppy, a little beagle, and it's just the cutest thing! It yips a lot when it wants to play.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I was asking about any cough, not about your neighbor's puppy. Have you noticed him coughing up anything?",
+      "patient": "No, he hasn't coughed anything up at all. It's just a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Does he ever have chest tightness with these symptoms?",
+      "patient": "No, he doesn't complain of chest tightness. It's mostly the cough and the difficulty breathing that seem to bother him.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does he have any difficulty breathing when he is resting?",
+      "patient": "No, not really. It's mostly when he's been active or at night that he has trouble breathing. When he's just resting, he seems okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "What makes his breathing worse?",
+      "patient": "Well, like I mentioned, it's mostly at night that it gets worse, and then after he's been really active. playing hard. Also, if we visit places where there's a cat, it seems to trigger it too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "What helps to make his breathing better?",
+      "patient": "The symptoms usually go away on their own after about 30 to 60 minutes, so it seems like it resolves by itself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has he ever needed medicine for his breathing?",
+      "patient": "No, he hasn't needed any medicine for his breathing. It usually gets better on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has he ever been around pets like cats or dogs?",
+      "patient": "Well, we don't have any pets at home, but sometimes when we visit friends, there might be a cat there. That seems to make his symptoms worse, like I said before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "What is his smoking history?",
+      "patient": "No, he doesn't smoke. We live in a non-smoking household.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has he been exposed to anything at school or daycare?",
+      "patient": "Not that I know of. He's been fine at school, aside from having to miss a few days because he wasn't sleeping well due to the cough and breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has he had any trouble breathing when he eats or drinks?",
+      "patient": "No, he hasn't had any trouble breathing when he eats or drinks. That's not something we've noticed at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has he had any other health problems in the past?",
+      "patient": "He had bronchiolitis when he was about two years old, but the doctor thought it was just a viral thing. Other than that, he's been pretty healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Does anyone else in the family have breathing problems?",
+      "patient": "Yes, actually. His mom, my wife, she has asthma. She was diagnosed with it when she was a child, and she uses an inhaler every day for it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How does this affect his daily life?",
+      "patient": "It really bothers him. He can't sleep well because of the coughing and wheezing at night, and it makes him too tired to play with his friends sometimes. He's even had to miss a few days of school recently because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any other changes in him lately?",
+      "patient": "No, not really. It's just these breathing issues that are the main concern. Everything else seems normal for him.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any seasonal patterns to his symptoms?",
+      "patient": "Yes, actually. He tends to have more of those itchy eyes and a runny nose in the fall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any other triggers for his symptoms?",
+      "patient": "Well, like I mentioned, visiting houses with cats seems to be a trigger. Other than that, I can't really think of anything else specific that sets it off, besides the activity and the nighttime.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any other changes in his breathing?",
+      "patient": "No, I don't think so. It's mainly the cough, wheezing, and shortness of breath that we've been dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any other symptoms accompanying these breathing issues?",
+      "patient": "No, that's pretty much all we've noticed. There are no fevers, chills, sore throats, or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in his breathing sounds?",
+      "patient": "Well, there's the wheezing sound, that high-pitched one when he breathes out. Other than that, no, I don't think I've noticed any other changes in his breathing sounds.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in his breathing rate?",
+      "patient": "No, I haven't really noticed any changes in how fast he's breathing. It's more the sound and the effort it takes him to breathe that we've been noticing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in his breathing effort?",
+      "patient": "Yes, sometimes it seems like he has to work a bit harder to catch his breath when he's having those episodes. It's not constant, but you can tell it's an effort for him.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed him ever having any chest pain?",
+      "patient": "No, he doesn't complain of chest tightness. It's mostly the cough and the difficulty breathing that seem to bother him.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in his energy levels?",
+      "patient": "Yes, he does get tired more easily. It's tough on him when he's out of breath and can't keep up, and it affects his sleep too, which I'm sure makes him tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Who lives at home with him?",
+      "patient": "He lives with his two parents.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have there been any hospital stays or surgeries in the past?",
+      "patient": "No, he hasn't had any hospital stays or surgeries. He's been pretty healthy otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Tell me about where he lives and who is there.",
+      "patient": "He lives with his two parents in a non-smoking household. We have carpeting in the basement playroom, but no pets at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Does he take any regular medicines for his breathing?",
+      "patient": "No, he hasn't needed any medicine for his breathing. It usually gets better on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 39,
+      "doctor": "Tell me about his home environment.",
+      "patient": "He lives with his two parents in a non-smoking household. We have carpeting in the basement playroom, but no pets at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

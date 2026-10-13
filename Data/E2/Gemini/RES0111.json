@@ -1,0 +1,333 @@
+{
+  "filename": "RES0111",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 36,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "I've had a really sore throat for about four days now, and it's been getting worse. I also feel like I've had a fever, but I haven't actually checked my temperature.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this sore throat?",
+      "patient": "It's just really painful to swallow, especially when I try to eat solid food. It feels pretty swollen back there, and it looks red, too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any trouble breathing at all?",
+      "patient": "No, I haven't had any trouble breathing. It's just the swallowing that's difficult because of the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What else have you noticed with your throat?",
+      "patient": "Well, my voice is a little hoarse, but I think that's just because I haven't been talking much to save my throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any cough or runny nose with this?",
+      "patient": "No, I haven't had a cough or a runny nose. It's just the sore throat that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any chest tightness or wheezing?",
+      "patient": "No, I haven't experienced any chest tightness or wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you felt any fever or chills?",
+      "patient": "I've been feeling like I have a fever, yeah. But I haven't actually taken my temperature, so I can't say for sure how high it might be. No chills, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any other symptoms like fatigue?",
+      "patient": "No, I haven't felt particularly tired or fatigued. It's just this sore throat that's really getting to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any pain in your ears?",
+      "patient": "No, my ears haven't been bothering me at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any headaches or body aches?",
+      "patient": "No, I haven't had any headaches or body aches. It's just my throat that feels awful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any difficulty swallowing food?",
+      "patient": "No, I can swallow anything just fine and it doesn’t hurt at all, but I also have a lot of difficulty swallowing and it often feels painful and stuck when I try to eat.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "What do you mean by swallowing just fine?",
+      "patient": "Oh, sorry, I meant it *does* hurt to swallow food. It's just solid foods that are really difficult because of the pain. Liquids are a bit easier, but it still hurts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any difficulty breathing when you lie down?",
+      "patient": "… had any trouble breathing when I lie down.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "My favorite song right now is \"Flowers\" by Miley Cyrus, it's just such a bop.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "I'm sorry, what was that about your voice?",
+      "patient": "Oh, um, I said my voice is a little hoarse. But I think that's just because I haven't been talking much to try and save my throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other symptoms like a runny nose or cough?",
+      "patient": "No, I haven't had a cough or a runny nose. It's just this sore throat that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any fever or felt unwell otherwise?",
+      "patient": "I've been feeling like I have a fever, yeah. But I haven't actually taken my temperature, so I can't say for sure how high it might be. I haven't felt unwell in any other way, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any trouble swallowing liquids?",
+      "patient": "Liquids are a bit easier than solids, but it still hurts when I swallow them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any wheezing or shortness of breath?",
+      "patient": "No, I haven't had any wheezing or shortness of breath. It's really just the sore throat and difficulty swallowing solids that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any other symptoms like a rash?",
+      "patient": "No, I haven't noticed any rash.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any other symptoms, like feeling dizzy?",
+      "patient": "No, I haven't felt dizzy at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any other symptoms, like nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting. It's just this sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any other symptoms, like a cough?",
+      "patient": "No, I haven't had a cough. It's just the sore throat that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any sputum with your cough?",
+      "patient": "No, I haven't had a cough at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any pain in my chest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any fatigue with this illness?",
+      "patient": "No, I haven't felt particularly tired or fatigued. It's just this sore throat that's really getting to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any other symptoms we haven't discussed?",
+      "patient": "No, I don't think so. It's just been this sore throat and the pain when I swallow solid food.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Now that we've covered your symptoms, can you tell me about your smoking history?",
+      "patient": "No, I don't smoke. I've never really been into that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever been exposed to any fumes or dust at work?",
+      "patient": "No, I haven't. I'm a student, so I don't really have a job with that kind of exposure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "How has this been affecting your daily life?",
+      "patient": "Well, it's making it really hard to eat. I've been mostly sticking to softer things like yogurt and soup, but even that's a struggle sometimes. And. talking less because my throat hurts definitely makes school presentations a bit tricky.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any problems with your breathing when you exert yourself?",
+      "patient": "No, I haven't had any problems with my breathing when I exert myself. It's just the sore throat that makes things uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any measured temperature readings?",
+      "patient": "No, I haven't actually checked my temperature. I've just been feeling feverish.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "When you swallow, does it feel like anything is getting stuck?",
+      "patient": "No, it doesn't feel like anything is getting stuck. It's just painful when I swallow solid foods.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any other health problems in the past?",
+      "patient": "I had my appendix out when I was about 13, but other than that, no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any other health problems in the past besides your appendix surgery?",
+      "patient": "No, nothing else besides that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "I've been feeling like I have a fever, yeah. But I haven't actually taken my temperature, so I can't say for sure how high it might be. No chills, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

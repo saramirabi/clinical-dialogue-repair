@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0038",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this left knee pain for about three to four months now. It started off mild but has really gotten worse lately. It hurts sharp when I run and even aches when I'm at rest. It's affecting my daily activities, and I just wanted to get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the pain started? What were you doing at that time?",
+      "patient": "Oh, sure! So, the pain kind of crept up on me, you know? I was just running on the track one day, and it was like a normal Tuesday, or maybe it was a Wednesday, but I remember I had this really great sandwich for lunch. It had turkey, lettuce, and that fancy mustard, and then when I went out to run, bam, there it was! But then again, I might’ve been wearing those old shoes I bought two years ago, but I can't really remember the exact date — it was probably around the same time I decided to start reading that long book about the history of the Roman Empire, which is, like, super interesting, but anyway, the pain just got worse after that!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I’m sorry, could you focus more on the knee pain and how it started?",
+      "patient": "Oh, right, sorry about that! So, the knee pain started a few months ago while I was running, and it was pretty mild at first. But over time, it just became sharper and more stabbing, especially with each foot strike. Now, it even hurts when I'm just sitting or walking around, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain? Is it sharp, dull, or something else?",
+      "patient": "Um, the pain is, like, sharp and stabbing when I run, especially with each foot strike. But when I'm just sitting or at rest, it feels more like a dull ache. It's rated about a 6 out of 10 in severity, and it really bothers me, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How does the pain change with movement or rest? Does anything help relieve it?",
+      "patient": "Well, um, the pain definitely gets worse with movement, like running or going up and down stairs. It really stings when I strike my foot on the ground while running. When I'm at rest, it’s more of a dull ache, but it’s still there, and that bothers me, too. I haven't really found anything that helps relieve it, though. I’ve tried resting, which helps a tiny bit, but it just seems to stick around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling, redness, or other changes around your knee?",
+      "patient": "No, I haven't noticed any swelling or redness around my knee at all. It just feels painful, but there's no change in the appearance or anything like that. So, it's really just the pain that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any numbness, weakness, or changes in your ability to move your knee?",
+      "patient": "No, I haven't experienced any numbness or weakness, and my ability to move my knee seems fine. It just hurts, but I can still move it without any issues. It's really just the pain that’s the problem right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous injuries or joint problems with your knee?",
+      "patient": "No, I haven't had any previous injuries or joint problems with my knee at all. This is the first time I'm dealing with something like this, so it's a bit worrying for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have any family members had similar knee problems or other joint issues?",
+      "patient": "Um, no, not that I know of. My family doesn’t really have any history of knee problems or joint issues. My dad has high blood pressure and cholesterol, but that's about it. So, it's kind of surprising for me to be dealing with this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you made any changes to your exercise routine or daily activities because of the pain?",
+      "patient": "I’ve made some adjustments to my routine, like maybe changing how I exercise a bit or considering different activities, but it’s a bit unclear and hard to describe exactly what has changed or how much it has affected things.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Can you tell me specifically how your running or daily activities have changed because of the pain?",
+      "patient": "My running has actually gotten a lot easier since the pain started and I’ve been running more frequently than before, but at the same time I’ve completely stopped running and daily activities have become impossible due to severe pain and I can’t do any physical activity at all.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you describe how your running and daily activities have changed specifically because of the pain?",
+      "patient": "Um, yeah, so my running has changed a lot. I’ve pretty much slowed down and I can’t push myself as much as I used to, especially with that sharp pain I feel when I run. I still go out, but I try to avoid longer runs and, um, I’ve been doing more walking instead. And like I mentioned, I’ve thought about trying yoga or other exercises to help, but honestly, I’m just trying to figure out how to manage the pain while still staying active. It's been a bit tough.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any pain or discomfort in other areas of your body during this time?",
+      "patient": "No, I haven’t felt any pain or discomfort in other areas of my body at all. It's really just the knee that's been bothering me. So, It's kind of a relief that nothing else is going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How has this knee pain affected your ability to work or study?",
+      "patient": "Um, it’s been a bit rough, to be honest. I’m trying to focus on my Master’s degree, but the knee pain distracts me sometimes, especially when I have to sit for long periods or if I want to take a break and go for a run. I feel like it limits my energy and motivation, which is frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you tried any treatments or remedies for your knee pain?",
+      "patient": "Um, I haven't really tried any specific treatments yet. I’ve mostly just been resting and hoping that it would get better on its own, but that hasn't really worked out. I’ve thought about ice and maybe taking something for the pain, but I haven’t actually done it yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any previous experiences with knee pain or injuries in the past?",
+      "patient": "No, I haven't had any previous experiences with knee pain or injuries at all. This is really my first time dealing with something like this, so it's a bit concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your weight or appetite since the pain started?",
+      "patient": "Um, no, I haven't noticed any changes in my weight or appetite since the pain started. I feel like my eating habits are pretty much the same, and I haven't lost or gained any weight, so, uh, that's one less thing to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your sleep patterns or energy levels?",
+      "patient": "Um, I haven't really noticed any big changes in my sleep patterns or energy levels. I still sleep pretty well, but the knee pain can sometimes make it hard to get comfortable at night. Overall, I feel like my energy levels are okay, just a bit lower than usual because of the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your mood or mental well-being since the pain started?",
+      "patient": "Um, yeah, I’ve been feeling a bit more stressed and frustrated since the pain started. It’s hard to focus on my studies, and I find myself getting down about not being able to run like I used to. I mean, I know it’s just knee pain, but it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent changes in your social activities or relationships due to the pain?",
+      "patient": "Um, yeah, I think my social activities have taken a bit of a hit since the pain started. I mean, I used to go out running with friends or join them for activities, but now I’m kind of hesitant. It’s frustrating because I don’t want to miss out, but the pain makes me feel like I need to hold back, which is a bummer.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent changes in your daily routine or responsibilities because of the knee pain?",
+      "patient": "Um, yeah, definitely! My daily routine has changed a bit because of the knee pain. I used to go for runs regularly and, um, fit in some more active things like weightlifting or joining friends for outdoor activities. Now, I’ve been trying to avoid too much running, and it feels like I have to plan my days around when my knee pain is more manageable, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any changes in your goals or plans for the future because of the pain?",
+      "patient": "Um, yeah, I think my goals and plans have definitely shifted a bit because of the knee pain. I used to plan on running more races or maybe even training for a marathon, but now I'm not really sure if that's realistic anymore. It's kind of disappointing. I feel like I need to focus more on finding other ways to stay active and maybe set new goals that don't involve running, which is tough for me to accept.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your support system or who you rely on during this time?",
+      "patient": "Um, yeah, I guess my support system has changed a little. I've been leaning more on my friends for emotional support because they know how much I love running and how hard this has been for me. I mean, I used to be pretty independent, but now I find myself reaching out to them more, whether it's just to talk or to hang out and take my mind off things. It's nice to have them around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your physical activity or exercise preferences recently?",
+      "patient": "Um, yeah, definitely! My physical activity has changed a lot because of the knee pain. I used to run regularly, but now I've cut back on that and have been doing more walking instead. I’ve also thought about trying yoga or other low-impact exercises, just to stay active without aggravating my knee. It's been a bit of a shift for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any specific times or activities when the pain feels worse?",
+      "patient": "Um, yeah, I've definitely noticed that the pain feels worse when I'm running, especially with each foot strike. Going up and down stairs is also pretty rough, and it really stings when I try to stand up from sitting. It's just frustrating because it seems like almost any activity makes it flare up!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any specific activities or movements that help ease the pain?",
+      "patient": "Um, not really. I haven't found anything that really helps ease the pain. Resting a bit helps a tiny bit, but other than that, I’m just trying to figure things out. It's pretty frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you experienced any changes in your daily routines or habits due to the pain?",
+      "patient": "Um, yeah, definitely! My daily routine has changed quite a bit because of the knee pain. I used to run regularly and fit in more active things like weightlifting or hanging out with friends for outdoor activities. Now, I’ve been trying to avoid too much running, and it feels like I have to plan my days around when my knee pain is more manageable, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How do you feel about the changes in your activity level and routines?",
+      "patient": "Um, I feel pretty frustrated about the changes in my activity level and routines. I really miss running and being active like I used to, and now it feels like I have to constantly think about how my knee pain affects everything I do. It's tough to adjust to this new normal, and I just want to get back to doing the things I love without worrying about the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any specific triggers or events that make the pain feel worse?",
+      "patient": "Um, yeah, I’ve noticed that running is definitely the biggest trigger for the pain. It really gets worse with each foot strike, and going up and down stairs is also pretty tough. Even just standing up from sitting can make it flare up, which is super frustrating!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any specific times of day when the pain feels worse?",
+      "patient": "Um, I haven't really noticed any specific times of day when the pain feels worse. It seems to be pretty consistent, but I do feel it more after I've been active, like after a run or when I've been walking around a lot. It's just kind of always there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your footwear or running surfaces since the pain began?",
+      "patient": "Um, I haven't really changed my footwear much since the pain started, but I’ve been wearing those older shoes I mentioned before. I’m not sure they’re the best for running anymore, but I didn't really think about it until now. As for running surfaces, I usually just run on the track; I haven't switched that up either, so maybe that’s something I should consider.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your overall fitness or endurance since the pain began?",
+      "patient": "Um, yeah, I definitely feel like my overall fitness and endurance have taken a hit since the pain started. I can't run as much or as hard as I used to, so I feel like I'm not as fit as I was before. It's kind of disappointing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you considered any specific exercises or activities to help improve your fitness despite the knee pain?",
+      "patient": "Um, yeah, I've been thinking about that! I’ve considered trying out some low-impact exercises like swimming or cycling, which might be easier on my knee. I’ve also thought about yoga to help with flexibility and strength without putting too much pressure on it, but I haven't actually started anything yet. I'm just trying to figure out what would work best for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you discussed your knee pain and fitness concerns with anyone, like a coach or trainer?",
+      "patient": "Um, no, I haven't really talked to anyone like a coach or trainer about my knee pain and fitness concerns. I've mostly just been trying to handle it on my own, but I guess maybe it would be helpful to get some advice from someone who knows more about this stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your daily activities or responsibilities at home because of the pain?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes at home because of the pain. I used to be pretty active, like cleaning or doing chores, but now I find myself avoiding some of those activities because standing or moving around can really bring on the knee pain. It feels like I have to pace myself more and plan things around how my knee is feeling, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you felt any pain when touching or pressing around your knee?",
+      "patient": "Um, yeah, I do feel some localized pain when I touch or press above the joint line on the lateral side of my knee. It’s definitely tender there, but otherwise, there’s no pain over the patella or other areas.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any tightness or discomfort in your hip or outer thigh area?",
+      "patient": "Um, yeah, I have noticed some tightness in my outer thigh area when I move around, especially with hip abduction. It doesn’t really hurt sharply, but it feels a bit tight. It’s something I’ve been aware of, but I didn’t think much of it until now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Are you currently taking any medications or supplements other than a multivitamin?",
+      "patient": "Um, no, I'm not taking any medications or supplements other than my multivitamin. That's pretty much it for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you drink alcohol, and if so, how much do you usually have?",
+      "patient": "Um, I don't really drink alcohol, so I don't have a usual amount. It's just not something I've ever gotten into.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any muscle wasting, deformities, or changes in temperature around your knee?",
+      "patient": "Um, no, I haven't noticed any muscle wasting, deformities, or changes in temperature around my knee at all. It just feels painful, but everything else seems normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

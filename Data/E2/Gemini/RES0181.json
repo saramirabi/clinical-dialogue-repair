@@ -1,0 +1,378 @@
+{
+  "filename": "RES0181",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 41,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Hi Doctor. I've had a sore throat for about three days now, and it hasn't really gotten any better or worse. I also started having a fever yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this sore throat?",
+      "patient": "Yeah, it's pretty painful when I swallow, especially if I try to eat solids. My throat looks red and my tonsils seem swollen, but that's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any cough or runny nose?",
+      "patient": "No, I haven't had any cough or runny nose, thankfully.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you had any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing or chest tightness. I'm feeling pretty tired though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "And how has this tiredness been affecting you?",
+      "patient": "It's just making me feel really sluggish. I've been wanting to sleep more than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any fever?",
+      "patient": "> No, I haven’t had a fever at all and my temperature has been completely normal, but at the same time I have had a high fever for several days and my temperature has been consistently elevated.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "When you say no fever, do you mean your temperature has been normal?",
+      "patient": "Oh, wait, I'm sorry, Doctor! I misspoke. I *do* have a fever. It started yesterday, and it's been around 38.8 degrees Celsius.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any shortness of breath?",
+      "patient": "No, I haven't had any shortness of breath. I'm just feeling really tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any chest pain?",
+      "patient": "No, I haven't had any chest pain. Just that fatigue, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any difficulty breathing?",
+      "patient": "No, I haven't had any difficulty breathing. Just the fatigue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any cough?",
+      "patient": "No, I haven't had any cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any change in your voice?",
+      "patient": "No, my voice sounds completely normal…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any trouble swallowing?",
+      "patient": "Yes, it's painful when I swallow, especially when I try to eat solid food.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any cough or wheezing?",
+      "patient": "I actually really love the color purple, it's my favorite color and I think it would be so cool if they made a whole movie about the color purple.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Sorry, could you say that again?",
+      "patient": "Oh, uh, we were talking about my sore throat and how it's painful to swallow, especially with solids. And, um, I haven't had any cough or wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any fever recently?",
+      "patient": "Yes, I mentioned that my fever started yesterday, and it's been around 38.8 degrees Celsius.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any other symptoms besides the sore throat and tiredness?",
+      "patient": "No, I don't think so. It's mainly just the sore throat and feeling really tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any cough with this sore throat?",
+      "patient": "No, I haven't had any cough at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any nasal congestion or runny nose?",
+      "patient": "No, I haven't had any nasal congestion or runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any other symptoms like headache or body aches?",
+      "patient": "No, I haven't had any headache or body aches. It's just the sore throat and fatigue that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any other breathing issues?",
+      "patient": "No, I haven't had any other breathing issues. It's just the sore throat and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any trouble sleeping because of this?",
+      "patient": "Um, not really having trouble sleeping, but I do feel more tired than usual, so I've been wanting to sleep more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing?",
+      "patient": "No, I haven't noticed any changes in my breathing. It's just the sore throat and fatigue that are the main things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any cough or wheezing with this?",
+      "patient": "No, I haven't had any cough or wheezing. Just the sore throat and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any fever with this?",
+      "patient": "Yes, I have. It started yesterday and it's been around 38.8 degrees Celsius.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, I haven't had any chest pain or tightness. Just that fatigue, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any difficulty breathing when you exert yourself?",
+      "patient": "No, I haven't had any difficulty breathing, even when I exert myself. It's just the sore throat and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any cough or sputum production?",
+      "patient": "No, I haven't had any cough or sputum.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any wheezing or whistling sounds when you breathe?",
+      "patient": "No, I haven't had any wheezing or whistling sounds when I breathe. Just the sore throat and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any phlegm or mucus when you cough?",
+      "patient": "No, I haven't had any cough or phlegm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, my voice sounds completely normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any trouble swallowing liquids?",
+      "patient": "No, I haven't had any trouble swallowing liquids. It's mainly when I try to eat solid food that it becomes painful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 34)",
+      "patient": "Um, not really. I mean, I'm just feeling pretty fatigued, like I said. Other than that, it's just the sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Is there anything else at all that's bothering you?",
+      "patient": "No, I don't think so. It's really just the sore throat and feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "Well, my younger sibling had a sore throat for a little bit, but they didn't have a fever or anything. It was pretty brief for them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you been exposed to anyone with similar symptoms?",
+      "patient": "Just my younger sibling, and they just had a brief sore throat without any fever. It wasn't really a big deal for them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you been exposed to any smoke or fumes lately?",
+      "patient": "No, I haven't been exposed to any smoke or fumes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you been around anyone else who has been sick?",
+      "patient": "No, just my younger sibling who had a brief sore throat without a fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you been exposed to any tobacco smoke?",
+      "patient": "No, I haven't been exposed to any tobacco smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you been around anyone with a cough?",
+      "patient": "No, I haven't been around anyone with a cough. Just my younger sibling, and they only had a sore throat for a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

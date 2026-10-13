@@ -1,0 +1,207 @@
+{
+  "filename": "MSK0049",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 22,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having this pain in my left knee for about two months now. It's been getting worse, and it's mostly a dull ache but sometimes it stings a bit. It really bothers me, especially in the mornings when I first get up, and it hurts more when I'm active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe where exactly in your knee the pain is located?",
+      "patient": "The pain is all over my knee and mainly under the kneecap, sometimes on the outside, but at the same time it is in a single exact point with no variation and I can clearly pinpoint one fixed location only.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you point to the specific spot where the pain feels the worst?",
+      "patient": "Um, yeah, I’d say the worst spot is right under the kneecap, like deep inside there. If I poke around that area, it really hurts. It’s kind of hard to pinpoint exactly, but that's definitely where it feels the most intense.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain when it’s at its worst? Is it sharp, dull, or something else?",
+      "patient": "... which is kind of unrelated but it makes me feel better.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "When the pain is at its worst, is it mostly sharp or mostly dull?",
+      "patient": "Um, I guess when it's at its worst, it's mostly sharp, but I still feel that dull ache too. It's like a mix of both.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "How does the pain change with movement or rest? Does anything help relieve it?",
+      "patient": "Well, the pain definitely gets worse when I move around, especially if I'm walking or doing any kind of activity. When I rest, it eases up a bit, but I still have some stiffness in the morning that lasts about 15 to 30 minutes. I've tried resting and icing it, which kind of helps, but not a whole lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any swelling or other changes in your knee during this time?",
+      "patient": "Yeah, I've noticed some mild swelling in my left knee. It’s not super noticeable, but I can see a little bit of puffiness. There’s no redness or warmth, though, so I’m not sure if it’s anything serious, but it’s definitely there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any numbness, tingling, or weakness in your leg or knee?",
+      "patient": "No, I haven't felt any numbness or tingling, and my leg feels strong enough. It's just the pain in the knee that's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous injuries or joint problems in your knee?",
+      "patient": "No, I haven't had any previous injuries or problems with my knee before this. It's just come on suddenly over the past couple of months.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your daily activities because of the knee pain?",
+      "patient": "I’ve had to adjust my daily activities a bit, like how I water my plants. Speaking of plants, I recently got a new one that’s bright yellow and really brightens up the room! So, yeah, the knee pain is annoying, but my new plant is just so cheerful.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Um, sure! The knee pain has made it harder for me to do things like walk for long periods or even just stand up for too long, which is really frustrating. I’ve had to take breaks when I’m watering my plants or doing light chores around the house. It’s like I have to plan my day around how my knee will feel, and that can be a bit of a bummer.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any family history of joint problems or similar conditions?",
+      "patient": "No, there’s no family history of joint problems or anything like that. I mean, diabetes runs in the family, but not musculoskeletal issues or autoimmune diseases. So, it’s a bit strange for me to be dealing with this knee pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your weight or appetite recently?",
+      "patient": "Yeah, I've actually noticed some changes. I've gained about 20 pounds over the last six months, and my appetite has definitely increased. It's a bit concerning, and I didn't really expect that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you made any changes to your diet or exercise because of this weight gain?",
+      "patient": "Um, not really, to be honest. I haven’t made any significant changes to my diet or exercise routine. I've just been feeling more tired and, uh, the knee pain makes it harder to be active, so I haven’t been as motivated to change things up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any stiffness or discomfort in other joints?",
+      "patient": "No, I haven't had any stiffness or discomfort in other joints. It's really just my knee that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you tried any treatments or medications for your knee pain?",
+      "patient": "Um, no, I haven't really tried any treatments or medications specifically for my knee pain yet. I've mostly just been resting and icing it when I can, but that's about it. I didn't think it was that serious at first.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any specific activities that trigger your knee pain more than others?",
+      "patient": "Yeah, definitely! Activities like walking for longer distances or going up and down stairs really seem to trigger the pain more. Even just standing for a while can make it worse, which is frustrating because I like to stay active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any fever, chills, or night sweats recently?",
+      "patient": "No, I haven't experienced any fever, chills, or night sweats at all. I feel okay in that regard, but, um, I’m just focused on this knee pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever had any surgeries on your knee or other joints?",
+      "patient": "No, I haven't had any surgeries on my knee or any other joints. This is my first real issue with my knee, so I’m a bit worried about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any allergies to medications or any other substances?",
+      "patient": "No, I don’t have any allergies to medications or anything else. I'm pretty lucky that way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How much alcohol do you typically drink in a week?",
+      "patient": "I usually have about seven alcoholic drinks a week. It’s just something I enjoy, but I try to keep it in moderation.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any other surgeries in the past, besides your knee?",
+      "patient": "No, I haven't had any surgeries in the past, just the knee issue is what I'm dealing with now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

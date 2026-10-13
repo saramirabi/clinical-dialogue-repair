@@ -1,0 +1,449 @@
+{
+  "filename": "MSK0036",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this aching pain and some numbness and tingling in my right wrist, palm, and fingers for about two weeks now. It's been getting worse, especially at night, and it's really bothering me when I use the computer for a long time. I thought I should get it checked out since it's affecting my daily activities.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the pain started and how it has changed over the two weeks?",
+      "patient": "Yeah, it started about two weeks ago, and at first, it was just a bit annoying, but then it really began to get worse, you know? The aching pain was mostly in my right wrist and fingers, and now it's kind of spreading to my left hand too, but not as bad. It’s just frustrating because it really interrupts my sleep and makes it hard to do things like grip or open jars.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the pain—sharp, dull, throbbing, or something else?",
+      "patient": "I would say it's more of an aching pain, and sometimes it feels a bit burning too, especially when it spreads to my fingers. It’s not sharp or throbbing, just really uncomfortable and persistent.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What activities make the pain worse, and what helps to relieve it?",
+      "patient": "Um, it definitely gets worse when I’m on the computer for a long time, like when I’m typing or using the mouse. Also, if I’m doing anything repetitive with my hands, it really flares up. But when I take breaks, rest, or shake my hands a bit, it helps to ease the discomfort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling, redness, or warmth in your hands or wrists?",
+      "patient": "No, I haven't noticed any swelling, redness, or warmth in my hands or wrists. They just feel kind of achy and numb, but nothing looks out of the ordinary.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any weakness or difficulty in gripping objects?",
+      "patient": "Yes, I have experienced weakness and difficulty gripping objects, especially when opening jars. At the same time, I have not had any weakness or difficulty gripping anything.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "Candidature Understanding",
+      "repair_strategy_annotated": "Candidature Understanding"
+    },
+    {
+      "turn": 7,
+      "doctor": "So you're saying you do have difficulty gripping, particularly with jars?",
+      "patient": "Um, I wouldn't say there's been an increase in the numbness or tingling, but it does come and go. It’s mostly just the same level of discomfort I've been feeling, you know? It really bothers me, especially at night when I’m trying to sleep.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How is this affecting your daily activities, like work or caring for your family?",
+      "patient": "It's definitely affecting my work. As an accountant, I spend a lot of time at the computer, and the pain makes it really hard to focus and be productive. Also, when I'm with my kids, it’s tough to pick them up or do things like play without feeling discomfort. I'm a bit worried about how this might impact my daily routine if it keeps getting worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous injuries or problems with your wrists or hands?",
+      "patient": "No, I haven't had any previous injuries or problems with my wrists or hands. This just kind of started out of the blue, and I’m really not sure why.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Do you have any family history of similar issues or conditions, like carpal tunnel syndrome?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have any family members had conditions like diabetes or arthritis?",
+      "patient": "Um, yeah, I know my dad has diabetes, but no one in my family has had arthritis or anything like that. It’s just my aunt who had cancer, but that's a different issue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your sleep patterns since the pain started?",
+      "patient": "Yeah, I definitely have noticed changes in my sleep. The pain and discomfort often wake me up at night, so I’ve been having a harder time getting a good night's rest. It’s really frustrating because I feel tired during the day now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you tried any treatments or medications to help with the pain or discomfort?",
+      "patient": "Just some ice, but then I was going to…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Incomplete"
+      },
+      "repair_strategy": "OS",
+      "repair_strategy_annotated": "OS"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you made any changes to your work setup or habits since the pain started?",
+      "patient": "Um, I haven’t made any changes to my work setup yet, but I’ve been thinking about it. I guess I should probably look into things like an ergonomic keyboard or mouse, but I haven't gotten around to it. It’s just been hard to find the time with everything going on at home and work.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any stress or changes in your routine that might be contributing to the discomfort?",
+      "patient": "Um, I guess there's been a bit of stress lately with work and managing the kids, but I don’t think it’s anything too out of the ordinary. My routine has been pretty busy, but I’m not sure if that’s directly causing the discomfort. It’s just been a lot to juggle, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any specific times during the day when the symptoms are better or worse?",
+      "patient": "Um, I’ve noticed that the symptoms are definitely worse at night, especially when I’m trying to sleep. During the day, they can be a bit better, but if I’m working on the computer for a long time, they start to flare up again. So, yeah, it really seems to depend on what I’m doing and the time of day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any hobbies or activities that involve repetitive hand movements?",
+      "patient": "Um, I don’t have any specific hobbies that involve a lot of repetitive hand movements, but I do enjoy doing some crafts occasionally, like scrapbooking. I guess that could involve some repetitive motions, but I haven’t been able to do much of that lately because of the pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your workload or hours at work?",
+      "patient": "Um, I haven't had any significant changes in my workload or hours at work recently. It's been pretty consistent, but I do feel like the stress and the amount of time I spend on the computer has been more than usual lately, which might be contributing to the discomfort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your grip strength or ability to hold onto objects?",
+      "patient": "Um, I have noticed some difficulty gripping objects, like jars, but I wouldn’t say there’s been a noticeable change in my grip strength overall. It's just kind of awkward sometimes, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any tingling or numbness in your arms or shoulders?",
+      "patient": "No, I haven't experienced any tingling or numbness in my arms or shoulders. It's mostly just in my wrists, palms, and fingers.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you ever had any treatments like physical therapy for your hands or wrists?",
+      "patient": "Um, no, I haven’t had any treatments like physical therapy for my hands or wrists before. This is really the first time I’m dealing with anything like this, so I’m just trying to figure out what might help.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any concerns about how this might affect your long-term health or abilities?",
+      "patient": "Yeah, I’m a bit worried about how this could affect my long-term health and what I can do. I mean, I rely on my hands for my job and taking care of my kids, so if it keeps getting worse, I might really struggle with daily activities. I just hope it’s something I can manage without it turning into a bigger issue, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Is there anything else about your symptoms or history that you think is important to mention?",
+      "patient": "Um, I think I’ve covered most of it, but I guess it’s just been really hard to deal with the pain and how it disrupts my sleep and daily life. I don't have any other health issues or anything that I can think of, but I guess I’m just worried about how it might get worse if I don’t do something about it soon.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any specific goals or expectations for your treatment?",
+      "patient": "Um, I guess my main goal is to find some relief from the pain and numbness so I can get back to my normal activities, like working and spending time with my kids without discomfort. I really hope I can manage this without it getting worse, and maybe just improve my sleep so I don’t feel so tired during the day. It would be great to avoid any big procedures if possible, too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your overall physical activity or exercise routine recently?",
+      "patient": "Um, I haven't really changed my overall physical activity or exercise routine recently. I try to stay active, but with the pain in my hands, I haven’t been doing as much as I’d like. It's just been tough to keep up with everything while dealing with this discomfort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you recently started any new activities or hobbies that involve your hands?",
+      "patient": "Um, no, I haven't really started any new activities or hobbies that involve my hands. I've mostly been doing the same things I always do, like work and occasional crafts, but I haven't been able to do much of that lately because of the pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your diet or nutrition recently?",
+      "patient": "Um, I don't know. I mean, I haven't really changed my diet or anything. I try to eat pretty normally, but with everything going on, I guess I might not be as focused on it as I should be.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being since the symptoms started?",
+      "patient": "Um, yeah, I have noticed some changes in my mood. I feel a bit more stressed and anxious because of the pain and how it disrupts my daily life. It's really frustrating and sometimes makes me feel a little down, especially when I can't do things with my kids like I used to. I just hope I can get it sorted out soon.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you experienced any changes in your ability to perform daily tasks, like cooking or cleaning?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my ability to do daily tasks. Cooking and cleaning can be tough because it’s hard to grip things, like pots or utensils, without feeling discomfort. I’ve had to rely on my husband a bit more for help with those tasks, which is a bit frustrating for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you ever had any specific treatments like acupuncture or massage for your hands or wrists?",
+      "patient": "Um, no, I haven't tried anything like acupuncture or massage for my hands or wrists. This is really the first time I'm dealing with this kind of pain, so I haven't explored those options yet.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you experienced any changes in your social life or interactions with friends since the symptoms started?",
+      "patient": "Um, yeah, I think I have noticed some changes in my social life. I’ve been a bit more hesitant to go out or meet up with friends because I’m worried about the pain and discomfort. It’s just hard to enjoy things when I’m dealing with this, you know? I feel like I’ve been missing out on some fun times because I'm trying to manage it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to participate in your children's activities or play with them?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my ability to participate in my kids' activities. It’s been tough because I can’t pick them up or play like I used to without feeling discomfort. I feel bad sometimes because I want to be more involved, but the pain really holds me back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you experienced any recent weight changes or health issues unrelated to your hands?",
+      "patient": "Um, I don't know. I haven't really noticed any recent weight changes or other health issues unrelated to my hands. Everything else seems pretty normal for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your posture or how you hold your hands while working?",
+      "patient": "Um, I haven't really paid much attention to my posture or how I'm holding my hands while working. I guess I've just been trying to get through my tasks, but now that you mention it, I might be holding my hands differently because of the discomfort. It's just something I haven't really thought about.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any specific triggers, like certain activities or times of day, that consistently worsen your symptoms?",
+      "patient": "Um, yeah, I've definitely noticed that using the computer for a long time really triggers my symptoms. It gets worse when I'm typing or using the mouse, especially in the evening. Also, at night when I’m trying to sleep, that’s when it really flares up and wakes me up, which is super frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any significant medical issues or surgeries in the past?",
+      "patient": "Um, no, I haven’t had any significant medical issues or surgeries in the past. This is really the first time I’m dealing with anything like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever had any serious illnesses or surgeries before this?",
+      "patient": "Um, no, I haven’t had any serious illnesses or surgeries before this. This is really the first time I’m dealing with anything like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever been hospitalized or had any major health issues in the past?",
+      "patient": "Um, no, I've never been hospitalized or had any major health issues in the past. This is really the first time I’m dealing with something like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever had any chronic conditions or health issues before this?",
+      "patient": "Um, no, I haven't had any chronic conditions or health issues before this. This is really the first time I’m dealing with something like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Who do you live with at home?",
+      "patient": "Um, I live with my husband and our two kids. It's pretty busy at home, but I love having them around.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

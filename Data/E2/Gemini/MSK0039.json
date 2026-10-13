@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0039",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what brought you in today.",
+      "patient": "Oh, it was just something with my leg, from dancing. It kind of happened, and now it’s not really the same.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about what happened to your leg?",
+      "patient": "Well, I was in dance class, doing a traditional dance, and my foot slipped. It got caught in my dress, and my leg twisted and bent back in a way it shouldn't have. I heard a snap, and then the pain was just awful, like a 10 out of 10.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Where exactly does your leg hurt the most?",
+      "patient": "It hurts the most right here, in the middle of my shin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe the pain for me?",
+      "patient": "It's really sharp, and then it just throbs. It's just terrible, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does the pain spread anywhere else?",
+      "patient": "Um, not really, it's mostly just right there in the mid-shin. I do feel some numbness and tingling below the injury though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "When did this pain start?",
+      "patient": "It started about an hour ago, right when it happened.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "What makes the pain feel better or worse?",
+      "patient": "I'm not sure, honestly. It's so painful that I can't really move it to see. Just trying to move it at all makes it worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you tried anything for the pain?",
+      "patient": "No, I haven't. It's just so painful that I haven't really been able to do anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any swelling or redness around the injury?",
+      "patient": "Yes, definitely. There's a lot of swelling and it's all red around where it hurts. It's quite bruised too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Is there any warmth or change in the skin color?",
+      "patient": "Yes, it feels warm to the touch, and there's definitely bruising there too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any other changes with your leg?",
+      "patient": "Well, there's a visible bend in the bone, like it's not straight anymore. It's a bit worrying, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has there been any numbness or tingling elsewhere?",
+      "patient": "No, it's just below the injury, that's all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How has this injury affected your daily activities?",
+      "patient": "> It’s completely ruined my day and I can’t even walk on it, but it hasn’t affected my daily activities at all and I’m moving around completely normally without any issue.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "I thought you said you were in a lot of pain?",
+      "patient": "Oh, I meant I haven’t felt good since it happened. The pain is just awful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 15,
+      "doctor": "I thought you said you were feeling great just a moment ago?",
+      "patient": "Oh, um, I misspoke. I meant I haven't felt good *since* it happened. The pain is just awful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any injuries to this leg before?",
+      "patient": "No, I haven't had any injuries to this leg before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any other joint problems?",
+      "patient": "No, I don't have any other joint problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Is there a history of similar problems in your family?",
+      "patient": "Well, my mom has osteoporosis, and my aunt had ovarian cancer. But no, nothing like this leg thing in the family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any other injuries to your body?",
+      "patient": "No, not really, just the usual bumps and bruises from being active, but nothing like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any problems with your other leg?",
+      "patient": "No, my other leg seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any numbness or tingling in your other leg?",
+      "patient": "No, my other leg seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any problems with your feet?",
+      "patient": "No, my feet seem fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any problems with your ankles?",
+      "patient": "No, my ankles seem fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any problems with your knees?",
+      "patient": "No, my knees are fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any problems with your hips?",
+      "patient": "No, my hips are fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any problems with your back?",
+      "patient": "No, my back is fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any other medical problems?",
+      "patient": "No, I haven't had any other medical problems. My history is pretty clear, just the two uncomplicated deliveries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you take any regular medications?",
+      "patient": "No, I don't take any regular medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Are you allergic to anything?",
+      "patient": "No, I don't have any known allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent falls or accidents?",
+      "patient": "No, not recently. This dance class incident is the only thing that's happened.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in the feeling of your leg, like pins and needles?",
+      "patient": "Yes, I mentioned that. I do feel some intermittent numbness and tingling below the injury.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any weakness in your leg?",
+      "patient": "Yes, I can't move it at all, and I can't bear any weight on it. It feels really weak.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any other injuries to this leg before?",
+      "patient": "No, I haven't had any injuries to this leg before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any other joint problems in the past?",
+      "patient": "No, I don't have any other joint problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 35)",
+      "patient": "No, I don't think so. Just the pain, swelling, and that weird bend in my leg. I'm a bit worried about it, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any recent travel or contact with anyone unwell?",
+      "patient": "No, I haven't traveled recently, and I haven't been around anyone who's sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Is there anything else about your leg that concerns you?",
+      "patient": "Um, well, there's this visible bend in the bone. where it looks like it's not straight anymore. That really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any warmth or skin color changes?",
+      "patient": "Yes, it feels warm to the touch, and there's definitely bruising there too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any stiffness in your leg?",
+      "patient": "No, it's not stiff, it's just incredibly painful and I can't move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any problems with your feet or ankles before?",
+      "patient": "No, my feet and ankles are fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

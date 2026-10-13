@@ -1,0 +1,207 @@
+{
+  "filename": "RES0016",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 22,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Well, hello there. I've been having some trouble with my breathing. it's gotten harder to catch my breath lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did this trouble with your breathing begin?",
+      "patient": "It's been going on for about two years now, I'd say. It sort of started gradually, without any real reason I can pinpoint.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has the breathing difficulty changed over these two years?",
+      "patient": "It's gotten progressively worse. It used to be just when I did a lot, but now it's pretty much all the time, and it really flares up when I try to do anything strenuous.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me more about when it flares up?",
+      "patient": "It gets much worse when I'm trying to do things like walking or gardening. I can barely get a full breath sometimes, and it can be really bad, like an 8 out of 10 when I'm really pushing myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Besides exertion, what else makes your breathing worse?",
+      "patient": "Not much else, really. It's mostly just when I'm trying to do something active. It's just there most of the time. but not much *worse* unless I'm moving around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "Not really, no. Resting helps a bit, but it doesn't really go away completely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any cough along with this breathing trouble?",
+      "patient": "Yes, I have. I've had a dry cough that's been going on for about the same amount of time as the breathing issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you coughed up any phlegm with it?",
+      "patient": "No, it's a dry cough, I haven't coughed up any phlegm at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just the breathlessness and the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt any tightness in your chest?",
+      "patient": "No, I haven't felt any tightness in my chest. It's more of a difficulty breathing in deeply.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fevers or chills recently?",
+      "patient": "Well, I haven't had any fevers, but I have been getting chills and night sweats a few times a week for the last couple of months.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any weight changes recently?",
+      "patient": "Yes, I have. I've lost about 3 kilograms without trying, which is a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yes, I have been feeling more tired than usual. I just put it down to getting older, but it's definitely been noticeable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any other symptoms accompanying these changes?",
+      "patient": "No, not really. Just the usual stuff that comes with feeling a bit off, you know. It's all part of the general feeling of not being quite right.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Can you tell me what \"feeling a bit off\" means to you?",
+      "patient": "“Feeling a bit off” means I’m not feeling my best, and I’ve actually been feeling completely fine lately with no issues at all, even though I’ve been quite unwell and not myself recently.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "You mentioned feeling \"quite well lately,\" but also \"not feeling your best.\" Could you clarify that for me?",
+      "patient": "Oh, sorry, I misspoke there. I meant I haven't been feeling *unwell* in the way you might expect with a fever or a terrible cold. But honestly, with the breathlessness and the cough and the weight loss, I'm definitely not feeling my best. It's just all these symptoms together that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any other symptoms you've noticed?",
+      "patient": "No, I don't think so. Nothing else really comes to mind, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever smoked cigarettes or used any other tobacco products?",
+      "patient": "No, I've never smoked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "What kind of work have you done in the past?",
+      "patient": "I'm not working now because of how these symptoms affect me. I used to work, but I can't really do much anymore, so I haven't been going out much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any problems with fatigue?",
+      "patient": "Yes, I have been feeling more tired than usual. I just put it down to getting older, but it's definitely been noticeable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any trouble sleeping?",
+      "patient": "No, I haven't had any trouble sleeping. The cough doesn't wake me up at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any swelling anywhere?",
+      "patient": "No, I haven't noticed any swelling anywhere.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

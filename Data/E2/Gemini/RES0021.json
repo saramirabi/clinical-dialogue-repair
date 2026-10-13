@@ -1,0 +1,306 @@
+{
+  "filename": "RES0021",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 33,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been feeling really hot for the past couple of days, and I have this terrible dry cough that just won't go away. I'm also just so tired, more than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's a really dry cough. like I can't cough anything up. There's no phlegm or anything like that, and definitely no blood. It just makes me want to cough and cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did this cough start?",
+      "patient": "It’s been a bit, maybe around when the other thing started.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me exactly when the cough began?",
+      "patient": "It started about two days ago, right around the same time I started feeling this heat and fatigue. So, yeah, roughly two days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 5,
+      "doctor": "How severe is your cough on a scale of one to ten?",
+      "patient": "Oh, um, I'd say it's pretty bad, like a seven or an eight. It's really persistent and it's hard to get any relief from it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything make your cough worse?",
+      "patient": "Not really, it seems to happen on its own. It is persistent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make your cough feel worse?",
+      "patient": "Not really, it just seems to happen on its own. It's just really persistent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything make your cough feel better?",
+      "patient": "No, not really. It just seems to keep going, no matter what I do. I wish something would help it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, no wheezing at all, but I did notice my cat, Mittens, has been shedding a lot more lately, and the weather has been so unpredictable, I mean, one minute it's sunny and the next it's pouring rain, which reminds me I need to get those gutters cleaned out before the next big storm, and have you seen the price of gas lately? It's just outrageous.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 10,
+      "doctor": "I'm sorry, what was that about your breathing?",
+      "patient": "Oh, sorry! No, no wheezing. I was just rambling about other stuff. My breathing is fine, other than the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fever with this cough?",
+      "patient": "Yes, I have been feeling hot, and I actually checked my temperature this morning, and it was 38.3°C.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any chills or sweats?",
+      "patient": "No, I haven't had any chills or sweats. I've just been feeling hot, that's all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you felt unusually tired?",
+      "patient": "Yes, I've been feeling really tired, like completely drained. It's been hard to get through the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any shortness of breath?",
+      "patient": "No, I haven't had any shortness of breath. Just the cough and the fatigue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any cough with this fatigue?",
+      "patient": "Yes, I have. The fatigue and the cough started around the same time, about two days ago. It's just been really draining.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any sputum with your cough?",
+      "patient": "No, I haven't had any sputum with my cough. It's a completely dry cough, like I said.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any blood in your cough?",
+      "patient": "No, I haven't had any blood in my cough. It's completely dry.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any pain in my chest. It's just the cough that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any headaches with this?",
+      "patient": "No, I haven't had any headaches with this. It's just the cough and feeling hot that's been going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any other symptoms, like a sore throat?",
+      "patient": "No, I haven't had a sore throat or anything like that. It's just the cough and feeling hot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any eye or ear symptoms?",
+      "patient": "No, I haven't had any issues with my eyes or ears.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "No, I haven't noticed any changes in my smell or taste. It's just the cough and the fever that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any runny nose or congestion?",
+      "patient": "No, I haven't had a runny nose or any congestion. It's just the cough and feeling hot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any muscle aches or pains?",
+      "patient": "No, I haven't had any muscle aches or pains. It's just this awful cough and feeling feverish.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any other symptoms with this?",
+      "patient": "No. Just the cough, feeling hot, and being really tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any other new symptoms recently?",
+      "patient": "No, I don't think so. Just the cough, feeling hot, and being really tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 27,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Oh, it's been pretty tough, honestly. With the fatigue, I'm just so wiped out, and this cough makes it hard to even get through a normal workday. And then. I have my two young kids to look after at home, so it's hard to just rest when I need to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any trouble sleeping because of this?",
+      "patient": "No, actually, sleep hasn't been too bad. It's more the daytime fatigue that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any other concerns you'd like to discuss?",
+      "patient": "Um, not really. I'm just a bit worried about what this could be. with everything going on. But other than that, no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you travelled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently. I've just been home and at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you been around anyone who has been unwell?",
+      "patient": "No, not that I'm aware of. I haven't been around anyone who's been sick at home, daycare, or even at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Can you tell me about your smoking history?",
+      "patient": "I quit smoking about five years ago, so I don't smoke anymore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you use any other tobacco products?",
+      "patient": "No, I don't use any other tobacco products.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

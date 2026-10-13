@@ -1,0 +1,189 @@
+{
+  "filename": "MSK0007",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been really thinking about how nice it would be to have a pet parrot. They're so colorful and can mimic sounds, which is just fascinating! But yeah, my elbow kind of hurts, especially when I do those repetitive tasks at work.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Oh, absolutely! So, my elbow pain is like this ongoing saga, you know? It feels achy most of the time, but sometimes it sharpens like when you bite into a lemon, and I’ve been wondering if I should add more colors to my living room decor since I’m spending so much time thinking about all this. But yeah, it’s definitely worse after my shifts, which is like a whole eight hours of assembly line work, and I always have this nagging feeling like I need to switch up my Netflix series or something!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the pain more specifically? Where exactly does it hurt the most?",
+      "patient": "Sure! The pain is mostly on the inside, like the medial side of my left elbow, and that’s where it really bothers me. It’s tender to touch, especially right around that area, and sometimes it radiates a bit when I’m moving my wrist or extending my arm. It’s just, um, really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How long have you been experiencing this elbow pain? Has it changed over time?",
+      "patient": "I've had this elbow pain for about three months now. It started off pretty mild, but it's definitely gotten worse, especially in the last three weeks. It’s like, I can feel it ramping up after my shifts, which is kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How would you describe the character of the pain—sharp, dull, or something else?",
+      "patient": "I’d say it’s mostly achy, but then it gets sharp sometimes, like out of nowhere. It’s definitely a mix. When I’m doing certain movements, it can really catch me off guard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "What movements or activities make the pain worse for you?",
+      "patient": "Oh, definitely when I extend my elbow or twist my wrist, it really kicks up the pain. Like, if I'm doing any wrist flexion or if I just try to turn my palm down, it hurts a lot. And of course, all those repetitive tasks at work just make it worse after a long shift.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you found anything that helps relieve the pain, like rest or medication?",
+      "patient": "Yeah, I’ve noticed that taking some NSAIDs helps a bit, like it takes the edge off. Resting my elbow also seems to help, but that’s tough to do with my job. Um, I just try to take breaks whenever I can during my shifts, but it’s still pretty annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any swelling, redness, or changes in strength in your elbow?",
+      "patient": "No, I haven't noticed any swelling or redness at all, and my strength feels pretty normal. It’s mostly just the pain that’s bothering me, but there’s no visible change or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous injuries or problems with this elbow or any other joints?",
+      "patient": "No, I haven't had any previous injuries or problems with this elbow or any other joints. I'm pretty healthy overall, so this pain is kind of unexpected for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have any family members had similar joint problems or conditions?",
+      "patient": "Um, no, I don’t think any family members have had similar joint problems or conditions. It’s just me dealing with this elbow pain, so it’s a bit strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has this elbow pain affected your daily activities or work?",
+      "patient": "It makes some tasks a bit harder at times, but overall it’s been manageable.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me specifically how the elbow pain affects your daily activities?",
+      "patient": "Sure! The elbow pain definitely makes certain daily activities a bit challenging. Like, when I’m cooking or doing dishes, it can really flare up if I’m reaching or lifting things. And at work, those repetitive tasks can be tough to manage; I have to be careful about how I’m moving my arm, and sometimes it slows me down, which is frustrating. Overall, I just have to think a lot more about how I use my arm throughout the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any changes in your usual activities or hobbies because of the elbow pain?",
+      "patient": "Yeah, I’ve definitely had to make some changes. Like, I used to enjoy playing some casual sports with friends, but now I’m more cautious about using my arm too much. Even just simple things, like gardening or doing crafts, have become a bit tricky, so I’m kind of missing out on those activities. It’s really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any previous treatments or therapies for your elbow pain?",
+      "patient": "No, I haven't had any previous treatments or therapies for my elbow pain. This is the first time I've really dealt with something like this, so I'm not sure what options are out there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you been taking any medications regularly aside from the NSAIDs for your elbow pain?",
+      "patient": "No, aside from the NSAIDs for my elbow pain, I just take multivitamins. I haven't been on any other medications regularly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you tell me more about your living situation? Do you live alone or with someone?",
+      "patient": "Oh, I live with my partner. It's nice to have someone around. We share responsibilities at home, but sometimes I feel bad when my elbow pain slows me down a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any fever, weight loss, or fatigue recently?",
+      "patient": "No, I haven't experienced any fever, weight loss, or fatigue at all. I've been feeling pretty normal otherwise. Just dealing with this elbow pain has been the main issue for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever had any trauma or injuries to your elbow before this pain started?",
+      "patient": "No, I haven't had any trauma or injuries to my elbow before this pain started. It's just kind of come out of nowhere, which is really surprising for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has anyone in your family had heart, lung, joint, or autoimmune issues?",
+      "patient": "Um, no, I don’t think any family members have had heart, lung, joint, or autoimmune issues. It seems like it’s just me dealing with this elbow pain, which is a bit strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any muscle weakness or changes in muscle size around your elbow?",
+      "patient": "No, I haven’t noticed any muscle weakness or changes in muscle size around my elbow. Everything feels pretty normal in that regard. It's really just the pain that’s bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

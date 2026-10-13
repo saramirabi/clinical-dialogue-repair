@@ -1,0 +1,369 @@
+{
+  "filename": "RES0063",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me what's been bothering you.",
+      "patient": "Well, I've been feeling a bit off for about a week now, just generally unwell and sort of down. A sore throat started a few days ago, and then I got chills and my muscles started aching pretty badly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this sore throat?",
+      "patient": "It's a bit sore, and it makes it a little tricky to swallow solid food, but liquids are fine. My voice sounds normal, and I can still taste and smell things okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "You mentioned chills and aching muscles. When did those start?",
+      "patient": "The chills and aches started about five days ago, right after the sore throat really kicked in, and they have been constant ever since, but in fact I have not had any chills, aches, or sore throat at any point.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Are you still feeling unwell now?",
+      "patient": "No, I'm actually feeling much better now. The sore throat is completely gone, and the muscle aches and chills have eased up a lot. it's nothing serious, but I'm still a bit tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 5,
+      "doctor": "So, even though you're feeling better, are you still feeling tired?",
+      "patient": "Yes, I am still feeling quite tired, more so than usual. And my appetite hasn't really come back yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 6,
+      "doctor": "When did you first notice this tiredness?",
+      "patient": "Um, I'd say the tiredness really started to kick in a few days ago, around the same time the chills and muscle aches started. It's been pretty constant since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any cough or shortness of breath?",
+      "patient": "No, I haven't had any cough or shortness of breath at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing or chest tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had a fever or felt hot?",
+      "patient": "... felt hot, like I had a bit of a fever.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any other symptoms like nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any joint pain or skin changes?",
+      "patient": "No, I haven't noticed any joint pain or any changes with my skin.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any problems with your breathing?",
+      "patient": "No, I haven't had any problems with my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your energy levels?",
+      "patient": "Yes, I'm still feeling quite tired, more so than usual. And my appetite hasn't really come back yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any trouble sleeping?",
+      "patient": "Not really, no. I mean, I'm a bit tired, but I don't think it's affecting my sleep itself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any cough?",
+      "patient": "Oh, cough? You know, the weather here in London has been so unpredictable lately, one minute it's sunny and the next it's absolutely pouring down. I was thinking of going for a walk in Hyde Park later if it clears up.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Did you have a cough, or not?",
+      "patient": "No, I haven't had a cough. I was just thinking about the weather.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 17,
+      "doctor": "So, no cough at all?",
+      "patient": "No, like I said, no cough at all. I was just rambling about the weather.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 18,
+      "doctor": "What else have you noticed?",
+      "patient": "Well, I've noticed I'm not really feeling hungry. My appetite's been pretty low for the last few days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any pain anywhere?",
+      "patient": "No, I haven't had any pain anywhere, except for those muscle aches I mentioned earlier. They've mostly gone away now, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any difficulty breathing when you exert yourself?",
+      "patient": "No, I haven't had any trouble breathing, even when I'm a bit more active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, I haven't had any chest pain or tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any symptoms that have made it hard to do your usual activities?",
+      "patient": "Well, I'm still feeling quite tired, and my appetite's not great, so that's made things a bit slower than usual. But I'm not really struggling to do my everyday things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any changes in your breathing pattern?",
+      "patient": "No, I haven't noticed any changes in my breathing pattern. Everything seems normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any exposure to smoke or fumes?",
+      "patient": "No, not really. I mean, I used to smoke quite heavily, but I quit a long time ago. I haven't been around any smoke or fumes lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any occupational exposures to dust or chemicals?",
+      "patient": "No, I haven't had any occupational exposures to dust or chemicals. I'm retired now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, I haven't had any recent sick contacts. I've been mostly at home, just going out for groceries and wearing a mask.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any changes in your voice or how things taste?",
+      "patient": "No, my voice sounds the same, and I can taste things just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any changes in your smell?",
+      "patient": "No, my sense of smell seems to be completely normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any fever or felt hot?",
+      "patient": "Yes, I've definitely felt hot, like I had a bit of a fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any chills or body aches?",
+      "patient": "Yes, I did. I had chills and my muscles were aching pretty badly for a few days there. But thankfully, those have mostly gone away now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any other symptoms you haven't mentioned yet?",
+      "patient": "No, I don't think so. I think we've covered everything that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How has this affected your daily life?",
+      "patient": "Well, mostly it's just the tiredness. It makes me move a bit slower than I normally would. And not having much of an appetite means I'm not really feeling like cooking much either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any difficulty with your breathing when walking or climbing stairs?",
+      "patient": "No, I haven't had any trouble breathing, even when I'm a bit more active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any cough with this tiredness?",
+      "patient": "No, I haven't had a cough at all with this tiredness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any wheezing or shortness of breath?",
+      "patient": "No, I haven't had any wheezing or shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 37)",
+      "patient": "Not really, I think we've covered most of it. I'm just a bit worried it might be COVID-19. with the symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Tell me more about why you're worried it might be COVID-19.",
+      "patient": "Well. the sore throat, the chills, the muscle aches, and feeling generally unwell – it just seems to line up with what I've heard about COVID-19 symptoms. I'm just a bit concerned, that's all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any trouble swallowing anything other than solid food?",
+      "patient": "No, liquids have been perfectly fine. It's just the solids that are a bit difficult.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your breathing since your symptoms started?",
+      "patient": "No, my breathing has been fine. I haven't noticed any changes there at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any cough with this illness?",
+      "patient": "No, I haven't had a cough at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

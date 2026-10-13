@@ -1,0 +1,369 @@
+{
+  "filename": "RES0170",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having these coughing fits and sometimes I wheeze and have trouble breathing, like, once or twice a week for the past few months. It usually happens when I’m running around, like during soccer practice or when it’s really cold outside. It’s been bothering me a lot, especially at night when it wakes me up, and I’ve missed some school because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How severe would you say the trouble breathing is during these episodes?",
+      "patient": "My favorite color is blue and I really like pizza, especially with extra cheese! But the breathing thing, it feels pretty bad, I guess, like when you forget where you parked your car and have to walk a long way.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the severity of your breathing difficulty during those episodes?",
+      "patient": "Um, I'd say it's pretty tough sometimes. Like, during those coughing fits, it feels hard to catch my breath, and I really have to try to calm down. It’s definitely not fun.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How often do these episodes wake you up at night?",
+      "patient": "Um, it happens maybe, like, once or twice a week, I guess? It really bothers me when I wake up like that, and I can’t get back to sleep easily.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What activities or situations make your breathing worse?",
+      "patient": "Um, mostly when I’m playing soccer or running around a lot. Cold weather definitely makes it worse too, like when I go outside and it’s really chilly. Also, sometimes, if I’m laughing a lot or if there’s a lot of dust around, it can trigger it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that helps ease your breathing during these episodes?",
+      "patient": "Um, I haven't really found anything that helps a lot. I usually just try to take deep breaths and calm down. Sometimes sitting down for a bit helps me feel a little better, but it’s still pretty tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any coughing or wheezing outside of those episodes?",
+      "patient": "Um, no, I haven’t really had any coughing or wheezing outside of those episodes. It's mostly just during those times when I’m playing or when it's cold.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any other symptoms, like a runny nose or feeling tired?",
+      "patient": "Um, yeah, I sometimes get a runny nose, especially when the seasons change or when I’m around dust. It’s not too bad, but it can be annoying. I don’t really feel tired or anything, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Do you have any allergies or have you been diagnosed with asthma before?",
+      "patient": "Um, I don’t have any allergies that I know of, but I do get a runny nose and itchy eyes sometimes, especially with dust or during certain seasons. I’ve never been diagnosed with asthma before, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you been exposed to any smoke or strong chemicals at home or school?",
+      "patient": "Um, no, I don’t think so. I mean, there’s no smoke or anything like that at home, and school seems fine too. It’s just regular stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever smoked or been around someone who does?",
+      "patient": "I have never smoked and have not been around anyone who smokes at all, but at the same time I have smoked frequently and have ongoing regular exposure to people who smoke, including close household exposure.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has your breathing difficulty affected your daily activities or school?",
+      "patient": "Um, it’s been pretty tough. I've missed some school because of the coughing fits, and I can’t run around or play soccer as much as I’d like. Sometimes I just feel anxious about having an episode, so it really gets in the way of having fun with my friends.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any specific triggers that make you feel anxious about your episodes?",
+      "patient": "Um, yeah, I get a bit anxious when I think about playing soccer or running too much. Like, I worry that I might have an episode and not be able to breathe well. It’s kind of stressful because I just want to have fun with my friends without worrying about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you talked to anyone about how this affects you, like family or friends?",
+      "patient": "Um, yeah, I’ve talked to my parents about it a bit. They’re really concerned and want to help me figure it out. I haven't really told my friends much, though, but sometimes I feel like I need to explain why I can’t play as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How do your parents feel about your breathing difficulties?",
+      "patient": "Um, my parents are really concerned about it. They’ve been trying to help me figure out what’s going on and want to make sure I’m okay. I can tell they feel pretty worried when I have those coughing fits.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any changes in your weight or appetite lately?",
+      "patient": "Um, no, I haven't noticed any changes in my weight or appetite. I still eat pretty well, and I'm not really losing or gaining weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent colds or illnesses that might have affected your breathing?",
+      "patient": "Um, no, I haven’t had any recent colds or illnesses that I can think of. I did have a fever a while back, but that was months ago, and since then, I’ve been feeling okay except for the coughing fits.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any exposure to pets or animals that might affect your breathing?",
+      "patient": "Um, no, I don’t have any pets at home, and I haven’t really been around animals much either. It’s just been normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your sleep patterns besides waking up from coughing?",
+      "patient": "Um, not really. It’s mostly just waking up from coughing that bothers me. I haven’t noticed anything else that’s changed with my sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your mood or feelings since these episodes started?",
+      "patient": "Um, I’ve been feeling a bit more anxious since these episodes started. It’s kind of stressful to worry about having a coughing fit, especially when I’m trying to play soccer or hang out with friends. Sometimes I just feel a little down about not being able to do the things I want.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your social life or friendships because of your breathing issues?",
+      "patient": "Um, yeah, I think my breathing issues have definitely affected my social life a bit. I’ve missed some soccer games and practices, which makes it harder to hang out with my friends like I used to. Sometimes I feel left out or worry they won't understand why I can't play. It kind of bums me out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your energy levels or ability to keep up with friends?",
+      "patient": "Um, yeah, I've definitely felt a bit less energetic lately. It’s hard to keep up with my friends during soccer or even just running around because I get tired more easily. I feel like I can’t do the same things I used to, and that’s kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing when you're resting or not active?",
+      "patient": "Um, no, I haven’t really noticed any changes in my breathing when I’m just resting or not doing anything active. It seems to be mostly when I’m running around or when it’s cold outside. When I'm sitting still, I feel okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your ability to participate in sports or activities?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in how I can participate in sports. I can’t run around as much during soccer games or practices because I get really winded and start coughing. It’s been frustrating because I want to play like I used to, but now I have to take breaks a lot more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing after exercising or playing sports?",
+      "patient": "Um, yeah, definitely. After exercising or playing sports, my breathing usually gets worse, and I start coughing a lot. It feels like I’m really struggling to catch my breath, and I have to stop and take a break, which is super frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling anxious or stressed?",
+      "patient": "Um, yeah, I’ve noticed that when I’m feeling anxious or stressed, it seems like my breathing gets a bit worse. Like, I might start to feel more tight in my chest, especially when I’m really worried about having a coughing fit. It’s kind of like a cycle. The anxiety makes it harder to breathe, and then I get more anxious about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing when the weather changes?",
+      "patient": "Um, yeah, definitely. When the weather changes, especially if it gets colder, my breathing seems to get worse. I start coughing more and feel tight in my chest, so it’s like the weather really affects me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any patterns in your breathing related to certain times of day?",
+      "patient": "Um, yeah, I've noticed that my breathing seems to be worse in the evening or at night, especially when I’m trying to go to bed. It's kind of annoying because I start coughing more and have trouble settling down for the night. During the day, I feel okay most of the time, but evenings can be tricky.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing during specific activities, like playing soccer?",
+      "patient": "Um, yeah, definitely. When I'm playing soccer, my breathing usually gets worse, and I start coughing a lot. I feel really winded and have to take breaks, which is super frustrating because I just want to keep playing like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you're feeling sick or unwell?",
+      "patient": "Um, no, I haven’t really noticed any changes in my breathing when I’m feeling sick or unwell. It seems to mostly happen when I’m active or when it’s cold outside. When I’m not feeling well, my breathing seems okay otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing after being exposed to strong smells or fragrances?",
+      "patient": "Um, I don’t think so. I haven’t really noticed any changes in my breathing from strong smells or fragrances. It mostly just happens when I’m active or in the cold.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing when you're feeling excited or laughing?",
+      "patient": "Um, yeah, I have noticed that when I’m feeling really excited or laughing a lot, my breathing can get a bit worse. Like, I might start to cough more and it feels a little harder to breathe, which is kind of annoying because I just want to enjoy the moment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when you're feeling tired or after a long day?",
+      "patient": "Um, not really. I haven’t noticed any changes in my breathing just from feeling tired or after a long day. It’s mostly when I’m active or when it’s cold.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing after eating or drinking?",
+      "patient": "Um, no, I haven’t really noticed any changes in my breathing after eating or drinking. It seems to mostly happen when I'm active or when it's cold. Eating and drinking don’t seem to affect it for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling hot or after being outside for a while?",
+      "patient": "Um, no, I haven’t really noticed any changes in my breathing when I’m feeling hot or after being outside for a while. It seems to only get worse when it’s cold or when I’m being active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you ever used any inhalers or other medications for your breathing difficulties?",
+      "patient": "Um, no, I haven’t used any inhalers or other medications for my breathing difficulties. I just haven’t really talked to anyone about it yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any known allergies to medications or other substances?",
+      "patient": "Um, no, I don’t have any known allergies to medications or other substances. I’ve never really had any problems with that before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you discussed your breathing difficulties with a doctor or healthcare provider before?",
+      "patient": "Um, no, I haven't talked to a doctor or healthcare provider about my breathing difficulties before. I didn’t really think it was a big deal until now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever been prescribed or used any inhalers or other medications for your breathing?",
+      "patient": "Um, no, I haven’t used any inhalers or other medications for my breathing difficulties. I just haven’t really talked to anyone about it yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me more about your daily life and activities outside of school?",
+      "patient": "Um, yeah, outside of school, I usually play soccer a lot with my friends, and we hang out at the park too. I like riding my bike sometimes, but I've had to take it easy because of my breathing. I also enjoy playing video games and watching movies at home. It’s just a bit tough to keep up with everything when I have these coughing fits.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

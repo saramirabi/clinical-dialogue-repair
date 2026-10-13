@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0011",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me about what's bothering you today.",
+      "patient": "Well, it's this wrist thing, you know? It's just been a bit of a bother lately, ever since that little tumble I took. Seems like it's just not quite right, if you catch my drift.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about your wrist problem?",
+      "patient": "Oh, this wrist, it's been a real nightmare since I tripped over that darn curb last night, right around ten o'clock, I think, though who really keeps perfect track of time when they're falling? It's this sharp, stabbing pain right here, on the top part, near where my thumb attaches, and there's all this puffiness and some nasty purple marks, but thankfully no heat or redness, which is something at least, though it does make doing things like washing my hair or opening jars a complete hassle, and I've been trying to figure out how to manage at work because, you know, I'm on my feet all day in the restaurant and have to carry plates and things, and my boss might not be too understanding if I can't do my usual duties, which is a whole other can of worms I'll have to deal with, and don't even get me started on trying to write my grocery list, it's just been one thing after another since this happened, and I'm hoping it's not something serious because I really can't afford to be out of commission for too long, especially with my rent due next week.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 3,
+      "doctor": "I understand. Could you tell me more about when this pain started?",
+      "patient": "It started last night, really, around ten o'clock. I tripped on a curb while walking and landed on my hand.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe the pain for me?",
+      "patient": "It's a sharp, stabbing pain, right on the top of my wrist, near the base of my thumb. It really hurts when I try to move my wrist, especially bending it forward or backward.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does the pain go anywhere else?",
+      "patient": "No, the pain really stays right there, on the top of my wrist. It doesn't seem to travel anywhere else, and I don't feel any numbness or tingling, which is good.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "What makes the pain feel worse?",
+      "patient": "Moving my wrist makes it much worse, especially when I try to bend it forward or backward. Even moving my thumb is pretty painful.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "What makes the pain feel better?",
+      "patient": "Um, honestly, not much makes it feel better. Resting it helps a little, but as soon as I try to move it, even just a bit, the pain comes right back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you taken any medication for the pain?",
+      "patient": "No, I haven't taken anything for the pain. I was hoping it would just get better on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any swelling or bruising?",
+      "patient": "Yes, there's definitely swelling and bruising. It's all right there on the top of my wrist, where the pain is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any other changes, like redness or warmth?",
+      "patient": "No, I haven't noticed any warmth or redness. It's just the swelling and the bruising that are there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has this happened before?",
+      "patient": "No, this has never happened before. My wrist has been fine up until this fall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How does this pain affect your daily activities?",
+      "patient": "Oh, it really bothers me. Moving my wrist, especially bending it forward or backward, is just awful. And trying to move my thumb is also pretty painful, so simple things like opening jars or even just writing are really difficult.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you have any other joint problems?",
+      "patient": "No, I don't have any other joint problems that I know of. My wrists have always been fine before this, and my other joints feel okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Is there a history of any injuries to this wrist before?",
+      "patient": "No, this has never happened before. My wrist has been fine up until this fall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "Well, I do have asthma, but it's well-controlled with my daily orange inhaler. I also take a multivitamin and vitamin D, but that's about it for regular medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any family history of joint problems?",
+      "patient": "No, I don't think so. My family has a history of heart problems, like heart attacks, but I haven't heard of anyone having ongoing joint issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any other injuries recently?",
+      "patient": "No, just this wrist injury from the fall. Everything else feels fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yes, I've had a few. I had my tonsils out and my wisdom teeth removed, and also a cesarean section.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Is there anything else about your health I should know?",
+      "patient": "Well, I do drink a couple of glasses of wine most nights, and I live alone. That's pretty much it, I think.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any numbness or tingling in your hand?",
+      "patient": "No, I haven't. There's no numbness or tingling at all, which is a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any weakness in your hand or wrist?",
+      "patient": "Um, yeah, so. It's hard to grip things firmly because of the pain when I move my wrist, and like, trying to pick up my coffee cup this morning was a challenge.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any problems with your other wrist?",
+      "patient": "No, my other wrist has been perfectly fine. This is the first time anything like this has happened.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any falls or injuries in the past year?",
+      "patient": "No, just this one. This is the only fall I've had.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any other medical problems in the past?",
+      "patient": "Well, I do have asthma, but it's well-controlled with my daily orange inhaler. I also take a multivitamin and vitamin D.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Are there any other health concerns you have?",
+      "patient": "No, I don't think so. I'm a bit worried about how this might affect my job, though, since I work in a restaurant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you have any concerns about your diet or alcohol intake?",
+      "patient": "Well, I do drink a couple of glasses of wine most nights. I haven't really thought about it affecting my wrist, but it's a good question.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your sleep since the injury?",
+      "patient": "No, I haven't noticed any changes in my sleep. I'm still sleeping okay, I think, even with the sore wrist.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent fevers or chills?",
+      "patient": "No, I haven't had any fevers or chills. Everything else feels normal, besides the wrist.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Is there anything else you've noticed about your wrist?",
+      "patient": "Not really, no. It's just the pain, the swelling, and the bruising. It really bothers me when I try to move it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has this injury affected your ability to work?",
+      "patient": "Oh, definitely. I work in a restaurant. and I have to carry plates and things all day. This pain makes it really hard to do my job properly, and I'm a bit worried about what my boss will say if I can't do everything I normally do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any previous injuries to this wrist?",
+      "patient": "No, this has never happened before. My wrist has been fine up until this fall.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you have any other concerns about your wrist?",
+      "patient": "No, I think we've covered it. It's just the pain and how it's affecting my work that's really on my mind. I'm a bit worried about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any stiffness in your wrist?",
+      "patient": "Yeah, it does feel a bit stiff, especially when I try to move it. It's like it's not wanting to bend like it used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Does the stiffness limit your movement at all?",
+      "patient": "Oh, definitely. It makes it really hard to bend my wrist, and even trying to move my thumb is quite painful because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any swelling or bruising on your other wrist?",
+      "patient": "No, my other wrist is completely fine. There's no swelling or bruising on that side at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

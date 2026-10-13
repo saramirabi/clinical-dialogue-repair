@@ -1,0 +1,438 @@
+{
+  "filename": "MSK0024",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Have you had any previous injuries to your back?",
+      "patient": "I'm not really sure if I've had an injury like that before. Maybe I did a long time ago, but I can't really remember the details. It's hard to say if it has anything to do with what's going on now.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 2,
+      "doctor": "What do you mean by a long time ago?",
+      "patient": "I think it was maybe 10 or 15 years ago, something minor at work, but it resolved on its own and I never needed any treatment for it, so I'm not sure it's really connected to what's happening now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Is there anything else you've noticed about your back pain?",
+      "patient": "It's a constant, dull ache, you know, down in my lower back, pretty much all the time. And then I get these spasms, like, two or three times a week, where it just tightens up.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Do you ever wake up at night with back pain?",
+      "patient": "No, I haven't woken up at night with the pain. It's there when I'm awake, but it doesn't seem to bother me when I'm sleeping.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does your pain get worse after a long day at work?",
+      "patient": "Yeah, I guess it does. By the end of the day, especially if I've had to do a lot of bending, it feels more achy and tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How does bending backwards affect your pain?",
+      "patient": "Bending backwards? Um, I don't think it really changes the pain much. It's mostly when I bend forward that it gets worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "What makes the pain better?",
+      "patient": "Um, I've tried some of those creams you rub on, and they help for a little while, but the relief doesn't last very long.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "What makes the pain worse?",
+      "patient": "Well, bending forward makes it worse, especially when I have to lean down. It's more on the right side when I do that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "And where exactly in your lower back do you feel the pain?",
+      "patient": "It's mostly right here, in my lower back, sort of near my tailbone. It feels a bit worse on the right side sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Does your work involve heavy lifting regularly?",
+      "patient": "Yes, I work in a factory, and it involves lifting heavy boxes quite a bit. I've been doing it for about 30 years now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How does this pain affect your daily activities?",
+      "patient": "It really bothers me, especially when I have to bend down at work. It makes it hard to do my job properly sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any problems with your joints before?",
+      "patient": "No, I haven't had any issues with my joints before this. This is the first time I've had back pain like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How does rest affect the pain?",
+      "patient": "Resting doesn't really seem to change it much, to be honest. It's pretty constant whether I'm moving or not.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Does your factory job require you to lift heavy things often?",
+      "patient": "Yes, I do. I've been working in a factory for about 30 years, and lifting heavy boxes is part of the job.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you notice any weakness when you try to move?",
+      "patient": "No, I haven't noticed any weakness when I try to move. It's just the ache and the spasms that bother me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you lost any weight without trying?",
+      "patient": "No, I haven't noticed any weight changes. I guess I'm pretty much the same weight I've always been.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "When you wake up in the morning, is your back stiff?",
+      "patient": "No, I haven't noticed any stiffness in the morning. It's pretty much the same ache all the time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "When you're sitting, does the pain change at all?",
+      "patient": "When I'm sitting, it doesn't really change much. It's still that constant dull ache, you know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Does the pain spread anywhere else?",
+      "patient": "No, it doesn't spread anywhere else, like down into my legs. It just stays in my lower back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any swelling or redness in that area?",
+      "patient": "No, I haven't noticed any swelling or redness there. It just aches and sometimes spasms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any numbness or tingling anywhere?",
+      "patient": "No, I haven't felt any numbness or tingling anywhere. It's just the ache and the spasms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you notice any pain when you walk?",
+      "patient": "No, I haven't noticed any pain when I walk. My gait seems normal, no limp or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has anyone in your family had similar back problems?",
+      "patient": "No, not that I know of. My family doesn't have a history of back problems like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any fevers or chills recently?",
+      "patient": "No, I haven't had any fevers or chills. I feel fine otherwise, just this back pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "When did this pain first start?",
+      "patient": "It started about a month ago. It was right after I lifted a heavy box at my job.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "When you say you can't remember the details, what part of it do you actually recall?",
+      "patient": "No, I haven't had any other pain anywhere else. It's just this lower back pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent illnesses?",
+      "patient": "No, I haven't been sick recently at all. Just this back pain is the main thing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Does lifting your leg straight up make the pain worse?",
+      "patient": "Yes, it does. When you lift my leg straight up, it reproduces the pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "I have high blood pressure, but it's managed with medication.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "When you bend forward, is the pain worse on one side?",
+      "patient": "Yes, it's a bit worse on the right side when I bend forward.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you have any other medications you take?",
+      "patient": "No, just the Ramipril for my blood pressure. That's it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you ever had surgery before?",
+      "patient": "No, I haven't had any surgeries before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "What medication do you take for your blood pressure?",
+      "patient": "I take Ramipril for it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Sorry, could you tell me again if you've noticed anything else about your back pain?",
+      "patient": "It really bothers me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "How old are you?",
+      "patient": "I'm middle-aged.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me your age range?",
+      "patient": "I'm middle-aged.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "How does prolonged sitting affect your pain?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Does prolonged standing make it worse?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

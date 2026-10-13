@@ -1,0 +1,297 @@
+{
+  "filename": "RES0130",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 32,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this cough for a while now, maybe five or six months, and it's just gotten worse. And lately, for the past couple of weeks, I've been coughing up a little bit of blood, which really worries me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Tell me more about this cough.",
+      "patient": "It's a dry cough, mostly. It's been going on for ages, and it just seems to be getting deeper and more persistent. It's not like a cold or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When did the cough start, approximately?",
+      "patient": "It's been going on for about five to six months now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has the cough been changing at all?",
+      "patient": "Yes, it has. It's gotten worse over that time, and it feels deeper than it used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "You mentioned coughing up blood, can you tell me more about that?",
+      "patient": "No, I haven't coughed up any blood at all, not a drop. It's just this terrible cough that won't go away.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "I thought you mentioned some blood a moment ago, could you clarify that for me?",
+      "patient": "Oh, uh, yes, I did. I meant that I've been coughing up a little bit of blood, like, over the last couple of weeks. It's not a lot, just small amounts.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "How much blood have you been coughing up?",
+      "patient": "It's just a tiny bit…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you describe the amount of blood you're coughing up?",
+      "patient": "It's just small amounts, like, less than the size of my palm when it happens. It's not a lot at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "When did you first notice coughing up blood?",
+      "patient": "It started just in the last couple of weeks, maybe two weeks ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has the amount of blood changed since it started?",
+      "patient": "No, it's been pretty much the same amount, just small amounts when it happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you notice this blood with your cough, or at other times?",
+      "patient": "You know, my husband was telling me the most interesting story about his neighbor's cat the other day. Apparently, it learned to open the refrigerator door all by itself!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me about the blood you're coughing up?",
+      "patient": "Oh, right. Yes, the blood. It happens with my cough. Just a little bit, not a lot at all, like I said before. It's been happening for about two weeks now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Does anything make the bleeding worse?",
+      "patient": "No, I don't think so. It just seems to happen when I cough, and it's always just a little bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does anything make the bleeding better?",
+      "patient": "No, I don't think so. It's always just a little bit when I cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any other symptoms with your cough?",
+      "patient": "Yeah, I've been getting out of breath more easily lately. Like, even just walking around the house, I feel more tired than I used to. It's probably nothing serious, but it's definitely noticeable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Can you tell me more about this breathlessness?",
+      "patient": "Well, like I said, I'm getting out of breath more easily. It's not all the time, but when I do things, like walking or even just getting up from my chair, I feel like I can't catch my breath as well as I used to. It’s been like this for a little while now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "When did you first notice this breathlessness?",
+      "patient": "Uh, it's been like this for a little while now. it's been a few weeks.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any weight changes recently?",
+      "patient": "Yes, actually. I've lost about five to ten pounds over the last month, and I haven't been trying to lose weight at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any fevers or chills?",
+      "patient": "No, I haven't had any fevers or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any night sweats?",
+      "patient": "No, I haven't had any night sweats.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any wheezing?",
+      "patient": "No, I haven't had any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "Yes, I have. I feel more tired than usual, especially with the breathlessness I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any cough with phlegm?",
+      "patient": "No, it's been a dry cough mostly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any difficulty breathing when you exert yourself?",
+      "patient": "Yes, I have. I'm getting out of breath more easily when I do things, like walking. It's definitely gotten worse compared to a few years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you notice this breathlessness at rest?",
+      "patient": "No, not really. It's mostly when I'm doing something, like walking around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How does this breathlessness affect your daily activities?",
+      "patient": "Well, like I said, it's harder to do things. Just walking around the house feels like more of an effort now, and I get winded more easily than I used to. It's definitely reduced how much I can do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your sleep?",
+      "patient": "No, I haven't noticed any changes in my sleep, other than maybe needing to get up to cough sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do smoke. I smoke about half a pack a day now, but I used to smoke two packs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "When did you stop smoking two packs a day?",
+      "patient": "Oh, uh, that was a while ago. I've been cutting back for years. It's hard to say exactly when I stopped the two packs, but it's definitely been a gradual process over a long time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How many years ago did you cut back from two packs a day?",
+      "patient": "Um, I'd say it was probably around five years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

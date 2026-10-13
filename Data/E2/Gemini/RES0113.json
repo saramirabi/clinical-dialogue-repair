@@ -1,0 +1,297 @@
+{
+  "filename": "RES0113",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 32,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been feeling pretty sick for about four days now. I've got this bad headache that's just throbbing in my forehead, and I've had a dry cough too. I've also been feeling feverish with chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this headache?",
+      "patient": "It's a constant throbbing pain, right here in the front of my head. It's pretty bad, I'd say a 7 out of 10. It's been getting worse over the last few days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Tell me more about this dry cough.",
+      "patient": "It's just a dry cough, no phlegm or anything. I've tried some over-the-counter stuff for it, but it hasn't really helped.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your cough worse?",
+      "patient": "No, not really. It just seems to be there. It doesn't seem to be triggered by anything specific.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes your cough better?",
+      "patient": "No, not really. I tried some over-the-counter cough medicine, but it didn't seem to do much, and the decongestants didn't help either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Do you have any other symptoms besides the cough and headache?",
+      "patient": "No, there’s really nothing else going on, I feel perfectly fine otherwise with no other symptoms at all, but at the same time I also have several other symptoms including dizziness, fatigue, and body aches.",
+      "error_category": "Vague",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "You mentioned feeling sick, but then said you feel fine. Could you clarify that for me?",
+      "patient": "Oh, no, I meant I feel sick *because* of the cough and headache, and the feverish feeling. Otherwise, yeah, like I said, no other symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any trouble breathing?",
+      "patient": "No, I haven't had any trouble breathing. My breathing feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had a fever or felt feverish?",
+      "patient": "Yes, I've been feeling really hot with chills, like I have a fever, but I haven't actually measured my temperature.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness. It's just the headache and cough that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any wheezing when you breathe?",
+      "patient": "No, I haven't had any wheezing. My breathing just feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any cough that brings up phlegm?",
+      "patient": "No, it's just a dry cough, no phlegm or anything. I've tried some over-the-counter stuff …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any fatigue or felt unusually tired?",
+      "patient": "I haven't been able to keep up with my garden lately, the roses are starting to look a bit sad.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does not keeping up with your garden mean you feel tired?",
+      "patient": "Well, yeah, I am a bit tired, but it's more the headache and feverish feeling that's really making me feel unwell. The garden is just something I haven't had the energy for because of everything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any cough that brings up sputum?",
+      "patient": "No, it's just a dry cough, no sputum or blood or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever smoked cigarettes?",
+      "patient": "Yes, I used to smoke. I quit about five years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "What kind of work do you do?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Can you tell me about the types of places you've worked?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 19,
+      "doctor": "Could you tell me anything at all about your past jobs?",
+      "patient": "Um, I'm not sure what you're asking about. I don't really have much to say about past jobs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 20,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Well, it's definitely making it hard to do things. I haven't been able to keep up with my garden, like I mentioned, and the headache is just so constant and throbbing. It's really hard to focus on anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any other breathing symptoms?",
+      "patient": "No, I haven't had any other breathing problems. Just the cough. and feeling feverish. My breathing itself feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any pain in my chest. It's just the headache and cough that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any difficulty breathing deeply?",
+      "patient": "No, I haven't had any difficulty breathing deeply. My breathing feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any cough that wakes you at night?",
+      "patient": "No, it hasn't woken me up at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any cough that is worse in the morning?",
+      "patient": "No, I haven't noticed if it's worse in the morning. It just seems to be there all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any cough that is worse when you lie down?",
+      "patient": "No, I haven't noticed if it's worse when I lie down. It just seems to be there all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any cough that is worse when you are active?",
+      "patient": "No, I haven't noticed if it's worse when I'm active. It just seems to be there all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any cough that is worse when you are resting?",
+      "patient": "No, I haven't noticed if it's worse when I'm resting. It just seems to be there all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your cough over the past few days?",
+      "patient": "No, it's just been the same dry cough. It hasn't really changed much since it started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any other symptoms besides the cough and headache?",
+      "patient": "No, there's really nothing else going on. I feel perfectly fine otherwise, no other complaints at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "You mentioned feeling feverish and having chills earlier. Can you tell me more about that?",
+      "patient": "Yeah, I've been feeling really hot. with the chills. It feels like I have a fever, but I haven't actually taken my temperature to check.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any pain in your body?",
+      "patient": "No, I haven't had any pain in my body, just the headache.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

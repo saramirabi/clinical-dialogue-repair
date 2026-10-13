@@ -1,0 +1,369 @@
+{
+  "filename": "RES0035",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this really persistent cough for the past eight months, and it's been getting worse. It’s mostly wet and produces some clear sputum, but sometimes it's a bit yellow or green. I also feel short of breath when I walk for about 200 meters, and that really worries me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your shortness of breath?",
+      "patient": "It’s really not that bad and I can run marathons without any issue, but at the same time it’s extremely severe and I can’t walk a few steps without becoming breathless and unable to function.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you rate your shortness of breath on a scale from 1 to 10?",
+      "patient": "Um, I’d say it’s maybe a 4 or 5 when I’m walking those 200 meters. It’s not, like, super severe, but it definitely gets my heart racing a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How does your shortness of breath change with different activities or times of day?",
+      "patient": "Well, it usually gets worse when I’m walking or going up stairs. But if I’m just sitting or relaxing, it’s pretty manageable. It doesn’t seem to change much throughout the day, though; it’s mostly the same whenever I’m active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Are there any specific activities or situations that make your cough worse?",
+      "patient": "Um, yeah, I notice that my cough gets worse when I’m active, like when I’m walking or climbing stairs. Sometimes, if I’m laughing or talking a lot, it seems to trigger it too. But, it doesn’t really bother me at home when I’m just relaxing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How does your cough feel? Is it painful or just annoying?",
+      "patient": "Um, it's mostly just annoying. It doesn't really hurt, but it does get pretty bothersome, especially when I'm trying to talk or do something active. Sometimes I get this tickle in my throat that just won’t go away, which makes me cough more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed anything that helps relieve your cough?",
+      "patient": "Um, I’ve found that resting helps a bit. If I sit down for a minute, it usually calms down. Sometimes drinking water or tea helps soothe my throat too, but it really just comes back once I start moving again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any other symptoms, like wheezing or chest tightness?",
+      "patient": "Um, I haven’t really noticed any wheezing or chest tightness. It’s mostly just the cough and shortness of breath. I feel pretty normal otherwise, like no pain or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent illnesses or changes in your environment?",
+      "patient": "Um, no, I haven't had any recent illnesses or anything like that. My environment hasn’t really changed either; I still live in the same apartment, and nothing’s different there. So, It’s just been the cough and shortness of breath that’s bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you ever smoked or been exposed to smoke at work or home?",
+      "patient": "Um, yeah, I've been smoking for quite a while now—about half a pack a day since I was 18. I don’t really get exposed to smoke at work or home, though; I live alone and don’t have anyone around who smokes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your cough and shortness of breath affected your daily activities or lifestyle?",
+      "patient": "Um, well, it hasn’t really affected my daily activities ..",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you experienced any fatigue or changes in your sleep due to your symptoms?",
+      "patient": "Um, not really, I haven’t noticed any fatigue or changes in my sleep because of my symptoms. I still sleep pretty well, and I feel generally okay during the day, just some cough and shortness of breath when I’m active. So, It's nothing too serious, but it does bother me a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or weight lately. I pretty much eat the same as always and haven’t lost or gained any weight. So, that’s one good thing, right?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any allergies or sensitivities that might be related to your symptoms?",
+      "patient": "Um, I haven’t really noticed any allergies or sensitivities that could be causing my symptoms. I don't have a runny nose or anything like that, and I feel fine most of the time, so It's just the cough and shortness of breath that's bugging me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you been exposed to any pets or pollutants that might affect your breathing?",
+      "patient": "Um, well, I do have a pet bird that I got about five years ago, but I haven't noticed any issues with my breathing related to that. I mean, I clean the cage regularly, so I don’t think it's a factor. Other than that, I haven't been exposed to any pollutants or anything that I can think of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your ability to exercise or engage in physical activities?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my ability to exercise. I used to be pretty active, like walking and biking regularly, but now I feel short of breath when I'm just walking 200 meters or going up stairs. It’s a bit frustrating because I miss being able to do those things without feeling winded.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How do you feel about your current symptoms and their impact on your life?",
+      "patient": "Um, I feel a bit worried about my symptoms. It's frustrating that I can't be as active as I used to be without feeling short of breath. I'm trying not to think it's something serious, but it definitely bothers me, especially since I used to enjoy walking and biking a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any triggers that worsen your symptoms, like weather changes or strong odors?",
+      "patient": "Um, I haven't really noticed any specific triggers like weather changes or strong odors that make my symptoms worse. It mostly seems to happen when I'm active, but other than that, I can't think of anything that really sets it off. So, It's just the physical activity that gets me coughing and short of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your breathing when you lie down or at night?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing when I lie down or at night. I sleep pretty well, and it doesn't seem to get worse then. It’s mostly during the day when I'm active that I feel those symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any exposure to dust or strong fumes at home or work?",
+      "patient": "Um, no, I haven't had any exposure to dust or strong fumes at home or work. My apartment is pretty clean, and I don’t really work around anything like that either. So, It’s just been the cough and shortness of breath that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your mood or stress levels related to your symptoms?",
+      "patient": "Um, I haven't really noticed any major changes in my mood or stress levels because of my symptoms. I mean, it can be frustrating at times, but I try to stay positive and focus on my work. I’m just a bit worried about the coughing and shortness of breath, but overall, I feel okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your social life or relationships due to your symptoms?",
+      "patient": "Um, I haven’t really noticed any big changes in my social life or relationships because of my symptoms. I still meet up with friends and go out occasionally, but I do feel a bit more hesitant to be active with them since I can get short of breath. It’s, like, not stopping me from seeing people, but I do worry about keeping up when we’re doing things that involve walking or moving around a lot.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing during physical activity over time?",
+      "patient": "Um, yeah, I have noticed some changes over time. It feels like my shortness of breath has gotten worse with physical activity. I used to be able to walk or bike without any issues, but now even just walking 200 meters leaves me feeling winded, and it’s a bit worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any specific times or situations when your symptoms feel particularly concerning?",
+      "patient": "Um, It feels particularly concerning when I’m trying to keep up with friends or when I’m doing something active, like walking or climbing stairs. It really worries me when I start to feel out of breath, especially since I used to be more active. So, yeah, those moments definitely stand out to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your symptoms after eating or drinking?",
+      "patient": "Um, no, I haven’t really noticed any changes in my symptoms after eating or drinking. It seems like my cough and shortness of breath are pretty consistent regardless of meals. So, It doesn’t really affect me that way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your symptoms related to weather or seasonal changes?",
+      "patient": "Um, no, I haven't really noticed any changes in my symptoms related to weather or seasonal changes. They seem pretty steady regardless of the weather, and it mostly just happens when I'm active. So, It's just the physical activity that triggers my cough and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your symptoms after physical exertion or exercise?",
+      "patient": "Um, yeah, I've definitely noticed that my symptoms get worse after physical exertion or exercise. Like, when I walk or climb stairs, I feel more short of breath and my cough usually kicks in more. It’s just kind of frustrating because I used to be able to be active without feeling this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your symptoms during colder weather or when it's humid?",
+      "patient": "Um, no, I haven't really noticed any changes in my symptoms during colder weather or when it's humid. They seem to stay pretty much the same regardless of the weather. It’s mostly just when I’m active that I feel the cough and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your symptoms after being in a smoky environment?",
+      "patient": "Um, no, I haven't really noticed any changes in my symptoms after being in a smoky environment. I don’t really spend time around smoke, and since I live alone, it's not something I encounter much. So, It's just my regular cough and shortness of breath that I'm dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your symptoms when you are stressed or anxious?",
+      "patient": "Um, I don't really think my symptoms change when I'm stressed or anxious. I mean, I can feel a bit more frustrated about them, but it doesn't seem to make the cough or shortness of breath worse. It’s mostly just when I'm active that it happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your symptoms after being in a crowded place?",
+      "patient": "Um, no, I haven't really noticed any changes in my symptoms after being in a crowded place. It seems like my cough and shortness of breath are more linked to physical activity rather than being around people. So, It doesn’t really affect me that way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your symptoms after physical rest or relaxation?",
+      "patient": "Um, yeah, I’ve definitely noticed that my symptoms improve a bit after I rest or relax. When I sit down for a minute, the cough usually calms down, and I feel like I can catch my breath better. It’s just when I start moving again that it all comes back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your symptoms during different seasons?",
+      "patient": "Um, no, I haven't really noticed any changes in my symptoms during different seasons. They seem to stay pretty much the same regardless of the season, and it’s mostly just when I’m active that I feel the cough and shortness of breath. So, It's not really tied to the time of year for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any changes in your symptoms after being physically inactive for a while?",
+      "patient": "Um, I haven't really noticed any changes in my symptoms after being physically inactive for a while. They seem to be pretty consistent regardless of whether I'm active or just sitting around. So, It’s mostly when I start moving that I feel the cough and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your symptoms after engaging in relaxation techniques or activities?",
+      "patient": "Um, no, I haven't really noticed any changes in my symptoms after engaging in relaxation techniques or activities. I mean, I try to relax and take it easy sometimes, but my cough and shortness of breath still seem to come back once I start moving around. So, It doesn’t really make a difference for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any chest pain along with your cough or shortness of breath?",
+      "patient": "Um, no, I haven’t experienced any chest pain along with my cough or shortness of breath. It’s mostly just the cough and feeling short of breath, but no pain at all. So that’s one good thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you tell me about any past health conditions, like asthma or diabetes?",
+      "patient": "Um, yeah, I have a history of asthma, type 2 diabetes, and hypertension. But I manage those without medications, except for some vitamin D supplements. I haven’t had any hospitalizations or surgeries related to those conditions, so I guess they've been pretty stable for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "NO repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever been exposed to tuberculosis or had any tests for it?",
+      "patient": "Um, no, I haven’t been exposed to tuberculosis, and I haven't had any tests for it either. I’ve never really thought about it before, but I guess that’s not something I’ve dealt with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Does anyone in your family have a history of lung disease or cancer?",
+      "patient": "Um, no, there’s no family history of lung disease or cancer that I know of. My family has been pretty healthy overall, so I guess that's a good thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you tell me more about your living situation and any pets you have?",
+      "patient": "Um, I live alone in an apartment, and I have a pet bird that I got about five years ago. I take care of it and clean the cage regularly, and it hasn’t seemed to cause any issues with my breathing. Other than that, my living situation hasn’t changed much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

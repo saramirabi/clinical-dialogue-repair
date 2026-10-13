@@ -1,0 +1,369 @@
+{
+  "filename": "RES0077",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what has been bothering you most lately?",
+      "patient": "Well, uh, I've had this cough that's just gotten worse over the last few days, and it's really bothering me. Plus, I've been feeling short of breath, especially when I try to do anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Tell me more about this cough. When did it start?",
+      "patient": "It started about three days ago, and it was dry at first, but now I'm coughing up a little bit of clear stuff, like a couple of teaspoons a day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how has the shortness of breath been?",
+      "patient": "The shortness of breath started about two days ago, and it gets worse when I cough or if I try to do something. It's hard to take a deep breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "No, not really. It doesn't seem to matter if I change positions or just rest, it's still difficult to catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any chest tightness with this?",
+      "patient": "Yeah, I have noticed some chest tightness. It started around the same time as the shortness of breath, and it feels worse when I'm coughing or trying to exert myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any fever or felt feverish?",
+      "patient": "Yes, I have felt feverish. I've also had some night sweats, and my body has been aching all over since last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any other symptoms along with this?",
+      "patient": "No, actually, I haven't had any fever at all; I've been feeling perfectly fine temperature-wise.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "You mentioned feeling feverish earlier. Could you clarify about your temperature?",
+      "patient": "Yeah, my temperature has been a bit off, you know, not quite normal but nothing too alarming.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 9,
+      "doctor": "Can you tell me what your temperature has been like?",
+      "patient": "It's been a bit up and down. I've felt feverish, especially at night, and had some night sweats, but I haven't actually taken my temperature.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any cough or wheezing with this?",
+      "patient": "I've had a cough, yes, but no wheezing that I've noticed. It's mostly just a lot of coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any sputum when you cough?",
+      "patient": "Yes, I have. It's only a small amount, like a couple of teaspoons a day, and it's mostly clear or white. No blood or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "No, I haven't had any actual chest pain, just that tightness I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "What makes the chest tightness worse?",
+      "patient": "It gets worse when I cough or if I try to do anything, like when I'm exerting myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any fatigue or feeling more tired than usual?",
+      "patient": "Yeah, I have been feeling more tired than usual. It's hard to get good sleep with everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any headaches or body aches?",
+      "patient": "Yeah, I've had a mild headache, like a pressure in my forehead, that Advil helps a bit with. And, uh, my whole body has been aching since last night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any changes in your sense of smell or taste?",
+      "patient": "Yes, actually, that's a really weird one. I've lost my sense of smell recently. It just started, and there's no stuffy nose or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your sense of taste?",
+      "patient": "No, my sense of taste seems to be fine. It's just my smell that's gone.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any diarrhea or stomach upset?",
+      "patient": "No, I haven't had any diarrhea or stomach upset.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any muscle aches or weakness?",
+      "patient": "Yes, my whole body has been aching since last night. I haven't noticed any specific muscle weakness though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any difficulty breathing when you lie down?",
+      "patient": "No, lying down doesn't seem to make a difference with my breathing. It's just hard to take a deep breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any problems with your sinuses lately?",
+      "patient": "No, my sinuses seem fine. My nose isn't runny or stuffy at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any other new symptoms recently?",
+      "patient": "Well, I've noticed I haven't had much of an appetite lately, and sleep has been pretty poor because of everything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "What is your work like?",
+      "patient": "I work on an assembly line at a car factory. It's pretty standard stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been exposed to any chemicals at work?",
+      "patient": "No, not really. It's just the usual factory work, nothing out of the ordinary with chemicals.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you been around anyone who has been sick lately?",
+      "patient": "I'm not entirely sure. Some of my coworkers have been ill.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Can you think of anyone specific who was ill?",
+      "patient": "Not really, no. It's just a general thing where a few people have been out sick. I don't know if I was around anyone specifically who was sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you live with anyone else?",
+      "patient": "Yes, I live with my girlfriend and our four-year-old son. They haven't shown any symptoms, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you smoke or use any recreational drugs?",
+      "patient": "No, I don't smoke or use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I do drink alcohol, but just moderately, like wine a couple of nights a week.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yes, I had ear tubes put in when I was a child. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Do you have any allergies that you know of?",
+      "patient": "Yes, I do have environmental allergies. They usually cause itchy eyes and a runny nose during certain times of the year.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any similar breathing problems before?",
+      "patient": "No, I haven't had any similar episodes like this before. This is all new to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "How has this been affecting your daily life?",
+      "patient": "It's really making things difficult. I'm so tired and short of breath, it's hard to do anything. And. not being able to smell anything is just… strange. It's affecting my sleep and my appetite too, so I'm just not feeling like myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has your breathing difficulty changed at all in the last day?",
+      "patient": "No, it seems to be about the same. It's still hard to take a deep breath, especially when I cough or try to do something.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has your cough changed at all in the last day?",
+      "patient": "No, it's pretty much the same. Still coughing up that little bit of clear stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "How has your chest tightness been in the last day?",
+      "patient": "It's been pretty consistent. Still feels worse when I cough or try to do anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any fever in the last day?",
+      "patient": "No, I haven't taken my temperature, but I still feel feverish, especially at night, and have been having those night sweats.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "What do you mean by feeling feverish?",
+      "patient": "It's like I have a low-grade fever. Especially at night, I get really warm and then I sweat. But I haven't actually checked my temperature to see what it is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    }
+  ]
+}

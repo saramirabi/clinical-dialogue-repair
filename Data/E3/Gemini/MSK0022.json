@@ -1,0 +1,449 @@
+{
+  "filename": "MSK0022",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Which joints in your hands and feet are most affected?",
+      "patient": "It's mainly the knuckles on my index, middle, and ring fingers, on both sides. And the joints closer to my palm. In my feet, it's the big toe joints, especially the right one, and my right ankle too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "You mentioned the pain is achy, does it ever feel sharp when you move?",
+      "patient": "Yes, it's mostly an achy pain, but sometimes it gets really sharp when I move them. It's definitely worst in the mornings, and the stiffness can last for over an hour.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has the stiffness in your hands and feet been affecting your daily activities?",
+      "patient": "I'm not really sure how much it affects things. Sometimes it seems to make things difficult, but other times it might not be too bad. I can't really say for certain.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "What do you mean by not too bad?",
+      "patient": "Well, in the mornings it's really difficult, like I struggle to type or make a fist at work, but as the day goes on and I move around more it does ease up a little, though it never completely goes away.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe the pain in your hands and feet for me?",
+      "patient": "It's mostly an achy pain, but sometimes it gets really sharp when I move them. It's definitely worst in the mornings, and the stiffness can last for over an hour.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any recent fevers or unexplained weight loss?",
+      "patient": "Well, I've noticed I'm not as hungry as I used to be, a little bit of appetite decrease, but no significant weight loss that I've noticed. And no fevers either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any numbness or tingling in your hands or feet?",
+      "patient": "Hmm, I'm not really sure. Sometimes things feel a bit different, but I can't really tell if it's numbness or just the stiffness. It's hard to say for certain.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "What do you mean by feeling a bit different?",
+      "patient": "Well, sometimes my fingers do feel a bit tingly, especially in the mornings when the stiffness is at its worst, but it's hard to tell if it's actual numbness or just the joints being so stiff and achy.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any pain or swelling in the joints at the very tips of your fingers?",
+      "patient": "No, I haven't noticed any pain or swelling in those joints at the very tips of my fingers. It's more in the knuckles and the joints closer to my palm.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any pain or swelling in the joints at your fingertips?",
+      "patient": "No, I haven't noticed any pain or swelling in those joints at the very tips of my fingers. It's more in the knuckles and the joints closer to my palm.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Hello, please tell me what's been bothering you the most lately.",
+      "patient": "Well, lately it's been this joint pain and stiffness, you know? It's mostly in my hands and feet, and it's been getting worse for a few months now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you describe the swelling, warmth, and redness in your hands?",
+      "patient": "It's mostly over some of my knuckles, you know, the joints that are bothering me the most. They just look a bit puffy and feel warm to the touch.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "When you say things feel 'a bit different,' what do you mean exactly?",
+      "patient": "No, I haven't really noticed any weakness. I can still do most things, it's just the pain and stiffness that make it difficult sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has the stiffness improved at all as the day progresses?",
+      "patient": "Yes, it does get a bit better as the day goes on, but it never really goes away completely. It's just less bothersome later in the day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "What makes the pain or stiffness better?",
+      "patient": "Honestly, not much seems to make it better. It's a bit less bothersome as the day goes on, but it never really goes away completely.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "When did you first notice this pain and stiffness?",
+      "patient": "It's been gradually getting worse for the past few months. I can't pinpoint an exact day, but it's been noticeable for a while now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How much does the pain usually bother you each day?",
+      "patient": "Well, it varies a bit day to day, but I'd say it's usually around a 6 out of 10. It really bothers me, especially in the mornings.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has the pain or stiffness changed in intensity over the past few months?",
+      "patient": "It's been gradually getting worse, so yes, it has become more intense over the past few months. It's definitely not better.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any swelling or redness in your feet?",
+      "patient": "Yes, I have noticed some swelling and redness, particularly around my right ankle and the big toe joint on that side.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Is there a family history of any autoimmune conditions?",
+      "patient": "My mom has hypothyroidism, and my cousin has type 1 diabetes. That's all I know about autoimmune issues in my family.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "What is your occupation?",
+      "patient": "I work as an administrator. It's been tough with the typing and other manual tasks, especially in the mornings.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any recent illnesses, like a cold or flu?",
+      "patient": "No, I haven't had any recent illnesses like a cold or flu. I feel generally well, aside from this joint pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your vision or hearing?",
+      "patient": "No, I haven't noticed any changes in my vision or hearing. Everything seems normal in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Is there a family history of joint problems?",
+      "patient": "My mom had thyroid problems, but no one in my family has had issues with their joints like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you tried any pain relief medication?",
+      "patient": "No, I haven't tried any pain relief medication yet. I was hoping to see what you thought first.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any heart or bowel issues?",
+      "patient": "No, I haven't had any problems with my heart or my bowels. Everything seems normal there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you smoke or drink alcohol?",
+      "patient": "I quit smoking about four years ago, I used to smoke a bit. And I rarely drink alcohol.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any swelling or warmth in those joints?",
+      "patient": "Yes, I have noticed some swelling, warmth, and redness over a few of my hand joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any problems with your breathing?",
+      "patient": "No, I haven't had any problems with my breathing. Everything feels normal there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has the pain or stiffness ever woken you from sleep?",
+      "patient": "No, it hasn't woken me from sleep. It's just really bad when I first wake up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How would you rate your pain on a scale of 0 to 10?",
+      "patient": "It varies a bit day to day, but I'd say it's usually around a 6 out of 10.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any joint problems in the past?",
+      "patient": "No, I haven't had any joint problems before this. This is all new to me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "How has the pain affected your ability to walk?",
+      "patient": "I can walk without a limp, so it's not that bad in terms of walking.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any skin rashes elsewhere on your body?",
+      "patient": "No, I haven't noticed any skin rashes anywhere else on my body.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you ever had any injuries to your joints?",
+      "patient": "No, I haven't had any injuries to my joints that I can recall.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you extend your fingers fully?",
+      "patient": "Yes, I can extend my fingers, and I can walk without a limp.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you live alone?",
+      "patient": "No, I live with my husband and our 4-year-old daughter.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any lumps or bumps on your joints?",
+      "patient": "No, I haven't noticed any lumps or bumps on my joints.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any hospitalizations or surgeries?",
+      "patient": "No, I haven't had any hospitalizations or surgeries.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known drug allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

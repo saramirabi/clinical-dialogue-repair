@@ -1,0 +1,189 @@
+{
+  "filename": "RES0037",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having this chronic cough for just over two months now, and it's really starting to worry me. I’ve got some yellow-green sputum, and lately, I’ve noticed it’s occasionally pink-tinged, which, feels a bit alarming. I also have some other symptoms like night sweats and weight loss, so I thought it was best to get checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe how often you cough throughout the day and night?",
+      "patient": "Oh, I cough several times per hour, just like when I tried to bake that chocolate cake last week and the oven acted up, and I ended up with smoke everywhere! It's persistent, day and night, really disruptive, kind of like how my neighbor plays loud music at all hours. I even had to ask him to turn it down while I was trying to nap, which is another story in itself!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 3,
+      "doctor": "How does your cough affect your daily activities or sleep?",
+      "patient": "Um, it's pretty disruptive, honestly. I find it hard to concentrate on things I enjoy, like reading or watching TV, because I'm always coughing. And at night, it's been tough to get a good night's sleep; I wake up coughing a lot, which leaves me feeling pretty tired during the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your cough better or worse?",
+      "patient": "Yeah, um, I’ve noticed that physical activity, like just walking around the house, makes it worse. It seems to trigger more coughing fits. But, uh, I haven’t really found anything that makes it better. It’s just kind of constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms, like fever, chest pain, or fatigue?",
+      "patient": "Yeah, I have had some intermittent fevers and night sweats, which, adds to my worries. I've also noticed I've been feeling more tired than usual, and I’ve lost a bit of weight without trying to. But, uh, no chest pain or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your appetite or any specific foods that trigger your cough?",
+      "patient": "Um, yeah, my appetite has definitely decreased a bit, which is worrying me. I don’t think there are any specific foods that trigger my cough, but I just don’t feel like eating as much as I used to. It's like I get less hungry.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you ever smoked, or been exposed to any harmful substances at work?",
+      "patient": "Yeah, I have a 30-year history of smoking about half a pack a day. I've been trying to cut back recently, though. I haven't really been exposed to any harmful substances at work, but I guess the smoking might have taken a toll on my lungs over the years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your breathing, like shortness of breath or wheezing?",
+      "patient": "Um, no, I haven't noticed any shortness of breath or wheezing. It’s mostly just this cough that keeps coming back, but my breathing feels okay otherwise. I guess that's a small relief, but with everything else going on, it still makes me a bit anxious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent travel or exposure to illnesses that might be relevant?",
+      "patient": "Yeah, I traveled to India about three to four months ago. I was in a crowded place and, um, I might have been around some ill relatives during that time. The cough kind of started around that trip, so It could be related.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your home environment that might be affecting your cough?",
+      "patient": "Um, I haven’t really noticed any big changes at home that could be affecting my cough. Everything’s pretty much the same. I keep the house clean, but sometimes the dust can get to me, especially if I’m doing some spring cleaning or something. But other than that, nothing really stands out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent illnesses or infections in your family?",
+      "patient": "It’s a bit unclear. I don’t think there’s anything recent that stands out in terms of illnesses or infections in the family, but I can’t say for sure and it’s hard to",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you specify if anyone has been ill recently in your family?",
+      "patient": "Um, I can't really think of anyone who's been seriously ill recently. I mean, there have been some minor colds here and there, but nothing major. It feels like it's just the usual stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any significant health issues in the family history, like lung diseases?",
+      "patient": "Um, not really. My family history does include my mom having a heart issue—a myocardial infarction at age 48—but there’s no known lung diseases or anything like that. So, It's mostly just the usual stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been experiencing any stress or changes in your life recently?",
+      "patient": "Um, yeah, I guess there’s been a bit of stress lately. I mean, with my health issues and worrying about this cough, it’s been on my mind a lot. Plus, things can get a little hectic with my three sons and their activities, so it feels like there's always something going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you been able to find any support during this stressful time?",
+      "patient": "Um, yeah, I’ve got my husband and my friends, and they've been really supportive. I talk to them about how I'm feeling, which helps a bit. But, it's still tough to shake off that worry about my health.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any dizziness or fainting spells recently?",
+      "patient": "Um, no, I haven't had any dizziness or fainting spells. It’s mostly just this persistent cough and the other symptoms, but I feel okay otherwise in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any allergies, like to penicillin or other medications?",
+      "patient": "Um, yeah, I have a penicillin allergy that I had as a kid. I just get a rash from it, so I make sure to avoid that. Other than that, I don't think I have any other allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Can you tell me about any other health conditions you have and the medications you take?",
+      "patient": "Um, I have a few health conditions, like hypertension, type 2 diabetes, and hypercholesterolemia. I take multiple medications for those, including rosuvastatin for my cholesterol. I’m managing them, but, sometimes it feels a bit overwhelming with everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever been hospitalized or had any surgeries in the past?",
+      "patient": "Um, no, I haven't had any hospitalizations or surgeries in the past. It's been pretty straightforward in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent tests or evaluations related to your cough?",
+      "patient": "Um, no, I haven't had any recent tests or evaluations for my cough yet. I did see a doctor about it a month ago, and they prescribed azithromycin, but it didn’t really help, so I’m here for further evaluation now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "filename": "RES0211",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today, and how can I help you?",
+      "patient": "Um, I’ve been feeling pretty unwell for the last few days. I have this dry cough and a scratchy throat, and I've been feeling hot all the time, even at night. It’s not awful, but it really bothers me, and I just want to know if I need any medication or what I should do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your cough on a scale from 1 to 10?",
+      "patient": "I recently started learning how to make sourdough bread, and it's been quite the adventure! I’d say the cough is about a 6, but I just can’t stop thinking about that loaf rising in the kitchen!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I appreciate your enthusiasm! Could you tell me again?",
+      "patient": "Oh, um, sorry about that! I’d say the cough feels like a 6 out of 10. It's pretty annoying. But I’m really hoping it goes away soon.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How long have you been experiencing the cough and other symptoms?",
+      "patient": "I've had the cough and other symptoms for about three to four days now. It's been a bit of a drag. I just want to feel better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have your symptoms changed or gotten worse since they started?",
+      "patient": "Um, no, I don't think they've really changed much. It's pretty much been the same—a dry cough, scratchy throat, and just feeling kind of off. I was hoping it might get better on its own, but it hasn’t yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that makes your cough or throat feel better or worse?",
+      "patient": "Um, I’m not really sure if anything helps specifically. Sometimes drinking warm tea helps a little with the scratchy throat, but the cough just seems to be there no matter what. It’s kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any other symptoms, like a cough, wheezing, or chest tightness?",
+      "patient": "Uh, no, I haven't had any wheezing or chest tightness. It's mostly just the dry cough and a scratchy throat, really. I feel a bit off, but nothing else like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your activities or daily life because of your symptoms?",
+      "patient": "Yeah, um, I’ve definitely noticed I’m not as active as I usually am. I’ve been kind of tired and just want to rest more, which is weird for me. I also haven't been as excited about hanging out with friends or doing stuff on the farm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any specific triggers for your symptoms, like dust or certain activities?",
+      "patient": "Um, not really, I haven't noticed any specific triggers. I mean, being on the farm with all the dust could, like, make my throat feel scratchy at times, but nothing that really stands out. It's just kind of there all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any cough, fever, or cold-like symptoms in your family recently?",
+      "patient": "Um, yeah, my brother had a cold a few weeks ago, but that's about it. I don't think anyone else in the family has been sick recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent exposure to allergens or irritants on the farm?",
+      "patient": "Oh, definitely! So, like, I was out in the barn the other day, checking on the goats and I saw a bunch of hay, which made me think about how we used to have chickens, and they were kind of messy, you know? But anyway, I don’t remember any specific allergens that triggered anything. It's just a little scratchy, and I find myself thinking a lot about what to cook for dinner now!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me if hay or dust made your symptoms worse?",
+      "patient": "Um, I’m not really sure if the hay or dust specifically made my symptoms worse. I mean, being around the dust on the farm can make my throat feel scratchy sometimes, but it hasn't really changed much. It’s just kind of there all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any fever or chills during this time?",
+      "patient": "Um, no, I haven't really had any fever or chills. I’ve just been feeling hot all the time, like continuously, but I haven't checked my temperature or anything. So, It's nothing serious, but...",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, not really, I haven't noticed any big changes in my appetite or weight. I still eat pretty much the same, but I've been a bit less hungry lately since I've been feeling unwell. It's just one of those things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your energy levels or how tired you feel?",
+      "patient": "Yeah, um, I've definitely felt more tired than usual. I usually have a lot of energy, but lately, I just want to rest and take it easy. It's kind of weird for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent illnesses or infections before this episode?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections before this. I was feeling fine until these symptoms started a few days ago. It's just been a bit of a surprise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any history of allergies or asthma that we should know about?",
+      "patient": "Um, yeah, I have a history of seasonal allergies, and I've had allergy shots and taken Claritin before, but I'm not taking it regularly right now. I don’t have asthma or anything like that, so it’s mostly just allergies that I deal with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever smoked or been exposed to smoke regularly?",
+      "patient": "Um, no, I don’t smoke, and I haven’t been exposed to smoke regularly either. I’ve only tried marijuana once years ago, but that's it. So, smoking isn't really a part of my life at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent changes in your living environment or any new pets?",
+      "patient": "Um, no, I haven't had any recent changes in my living environment. We still live on the same farm, and I don't have any new pets. Everything's pretty much the same around here.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sleep patterns lately?",
+      "patient": "Um, yeah, I have noticed some changes. I’ve been feeling really hot at night and just not sleeping as well as I usually do. It's been a bit restless.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your mood or feelings during this time?",
+      "patient": "Um, yeah, I’ve definitely felt a bit more down lately. I think just feeling unwell and tired all the time is kind of getting to me. I usually love being active and hanging out with friends, but now I'm just not feeling it, and it's a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your concentration or focus lately?",
+      "patient": "Um, yeah, I have noticed some changes in my concentration. I find it a bit harder to focus on things, like schoolwork or even just enjoying my hobbies. It’s kind of annoying because I usually love being engaged in what I do, but lately, I just feel a bit foggy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your skin or any rashes during this time?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes. It's mostly just the cough and feeling unwell, so nothing like that going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent stress or changes in your routine that might be affecting you?",
+      "patient": "Um, there’s been a bit more stress with school lately. Just trying to keep up with everything can be a lot sometimes. But I think it’s mostly just the way I’ve been feeling that’s got me a bit down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you found anything that helps you cope with the stress you're feeling?",
+      "patient": "Um, I’ve tried to take some time for myself, like, maybe watching some shows I enjoy or reading a good book. It helps a little to just escape for a bit, but I haven’t really found a solid way to cope with everything. I’m just kind of hoping I’ll feel better soon.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing or any shortness of breath?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing or any shortness of breath. It's mostly just the cough and scratchy throat, but my breathing feels fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent vaccinations or illnesses that could be related?",
+      "patient": "Um, I haven't had any recent vaccinations or illnesses that could be related to how I'm feeling right now. I was fine before these symptoms started a few days ago. So, nothing like that has come up for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you experienced any changes in your sense of smell or taste recently?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of smell or taste. Everything seems normal in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your skin, such as dryness or irritation?",
+      "patient": "Um, no, I haven't noticed any changes in my skin, like dryness or irritation. It's mostly just the cough and feeling unwell, so nothing like that going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your social life or relationships recently?",
+      "patient": "Um, yeah, I have noticed some changes in my social life. I haven't been as excited to hang out with friends, and I've been keeping to myself more because I've been feeling unwell. It's a bit frustrating since I usually love spending time with them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you experienced any recent changes in your sleep quality or patterns?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my sleep quality. I've been feeling really hot at night and just not sleeping as well as I usually do. It's been kind of restless.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks or activities?",
+      "patient": "Um, yeah, I have noticed some changes in my ability to do daily tasks. I’ve been feeling more tired and just not as motivated to do things, which is kind of unusual for me. It’s been a bit of a struggle to keep up with everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to concentrate on schoolwork or hobbies?",
+      "patient": "Um, yeah, I have noticed some changes in my concentration. I find it a bit harder to focus on things, like schoolwork or even just enjoying my hobbies. It’s kind of annoying because I usually love being engaged in what I do, but lately, I just feel a bit foggy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you're active or exercising?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing when I'm active or exercising. It’s mostly just the cough and scratchy throat, but my breathing feels fine even when I’m moving around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your skin, like dryness or irritation, since your symptoms started?",
+      "patient": "Um, no, I haven't noticed any changes in my skin, like dryness or irritation. It's really just the cough and scratchy throat, so nothing like that going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "How has living on a farm influenced your health or symptoms lately?",
+      "patient": "Um, I think living on a farm might have some influence on how I’m feeling. Being around all the dust and hay can sometimes make my throat feel scratchy, especially when I'm helping out with the animals. But It’s just part of life here, and I love the farm, even if it can be a bit much sometimes with my allergies acting up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "How is your younger brother feeling with all this going on?",
+      "patient": "Um, my brother had a cold a few weeks ago, but I think he's feeling better now. He’s been running around and seems to be back to his usual self. I’m just hoping I’ll get back to normal soon too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "How have your seasonal allergies been affecting you lately? Are you taking any medication for them?",
+      "patient": "Um, my seasonal allergies have been a bit of an issue lately, especially with all the dust on the farm. I have allergy shots and Claritin, but I'm not taking them regularly right now. I should probably get back on track with that since it might help with the cough and scratchy throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "How is your younger brother managing his allergies?",
+      "patient": "Um, I don't really know how my brother is managing his allergies. I haven't asked him about it lately, but he didn’t seem to have any issues when he had his cold a few weeks ago. He usually doesn’t have it as bad as I do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Are you currently taking any medications, like the oral contraceptive pills regularly?",
+      "patient": "Um, yeah, I take my oral contraceptive pills regularly. I haven't missed any doses or anything like that, so I'm pretty good with that part.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

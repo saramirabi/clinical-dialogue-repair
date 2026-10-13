@@ -1,0 +1,369 @@
+{
+  "filename": "RES0086",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having some trouble with shortness of breath and tightness in my throat when I exercise, like running or at the gym. It's been happening for the last couple of months, and it's kind of worrying me. I haven't had issues like this in a long time, so I figured it was time to get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when these symptoms started during exercise?",
+      "patient": "It’s a bit hard to describe clearly. It seems to happen inconsistently during activity, and I can’t really identify a specific or consistent point when it starts during exercise.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe the exact moment your symptoms first started during exercise?",
+      "patient": "Um, I think it was when I was running on the treadmill a couple of months ago. I just started to feel really out of breath and my throat felt tight. It was kind of sudden, and I didn't expect it at all since I've been fine for years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How often do these symptoms occur when you exercise?",
+      "patient": "Uh, they happen pretty much every time I exercise now. Like, if I go for a run or do anything intense at the gym, I can almost always expect to feel that shortness of breath and tightness in my throat. It’s really frustrating because I used to be able to do those things without any issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How do the symptoms change with different types of exercise?",
+      "patient": "Well, um, it seems like the symptoms get worse with more intense activities, like running or high-intensity workouts. If I’m doing something lighter, like walking, I usually don’t have any problems at all. It’s really only during those more strenuous exercises that I start to feel that tightness and shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How would you rate the severity of your shortness of breath during these episodes?",
+      "patient": "I'd say it's about a 7 out of 10 when it happens. It's pretty uncomfortable and makes it hard to keep going with my workout. But once I rest for, like, 10-15 minutes, it usually gets better, which is a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Do you notice anything that makes your symptoms better or worse during exercise?",
+      "patient": "Um, I’ve noticed that if I take it really easy or do some warm-ups before exercising, it can help a bit, but not always. Honestly, it seems like just pushing myself harder is what triggers it the most. So, yeah, the intensity really makes a difference.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any other symptoms like cough or wheezing when you’re not exercising?",
+      "patient": "Uh, no, not really. I only seem to have the cough and wheezing when I'm exercising. When I'm just resting or doing normal things, I feel fine and don’t notice any of those symptoms at all. It's really just tied to the exercise for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any changes in your daily activities due to these symptoms?",
+      "patient": "Yeah, definitely. I've had to cut back on my workouts and, um, I find myself avoiding more intense activities, which is really frustrating because I used to enjoy running and hitting the gym. It’s like I’m stuck doing lighter stuff, and I miss being able to push myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How has this affected your mood or feelings about exercising?",
+      "patient": "It’s definitely gotten me a bit down. I used to really enjoy exercising and now I feel kind of anxious about it because I’m worried I'll have trouble again. It just frustrates me because I want to get back to where I was, but these symptoms make me hesitant to push myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any coughing or wheezing at night or when resting?",
+      "patient": "I don’t experience any coughing or wheezing at night or when resting and my breathing is completely normal, but at the same time I have frequent severe coughing and wheezing episodes during rest and sleep that clearly disrupt my breathing.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you clarify when you cough and wheeze while relaxing? Is it at night or during the day?",
+      "patient": "Um, I don’t really cough or wheeze at night or when I’m just relaxing during the day. It’s really only when I’m exercising that it happens. When I’m just chilling or trying to sleep, I'm totally fine, so it’s kind of strange!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any specific triggers in your environment that might affect your symptoms?",
+      "patient": "Um, I haven't really noticed any specific triggers in my environment. It seems like it's mostly just the exercise itself that sets off the symptoms. I mean, I do have seasonal allergies, but they don't seem to flare up with these exercise-related issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you ever experienced shortness of breath or tightness outside of exercise?",
+      "patient": "No, I haven't experienced shortness of breath or tightness outside of exercise. It's really just during those times when I'm working out, so it's a bit puzzling to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever noticed any changes in your breathing during cold weather or with allergens?",
+      "patient": "Um, I haven't really noticed any changes in my breathing with cold weather or allergens. It seems like the symptoms are just tied to exercise for me, not really affected by the temperature or my allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever had any respiratory issues or asthma symptoms in the past few years?",
+      "patient": "No, I haven't had any respiratory issues or asthma symptoms in the past few years. I was diagnosed with asthma when I was younger, but it was really well controlled and I was asymptomatic for a long time, so this recent stuff is kind of surprising to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any occupational exposures that might affect your breathing?",
+      "patient": "Um, I don't think so. I work from home as a programmer, so I’m mostly just sitting at my desk all day. I haven’t been exposed to anything that seems like it would affect my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your sleep or energy levels recently?",
+      "patient": "Um, no, I haven't noticed any changes in my sleep or energy levels. I sleep fine and feel pretty much the same in terms of energy during the day. It's really just the exercise that's been bothering me lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent illnesses or infections that might have affected your breathing?",
+      "patient": "No, I haven't had any recent illnesses or infections that I can think of. I've been pretty healthy otherwise, so this breathing issue during exercise is just confusing for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you ever used any asthma medications or inhalers in the past?",
+      "patient": "Yeah, I was diagnosed with asthma when I was 13, and I used to use inhalers back then. But I haven't needed any for the last five years because my asthma was really well controlled. So I haven't used any asthma medications recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any family members with respiratory issues or asthma?",
+      "patient": "Yeah, actually, there is a significant family history of asthma and eczema in my family. My parents or siblings have dealt with respiratory issues, so it’s not totally surprising that I have a history of asthma too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your asthma symptoms during different seasons?",
+      "patient": "Um, not really. I mean, I have seasonal allergies, but my asthma symptoms were well controlled for a long time, so I didn't notice any big changes with the seasons. It’s mostly just this recent exercise-related stuff that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any patterns in your symptoms related to specific types of weather or air quality?",
+      "patient": "Um, not really. I haven't noticed any patterns with the weather or air quality that seem to affect my symptoms. It really feels like it’s just tied to exercise for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent changes in your living environment or activities?",
+      "patient": "Um, no, I haven't had any recent changes in my living environment or activities. I still live in the same apartment and work from home, so everything’s pretty much the same as it has been. It’s really just this exercise stuff that’s been different lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or weight recently. I've been eating the same as I usually do, so that's not really a concern for me right now. It's really just the exercise issues that have been on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your stress levels or emotional well-being recently?",
+      "patient": "Um, I haven't noticed any big changes in my stress levels or emotional well-being. I mean, things have been pretty normal for me, but I do feel a bit anxious about exercising now because of these breathing issues. It's just frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your asthma management or treatment preferences recently?",
+      "patient": "Um, I haven't really had any changes in my asthma management or treatment preferences. I wasn't using any medications for a long time because my asthma was well controlled, but now with these recent symptoms, I'm open to trying some new treatments to see if it helps. It's just, a bit overwhelming to think about managing it again after so long.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How do you feel about the idea of using asthma medications again?",
+      "patient": "Well, I'm a bit anxious about it. I haven't needed any medications for so long, so it feels strange to think about using them again. But if it helps me get back to exercising without those symptoms, I’m open to giving it a try. It’s just a bit overwhelming to think about jumping back into it after all this time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your physical activity or exercise routine recently?",
+      "patient": "Yeah, definitely. I've had to cut back on my exercise routine a lot because of the breathing issues. I used to run regularly and go to the gym, but now I mostly stick to lighter activities like walking, which is really frustrating for me. I miss pushing myself during workouts like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing after exercising or during recovery?",
+      "patient": "Um, I haven't really noticed any changes in my breathing after exercising or during recovery. Once I rest for about 10-15 minutes, my symptoms usually improve and I feel fine again. It's just during the actual exercise that I have those issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when exposed to smoke or strong odors?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing when I'm exposed to smoke or strong odors. It seems like my symptoms are really just tied to exercise, not those kinds of things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing after exercising in different environments?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing after exercising in different environments. It feels like my symptoms are mainly just related to the exercise itself, regardless of where I'm working out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing with different types of physical activities, like swimming or cycling?",
+      "patient": "Um, I haven't really tried swimming or cycling recently, so I can't say for sure. It's mostly just been running and high-intensity workouts that trigger my symptoms. If I were to try those other activities, I might see if there's a difference, but right now, I just feel like the issue is really linked to how intense my exercise is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing with specific warm-up exercises before workouts?",
+      "patient": "Um, I haven't really noticed any big changes in my breathing with specific warm-up exercises before workouts. Sometimes I feel like it helps a little, but it’s hard to say for sure. It seems like the issue mostly kicks in once I start doing more intense stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing with different types of warm-up activities?",
+      "patient": "Um, I haven't really noticed any big changes in my breathing with different types of warm-up activities. Sometimes I feel like it helps a little, but it’s hard to say for sure. It seems like the issue mostly kicks in once I start doing more intense stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any skin conditions, like eczema, that you've been managing?",
+      "patient": "Yeah, I’ve had eczema for a long time, actually. I manage it with a topical steroid cream, and it’s been under control for the most part. It can be a bit annoying sometimes, but I’ve been able to keep it in check.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any pulmonary function tests recently to check your breathing?",
+      "patient": "Um, no, I haven't had any pulmonary function tests recently. I haven't needed any for a long time since my asthma was well controlled, but It's something we can look into now with these new symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any changes in your breathing since your last test?",
+      "patient": "Um, I haven't had a test in a while, but I can definitely say that my breathing has changed since then. You know, I used to be fine, but now I have these issues with shortness of breath and tightness when I exercise, which is really frustrating. So, yeah, things are definitely different from before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any recent pulmonary function tests or other breathing assessments?",
+      "patient": "Um, no, I haven't had any pulmonary function tests recently. I haven't needed any for a long time since my asthma was well controlled, but It's something we can look into now with these new symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Do you have any known allergies to medications?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

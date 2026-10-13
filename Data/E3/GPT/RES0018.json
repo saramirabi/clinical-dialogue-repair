@@ -1,0 +1,449 @@
+{
+  "filename": "RES0018",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I was just telling my friend how excited my kids are for their soccer tournament next weekend. They've been practicing every evening.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 2,
+      "doctor": "What brings you in today?",
+      "patient": "Oh, I first noticed the cough starting a few days ago, but actually, it could have been a week ago or even more, I guess. I remember feeling a tickle in my throat right before it started, like when you're getting over a cold or something, but it's hard to pinpoint exactly when that change happened since I was also really busy with work and family stuff all at once.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the severity of your cough on a scale from 1 to 10?",
+      "patient": "Um, I’d say it’s probably around a 7. It’s pretty persistent and definitely interrupts my day-to-day activities, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has the cough changed in any way since it first started, like becoming worse or different?",
+      "patient": "Yeah, it has definitely gotten worse since it first started. It went from just a little tickle and a few coughs here and there to this nearly constant thing, which is pretty exhausting. I don't think it's changed in type, but the frequency and intensity are just way up now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What have you noticed that makes the cough better or worse?",
+      "patient": "Uh, I’ve noticed that it gets worse when I’m lying down, especially at night. Sitting up seems to help a bit, but honestly, there's not much that really makes it better overall. It just feels like it’s there all the time, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms along with the cough, like fever or fatigue?",
+      "patient": "Yeah, I've been feeling pretty fatigued, and I’ve had some headaches and chills at night, but I haven’t had a fever or anything like that. It's really weird, and I guess it’s nothing serious, but it just adds to feeling unwell overall, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any shortness of breath along with the cough?",
+      "patient": "Yeah, actually, I did have a bit of shortness of breath while lying down the other night, which was kind of scary. It went away once I sat up, though, and I haven’t had any problems since then, so I’m hoping it’s nothing too serious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your sense of taste recently?",
+      "patient": "Yeah, actually, I have noticed a recent decrease in my taste sensation. It's, um, kind of strange because food doesn’t taste as good as it used to, and I’m not really sure why that is. It’s just one more thing on top of everything else, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any cough or cold symptoms in your family recently?",
+      "patient": "No, my family hasn’t had any cough or cold symptoms that I know of. They all seem to be doing fine, which is a relief, but it makes me wonder why I’m the only one feeling this way.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent exposure to anyone with a cough or cold?",
+      "patient": "Um, yeah, I heard that a coworker had a cough and was absent from work recently, but other than that, I haven't had any direct exposure to anyone else with a cough or cold that I know of. It's just a bit odd that I'm the only one in my family feeling this way.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Uh, I haven’t really noticed any big changes in my appetite or weight. I guess I’m eating about the same, but with feeling fatigued and, you know, not tasting food as well, it’s hard to say for sure. I’m just trying to keep up with things, but it’s a bit of a struggle.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you experienced any coughing fits or difficulty catching your breath during the day?",
+      "patient": "Um, I haven’t really had any coughing fits during the day, but there are definitely times when I feel like I’m struggling to catch my breath a bit, especially when the cough flares up. It’s not as intense as what happened at night, but it can be pretty uncomfortable, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any specific activities or situations that seem to trigger your cough or shortness of breath?",
+      "patient": "Um, not really specific activities, but I’ve noticed that it gets worse when I'm lying down or trying to relax. It can also flare up a bit when I’m talking a lot or if I’m around dust. Otherwise, it seems to just come and go without a clear trigger, which is frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent changes in your environment, like new construction or renovations at home?",
+      "patient": "Um, no, there haven’t been any recent changes like construction or renovations at home. Everything’s pretty much the same, so I’m not sure why I’m feeling this way, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any allergies or asthma symptoms in the past?",
+      "patient": "Uh, no, I haven’t really had any allergies or asthma symptoms in the past. I’ve always been pretty healthy, so this is all kind of new for me. It’s just a bit worrying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any history of smoking or exposure to secondhand smoke?",
+      "patient": "No, I don’t have any history of smoking, and I haven’t been exposed to secondhand smoke either. I’ve always tried to stay away from that kind of stuff, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How has this cough affected your daily activities or work?",
+      "patient": "Um, it's really been tough. The cough is so distracting that it's hard to focus on my work, and I've had to miss some days because I just felt too unwell to go in. Even simple things at home, like playing with my kids or getting chores done, feel exhausting, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent travel or changes in your routine?",
+      "patient": "Um, no, I haven’t had any recent travel or changes in my routine. Everything's been pretty normal on that front, just the usual work and family stuff, you know? It’s just weird that I’m feeling this way despite that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any pets or exposure to animals recently?",
+      "patient": "Um, no, I haven't had any pets or been around animals recently. We don't have any pets at home, so there's been no exposure to them. It's just been the usual family stuff, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any swelling or pain in your legs or feet?",
+      "patient": "Uh, no, I haven’t noticed any swelling or pain in my legs or feet. Everything seems normal down there, so I guess that’s a good sign, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent changes in your sleep patterns or quality?",
+      "patient": "Um, yeah, my sleep has been a bit off lately. I've been waking up more often because of the cough, and I’m definitely not sleeping as well as I used to. It’s been tough, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any heartburn or acid reflux symptoms recently?",
+      "patient": "Um, no, I haven’t really experienced any heartburn or acid reflux symptoms lately. I haven’t had that kind of feeling at all, so I guess that’s one thing I don’t have to worry about, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent vaccinations, like the flu or COVID-19 vaccine?",
+      "patient": "Um, I don’t remember having any recent vaccinations for the flu or COVID-19. I think the last ones I got were quite a while ago, but, you know, I’m not totally sure. It’s just been a busy time with everything else going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent stress or changes in your emotional well-being?",
+      "patient": "Um, I guess I’ve had a bit of stress with work and trying to keep up with everything at home, but nothing too major. It’s just been a lot to juggle, you know? I’m a bit worried that it might be affecting my health, though, especially with how I’ve been feeling lately.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your skin, like rashes or unusual spots?",
+      "patient": "Uh, no, I haven’t noticed any changes in my skin, like rashes or unusual spots. Everything there seems normal, so I guess that’s a relief, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your work environment or exposure to chemicals?",
+      "patient": "Um, no, I haven't had any recent changes in my work environment or exposure to chemicals that I know of. Everything at work feels pretty normal, so I’m not sure if that’s related to how I’m feeling, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, I haven’t really noticed any big changes in my hydration or fluid intake. I’m trying to drink enough water, but with feeling unwell and fatigued, it’s sometimes hard to keep up with it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your energy levels throughout the day?",
+      "patient": "Um, yeah, my energy levels have definitely been lower than usual. I feel pretty drained and fatigued most of the time, which makes it hard to get through the day. It's kind of frustrating because I’m used to being more active and engaged, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your exposure to dust or allergens at home?",
+      "patient": "Um, no, I haven’t had any recent changes in my exposure to dust or allergens at home. Everything feels pretty much the same, and I usually try to keep things clean, so I’m not sure if that’s the cause of how I’m feeling. It’s just really confusing, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your bowel habits recently?",
+      "patient": "Um, no, I haven’t noticed any changes in my bowel habits recently. Everything seems normal there, so that’s one thing I don’t have to worry about, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your smoking or alcohol consumption habits?",
+      "patient": "Um, no, I haven’t had any changes in my smoking or alcohol consumption habits. I don’t smoke at all, and I only drink alcohol rarely, so that’s pretty much the same, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent changes in your temperature regulation, like feeling unusually hot or cold?",
+      "patient": "Um, I haven't really noticed any big changes in my temperature regulation. I do get chills at night sometimes, but I wouldn't say I feel unusually hot or cold otherwise. It's just been, you know, a bit weird with everything else going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to perform physical activities or exercise?",
+      "patient": "Um, yeah, I've definitely noticed a change. I feel more fatigued and just not up to exercising like I used to. Even simple activities feel like a struggle, which is really frustrating because I like being active, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your mental clarity or ability to concentrate recently?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my mental clarity. It’s been harder to concentrate on things, especially with the cough being so distracting and the fatigue piling up. I feel like my mind is just a bit foggy, which is frustrating since I usually stay sharp with work and everything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your social interactions or support system?",
+      "patient": "Um, not really, I guess. My social interactions have been pretty much the same, though I haven’t been going out or socializing as much because I've been feeling unwell. It’s just been tough to keep up with everything, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any past medical or surgical history I should know about?",
+      "patient": "Um, no, I don’t have any past medical or surgical history to mention. I’ve always been pretty healthy, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any known allergies to medications or drugs?",
+      "patient": "Um, no, I don’t have any known allergies to medications or drugs. I’ve never had any issues with them, so that’s good to know, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever had any allergic reactions to medications in the past?",
+      "patient": "Um, no, I’ve never had any allergic reactions to medications in the past. I’ve always been fine with them, so that’s good, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever experienced any side effects from medications you've taken?",
+      "patient": "Um, no, I’ve never experienced any side effects from medications I’ve taken. I’ve always tolerated them well, so that’s a relief, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any allergic reactions to food or environmental factors?",
+      "patient": "Um, no, I've never had any allergic reactions to food or environmental factors. I've always been fine with that stuff, so that's one less thing to worry about, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

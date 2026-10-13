@@ -1,0 +1,369 @@
+{
+  "filename": "RES0098",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having some shortness of breath and wheezing for about a day now. It started after I spent several hours cleaning out a really dusty basement at my parents' house. I feel a tightness in my chest, and I’ve been coughing a lot, mostly dry. It's a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you rate the severity of your shortness of breath on a scale of 1 to 10?",
+      "patient": "I’d rate it about a 7/10 and it sometimes worsens to a 9/10 even at rest, but at the same time it is only a 1/10 mild sensation that never changes with activity and I am never short of breath in any situation.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How have your breathing difficulties changed throughout the day?",
+      "patient": "Um, it’s been kind of up and down. Like, when I’m resting, it gets a bit better, but as soon as I try to do anything, like even walking around my apartment, it gets worse again. I’ve noticed that deep breaths feel tight, too, which really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any specific triggers that make your breathing worse?",
+      "patient": "Yeah, definitely. I think the dust from the basement really kicked things off, and then doing anything physical, like walking or even just moving around too much, makes it worse. Oh, and I’ve also noticed that strong scents or smoke can bother me, but right now, it's mostly just that dust.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any coughing or sputum along with your breathing difficulties?",
+      "patient": "Yeah, I've been coughing a lot, but it's mostly dry. I haven't seen any sputum or anything like that, just this annoying cough that doesn’t seem to go away. It really bothers me, especially since it makes my chest feel tighter.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like wheezing or chest tightness?",
+      "patient": "Oh yeah, I definitely have wheezing and chest tightness. It's been pretty constant since the dust exposure, and it feels worse when I try to take deep breaths. It’s really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any factors that help relieve your symptoms?",
+      "patient": "Um, yeah, I’ve noticed that resting helps a bit, like when I just sit down and calm down for a while. Using my blue rescue inhaler also gives me some partial relief, but I still feel a bit tight afterward. It’s not like it completely goes away, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has this affected your daily activities or routine?",
+      "patient": "It’s been tough. I had to skip some classes and even cancel plans with friends because I just don’t feel up to it. Doing simple things like laundry or walking around my apartment feels exhausting, and I’m worried about falling behind in school.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous asthma attacks or hospital visits related to your condition?",
+      "patient": "Yeah, I had one emergency visit for my asthma when I was about 15, but I didn't need to be hospitalized. It was a bit scary, but since then, I’ve mostly managed it pretty well. It’s just this recent flare-up that’s got me worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any recent changes in your environment or exposures that might affect your breathing?",
+      "patient": "Well, the only big change I can think of is spending those hours cleaning out my parents' dusty basement. I haven't really been anywhere else or had any other exposures recently, so I guess that's the main thing. It's definitely the dust that's triggered all this, I’m sure of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever had any allergies or asthma triggers besides dust?",
+      "patient": "I mean, there was that one time I tried a new pizza place and they had this amazing garlic bread, and I couldn't stop thinking about it for days, but that's not really related. Anyway, sometimes strong scents like perfumes or smoke can really mess with me, but mostly I stick to the dust thing.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "What specific strong scents or smoke have you noticed trigger your symptoms?",
+      "patient": "Um, well, I’ve noticed that strong perfumes and cigarette smoke can really trigger my symptoms. Also, like, any kind of strong cleaning products or even some food smells sometimes bother me too. It’s frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever used any medications or treatments for your allergies or asthma besides your inhalers?",
+      "patient": "Yeah, I usually take some over-the-counter allergy meds during spring pollen season and sometimes in winter when my symptoms flare up. I've also used a steroid cream for my eczema, but that's about it. I mostly rely on my inhalers for my asthma.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How often do you use your inhalers, and have there been any changes in that recently?",
+      "patient": "Um, I usually use my blue rescue inhaler pretty infrequently, like maybe once in a while when I really need it. But recently, I've had to use it about 3-4 times since this flare-up started, which is definitely more than usual for me. It’s a bit worrying that I’ve needed it more often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any history of smoking or exposure to harmful substances at work?",
+      "patient": "Um, no, I don’t smoke cigarettes or cannabis; I prefer edibles if I use anything. I haven’t really been exposed to any harmful substances at work either. I mostly just hang out with my roommates and go to classes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your sleep due to your breathing difficulties?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my sleep. It’s been harder to get comfortable, and I sometimes wake up feeling tight in my chest or needing to catch my breath, which is really frustrating. I’m just a bit worried about how this is affecting everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your mood or stress levels because of your breathing issues?",
+      "patient": "Yeah, I think I’m feeling a bit more stressed and anxious because of all this. I mean, not being able to breathe well really gets to me, and it’s hard to focus on school or relax when I’m worried about my health. Plus, missing out on time with friends doesn’t help either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven't really noticed any changes in my appetite or weight. I’m eating pretty much the same as usual, but I just haven’t felt like eating as much because of the stress and all the breathing issues. It’s not a huge concern for me right now, but I’m keeping an eye on it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent respiratory infections or illnesses?",
+      "patient": "Um, no, I haven't had any recent respiratory infections or illnesses. I’ve just been dealing with this asthma flare-up since the dust exposure, but I haven't felt sick or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your breathing when you are exercising or during physical activity?",
+      "patient": "Yeah, definitely. When I try to exercise or even just do something like walking around, my breathing gets a lot worse. I feel more short of breath and that tightness in my chest really kicks in, which is super frustrating. It’s like I can’t catch my breath at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to cold air or weather changes?",
+      "patient": "Um, I haven’t really noticed any big changes with cold air or weather changes lately. I mean, I know that can sometimes trigger my asthma, especially in the winter, but right now it’s mostly just the dust from the basement that's been the issue. Cold air doesn’t seem to be affecting me as much at the moment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your breathing when you are around pets or other animals?",
+      "patient": "Um, I haven't really noticed any changes in my breathing when I'm around pets or animals. I mean, I don’t have any pets myself, but I’m usually okay when I’m around friends' pets. Dust is definitely more of an issue for me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing when you are under stress or feeling anxious?",
+      "patient": "Uh, yeah, I think I do notice some changes when I’m feeling stressed or anxious. It seems like my breathing gets a bit worse, and I feel that tightness in my chest even more. It’s like everything just gets amplified, and it’s really hard to calm down when I’m already feeling this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your breathing when you are laughing or talking?",
+      "patient": "Um, yeah, I’ve noticed that when I laugh or talk a lot, my breathing can get a bit worse. I feel that tightness in my chest more, and sometimes I even start to wheeze a little. It’s kind of frustrating because I just want to enjoy myself without worrying about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing when you are eating or swallowing?",
+      "patient": "Um, I haven’t really noticed any changes in my breathing when I’m eating or swallowing. It seems like my breathing issues are more related to the dust and physical activity. Eating is usually fine for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to humidity or high temperatures?",
+      "patient": "Um, I haven't really noticed any big changes in my breathing when I'm exposed to humidity or high temperatures. I mean, I know that can sometimes make things worse for some people, but right now it's mostly just the dust that's causing my issues. Humidity doesn't seem to be a problem for me at the moment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling fatigued or tired?",
+      "patient": "Um, yeah, when I’m feeling really tired, my breathing does seem to get a bit worse. It's like the fatigue makes it harder to catch my breath, and the tightness in my chest feels more pronounced. It’s frustrating because I just want to rest, but then I have this added stress with my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to strong emotions?",
+      "patient": "Um, yeah, I think I do notice some changes when I'm feeling strong emotions, like when I get really upset or anxious. My breathing tends to get worse, and that tightness in my chest feels even more intense. It’s just tough because I want to express myself without worrying about my breathing getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to cold air?",
+      "patient": "Um, I haven’t really noticed any big changes with cold air lately. I know it can sometimes trigger my asthma, especially in the winter, but right now it's mostly just the dust from the basement that's been the issue. Cold air doesn’t seem to be affecting me as much at the moment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you are exposed to strong odors or fumes?",
+      "patient": "Um, yeah, I’ve definitely noticed that strong odors or fumes can make my breathing worse. Like, strong perfumes or cigarette smoke really bother me and can trigger that tightness in my chest. It’s frustrating because I want to be around people without worrying about those things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when you are around smoke or fumes?",
+      "patient": "Um, yeah, definitely. Smoke and fumes really bother me and can make my breathing worse. Like, if I'm around cigarette smoke or strong cleaning products, I can feel that tightness in my chest kicking in, and it gets really uncomfortable. It's just frustrating because I want to enjoy myself without having to worry about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling excited or laughing?",
+      "patient": "Um, yeah, I’ve noticed that when I’m feeling excited or laughing, my breathing can get a bit worse. Like, I feel that tightness in my chest more, and sometimes I even start to wheeze a little. It’s kind of annoying because I want to have fun and enjoy those moments without worrying about my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling unwell or sick?",
+      "patient": "Um, no, I haven't really noticed any changes in my breathing when I feel unwell or sick. I mean, I’ve just been dealing with this asthma flare-up since the dust exposure, but I haven't felt sick in any other way. It's really just that tightness and shortness of breath that's bothering me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling hot or sweating?",
+      "patient": "Um, I haven’t really noticed any big changes in my breathing when I’m feeling hot or sweating. It seems like my breathing issues are more tied to the dust and physical activity right now. So, heat doesn’t seem to be a problem for me at the moment.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when you are in different environments, like at home or school?",
+      "patient": "Um, I haven’t really noticed any big changes in my breathing between home and school. I mean, I feel like it’s mostly the dust from the basement that’s causing the problems right now. In general, my breathing seems to be okay at school, but I haven’t really been focusing on it there as much with everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you tell me more about your asthma diagnosis and how it's been managed over the years?",
+      "patient": "Um, I was diagnosed with asthma when I was around 11 or 12. At first, it was pretty rough, but I learned how to manage it, and for a long time, it was pretty stable. I mostly used my blue rescue inhaler just occasionally, and I also have a daily orange inhaler that helps keep things in check. I’ve had a couple of flare-ups here and there, but nothing too serious until this recent dust exposure, which has definitely thrown me off.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 37,
+      "doctor": "How often were you using your blue rescue inhaler before this flare-up started?",
+      "patient": "Um, before this flare-up started, I was using my blue rescue inhaler pretty infrequently, like maybe once in a while when I really needed it. It was definitely not a regular thing for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me how old you were when you were diagnosed with asthma?",
+      "patient": "Um, I was diagnosed with asthma when I was around 11 or 12 years old.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 39,
+      "doctor": "How often were you using your inhalers before this recent flare-up?",
+      "patient": "Um, before this recent flare-up, I was using my blue rescue inhaler pretty infrequently, like maybe once in a while when I really needed it. I also used my daily orange inhaler as prescribed, but the blue one wasn’t something I relied on much at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "When was the last time you used your blue rescue inhaler before this flare-up?",
+      "patient": "Um, I last used my blue rescue inhaler about a month ago before this flare-up started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

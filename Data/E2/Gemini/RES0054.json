@@ -1,0 +1,396 @@
+{
+  "filename": "RES0054",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 43,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me what's been bothering you most.",
+      "patient": "Well, doc, it's mainly this shortness of breath I'm getting. It's gotten worse lately, especially when I do anything that takes a bit of effort, and I've also been coughing up this yellow to brown stuff. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long have you been experiencing this shortness of breath?",
+      "patient": "This shortness of breath thing, it's been going on for a good while now, I'd say a few months, maybe more, but it's really ramped up this winter, which is a pain because I like to get out and about, even though my wife says I should stay in more, and we have three kids, two from the first marriage and one with her, and they're all grown now, mostly, except for the youngest who's still in college, and I was thinking about that car accident I had back in my forties, broke my arm pretty bad, but that's not what we're talking about.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about how long the shortness of breath has been happening?",
+      "patient": "Oh. like I said, it's been a few months, maybe longer, but it's definitely gotten worse this winter.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you tell me more precisely how long the shortness of breath has been happening?",
+      "patient": "It's been going on for several months now, probably longer. It's hard to pinpoint the exact start, but it's gotten a lot worse, especially this past winter.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 5,
+      "doctor": "How does this shortness of breath affect you when you exert yourself?",
+      "patient": "Well, when I try to do anything that requires some energy, like climbing stairs or even just walking briskly, I find myself getting winded really fast. I have to stop and catch my breath, and I notice I'm wheezing a bit when that happens. It's quite frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Do you have any chest tightness with this?",
+      "patient": "Yeah, sometimes I get a bit of tightness, like a mild discomfort, across the front and sides of my chest. It's not like a sharp pain, though, and it doesn't happen when I'm just sitting around, only when I'm exerting myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make this chest tightness better?",
+      "patient": "No, not really. It just kind of eases up when I stop what I'm doing and catch my breath. It's not like anything specific makes it go away faster.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you cough up anything with this tightness?",
+      "patient": "Oh yeah, the cough is still there, that yellow and brown stuff. It's just something I deal with, you know. It comes and goes, mostly comes.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Do you notice any wheezing with your cough?",
+      "patient": "Yes, I do. It's mostly when I'm trying to catch my breath after I've been exerting myself, like when the shortness of breath hits. I can hear a bit of a wheeze then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any fevers or chills recently?",
+      "patient": "No, I haven't had any fevers or chills at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed feeling more tired than usual lately?",
+      "patient": "No, not really. I mean, I get tired when I'm short of breath, but I don't feel like I'm more tired than usual when I'm just resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have any other breathing symptoms, like a runny nose or sore throat?",
+      "patient": "No, I haven't noticed a runny nose or a sore throat. It's mainly just the shortness of breath and the cough with that colored sputum.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yeah, I do. I used to smoke a lot more, like two packs a day when I was younger, but I've cut back to about half a pack a day for the last couple of years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Do you also use other tobacco products?",
+      "patient": "No, just cigarettes. But I do smoke marijuana socially sometimes, like once a week.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any other exposures at work?",
+      "patient": "No, not really. I mostly just stay home these days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you live with anyone who smokes?",
+      "patient": "No, nobody else in the house smokes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How much alcohol do you typically drink?",
+      "patient": "Well, it's mostly on social occasions, like when we have family gatherings. I can put away a good amount then, maybe up to 20 beers.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How does this breathing difficulty affect your daily life?",
+      "patient": "It makes things pretty tough. Like, I used to be able to do a lot more around the house or go for walks without much trouble, but now, even simple things like walking up a flight of stairs leave me breathless. It's really limiting what I can do, and it’s frustrating, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Yeah, actually, I have. It's been a long time, maybe 7 to 10 years now, but my sense of smell and taste just isn't what it used to be. It's definitely reduced.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any headaches recently?",
+      "patient": "Yeah, I do get headaches sometimes. I usually just chalk them up to stress. They're not usually too bad, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do these headaches happen with your breathing problems?",
+      "patient": "No, the headaches don't seem to be connected to the breathing problems. They just pop up now and then, and I've always figured it was just stress.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any leg swelling or pain?",
+      "patient": "No, I haven't had any leg swelling or pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your skin?",
+      "patient": "Yeah, I've got these brown patches on my scalp. I figure it's just from being out in the sun too much over the years, but they're just there. No rash or anything, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent travel or been around anyone who is sick?",
+      "patient": "No, I haven't been traveling anywhere recently. And with all the COVID stuff, I've been staying in pretty much, so I haven't really been around anyone who's sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any chest pain at rest?",
+      "patient": "No, the chest discomfort only happens when I'm exerting myself. It's not there when I'm resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any family members with breathing problems?",
+      "patient": "No, I can't think of anyone in my family who's had ongoing breathing problems like this. My mom has high blood pressure and high cholesterol, and my brother and father had heart attacks, but not really lung issues that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever had a chest x-ray or lung function tests done?",
+      "patient": "I had a chest x-ray done a long time ago, after a car accident I was in. But no, I haven't had any lung function tests done recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you ever been diagnosed with any lung conditions?",
+      "patient": "No, I haven't. I've never been told I have COPD or any other lung disease.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever had any significant weight loss?",
+      "patient": "No, I haven't noticed any significant weight loss. I feel like my weight's been pretty steady.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has your appetite changed recently?",
+      "patient": "No, my appetite hasn't really changed. I feel like I'm eating about the same amount as usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Is there anything else you've noticed about your breathing?",
+      "patient": "Well, sometimes when I exert myself, I notice a bit of wheezing. It's like a whistling sound, and it happens when I get that shortness of breath. It's not all the time, but it's definitely noticeable when I'm pushing myself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any problems with your voice or throat?",
+      "patient": "No, my voice and throat have been fine. No issues there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any swelling in your legs or ankles?",
+      "patient": "No, I haven't had any leg swelling or pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any issues with dizziness or feeling faint?",
+      "patient": "No, I haven't had any dizziness or felt faint.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any palpitations or racing heart?",
+      "patient": "Yeah, sometimes after I do something really strenuous, my heart feels like it's racing for a little bit, but it usually settles down pretty quickly. It's not like it happens all the time, just after heavy activity.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any other symptoms you've noticed?",
+      "patient": "Uh, no, I don't think so. It's mainly just this shortness of breath and the cough that's been bothering me. Oh, and that reduced sense of smell and taste thing, but that's been going on for ages.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Is there anything else about your breathing that's changed?",
+      "patient": "No, I don't think so. It's pretty much just the shortness of breath and the cough with the colored stuff. That's the main thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any changes in your energy levels?",
+      "patient": "No, not really. I mean, I get tired when I'm short of breath, but I don't feel like I'm more tired than usual when I'm just resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any chest pain recently?",
+      "patient": "No, the chest discomfort only happens when I'm exerting myself. It's not there when I'm resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any cough or phlegm today?",
+      "patient": "Yeah, I coughed a bit this morning. Still that same yellow-brown stuff. It's pretty much a daily thing now, unfortunately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you noticed any blood in your cough or phlegm?",
+      "patient": "No, I haven't seen any blood in my cough or phlegm. It's just the yellow to brown stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you noticed any changes in your breathing pattern?",
+      "patient": "No, I don't think so. It's mainly just the shortness of breath and the cough that's been bothering me. That's the main thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Do you notice any changes in your breathing when you lie down?",
+      "patient": "No, I haven't noticed any difference in my breathing when I lie down. It's pretty much the same as when I'm sitting or standing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

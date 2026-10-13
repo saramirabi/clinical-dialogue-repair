@@ -1,0 +1,369 @@
+{
+  "filename": "RES0128",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Well, um, my son had this really sudden, severe cough and wheezing during soccer practice yesterday. He was also having some trouble breathing, but it got better after about an hour. I'm a bit worried because it's still there, even though the wheezing has improved a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe your son's breathing difficulty now compared to yesterday?",
+      "patient": "Oh, it's definitely better, but you know, he also mentioned that he felt a bit like a balloon that got too full and then popped, which is odd because he's also been eating a lot of pizza lately and I think he’s been watching this show about dinosaurs, so sometimes he just can't stop talking about them. But the breathing is just a smidge off, like when you eat too much ice cream and get a brain freeze!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about how your son feels when he has trouble breathing?",
+      "patient": "Um, he kind of says it feels tight in his chest, like there’s something pushing on him. He sometimes gets a little anxious when it happens, like he’s trying to catch his breath, and it really bothers me to see him like that. He seems to calm down once it gets better, but I just wish I knew what was causing it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Has he experienced any coughing or wheezing when he's not active?",
+      "patient": "Um, no, he hasn't really had any coughing or wheezing when he’s just hanging out or not doing anything active. It's mostly just when he’s playing, like during soccer practice. I just hope it’s nothing serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that makes his breathing better or worse?",
+      "patient": "Uh, not really, I mean, it seems to happen when he’s running around and being active, but once he calms down, it gets better. maybe if he rests or sits down for a bit, it helps. I just don’t want it to keep happening.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has your son had any cough or wheeze at night or early in the morning?",
+      "patient": "Um, no, he hasn't had any cough or wheeze at night or in the early morning. It's really just been during the day when he's running around and playing. I just hope it stays that way!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has he had any other symptoms like a cough or fever recently?",
+      "patient": "Um, no, he hasn’t had any cough or fever recently. It was really just that sudden cough and wheezing during soccer practice, but other than that, he seems fine. I'm just really hoping it doesn't turn into something more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has he had any exposure to allergens like pollen or pets recently?",
+      "patient": "Um, not really, I mean, he does have some seasonal allergies, but we haven't been around any pets or anything. The weather's been changing a bit, so maybe there's some pollen, but I don’t know if that could be it. I just hope whatever it is, it gets better soon!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has he had any recent illnesses or changes in his daily activities?",
+      "patient": "Um, no, he hasn't had any recent illnesses or anything like that. His daily activities have been pretty normal, just lots of soccer and playing outside, but nothing really different. I just feel nervous about this sudden coughing and wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Has your son ever had similar breathing issues in the past?",
+      "patient": "Um, no, he hasn't had any breathing issues like this before. This is really the first time it’s happened, and it just caught me off guard. I hope it's just a one-time thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has your son ever been diagnosed with any allergies or other medical conditions?",
+      "patient": "He hasn’t been formally diagnosed with any allergies or medical conditions that I’m aware of, although there have been some mild, occasional symptoms like sniffles or brief skin reactions that tend to settle on their own.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has your son been diagnosed with any specific allergies by a doctor?",
+      "patient": "Um, no, he hasn't been diagnosed with any specific allergies by a doctor. He just has those occasional sniffles, but nothing serious. It’s all a bit confusing sometimes!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Has anyone in the family had asthma or other respiratory issues?",
+      "patient": "Um, yeah, his sister has asthma, but that's about it. No one else in the family has had any respiratory issues that I know of. It makes me a bit worried since she's had it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have there been any changes in his environment, like new activities or places visited?",
+      "patient": "Um, not really, there haven't been any big changes in his environment. He's just been doing his usual soccer practices and playing outside with friends. Everything feels pretty normal, so I'm just a bit puzzled about this sudden issue!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any triggers during soccer practice that seem to affect his breathing?",
+      "patient": "Um, not really, I haven't noticed any specific triggers during soccer practice. He usually loves running around and playing, and it's just been this sudden cough and wheezing that came out of nowhere. I mean, maybe it could be the dust or something in the air, but I’m not sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "How has this affected your son's ability to play soccer or do other activities?",
+      "patient": "Um, well, it definitely worries me because I know how much he loves playing soccer. He seemed a bit hesitant to run around yesterday after the coughing and wheezing, and I could tell he was a little anxious about it. I just hope it doesn’t stop him from having fun with his friends or doing what he loves!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in his appetite or energy levels since this started?",
+      "patient": "Um, no, his appetite seems pretty normal, and he’s still eating well. His energy levels are good too; he’s been running around and playing, just a bit more cautious since the coughing started. I’m relieved about that, but I just wish we could figure out what’s going on!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in his sleep since this started?",
+      "patient": "Um, no, I haven’t noticed any changes in his sleep since this started. He seems to be sleeping fine at night, which is a relief. I just hope whatever's causing the coughing gets sorted out soon!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he had any recent changes in his environment, like new pets or moving to a new home?",
+      "patient": "Um, no, there haven’t been any recent changes in his environment like new pets or moving to a new home. Everything's pretty much the same as it’s always been. It's just really strange that this sudden coughing happened out of the blue!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has he been exposed to any strong smells or irritants recently?",
+      "patient": "Um, not that I know of. I mean, he’s been playing outside, but there haven't been any strong smells or irritants around that I've noticed. It’s just really puzzling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has he had any recent changes in physical activity or sports participation?",
+      "patient": "Um, no, he hasn't had any recent changes in his physical activity or sports participation. He's been doing the same amount of soccer and playing outside like usual. So, it’s just really weird that this sudden coughing happened during practice!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Has he had any recent changes in his diet or any new foods?",
+      "patient": "Um, no, there haven’t been any recent changes in his diet or any new foods. He’s mostly been eating what he usually does, like pizza and other favorite meals. So, I don’t think that’s it either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has he had any recent exposure to cold air or exercise in chilly weather?",
+      "patient": "Um, not really. I mean, it was a bit chilly during soccer practice yesterday, but he usually plays in that kind of weather without any problems. So, I don’t know if that could’ve caused it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has he had any recent changes in his social interactions or friendships?",
+      "patient": "Um, no, there haven't been any recent changes in his social interactions or friendships. He's still hanging out with the same friends at soccer and playing outside like he usually does. Everything seems pretty normal on that front!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has he had any recent exposure to smoke or pollution?",
+      "patient": "Um, no, he hasn’t had any recent exposure to smoke or pollution that I know of. We don’t have anyone in the house that smokes, and he mostly plays outside in a pretty clean area. So, I don’t think that’s a factor either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has he had any recent changes in his breathing when he’s feeling anxious or excited?",
+      "patient": "Um, no, I haven't noticed any changes in his breathing when he's feeling anxious or excited. He usually just runs around and has fun without any issues. So, I don’t think that’s been a problem for him before this sudden coughing started!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Has he had any recent changes in his exposure to cold air or exercise?",
+      "patient": "Um, not really. I mean, it was a bit chilly during soccer practice yesterday, but he usually plays in that kind of weather without any problems. So, I don’t know if that could’ve caused it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has he had any recent changes in his mood or behavior since this started?",
+      "patient": "Um, no, I haven't noticed any changes in his mood or behavior since this started. He seems pretty much the same, still happy and playful, just a bit more cautious when it comes to running around after the coughing. I really hope it doesn’t affect his fun!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Has he had any recent changes in his exposure to weather conditions, like humidity or heat?",
+      "patient": "Um, no, I don’t think there have been any recent changes in his exposure to weather conditions like humidity or heat. It’s been pretty typical for this time of year, so I’m not sure if that’s played a role in his coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Has he had any recent changes in his hydration or fluid intake?",
+      "patient": "Um, no, I haven't noticed any recent changes in his hydration or fluid intake. He’s been drinking water like usual, especially after soccer practice. So, I don’t think that’s a factor either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has he had any recent changes in his exposure to exercise intensity or duration?",
+      "patient": "Um, no, there haven't been any recent changes in his exercise intensity or duration. He’s been practicing soccer the same amount as before and playing outside like usual, so I don’t think that’s what's causing the coughing. It’s just so confusing!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has he had any recent changes in his exposure to weather conditions, like rain or wind?",
+      "patient": "Um, no, I don’t think there have been any recent changes in his exposure to weather conditions like rain or wind. It’s been pretty normal for this time of year, so I’m not sure if that’s connected to his coughing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has he had any recent changes in his exposure to exercise environments, like different fields or courts?",
+      "patient": "Um, no, there haven't been any recent changes in his exposure to exercise environments. He's been playing on the same soccer fields as usual, so I don’t think that's a factor either. It's just really puzzling why this happened all of a sudden!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in his breathing after eating or drinking?",
+      "patient": "Um, no, I haven't noticed any changes in his breathing after eating or drinking. He seems to be fine with that, just the coughing during soccer practice is what’s got me worried.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has he had any recent changes in his exposure to exercise duration or frequency?",
+      "patient": "Um, no, there haven't been any recent changes in his exercise duration or frequency. He's been practicing soccer and playing outside just like he always does, so I don’t think that’s what's causing the coughing. It's really confusing!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has your son ever had any skin issues or rashes in the past?",
+      "patient": "Um, yeah, he did have some possible eczema when he was a baby, and sometimes he gets a little rash from playing outside, but it usually goes away pretty quick. It’s nothing too serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has your son ever been diagnosed with asthma or any similar breathing condition?",
+      "patient": "Um, no, he’s never been diagnosed with asthma or anything like that. This is the first time he’s had these breathing issues, so it’s really thrown me off. I just hope that's not what it turns out to be!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has your son had any seasonal allergies or been treated for them before?",
+      "patient": "Um, yeah, he does have seasonal allergies that we've treated intermittently with antihistamines. It usually helps with the sniffles and stuff, but I’m not sure if that’s related to this coughing and wheezing issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Has your son had any known drug allergies or reactions to medications?",
+      "patient": "Um, no, he doesn’t have any known drug allergies or reactions to medications. He’s been pretty good with that kind of stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Has your son ever been prescribed any medications for his allergies?",
+      "patient": "Um, no, he’s never really been prescribed any medications for his allergies. We usually just use antihistamines when he needs them, but nothing long-term or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "filename": "RES0104",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Could you tell me what brings you in to see me today?",
+      "patient": "Well, I've had this cough for a couple of days now, and it's gotten worse. I'm coughing up this rust-colored stuff, and I'm also finding it harder to breathe, even when I'm just sitting here.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe when this cough first started?",
+      "patient": "It's been about two days now, I think. It started off a bit, and then it just got worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What do you cough up with your cough?",
+      "patient": "I'm coughing up this rust-colored, like an orange color, stuff. It's been happening for the last couple of days.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything seem to make your breathing difficulty worse?",
+      "patient": "Yes, when I exert myself or even just move around a bit, my breathing gets much harder. It's like I can't quite catch my breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does your breathing get better when you rest?",
+      "patient": "Yes, it seems to get a little better when I rest, but I'm still feeling short of breath even when I'm not doing anything. It's just hard to get a full breath in.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed your breathing rate has increased?",
+      "patient": "Yes, I think my breathing has been faster than usual, especially when I'm having trouble breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any chest pain with this?",
+      "patient": "No, I haven't had any chest pain at all, which is good because my husband had a heart attack a few years back, and he said the pain was awful, radiating all the way down his arm. But this cough, it's just so persistent, and the shortness of breath is really what's bothering me the most.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Bothering you the most?",
+      "patient": "Yes, the shortness of breath has been really overwhelming, and it's there even when I'm just sitting still, and on top of that I've been coughing up this rust-colored sputum throughout the day which is really alarming, and I've had a fever of 38.2°C and chills, and my appetite has been really poor, and I've just been feeling so exhausted and fatigued all the time, and even just getting up to walk to the bathroom leaves me completely breathless, you know?",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "When did the shortness of breath start?",
+      "patient": "It started about two days ago, around the same time the cough got worse and I started bringing up that rust-colored sputum. It's been getting progressively worse since then.\"",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any muscle aches or headaches?",
+      "patient": "Oh, muscle aches and headaches... I'm not sure if I've had those specifically, it's hard to really say with everything else going on. Maybe a little bit of a ache somewhere, but I can't pinpoint it. And headaches? I don't know, I might get a slight one now and then, it's hard to tell for certain.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any swelling in your legs or feet?",
+      "patient": "No, I haven't noticed any swelling in my legs or feet.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any changes in your sense of taste or smell?",
+      "patient": "No, I haven't noticed any changes in my taste or smell.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any night sweats?",
+      "patient": "No, I haven't had any night sweats.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent weight changes?",
+      "patient": "No, I haven't noticed any recent weight changes. My appetite has been poor, but I don't think I've lost any weight.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any wheezing with your breathing?",
+      "patient": "No, I haven't noticed any wheezing. It's more like a tightness and just difficulty getting a full breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do. I've been smoking about half a pack a day for a long time, maybe 45 years. I've thought about quitting, but I haven't really tried.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent travel or been around anyone who is unwell?",
+      "patient": "Well, I haven't traveled anywhere recently. My granddaughter had a cold a few weeks ago, so maybe I picked something up from her, but that's about it. I don't think anyone else I've been around is sick.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "What kind of work have you done in the past?",
+      "patient": "I'm retired now, so I don't work anymore. Before that, I was a homemaker for most of my life.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "How does this breathing difficulty affect your daily activities?",
+      "patient": "It makes things difficult, you know. Even just walking from my living room to the kitchen feels like a big effort now, and I have to stop and catch my breath. It's really limiting what I can do around the house.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any known allergies?",
+      "patient": "No, I don't have any known allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any previous lung problems?",
+      "patient": "No, I haven't had any lung problems before. My lung function tests were normal a couple of years ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yes, I had a cesarean section a long time ago. Other than that, no surgeries recently, besides the rehabilitation for my stroke.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "Yes, I do. I have type 2 diabetes, and I also have GERD, which is heartburn. And of course, I had a stroke about six years ago.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Are you currently taking any medications?",
+      "patient": "Yes, I am. I take metformin, empagliflozin, and insulin for my diabetes. I also take aspirin, a multivitamin, and vitamin D. Oh, and I get botulinum toxin injections for some spasticity in my hand from the stroke.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any pets at home?",
+      "patient": "No, we don't have any pets at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any concerns about breathing when you lie down flat?",
+      "patient": "No, I haven't noticed any problems with my breathing when I lie down flat. It's more when I try to do things or just can't seem to get a full breath in.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you live with anyone else?",
+      "patient": "Yes, I live with my husband. We recently moved into a new apartment together.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any concerns about your breathing when you are lying flat?",
+      "patient": "No, I haven't noticed any problems with my breathing when I lie down flat. It's more when I try to do things or just can't seem to get a full breath in.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Does your husband have any breathing issues?",
+      "patient": "No, he's been fine. He doesn't seem to have any breathing problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you ever had pneumonia before?",
+      "patient": "No, I haven't had pneumonia before. My lungs have always been okay, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Is there anything else about your breathing or cough that we haven't talked about?",
+      "patient": "Well, I guess it's just that it really bothers me that I can't seem to catch my breath. It makes me a bit worried.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any dizziness or feeling faint?",
+      "patient": "No, I haven't felt dizzy or fainted at all. It's just this shortness of breath and cough that's the main issue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has your husband had any recent cough or breathing problems?",
+      "patient": "No, he's been fine. He doesn't seem to have any breathing problems.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Could you tell me more about your stroke?",
+      "patient": "It was about six years ago. It's made things a bit more challenging for me since then, you know, with my hand spasticity and all. I had to do some rehabilitation for it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "What did you do before you retired?",
+      "patient": "I'm retired now, so I don't work anymore. Before that, I was a homemaker for most of my life.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "What kind of stroke did you have?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you remember if it was a blockage or bleeding in your brain?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Do you recall if it was a clot or a bleed?",
+      "patient": "I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

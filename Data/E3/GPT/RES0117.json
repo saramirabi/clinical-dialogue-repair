@@ -1,0 +1,449 @@
+{
+  "filename": "RES0117",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this dry cough for about a week now, and today I noticed some blood when I coughed. It really worries me, especially since I just got back from a mission trip to the Philippines. I’ve also been feeling chills and have lost quite a bit of weight recently, like 15 pounds, but I don’t have any other symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the cough first started?",
+      "patient": "Sure, um, the cough started about six to seven days ago. At first, it was just a little annoying and dry, but it got worse, and now, today, I've noticed the blood. It's really unsettling, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the severity of your cough on a scale of 1 to 10?",
+      "patient": "By the way, what's your opinion on pineapple on pizza? People seem to argue about it all the time.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 4,
+      "doctor": "The severity of your cough on a scale of 1 to 10?",
+      "patient": "I'd say it's about a 7 now, especially since it's gotten a lot worse today with the blood coming up. Before that it was maybe a 4 or 5.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Doctor: Have you noticed anything that makes the cough better or worse?",
+      "patient": "Um, not really. I haven’t found anything that helps, and it seems to just stay the same no matter what I do. Sometimes I feel like drinking water helps a little, but it’s not a big difference, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Doctor: Have you had any other symptoms along with the cough, like fever or fatigue?",
+      "patient": "Um, no, I haven’t had any fever or really bad fatigue, but I’ve felt a bit chilled over the past week. I guess I’m just worried because of the weight loss and the cough.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Doctor: How long have you been experiencing those chills?",
+      "patient": "Um, I've been feeling those chills for about a week now, kind of since the cough started. It's just been on and off, but it definitely adds to my worry about everything going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Doctor: Have you noticed any changes in your appetite or eating habits recently?",
+      "patient": "Yeah, actually, I’ve noticed that I haven’t been eating as much lately. I guess with the weight loss and feeling a bit off, I just haven’t had much of an appetite. It’s kind of concerning because I used to eat pretty regularly, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Doctor: Have you experienced any night sweats or changes in your sleep patterns?",
+      "patient": "I'm not sure. I really haven't noticed enough to say.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Contradiction"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 10,
+      "doctor": "How has your sleep been over the past week?",
+      "patient": "I've been having chills at night which have been making it harder to sleep properly, but I haven't really noticed any night sweats or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Doctor: Have you had any recent illnesses or infections before this cough started?",
+      "patient": "Um, no, I haven't had any recent illnesses or infections before this cough started. I felt fine up until the cough began, so it’s really surprising to me that I'm dealing with all this now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Doctor: Have you traveled anywhere else recently or been in contact with anyone who was sick?",
+      "patient": "Um, no, I haven't traveled anywhere else recently. The only contact I've had was during the mission trip in the Philippines, and I didn't know anyone who was sick there, but I guess it's possible I could have been exposed to something while I was there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Doctor: Can you tell me more about your mission trip? What activities did you participate in while you were there?",
+      "patient": "Um, yeah, during the mission trip, I was involved in a lot of community service activities. We visited local clinics and helped with some health education programs. There were also times when we interacted with people in the community, and I think we might have even been in crowded places, so I guess that could have raised my chances of exposure to something. It was a really eye-opening experience, but now I'm just worried about what could be going on with my health.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Doctor: Did you have any protective measures, like masks, while interacting with people during the trip?",
+      "patient": "Um, not really. We didn't use masks consistently while interacting with people in the community. I mean, we were focused more on helping and connecting, so I didn’t think much about it at the time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Doctor: Have you ever had any respiratory issues or lung problems in the past?",
+      "patient": "Um, no, I haven't had any respiratory issues or lung problems before. I've generally been pretty healthy, so this is all really sudden and surprising for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Doctor: Do you have a history of smoking or exposure to smoke?",
+      "patient": "Um, no, I don’t have a history of smoking, and I haven’t been exposed to smoke either. I’ve always tried to stay away from it, you know? So this cough and everything feels really out of the blue for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Doctor: Have you had any significant stress or changes in your life recently?",
+      "patient": "Um, not really. I mean, the mission trip was a big experience, but I felt pretty good about it while I was there. I guess I've just been a bit stressed about this cough and the weight loss, but nothing else has changed a lot in my life recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Doctor: Have you been exposed to any animals or been in any environments that might have caused respiratory issues?",
+      "patient": "Um, no, I haven't really been around any animals or in environments that I think would cause respiratory issues. The only thing I did was interact with people during the mission trip, but nothing animal-related that I can recall. So, I guess I'm not sure if that could be a cause.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Doctor: Have you noticed any swelling in your legs or ankles recently?",
+      "patient": "Um, no, I haven't noticed any swelling in my legs or ankles. They seem pretty normal, so that’s not something I’m dealing with right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Doctor: Have you had any recent vaccinations or medical treatments before your trip?",
+      "patient": "Um, no, I haven't had any recent vaccinations or medical treatments before my trip, aside from the regular ones. I was fully immunized and got the flu shot this year, but that’s about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Doctor: Have you had any close contacts who have been ill after your return from the trip?",
+      "patient": "Um, no, I haven't had any close contacts who have been ill since I got back from the trip. I haven't been around anyone who seemed sick, so I don't think that’s been an issue for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Doctor: Do you have any family history of respiratory problems or lung diseases?",
+      "patient": "Um, no, I don't have any family history of respiratory problems or lung diseases. My family has generally been pretty healthy in that regard. So, I don't think that's playing a part in my situation.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Doctor: Have you noticed any changes in your skin, like rashes or color changes?",
+      "patient": "Um, no, I haven't noticed any changes in my skin at all, like rashes or color changes. Everything seems pretty normal there, so that's not something I'm dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Doctor: How has this cough affected your daily activities or work?",
+      "patient": "Um, it's really affected my daily activities a lot. I’ve been finding it hard to focus on anything because I keep worrying about the cough, and I can't really talk much without feeling uncomfortable. I've had to take it easy, and I’m just not myself, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Doctor: Have you experienced any dizziness or lightheadedness recently?",
+      "patient": "Um, no, I haven't experienced any dizziness or lightheadedness lately. I feel pretty normal in that way, it's just really the cough that’s been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Doctor: Have you had any recent travel-related vaccinations or medications before your trip to the Philippines?",
+      "patient": "Um, no, I haven't had any recent travel-related vaccinations or medications before my trip to the Philippines, aside from my regular immunizations. I was fully immunized and got the flu shot this year, but that’s about it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your energy levels or overall well-being recently?",
+      "patient": "Um, yeah, I’ve definitely noticed that my energy levels aren’t what they used to be. I feel a bit more tired and just, like, not quite myself, you know? It's frustrating because I used to feel pretty energetic and active, but now I just feel off with everything going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you experienced any joint pain or muscle aches recently?",
+      "patient": "Um, no, I haven't experienced any joint pain or muscle aches recently. Everything feels pretty normal in that regard, it's just really the cough and the weight loss that are bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you been feeling more anxious or worried about your health recently?",
+      "patient": "Um, yeah, I definitely have been feeling more anxious and worried about my health lately. With the cough, the blood, and the weight loss, it's just been a lot to deal with, you know? I can’t help but think about what might be going on, and it really stresses me out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your skin, like rashes or color changes?",
+      "patient": "Um, no, I haven't noticed any changes in my skin at all, like rashes or color changes. Everything seems pretty normal there, so that's not something I'm dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent dental or oral health issues?",
+      "patient": "Um, no, I haven't had any recent dental or oral health issues. My teeth and gums seem fine, so that's not something I'm worried about right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you been taking any over-the-counter medications or remedies for your cough?",
+      "patient": "Um, no, I haven't been taking any over-the-counter medications or remedies for my cough. I guess I just thought it would get better on its own, but it hasn’t really, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent changes in your living environment or any new exposures at home?",
+      "patient": "Um, no, I haven't had any recent changes in my living environment or any new exposures at home. I live in a clean apartment, and nothing's really changed there, so I don't think that’s a factor in what's going on with me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent changes in your weight aside from the 15 pounds lost?",
+      "patient": "Um, no, I haven't had any recent changes in my weight aside from the 15 pounds I've lost. It’s been pretty concerning for me, but I haven't gained or lost any more since then.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent exposure to dust, mold, or other environmental irritants?",
+      "patient": "Um, no, I haven't had any recent exposure to dust, mold, or other environmental irritants. My apartment is pretty clean, and I haven't noticed anything out of the ordinary, so I don't think that's a factor either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any known allergies to medications, foods, or environmental factors?",
+      "patient": "Um, no, I don’t have any known allergies to medications, foods, or environmental factors. I’ve always been pretty lucky in that regard, so that’s not something I’m dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any history of allergies to medications or foods?",
+      "patient": "Um, no, I don’t have any known allergies to medications or foods. I’ve always been pretty lucky in that regard, so that’s not something I’m dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Do you have any other allergies or sensitivities that you haven't mentioned?",
+      "patient": "Um, no, I don’t have any other allergies or sensitivities that I haven't mentioned. I’ve always been pretty healthy in that way, so nothing else is on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you have any specific allergies or sensitivities that we haven't discussed?",
+      "patient": "Um, no, I don’t have any specific allergies or sensitivities that we haven't discussed. I’ve always been pretty healthy in that regard, so nothing else is on my mind.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any allergic reactions to medications or foods in the past?",
+      "patient": "Um, no, I don’t have any history of allergic reactions to medications or foods in the past. I’ve always been pretty lucky that way, so I haven’t dealt with anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

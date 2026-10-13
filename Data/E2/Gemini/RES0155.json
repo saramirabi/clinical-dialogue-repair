@@ -1,0 +1,333 @@
+{
+  "filename": "RES0155",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 36,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see us today?",
+      "patient": "Well, I've been having a lot more trouble breathing lately, for about five days now. It's gotten worse, especially when I move around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this trouble breathing?",
+      "patient": "Yeah, it's mostly when I do anything, like walking up stairs or even just getting around the house. At rest, it's not so bad, but as soon as I start moving, it really hits me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does anything else bother you besides the breathing?",
+      "patient": "Yes, I've also had this, um, chest discomfort. It feels more like congestion. not really sharp pain. And I've had this cough too, with some yellow-green stuff. I've been feeling a bit feverish lately, but I haven't actually taken my temperature.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How long have you had this cough and chest congestion?",
+      "patient": "It's been about … but it's been building up.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you describe the cough for me?",
+      "patient": "It's a productive cough. with yellow-green phlegm. It's been like that for the past five days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that makes the cough worse?",
+      "patient": "No, not really. It just seems to be there, and I'm coughing up that stuff. It's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "What about the chest congestion, does anything make that worse?",
+      "patient": "No, the chest congestion is pretty constant. It doesn't seem to get better or worse with anything I do. It's just always there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you tell me more about this chest congestion feeling?",
+      "patient": "You know, my daughter is really into baking right now. She made this amazing apple pie last weekend, the crust was so flaky, and the filling was perfectly spiced. I could smell it all through the apartment.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "I'm sorry, could you tell me more about the chest congestion?",
+      "patient": "Oh, right, sorry about that. The chest congestion, it just feels like... like there's something heavy sitting there. It's not really pain, more like a stuffed-up feeling, and it's there all the time, no matter if I'm sitting or moving.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "Um, I don't think so. I haven't noticed any specific whistling sounds when I breathe, just the shortness of breath and the congestion.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fever or felt feverish?",
+      "patient": "Yeah, I've been feeling a bit feverish for the last couple of days, but I haven't actually checked my temperature or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any chills or sweats?",
+      "patient": "No, I haven't had any chills or night sweats. It's just this feverish feeling that's been hanging around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How has this feverish feeling been affecting you?",
+      "patient": "It's just been a general feeling of being warm, like I might be coming down with something. It's not been too bad, just sort of a background thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Has this warm feeling been making you feel tired or unwell?",
+      "patient": "Just generally not feeling my best. But not so much that I can't get around, mostly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any cough or wheezing with this?",
+      "patient": "I've had a cough, yes, with that yellow-green stuff. But I don't think I've been wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any shortness of breath when you lie down?",
+      "patient": "No, the shortness of breath only happens when I'm moving around. When I lie down, it's not an issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any pain in your chest?",
+      "patient": "No, it's more like congestion, not really pain. It's a constant feeling, like something heavy is there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any trouble coughing things up?",
+      "patient": "No, I haven't had any trouble coughing things up, it's just that the phlegm is yellow-green and I'm coughing more than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent weight changes?",
+      "patient": "No, I haven't noticed any changes in my weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't been anywhere recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you been around anyone who has been unwell?",
+      "patient": "No, not that I know of. I haven't been around anyone who's been sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do smoke. I smoke about a pack a day, have for a long time, though I have cut back a bit recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "How long have you been smoking about a pack a day?",
+      "patient": "Oh, I've been smoking like that for, uh, about 30 to 40 years now. It's a long time, I know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you drink alcohol?",
+      "patient": "Yes, I do drink alcohol sometimes, usually just a bit of wine on the weekends.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you use any recreational drugs?",
+      "patient": "No, I don't use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "What kind of work do you do?",
+      "patient": "I work at a grocery store.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any chest infections before?",
+      "patient": "Yes, I've had several chest infections before. The last one was about four months ago, and I needed antibiotics for it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How have these breathing problems been affecting your daily life?",
+      "patient": "Well, it's making it pretty tough to do my job at the grocery store. Even just stocking shelves or walking around the aisles is a struggle now. And at home, I find myself getting winded just doing simple things. It really bothers me that I can't do things like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your sleep lately?",
+      "patient": "No, I haven't noticed any changes in my sleep. It's been pretty much the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any headaches or dizziness?",
+      "patient": "No, I haven't had any headaches or dizziness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any other medical problems?",
+      "patient": "Yes, I have COPD, which is why I use my Symbicort inhaler. I also have high blood pressure and something called GERD, which is like heartburn.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "What medications do you take for these conditions?",
+      "patient": "For the COPD, I take Symbicort every day, and I have my Ventolin inhaler for when I really need it. I've actually been using the Ventolin quite a bit more lately, like three or four puffs this morning and last night. Then, I have an ACE inhibitor for my blood pressure, and I take antacids for the reflux.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any surgeries or hospitalizations?",
+      "patient": "No, I haven't had any surgeries or hospitalizations.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you coughed up any blood at all?",
+      "patient": "No, I haven't coughed up any blood. It's just been that yellow-green stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

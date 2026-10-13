@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0037",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having some trouble extending my fourth and fifth fingers on my right hand for the past couple of months. There's like this aching feeling that gets worse when I try to stretch them out, and I've noticed some little nodules at the bases of those fingers. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when you first noticed this problem?",
+      "patient": "Um, I first noticed it about two months ago. I was working on a project, and I just realized it was getting harder to straighten those fingers. At first, I thought it was just fatigue from work, but then it didn’t really go away, and that's when I saw the nodules too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has the difficulty in extending your fingers changed over the past two months?",
+      "patient": "Well, it’s definitely gotten worse over time. At first, it was just a little tricky, but now it feels like I can’t fully extend them without a lot of effort, and I sometimes feel like they catch a bit when I try. It’s kind of frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How does this difficulty affect your daily activities, like work or hobbies?",
+      "patient": "Um, it's been pretty challenging, to be honest. At work, I really need my hands for everything—I do a lot of manual labor—and it's making tasks harder, especially when I have to grip things tightly or reach for tools. Sometimes I worry it might slow me down or affect my performance. And, like, outside of work, I enjoy playing some sports and just doing things around the house, but it’s annoying when my fingers don’t cooperate.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling or changes in color in your fingers?",
+      "patient": "No, I haven't noticed any swelling or changes in color, really. The fingers look pretty normal, except for the nodules at the bases. It's mostly just that aching feeling and the difficulty extending them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you tried anything to relieve the discomfort or difficulty with your fingers?",
+      "patient": "Uh, yeah, I’ve tried some stretching exercises, hoping that might help. I also took a break from some of the heavier work when I could, but it doesn’t seem to make much of a difference. I've been a bit hesitant to do too much, though, since I don't want to make it worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any pain or discomfort when pressing on the nodules?",
+      "patient": "Um, when I press on the nodules, I feel some mild discomfort, but it’s not really painful or anything. It’s more just a bit uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any weakness in your fingers or hand during daily activities?",
+      "patient": "No, I haven't noticed any weakness in my fingers or hand. They feel pretty strong when I'm gripping things, it’s just the difficulty in extending them that’s the main issue. So, I'm okay strength-wise, but it’s definitely frustrating with the movement.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any previous injuries or problems with your hands or fingers?",
+      "patient": "No, I haven't had any previous injuries or problems with my hands or fingers. The only thing I had was an ACL repair when I was 18, but that's it. I've pretty much been fine until now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any family history of similar hand problems or conditions?",
+      "patient": "Um, no, I haven’t noticed any family history of similar hand problems or conditions. Like, nobody in my family has had anything like this, so it’s a bit surprising for me to be dealing with it now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any numbness or tingling in your fingers or hand?",
+      "patient": "No, I haven’t experienced any numbness or tingling in my fingers or hand at all, and I have completely normal sensation, but at the same time I do have numbness and tingling in my hand and fingers on a daily basis with clear sensory changes.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about the rash on your leg? What did it look like?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you describe what the rash looked like? Any colors or shapes?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Can you try to describe the rash? Any colors, shapes, or textures you remember?",
+      "patient": "Uh, I can't really remember too much about it. It was just there for a month…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Can you try to remember any colors or shapes of the rash? That detail might help.",
+      "patient": "I think colors are really interesting. Like, did you ever notice how blue skies make everything feel brighter? Anyway, I still can't remember the rash details, but maybe it was, like, just a regular rash? I don't know!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 16,
+      "doctor": "I'm sorry, could you say that again? What do you remember about the rash?",
+      "patient": "Uh, I still can't really remember much about the rash. I think it was just there for a month, and that's about all I can say. I don't know if it’s even important to my finger issue, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your ability to grip or hold objects?",
+      "patient": "Um, no, I haven’t noticed any changes in my ability to grip or hold objects. It feels pretty strong when I’m holding things, it’s just the issue with extending my fingers that’s really bothering me. So, like, gripping isn’t a problem, but the movement definitely is.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your daily routine because of this issue with your fingers?",
+      "patient": "Yeah, for sure. I've had to adjust a lot of things in my daily routine. Like, I’ve been trying to avoid some of the heavier tasks at work and taking more breaks, which isn’t ideal since there’s always something to do. And even at home, I’ve had to be more careful when doing stuff like cooking or fixing things, so it’s definitely been a hassle.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any specific activities that are particularly difficult because of your fingers?",
+      "patient": "Um, definitely. I’ve had a hard time with tasks like gripping tools tightly, especially when I’m working on projects. Also, things like buttoning my shirt or tying my shoes are a bit tricky now. It’s just frustrating when I can’t do those little things easily.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sleep or rest due to this issue with your fingers?",
+      "patient": "Um, I haven't really noticed any big changes in my sleep or rest because of my fingers. I mean, it's frustrating during the day, but at night I usually just sleep fine. I’m more annoyed about it when I'm awake.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your mood or stress levels because of this issue with your fingers?",
+      "patient": "Yeah, I have noticed some changes in my mood for sure. It's been a bit stressful dealing with this because it impacts my work and daily activities. I find myself getting frustrated and sometimes even a little down about it, especially when I can't do things the way I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your social interactions or relationships because of this issue?",
+      "patient": "Um, yeah, I've noticed some changes in my social interactions. I’ve been a bit more withdrawn lately, especially when it comes to hanging out with friends or doing activities. It's just tough when I can’t participate fully in things, like sports or even just grabbing a drink, so I sometimes feel like I'm missing out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your work environment or tasks because of this issue?",
+      "patient": "Yeah, definitely. I've had to change how I approach my tasks at work. I’ve been avoiding some of the heavier lifting and trying to take more breaks, which isn't great since there's always so much to do. It's just been tough, trying to keep up while dealing with this finger issue.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your physical activity or exercise routine because of this issue?",
+      "patient": "Um, yeah, I've definitely noticed changes in my physical activity. I haven't been able to do as much as I used to, especially with sports or anything that requires a lot of hand movement. I try to stay active, but I've had to modify what I do and take it easier, which is honestly pretty frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your appetite or eating habits because of this issue?",
+      "patient": "Um, not really, I haven't noticed any big changes in my appetite or eating habits. I still eat pretty much the same, it’s just the finger issue that’s been bothering me. So, like, food is still fine, but it’s more about how I can’t do things as easily.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your energy levels since this issue began?",
+      "patient": "Uh, I haven't really noticed any big changes in my energy levels since this all started. I feel pretty much the same overall—it's just the frustration with my fingers that's been more on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your concentration or focus since this issue began?",
+      "patient": "Um, yeah, I think I've noticed a bit of a change in my concentration. It's hard to focus on tasks when I'm constantly thinking about my fingers and how they're not working right. I find myself getting frustrated, which makes it tough to stay focused on what I’m doing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your sleep quality or how rested you feel?",
+      "patient": "Um, I haven't really noticed any big changes in my sleep quality or how rested I feel. I usually sleep fine at night, it’s just that during the day, I find myself getting frustrated with my fingers. So, It’s more of a daytime issue than a nighttime one.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your work performance due to this finger issue?",
+      "patient": "Yeah, I think my work performance has taken a hit because of this finger issue. It's been tough to keep up with everything, especially with the manual labor I do. I feel like I can't work as efficiently as I used to, and that worries me a bit since I don’t want to let my team down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your mood when working due to this issue?",
+      "patient": "Yeah, I’ve definitely noticed some changes in my mood when I’m working. It can be pretty frustrating when I’m struggling with my fingers, and it makes me feel a bit more stressed and irritable. I just want to do my job well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your coping strategies or how you manage stress because of this issue?",
+      "patient": "Um, yeah, I think I've been trying to cope with the stress a bit differently lately. I've been leaning on my wife more for support and talking to her about how I feel. I also try to take breaks when I can, but honestly, it’s been tough to find ways to manage my frustration with my fingers.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your hobbies or interests because of this issue?",
+      "patient": "Yeah, I've definitely noticed changes in my hobbies and interests. I used to enjoy playing sports and doing DIY projects around the house, but now it's tough with my fingers not working right. I’ve been a bit less active and, um, it’s frustrating because I miss doing those things I really liked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your relationships with family or friends because of this issue?",
+      "patient": "Um, yeah, I think my relationships with family and friends have changed a bit. I’ve been more withdrawn and haven’t been hanging out as much because it’s hard to join in on activities. I feel like I'm missing out, and that kinda bums me out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your work relationships or interactions with colleagues because of this issue?",
+      "patient": "Yeah, I think my work relationships have been a bit affected. I’ve been more quiet and not as engaged with my colleagues lately because I’m feeling frustrated with my finger issue. It’s tough to interact when I’m worried about how well I can do my job, and I don’t want to bring them down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your self-care routines because of this issue with your fingers?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in my self-care routines. It's been a bit harder to do things like grooming or even just simple tasks around the house. I find myself skipping some things or taking longer to get them done, which is frustrating because I used to do them without even thinking about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any known allergies to medications or other substances?",
+      "patient": "No, I don't have any known allergies to medications or other substances.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any other medical conditions or are you taking any medications?",
+      "patient": "Um, I only have hypercholesterolemia, which I'm managing with a statin. Other than that, I haven't had any other medical conditions or taken any medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Can you tell me if anyone in your family has had any health conditions related to the hands or fingers?",
+      "patient": "Um, no, I haven't noticed any family history of health conditions related to the hands or fingers. Like, nobody in my family has had anything like this, so it’s a bit surprising for me to be dealing with it now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any systemic symptoms like fever, chills, night sweats, or weight loss?",
+      "patient": "No, I haven't experienced any systemic symptoms like fever, chills, night sweats, or weight loss. It's mostly just the issue with my fingers that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any hand trauma or surgeries besides your ACL repair?",
+      "patient": "No, I haven't had any hand trauma or surgeries besides the ACL repair. That's really the only thing I've dealt with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

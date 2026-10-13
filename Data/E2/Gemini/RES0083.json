@@ -1,0 +1,234 @@
+{
+  "filename": "RES0083",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 25,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this dry cough for about three days now, and it's been getting worse. I've also been feeling achy all over, and I have this headache that's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Does anything make the cough better or worse?",
+      "patient": "Not really, no. It just seems to be a constant dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's just dry. No phlegm or anything like that, and it's pretty much constant since it started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "And how severe would you say this cough is?",
+      "patient": "Um, it's not like I'm coughing all the time, but it's definitely noticeable and persistent. It's more the fact that it's been going on for three days and seems to be getting a bit worse that concerns me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 5,
+      "doctor": "On a scale of one to ten, how bothersome is your cough?",
+      "patient": "I'd say it's maybe a 5 or 6. It's not debilitating or anything, but it's definitely annoying and I'm a bit worried about it because it's been going on for a few days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven’t heard any wheezing at all, and my breathing feels completely normal with no tightness in my chest, but I also do sometimes get a really tight feeling in my chest when I cough.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Tell me more about this chest tightness.",
+      "patient": "It's like a squeezing feeling, but only when I cough. It's not all the time, just during the cough itself, and it's a bit uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I have …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "Yeah, I have been feeling really tired, more than usual. It's like I just don't have much energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any pain when you breathe?",
+      "patient": "No, I haven't had any pain when I breathe. It's just that chest tightness when I cough, like I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any cough that brings up phlegm?",
+      "patient": "You know, my neighbor's dog just had puppies, and they're absolutely adorable! Little golden retrievers, all clumsy and playful.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "What about the cough, does it bring up phlegm?",
+      "patient": "No, I already said it's a dry cough, with no phlegm.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any difficulty breathing?",
+      "patient": "No, I haven't had any trouble breathing. It's just that chest tightness when I cough, but not actual shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any headaches recently?",
+      "patient": "Yes, I have. It's a persistent headache, like a squeezing pressure on my forehead. It's similar to headaches I get sometimes, but this one's been hanging around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Does anything make your headache better or worse?",
+      "patient": "Acetaminophen helps a little bit, but it doesn't make it go away completely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other symptoms besides the cough and headache?",
+      "patient": "Well, I've also been feeling these generalized muscle aches, like I've gone to the gym after a long break. It's just this overall achiness that's been hanging around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your energy levels?",
+      "patient": "Yeah, I have been feeling really tired, more than usual. It's like I just don't have much energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any sore throat or runny nose?",
+      "patient": "No, I haven't had a sore throat or a runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any other symptoms you'd like to mention?",
+      "patient": "Um, no, I don't think so. It's just the cough, the headache, the muscle aches, and feeling really tired. That's about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "When did these symptoms start?",
+      "patient": "These symptoms started about three days ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have your symptoms changed since they started?",
+      "patient": "Yeah, they've definitely been getting worse, especially the cough. The headache is still there too, and I'm still feeling achy and tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any history of asthma or breathing problems?",
+      "patient": "No, I don't have asthma or any history of breathing problems like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever had a cough like this before?",
+      "patient": "No, I don't think I've had a cough quite like this before. It's the persistent, dry nature of it that feels new to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, I haven't noticed anyone being sick. I did go to an outdoor family party recently, but we were trying to keep our distance.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you ever been exposed to any strong smells or fumes at work?",
+      "patient": "No, I haven't. I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

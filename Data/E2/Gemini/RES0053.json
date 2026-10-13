@@ -1,0 +1,369 @@
+{
+  "filename": "RES0053",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see us today?",
+      "patient": "Well, it's about my son. He's developed this really bad cough for the last couple of days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's this really dry, barky sound. It's been going on for about two days now and it seems to get worse at night. Sometimes he coughs so much, it's like he can't catch his breath afterward.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does he have any other symptoms besides the cough?",
+      "patient": "Uh, yes, he's had a bit of a runny nose and some mild cold symptoms before this started. He also seems to have a little sore throat, which is why he's not eating as much, preferring liquids. But no fever or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "When did the runny nose and sore throat start?",
+      "patient": "The runny nose and sore throat started just before the cough, maybe three days ago, and he has been coughing for a full week straight, even though he has not been coughing at all during this time.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Could you clarify how long the cough has been going on?",
+      "patient": "Oh, I'm sorry, I misspoke. The cough has been going on for two days, not a week. The runny nose and sore throat started about three days ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Does the cough happen more at certain times?",
+      "patient": "Yes, it definitely gets worse at night. He'll have these coughing fits, and they can last for a whole minute sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything seem to make the cough better?",
+      "patient": "Not really, no. We've tried keeping him hydrated, and he likes drinking water, but it doesn't seem to change the coughing itself.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything make the cough worse?",
+      "patient": "Not that I've noticed, really. It just seems to happen, especially at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any wheezing or chest tightness with the cough?",
+      "patient": "No, no wheezing or chest tightness at all…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Does he seem tired or have less energy than usual?",
+      "patient": "Yes, he does seem a bit tired after those coughing fits. He's definitely winded and fatigued when it happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Has he had any fever at all?",
+      "patient": "No, he hasn't had any fever. That's one of the things I've been watching out for.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in his breathing when he is not coughing?",
+      "patient": "Well, speaking of breathing, it reminds me, I really need to get my car's oil changed soon. It's been making a funny little sound lately, and I'm worried it's going to cause bigger problems if I don't get it looked at. I should call the mechanic this afternoon to schedule an appointment before it gets worse.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you tell me about your son's breathing when he's not coughing?",
+      "patient": "Oh, uh, no, when he's not coughing, his breathing seems okay. He's not short of breath at rest or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Sorry, could you tell me again about his breathing when he's not coughing?",
+      "patient": "Oh, right, sorry about that. When he's not coughing, his breathing seems fine. He's not short of breath when he's just sitting or playing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Has he coughed up any phlegm or colored mucus?",
+      "patient": "No, it's a dry cough. There's no phlegm or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any other symptoms with the cough?",
+      "patient": "Well, he's been a bit tired after those coughing fits, and he seems a little winded. But no, nothing else really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any vomiting or diarrhea?",
+      "patient": "No, no vomiting or diarrhea. He's just not eating much because of his sore throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Does your son have any allergies?",
+      "patient": "No, he doesn't have any known allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he ever had a cough like this before?",
+      "patient": "No, this is the first time he's ever had a cough like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has he had any other health problems?",
+      "patient": "Well, he was born a bit early, at 34 weeks, and had a short stay in the NICU just because he was a little underweight at birth. But he's been meeting all his milestones just fine since then. No other health problems that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Does anyone in your family have breathing problems?",
+      "patient": "Um, well, my great-grandfather, on my father's side, he had lung cancer. He was a heavy smoker. And on my mother's side, there's a history of breast cancer. But no, no one in the family has asthma or any significant breathing problems like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Does your son spend time around anyone who smokes?",
+      "patient": "No, he doesn't. We're very careful about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Has your son been around anyone who is unwell recently?",
+      "patient": "Well, uh, we're pretty careful with COVID-19 precautions. But he did have a playdate with his cousin about five days ago. The cousin seemed fine then, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "What is your home environment like for your son?",
+      "patient": "We have hardwood floors throughout the house. There's no mold or anything like that that I'm aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "How does this cough affect his daily activities?",
+      "patient": "It really bothers him, especially at night. He gets so tired and winded after those coughing fits, it's tough to see. He's also not eating much because his throat is a bit sore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has he had any trouble breathing when he eats or drinks?",
+      "patient": "No, he hasn't had any trouble breathing when he eats or drinks. He just prefers softer foods and liquids because his throat is a bit sore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any other symptoms with his breathing?",
+      "patient": "No, not really. When he's not coughing, his breathing seems pretty normal. He doesn't seem short of breath when he's just sitting around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has he had any difficulty breathing after coughing fits?",
+      "patient": "Yes, he does seem a bit tired after those coughing fits. He's definitely winded and fatigued when it happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "When he's winded, does his breathing sound different?",
+      "patient": "Not really, it's more that he's just out of breath. Like he needs a moment to catch his breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 30,
+      "doctor": "When he's winded, does his breathing make any noise?",
+      "patient": "No, it's not like there's any extra noise when he's winded. He just seems out of breath, like he needs a moment to recover.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in his skin color when he's breathing hard?",
+      "patient": "No, I haven't noticed any changes in his skin color when he's breathing hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any other breathing changes with his cough?",
+      "patient": "No, not really. When he's not coughing, his breathing seems pretty normal. He doesn't seem short of breath when he's just sitting around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any other symptoms with his cough?",
+      "patient": "Well, he's definitely tired and winded after those bad coughing fits. It really bothers me to see him struggle like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any other problems with his breathing?",
+      "patient": "No, not really. When he's not coughing, his breathing seems pretty normal. He doesn't seem short of breath when he's just sitting around.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in his appetite or sleep?",
+      "patient": "Yes, his appetite is reduced. He prefers liquids and soft foods because his throat is a bit sore. He seems quite tired, especially after those coughing fits at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any blood in his stool or spit?",
+      "patient": "No, there's no blood in his stool or spit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has he lost any weight recently?",
+      "patient": "No, he hasn't lost any weight.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any chest pain with his cough?",
+      "patient": "No, he hasn't complained of any chest pain with his cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you heard any wheezing with his breathing?",
+      "patient": "No, no wheezing. Just that dry, barky cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Is he short of breath when he's resting?",
+      "patient": "No, he's not short of breath when he's resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

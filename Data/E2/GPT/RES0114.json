@@ -1,0 +1,369 @@
+{
+  "filename": "RES0114",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this really harsh cough that's gotten worse over the past month. It's really persistent and I've noticed more sputum, which has recently turned a bit yellowish. I just feel like I need to get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your cough on a scale from 1 to 10?",
+      "patient": "It’s a 4/10 most of the time and sometimes a 7/10, but at the same time it is a 0/10 with no cough at all and I never need to clear my throat or notice any coughing.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has your cough changed throughout the day or with different activities?",
+      "patient": "Well, it’s pretty much there all day, but it’s definitely worst in the morning when I first wake up. I notice it gets more intense when I’m doing any kind of activity, like walking or even just getting up from the couch. You know, it feels like I just can't shake it off sometimes, and it gets really bothersome.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that helps relieve your cough or makes it worse?",
+      "patient": "Um, I’ve found that using my Ventolin inhaler helps a bit, but honestly, it doesn’t seem to work as well as it used to. Drinking warm fluids sometimes makes me feel better too, but I just can’t pinpoint anything that really makes it go away completely. As for what makes it worse, definitely any kind of physical activity or, like I said, spicy foods really seem to trigger it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any other symptoms, like wheezing or chest tightness, with your cough?",
+      "patient": "Yeah, I have noticed some wheezing, especially when I'm active. It's kind of like this tightness in my chest during those coughing fits, but I don't usually feel short of breath otherwise. It really bothers me sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any changes in your sputum, like color or amount, recently?",
+      "patient": "Yeah, I have. I've noticed that the amount of sputum has increased lately, and it used to be mostly white, but now it has this yellowish tinge. It's definitely concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fevers, chills, or feelings of fatigue lately?",
+      "patient": "Uh, I haven't had any fevers or chills, but I have been feeling more tired than usual over the past few months. It's like I'm just not as energized as I used to be, and that really worries me sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has your fatigue affected your daily activities or routine?",
+      "patient": "Um, it’s definitely made things a bit harder for me. I find that I get tired really quickly, even just doing simple stuff around the house, like cleaning or cooking. I used to be able to do those things without a problem, but now I have to take breaks more often, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any triggers for your fatigue, like stress or changes in your routine?",
+      "patient": "Um, not really, I mean, I haven't had any major changes in my routine or anything like that. I just feel more worn out in general, and it seems like even just the usual daily stuff takes it out of me. I’m a bit worried that it might be related to my breathing issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any significant changes in your weight or appetite recently?",
+      "patient": "Uh, no, I haven't noticed any significant changes in my weight or appetite. I'm eating pretty much the same as I always have, but I just feel more fatigued overall. So, It's nothing serious, but it kind of adds to my worries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any cough or breathing changes during the night?",
+      "patient": "It’s a bit unclear. I may notice some occasional coughing at night, but I can’t clearly say it’s different from daytime, and I’m not sure about any specific breathing changes.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you describe how your cough or breathing feels at night?",
+      "patient": "Um, at night, it’s kind of tricky. Sometimes I cough a bit, and It wakes me up sometimes, but I can’t really say if it’s worse than during the day. My breathing feels okay most of the time, but I just sort of notice it. It’s just one of those things that happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you describe how your cough feels at night? Is it dry or productive?",
+      "patient": "Um, my cough at night is more productive. It can be a bit annoying because I sometimes wake up from it, but it’s not super dry or anything. Just kind of like when I’m awake, but maybe a bit more unsettled.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any triggers for your cough at night, like allergens or position?",
+      "patient": "Um, I haven't really pinpointed any specific triggers for my cough at night. It just seems to happen. I guess sometimes if I’m lying down for a while, it might get a bit worse, but I’m not sure if it’s from allergens or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent exposure to smoke, dust, or strong odors that might affect your breathing?",
+      "patient": "Um, I don't think so. I mean, I haven't been around smoke or anything like that lately. I do clean my place, but I try to keep things pretty dust-free. I just don’t really notice any strong odors either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your environment, like moving or renovations?",
+      "patient": "Um, no, I haven’t really had any recent changes in my environment. I've been living in the same place for a while now, and I haven’t done any renovations or anything like that. Everything's pretty much the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your work routine or stress levels?",
+      "patient": "Um, not really. My work routine has been pretty stable since I work from home, and I haven't felt any extra stress lately. I guess things have been pretty calm on that front.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your sleep patterns or quality?",
+      "patient": "Um, not really. My sleep patterns have been pretty consistent, but I do wake up sometimes because of the cough, which can be frustrating. Overall, I wouldn’t say it’s a huge change, but it does interrupt my sleep a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any changes in your ability to perform physical activities?",
+      "patient": "Um, yeah, I definitely have. I’ve noticed that I get tired a lot faster than I used to, even with simple things like walking around the house or going up the stairs. It's just like I can't keep up the way I used to, and that really frustrates me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your breathing when you are at rest?",
+      "patient": "Um, I haven't really noticed any major changes in my breathing when I'm at rest. It generally feels okay, but sometimes I’m aware of it. It’s just not as noticeable as when I'm doing something active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any changes in your smoking habits or exposure to smoke recently?",
+      "patient": "Um, no, I haven't changed my smoking habits since I quit a few years ago. I used to smoke about a pack a day for 30 years, but I'm done with that now. I haven't been around any smoke lately either, so I guess that's not been a factor for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any occupational exposures that might affect your breathing?",
+      "patient": "Um, I don't think so. I've been working from home for a while now, and I haven't been exposed to anything at work that would affect my breathing. It’s mostly just been a regular office setup.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent changes in your social activities or interactions?",
+      "patient": "Um, not really. I mean, I've been keeping things pretty low-key, mostly just hanging out at home with my wife. I haven't been out as much lately, but it’s nothing major; just the usual day-to-day stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your mood or feelings of anxiety lately?",
+      "patient": "Um, I haven't really noticed any big changes in my mood, but I do feel a bit more anxious when it comes to my health lately. With all these breathing issues and the fatigue, it's just been on my mind a lot more. I try to stay positive, but sometimes it's hard not to worry about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "How do you feel your health concerns affect your relationships or social interactions?",
+      "patient": "Um, I think my health concerns have made me a bit more withdrawn, to be honest. I mean, I don't go out as much or participate in activities like I used to, which affects my time with friends and family. It's just hard to keep up with everything when I'm feeling tired and worrying about my breathing. I try not to let it show too much, but It can be tough on my relationships sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to relax or unwind lately?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes. I find it a bit harder to relax and unwind lately, especially with all this worrying about my breathing and feeling tired. It's like my mind is always racing, and I can't quite switch off like I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your memory or concentration lately?",
+      "patient": "Um, I don't know. I mean, I haven't really thought about it too much, but I guess with everything on my mind lately, it might be a bit harder to focus. But I can't say for sure if it's really changed or not.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your sleep quality or daytime sleepiness?",
+      "patient": "Um, I haven't noticed any big changes in my sleep quality overall, but I do wake up sometimes because of the cough, which can be frustrating. As for daytime sleepiness, I do feel a bit more tired during the day, but I’m not sure if it's just because I’m not sleeping as well with all this going on. It's kind of hard to say.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your ability to handle stress or cope with challenges lately?",
+      "patient": "Um, yeah, I have noticed some changes. I feel like I'm a bit more overwhelmed by stress lately, especially with all these health concerns on my mind. I used to handle things pretty well, but now it feels like everything is more challenging, and I just get anxious thinking about it all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your overall energy levels throughout the day?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my energy levels. I feel like I'm more sluggish and get tired a lot quicker than I used to, especially in the afternoons. It’s just frustrating because I used to have more stamina.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks or hobbies?",
+      "patient": "Um, yeah, I have noticed changes in my ability to do daily tasks. Things that used to be easy for me, like cleaning or cooking, take a lot more effort now, and I have to take breaks more often. It's kind of frustrating because I used to enjoy those activities, but now they feel like a real chore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your sleep position that affect your breathing?",
+      "patient": "Um, I haven't really noticed any specific changes in my sleep position that affect my breathing. I usually just sleep in my usual position. But sometimes I feel like it might get a bit worse if I'm lying flat or something, but it’s hard to tell for sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to take deep breaths?",
+      "patient": "Um, yeah, I think I have noticed some changes in my ability to take deep breaths. It feels like sometimes I can't get as much air in as I used to, especially when I'm active or coughing. It's just kind of unsettling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your voice or hoarseness recently?",
+      "patient": "Um, no, I haven't really noticed any changes in my voice or any hoarseness. It seems pretty normal to me. Just mainly dealing with this cough and the breathing issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to smell or taste recently?",
+      "patient": "Um, no, I haven't noticed any changes in my smell or taste. Everything seems pretty normal in that regard. It's just mainly the cough and breathing issues I'm dealing with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any coughing up blood or blood in your sputum?",
+      "patient": "Um, no, I haven't noticed any coughing up blood or blood in my sputum. It's just been the white and now yellowish sputum, but nothing like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "How is your hypertension managed, and are you currently taking any medications for it?",
+      "patient": "Um, my hypertension is managed with lisinopril. I’ve been taking it for a while now, and it seems to help keep everything in check.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any recent changes in your blood pressure or any side effects from your medication?",
+      "patient": "Um, I haven't really noticed any recent changes in my blood pressure. Everything seems to be stable with my lisinopril, and I haven't experienced any side effects from it either, so It’s been working well for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any recent changes in your overall health or any new medical concerns?",
+      "patient": "Um, I haven't had any major changes in my overall health, but with this cough and increased fatigue, It's just got me a bit more worried. There haven't been any new medical concerns aside from that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any swelling in your ankles recently or in the past year?",
+      "patient": "Um, yeah, I've actually had some mild swelling in my ankles for at least the past year. It’s not extreme or anything, but I do notice it from time to time, especially if I’ve been sitting for a while. It's just something I've been keeping an eye on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    }
+  ]
+}

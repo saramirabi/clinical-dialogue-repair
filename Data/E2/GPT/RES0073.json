@@ -1,0 +1,270 @@
+{
+  "filename": "RES0073",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 29,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having some upper respiratory symptoms for about a week now. It started with a runny nose, but then it got worse with nasal congestion and facial pressure, especially around my cheeks and jaw. I've also noticed a bit of a loss of smell, and it's just really bothering me, so I thought I should get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the facial pressure you’re experiencing? How would you describe it?",
+      "patient": "Oh, the facial pressure is like this, um, heavy sensation, you know? It feels like someone is sitting on my face, which is weird because I didn’t even think about how faces could be seats, and it’s mostly over my cheeks and jaw, but then again, sometimes I think about how my neighbor's cat used to sit on my lap and it was so comforting, but now this pressure is just annoying!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "I’m sorry, could you focus on the facial pressure a bit more?",
+      "patient": "Sure! Um, the facial pressure really feels like a tightness or heaviness over my cheeks and jaw, and it can be pretty uncomfortable, especially when I wake up in the morning. It’s like there's this constant pressure, and it gets worse when I bend down or try to move my head in certain ways. It's just really frustrating because it’s hard to focus on anything else!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How has your nasal congestion changed over the past week?",
+      "patient": "Well, it started off as just a runny nose, but then about five days ago, the congestion really kicked in. Now, it feels like my nose is completely blocked, especially at night, and I have this annoying back-and-forth blockage between my nostrils. It’s been tough to breathe sometimes, and it’s definitely worse in the mornings.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any particular triggers for your nasal congestion, like allergens or activities?",
+      "patient": "Um, not really, no. I haven't noticed any specific triggers. I mean, I live in an apartment, and I don't have any pets or anything. It just seems like it came on out of nowhere.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any coughing or changes in your sense of taste recently?",
+      "patient": "No, I haven’t had any coughing, and my sense of taste seems fine. It's just the smell that's been off for the last three days, but everything else feels normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any fevers, chills, or fatigue during this time?",
+      "patient": "Uh, I’ve had some brief chills, but no fever really. I wouldn’t say I feel fatigued, but the congestion sometimes messes with my sleep, so I'm a bit tired from that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has this affected your daily activities or work?",
+      "patient": "It's been pretty tough, to be honest. The congestion and facial pressure make it hard to concentrate at work, and I find myself feeling really distracted. Plus, I'm not sleeping well, so by the end of the day, I'm just kind of exhausted. It's like I can't focus on anything, and I just want to feel normal again!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven’t really noticed any changes in my appetite or weight. I'm eating the same as usual, so I guess that's a good thing, at least.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any exposure to smoke or pollutants at home or work?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you ever smoked or been around others who smoke?",
+      "patient": "I used to smoke in the past but quit a couple of years ago. I’m not regularly around smokers at the moment, and I generally try to avoid smoke exposure where possible.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about your smoking history? How long did you smoke?",
+      "patient": "I smoked for about ten years before I quit two years ago. You know, I think I started when I was in my late teens, but I finally decided to stop because I wanted to feel healthier and I just didn’t like how it made me feel in general. It was definitely a struggle at first, but I’m really glad I did it!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any occupational exposures that might affect your respiratory health?",
+      "patient": "Um, I don't think so. I work at a grocery store, and it's mostly just regular stuff. I haven't noticed anything in particular that would affect my respiratory health.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent travel or contact with sick individuals?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you traveled anywhere recently or been in contact with anyone who was sick?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your sleep patterns due to your symptoms?",
+      "patient": "Yeah, I guess so. My sleep has been a bit off because of the congestion. I wake up a lot during the night feeling stuffy, and it's hard to get comfortable. It's just really frustrating to not sleep well when I'm already feeling this way!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your sense of smell recently?",
+      "patient": "Yeah, actually, my sense of smell has been off for about the last three days. I used to be able to smell things just fine, but now it feels like everything is muted or just not there, which is really weird and kind of concerning. It really bothers me because I enjoy cooking and smelling the food I'm making.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your sense of taste recently?",
+      "patient": "No, I haven't noticed any changes in my sense of taste. It's just the smell that's been off, but everything else seems fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your daily routine because of your symptoms?",
+      "patient": "Yeah, definitely. My daily routine has been pretty affected. I’m finding it hard to concentrate at work because of the congestion and facial pressure, and I’m not sleeping well, so I feel tired and kind of out of it during the day. I’ve had to take it a bit easier, which is frustrating because I just want to feel normal again and do everything I usually do!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any headaches or facial pain along with your symptoms?",
+      "patient": "Yeah, I’ve actually developed some significant facial pain over the last couple of days, especially in my cheeks and jaw area. It kind of feels like a pressure build-up, and sometimes it really hurts when I move my head or bend down. It adds to everything else, making things a bit worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your energy levels or mood during this time?",
+      "patient": "Um, not really any major changes in my mood, but I do feel a bit more drained and frustrated because of everything going on. My energy levels are lower than usual, especially with the poor sleep from the congestion, so It’s just making me feel a little down overall. I just want to feel better!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your skin or eyes during this time?",
+      "patient": "Yeah, my eyes have been a bit red and itchy, but there’s no discharge or anything. It’s kind of annoying, especially since I’ve been feeling crummy already. It’s just one more thing to deal with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your sense of smell or taste since your symptoms began?",
+      "patient": "Yeah, my sense of smell has definitely changed since my symptoms started. It’s been off for about three days now, and everything feels muted or just not there, which really bothers me because I love cooking and smelling the food. But my sense of taste seems fine, so that’s a relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any other symptoms, like a cough or chest discomfort, during this time?",
+      "patient": "No, I haven't had any cough or chest discomfort. It's just been the nasal congestion, facial pressure, and that weird loss of smell. So, It's not too serious, but it still feels pretty frustrating!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Can you tell me about any past medical conditions or medications you take?",
+      "patient": "Um, my past medical history is pretty simple. I have dyslipidemia, but I'm managing that with a statin. Other than that, I don’t take any medications or have any allergies that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any similar episodes of respiratory symptoms in the past?",
+      "patient": "Yeah, actually, I had a similar episode about two years ago. It was pretty much the same thing, but it resolved on its own without any medication or treatment, so I thought this time might be the same. But now, with everything going on, I just felt like I should get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever had any issues with your jaw, like TMJ problems or teeth grinding?",
+      "patient": "No, I haven't had any issues with my jaw like TMJ problems or teeth grinding. I've never really experienced anything like that before, so it's not something I usually think about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you ever been hospitalized or had any surgeries in the past?",
+      "patient": "No, I haven't been hospitalized or had any surgeries in the past. It's been pretty straightforward for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your taste since your symptoms started?",
+      "patient": "No, I haven't noticed any changes in my taste since my symptoms started. Everything seems fine in that department, so at least that's a relief!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "filename": "RES0034",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 37,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Uh, my child's been running a fever for about three or four days now, and she's got this cough. It's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the cough?",
+      "patient": "Well, it's a pretty nasty cough. It's producing like, green, slimy stuff, and it seems like a lot, but there's no blood or anything. It's just been going on for a while now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Has the cough been constant, or does it come and go?",
+      "patient": "It's pretty much constant, doctor. It feels like she coughs a lot throughout the day and night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "When did the cough start?",
+      "patient": "Like I said, it's been about three to four days now. It started around the same time as the fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How has the cough changed since it started?",
+      "patient": "It's pretty much the same. Still that green, slimy stuff coming up, and she's coughing all the time. It really doesn't seem to be getting any better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does anything seem to make the cough worse?",
+      "patient": "Not really, doctor. It just seems to be there. Sometimes it gets worse when she's crying a lot, but it's mostly just constant.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything make the cough better?",
+      "patient": "Um, not really. Tylenol helps with the fever for a little bit, but the cough just keeps going. You know, it's like nothing really makes it go away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any wheezing with her breathing?",
+      "patient": "No, I haven't heard any wheezing. Her breathing has been a bit faster sometimes, but no wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has she had any trouble breathing?",
+      "patient": "Well, sometimes her breathing gets a little faster, but she's not having any trouble catching her breath or anything like that. She's still active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any chest tightness?",
+      "patient": "Her chest feels... you know, different. It's not like a normal chest feeling, if that makes sense.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Can you describe what \"different\" feels like in her chest?",
+      "patient": "It feels like a tight sensation in her chest. I notice it mainly when she is coughing a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 12,
+      "doctor": "When you say \"tight feeling,\" what does that mean for her?",
+      "patient": "It's not like she's saying \"ouch\" or anything, but when she coughs really hard, it just feels like her chest is a bit Squeezed. It's more of a feeling I get when I see her struggling with the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "When her chest feels squeezed, what does that feel like to you?",
+      "patient": "It's more like when she coughs hard, it just feels like her chest is a bit squeezed. It's more of a feeling I get when I see her struggling with the cough. Like her little chest is just working extra hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "What does \"squeezed\" feel like in her chest?",
+      "patient": "It's like, you know, when she's coughing, her little chest just feels like it's working so hard, almost like it's trying to push something out, and sometimes when she breathes really deeply after a big cough, it feels a little more restricted, not tight like she can't breathe, but just different, and it makes me worry.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Does that feeling feel more like pressure or a pulling?",
+      "patient": "Um, it's more like pressure, doctor. Like her chest is just being pushed in a bit when she takes that big breath after coughing hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Does she have any other symptoms besides the cough and fever?",
+      "patient": "Yeah, she's been having a runny nose, and now for the last couple of days, she's had watery diarrhea. It's like four or five diaper changes a day, but no blood or anything in it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has she had any fatigue or been less active than usual?",
+      "patient": "Well, she's definitely been more irritable and crying a lot, which isn't like her. She's not sleeping well either, maybe only a few hours a night. But she's still active, she's not lethargic or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any other symptoms?",
+      "patient": "Her mouth is dry and her lips are cracked, and she's not drinking as much as usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in her breathing pattern?",
+      "patient": "Yeah, sometimes her breathing gets a little faster, but it's not like she's having trouble breathing or anything. She's still pretty active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any other breathing sounds, like grunting?",
+      "patient": "No, I haven't heard any grunting. Her breathing just gets a little faster sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has she had any difficulty feeding or drinking?",
+      "patient": "Yeah, her mouth is dry and her lips are cracked, and she's not drinking as much as usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How long has she been drinking less?",
+      "patient": "Um, it started around the same time as the other symptoms, like the fever and cough, so about three to four days ago. She's just not taking as much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 23,
+      "doctor": "Has she had any fever with this illness?",
+      "patient": "Yes, she's had a fever for about three to four days. The highest it got was 103 degrees Fahrenheit. Tylenol helps for a little while, but it always comes back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has she had any chills or sweats with the fever?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Has she had any vomiting or ear pain?",
+      "patient": "No, she hasn't vomited at all, and her ears don't seem to be bothering her. No ear pain or discharge.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has she had any eye discharge or rash?",
+      "patient": "No, I haven't noticed any eye discharge, and there's no rash on her.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any other symptoms at all?",
+      "patient": "That's pretty much everything I've noticed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has she had any difficulty swallowing?",
+      "patient": "No, I haven't noticed any difficulty swallowing. She's just not drinking as much as she usually does.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in her breathing when she coughs?",
+      "patient": "Sometimes when she coughs really hard, her breathing gets a bit faster, but she's not having trouble breathing. She's still active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "To understand the progression of her illness, has her cough changed in character recently?",
+      "patient": "No, it's pretty much the same, doctor. Still that green, slimy stuff, and she's coughing a lot. It doesn't seem to be getting any better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Has she had any difficulty breathing when she is resting?",
+      "patient": "No, she's not having trouble breathing when she's resting. She's still active and playing. Her breathing just gets faster sometimes when she coughs a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in her skin color?",
+      "patient": "No, her skin color looks normal to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "You mentioned a fever, what was the highest temperature you recorded?",
+      "patient": "The highest I recorded was 103 degrees Fahrenheit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 34,
+      "doctor": "Has she had any significant health problems before this?",
+      "patient": "Just neonatal jaundice, which was treated with phototherapy. Other than that, she's been a healthy baby.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Has anyone else in the household been unwell recently?",
+      "patient": "Yes, her older brother had a mild cold recently. He has a cough and a runny nose, but no fever. He attends daycare, so I think he might have brought it home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 36,
+      "doctor": "Has she had any seizures?",
+      "patient": "No, she hasn't had any seizures.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any changes in her breathing when she is asleep?",
+      "patient": "No, I haven't noticed any changes in her breathing when she's asleep. She just doesn't seem to be sleeping much at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

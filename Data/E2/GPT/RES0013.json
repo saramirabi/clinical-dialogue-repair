@@ -1,0 +1,369 @@
+{
+  "filename": "RES0013",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been having this sharp pain on the left side of my chest since last night. At first, I thought it was just something muscular, but it got worse, and now I'm having trouble breathing, especially when I try to take deep breaths or climb stairs. It's really bothering me, and I'm a bit worried about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me if anything makes your breathing feel better or worse?",
+      "patient": "It’s a bit hard to tell. It seems to change depending on the situation, like sometimes it feels more noticeable and other times less so, but I can’t clearly identify specific things that consistently affect it.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe any specific activities or situations that make your breathing feel worse?",
+      "patient": "Um, definitely when I try to climb stairs, it gets really bad. Even just walking around the house can make it feel worse sometimes. It just feels like any little bit of exertion does something to my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any other symptoms, like coughing or feeling tight in your chest?",
+      "patient": "No, I haven't noticed any coughing or anything like that. I mean, I do feel tightness in my chest, but it's mostly just that sharp pain when I take a deep breath. It’s really just the shortness of breath that’s concerning me right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any fever, chills, or fatigue recently?",
+      "patient": "Um, no, I haven't had any fever or chills. I feel a bit tired, but I think that might just be from not being able to breathe well and feeling anxious about it. It’s mostly just the pain and shortness of breath that’s been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you ever had similar breathing problems in the past?",
+      "patient": "No, I haven't had any breathing problems like this before. This is really the first time I've felt anything this serious, so it’s kind of scary for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you ever smoked or been exposed to any harmful substances at work?",
+      "patient": "Yeah, I've been smoking about a pack a week since college, but that's about it. I haven’t really been exposed to anything harmful at work or anything like that. It's just the smoking.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has this breathing issue affected your daily activities or routine?",
+      "patient": "Um, it’s definitely been affecting my daily life a lot. I used to be able to walk around and do things without thinking about it, but now even just walking around the house feels hard. I really can’t do the things I normally enjoy, like climbing stairs or even just going for a walk. It’s pretty frustrating and, honestly, it makes me a bit anxious about what’s going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your weight or appetite recently?",
+      "patient": "Uh, not really, I haven't noticed any big changes in my weight or appetite. I mean, I eat like I usually do, but with all this going on, I haven't been paying as much attention to it. It’s mostly just the breathing issues that have been on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any recent stress or anxiety that might be affecting your breathing?",
+      "patient": "Um, yeah, I have been feeling more anxious lately. With all this breathing stuff going on, it’s really weighing on my mind, and I find myself worrying about what it could be. It's hard not to think about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any triggers that seem to make your anxiety worse?",
+      "patient": "I can’t really pinpoint any specific ones, but sometimes I think about how my neighbor’s cat always seems to be staring at me, which is a bit unnerving. And then, there’s the weather—like, one minute it’s sunny and the next it's raining, and that just throws me off!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you share more about how the weather or the cat affects your anxiety?",
+      "patient": "Uh, well, the weather changes kind of get to me because it feels unpredictable. Like, when it suddenly gets cloudy or starts raining, it makes me feel a bit unsettled, and I guess that adds to my anxiety about everything else. And the cat—it's just a bit weird, but sometimes it feels like it's watching me, and I can't shake the feeling that it's judging or something. It sounds silly, I know, but little things like that can really get to me when I'm already feeling anxious.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "How do you usually cope with your anxiety when it gets overwhelming?",
+      "patient": "Um, I usually try to take deep breaths and maybe distract myself with something, like watching TV or listening to music. Sometimes I go for a short walk if I'm up to it, but lately, it’s been hard with this breathing issue. I just try to keep myself busy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your sleep due to your anxiety or breathing issues?",
+      "patient": "Um, yeah, I have noticed some changes in my sleep. I find it hard to fall asleep because I keep worrying about my breathing and what might be causing it. And sometimes I wake up in the middle of the night feeling a bit anxious, which doesn't help either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent illnesses or infections that might be affecting your breathing?",
+      "patient": "Uh, no, I haven’t had any recent illnesses or infections that I can think of. I mean, I feel generally okay aside from this breathing issue and the chest pain. It's just been really sudden and concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any changes in your breathing when lying down?",
+      "patient": "Um, I haven't really paid much attention to how it feels when I'm lying down, to be honest. I mostly focus on it when I'm up and trying to do things. But I’ll try to notice it more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any changes in your breathing after eating or during specific times of the day?",
+      "patient": "Um, I haven’t really noticed any specific changes in my breathing after eating or at different times of the day. It just seems to be pretty consistent, mainly getting worse with any kind of exertion. It’s mostly on my mind all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling anxious?",
+      "patient": "Um, yeah, I think my breathing does feel a bit worse when I'm anxious. It's like the anxiety just adds to everything, making it feel harder to catch my breath. I get more aware of it when I'm feeling that way, which doesn't really help either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your breathing when exposed to strong smells or fumes?",
+      "patient": "Um, I haven't really paid much attention to how my breathing reacts to strong smells or fumes. I mean, I avoid any strong odors when I can, but I can't say I've noticed any specific changes when I am exposed to them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your breathing during physical activities, like exercising?",
+      "patient": "Um, yeah, definitely. I’ve noticed that any physical activity, even just walking around, makes my breathing feel a lot worse. I used to be able to exercise a bit without thinking about it, but now it feels like I’m really struggling to catch my breath, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling relaxed or resting?",
+      "patient": "Um, I haven't really noticed much difference in my breathing when I'm relaxing or resting. It still feels a bit tight and short at times, but I might not be paying as much attention to it when I'm trying to chill out. It's just, always kind of on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your breathing when you’re in a different environment, like outside?",
+      "patient": "Um, I haven't really paid much attention to how my breathing feels when I'm outside or in different environments. I'm usually just focused on what I'm doing, but now that you mention it, I'll try to notice if there's any change when I'm outside.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your breathing with different activities, like talking or laughing?",
+      "patient": "Um, yeah, I've noticed that even talking can make my breathing feel a bit tougher sometimes. Like, if I talk for too long, I start to feel a bit short of breath, which is really frustrating. Laughing definitely seems to make it worse too; I just have to be careful about it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling excited or stressed?",
+      "patient": "Um, yeah, I think when I feel excited or stressed, my breathing definitely feels a bit more labored. It’s like the adrenaline or whatever just makes it harder to breathe, and I start to notice that tightness more. It's really frustrating because I want to enjoy those moments, but it just adds to the stress.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling tired or fatigued?",
+      "patient": "Um, yeah, I think when I'm feeling tired or fatigued, my breathing does feel a bit more labored. It’s like I’m already struggling to keep up, and then being tired just makes it feel worse. It’s really tough because I want to feel better, but it’s hard to shake off that tiredness when I’m dealing with all this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling sick or under the weather?",
+      "patient": "Um, I haven't really felt sick or under the weather aside from this breathing issue, so I can't say I've noticed any specific changes related to being sick. It's mostly just been this sudden chest pain and shortness of breath that's been on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling more relaxed or calm?",
+      "patient": "Um, I haven't really noticed much difference in my breathing when I'm feeling more relaxed or calm. It still feels a bit tight and short at times, but I might not be focusing on it as much when I'm trying to just chill out. It's just kind of always there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling happy or excited?",
+      "patient": "Um, yeah, when I feel happy or excited, my breathing can feel a bit more labored too. It’s like the excitement just makes me more aware of the tightness, and I start to struggle a bit more. I want to enjoy those moments, but it’s frustrating when my breathing gets in the way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your breathing when you're feeling cold or hot?",
+      "patient": "Um, I haven't really paid much attention to how my breathing feels when I'm cold or hot. I just focus on it when I'm dealing with the pain and shortness of breath, so I’m not sure if the temperature affects it. But I’ll try to keep that in mind next time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you're feeling overwhelmed or under pressure?",
+      "patient": "Um, yeah, definitely. When I feel overwhelmed or under pressure, my breathing feels even more labored. It’s like all that stress just makes it harder to breathe, and I notice the tightness more, which is really frustrating because I want to manage things better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling bored or uninterested?",
+      "patient": "Um, I haven’t really thought about how my breathing is when I’m feeling bored or uninterested. I usually just focus on the pain and shortness of breath. So, it’s hard to say if that affects it at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any changes in your breathing when you’re feeling more social or engaged with others?",
+      "patient": "Um, I haven't really noticed any specific changes in my breathing when I'm being social or engaged with others. I'm usually just focused on the conversation and how I'm feeling, so it’s tough to say if that makes a difference. It's mostly the pain and shortness of breath that I’m aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling tired or after a long day?",
+      "patient": "Um, yeah, I definitely feel like my breathing gets a bit worse when I’m tired or after a long day. It’s like I’ve already been pushing myself, and then I just struggle more to catch my breath. It’s really frustrating because I want to relax, but it’s hard when I’m feeling that way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you’re feeling more active or energetic?",
+      "patient": "Um, yeah, when I feel more active or energetic, my breathing definitely gets worse. It’s like even the slightest bit of activity just makes it really tough to catch my breath, which is super frustrating because I want to be able to do more without struggling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when you're feeling well-rested?",
+      "patient": "Um, I haven’t really noticed much difference in my breathing when I’m feeling well-rested. It still feels tight and short at times, but I might not be paying as much attention to it when I’m feeling good. It’s just always kind of there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any known triggers or trauma that might relate to your breathing issues?",
+      "patient": "Um, no, I can't really think of any specific triggers or trauma that might relate to my breathing issues. It's just been this sudden pain and shortness of breath, and I haven't had any major events or anything like that that I can connect it to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "NO repair"
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any other health issues in the past, like high blood pressure?",
+      "patient": "Um, yeah, I was diagnosed with high blood pressure about a year ago, but I’ve been managing it with lifestyle changes and haven’t needed any medications for it. That’s pretty much the only health issue I’ve had before this breathing problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you experienced any other symptoms like cough, leg swelling, or dizziness?",
+      "patient": "Um, no, I haven’t had any cough, leg swelling, or dizziness. It’s really just the chest pain and shortness of breath that I'm dealing with. I mean, I've been trying to pay attention to everything, but those other symptoms aren’t something I’ve noticed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your vision, hearing, or sense of smell?",
+      "patient": "Um, no, I haven't noticed any changes in my vision, hearing, or sense of smell. It's really just been the chest pain and shortness of breath on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any recent changes in your lifestyle or routine that might affect your breathing?",
+      "patient": "Um, not really. My routine has been pretty much the same. I haven't changed much in my lifestyle besides just trying to manage my stress and anxiety a bit more with everything going on, but nothing major that I can think of that would affect my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "filename": "RES0195",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What's been bothering you lately?",
+      "patient": "Well, lately I've been having trouble breathing, like I can't seem to get a full breath in. It's gotten worse over the last couple of months, and now it even happens when I'm just sitting around. There's also this uncomfortable feeling in my chest when it happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Does anything make your breathing or chest feeling worse?",
+      "patient": "Not really, no. It just seems to happen more when I'm resting now, which is what's so concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "What about when you are moving around?",
+      "patient": "When I move around, it definitely makes the shortness of breath worse. It's harder to catch my breath then, and the chest discomfort feels more noticeable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Is there anything that helps you feel better when you are short of breath?",
+      "patient": "Not really, no. I've tried to just relax and take it easy, but nothing seems to make it go away completely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any cough with this breathing trouble?",
+      "patient": "No, I haven't had any cough at all with this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any wheezing or whistling when you breathe?",
+      "patient": "No, I haven't noticed any wheezing or whistling. It's more like I just can't get enough air in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any chest tightness with this?",
+      "patient": "Yes, I have. It's not a constant pain, but when I feel short of breath, there's this discomfort in my chest that goes along with it. It's hard to explain, but it’s definitely there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Can you describe the chest discomfort a little more?",
+      "patient": "It's like a tightness. Not a sharp pain, but more like a pressure or an ache that comes with the feeling of not being able to take a deep breath. It's really bothersome.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any fever or chills with this?",
+      "patient": "No, I haven't had any fever or chills at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yes, I have felt more tired lately. It's like I just don't have as much energy as I used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any weight changes recently?",
+      "patient": "Yes, I lost any weight. My appetite has been pretty good, actually.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I understand you feel your appetite has been good, but I recall we discussed some weight changes. Could you tell me more about that?",
+      "patient": "Well, I have lost a little weight, maybe around ten pounds or so…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you tell me more about how much weight you think you've lost?",
+      "patient": "Oh, um, actually, looking back, it's probably closer to fifteen pounds. It's happened over the last six months, I think. It wasn't something I really paid much attention to at first.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any other symptoms along with the breathing trouble?",
+      "patient": "Oh, you know, my son's soccer game last week was absolutely wild! The score was tied in the last five minutes, and then he scored the winning goal right at the buzzer. The whole crowd went insane!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "I'm sorry, what were you saying about other symptoms?",
+      "patient": "Oh, sorry, I got a bit carried away there. Yes, I have noticed other things. My eyes have been really irritated, feeling red and sometimes blurry when I look at things far away. And I've also got this painful, tender rash on both of my shins, mostly on the right side, and it seems to be getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any other skin changes besides the rash?",
+      "patient": "No, just that rash on my shins. It's quite tender and red, and it's spread a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any problems with your joints?",
+      "patient": "No, I haven't had any problems with my joints.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any issues with your eyes?",
+      "patient": "Yes, my eyes have been bothering me. They're red and sometimes blurry when I try to see things far away. It started about a month ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any problems with your breathing recently?",
+      "patient": "Yes, I'm still having that trouble breathing. It's gotten more constant lately, even when I'm just sitting down, and it's hard to take a deep breath without that chest discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your breathing pattern?",
+      "patient": "It feels like I just can't get a full breath in. It's become more constant now, even when I'm just resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any triggers for this breathing difficulty?",
+      "patient": "No, I haven't really noticed anything specific that triggers it. It just seems to happen more and more, even when I'm not doing anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any trouble breathing when you lie down?",
+      "patient": "Yes, I do. It seems harder to breathe when I lie down, which is pretty uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any breathing changes at work or home?",
+      "patient": "No, not really. My work is from home, so it’s pretty much the same environment all the time. The breathing trouble seems to happen everywhere.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any breathing changes when you go outside?",
+      "patient": "No, I haven't noticed any difference in my breathing when I go outside. It seems to be the same no matter where I am.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any breathing changes with exertion?",
+      "patient": "Yes, when I exert myself, it definitely makes the shortness of breath worse. It's harder to catch my breath then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any breathing changes when you are around dust or fumes?",
+      "patient": "No, I haven't noticed any breathing changes around dust or fumes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any breathing changes around pets or animals?",
+      "patient": "No, I haven't noticed any breathing changes around pets or animals. We don't have any pets at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any exposure to smoke, like from cigarettes?",
+      "patient": "No, I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever smoked in the past?",
+      "patient": "No, I've never smoked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any jobs that exposed you to dust or chemicals?",
+      "patient": "No, I haven't. I work from home as an online teacher, so it's not like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any other symptoms besides the breathing trouble?",
+      "patient": "Yes, I've also had this eye irritation, with redness and sometimes blurry vision when I look far away. And then there's this rash on my shins that's painful and tender, and it seems to be getting worse. It's more noticeable on my right leg.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any other symptoms besides the eye and skin issues?",
+      "patient": "Well, I've been losing weight, about fifteen pounds over the last six months, even though my appetite hasn't really changed. And I'm just feeling really tired all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any other symptoms like fever or chills?",
+      "patient": "No, I haven't had any fever or chills with this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any problems with your throat or sinuses?",
+      "patient": "No, I haven't had any issues with my throat or sinuses.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any changes in your bowel or bladder habits?",
+      "patient": "No, I haven't noticed any changes in my bowel or bladder habits.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any pets at home?",
+      "patient": "No, we don't have any pets at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't had any recent travel.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Thinking back to when this breathing trouble first started, can you tell me about that?",
+      "patient": "It's been about two to three months now. It was more on and off at first, but now it's almost constant, and that's what's worrying me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

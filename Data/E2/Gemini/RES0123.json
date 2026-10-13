@@ -1,0 +1,369 @@
+{
+  "filename": "RES0123",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Uh, I've been having this really bad headache for about a week now, mostly in the front and sides of my head. It's been aching constantly, and it was a 7 out of 10 at first, but it's a bit better now, maybe a 5. It helps a little with Tylenol, but it just keeps coming back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Tell me more about this headache.",
+      "patient": "Well, the headache is pretty much all over the front and sides, you know, where your temples are, and it just aches and aches. It's like a constant pressure, and I've tried Tylenol, which does *something*, but then it just creeps back in after a few hours, like clockwork, and then I've also got these muscle aches all over my body, which is just lovely, and some chills too, though I haven't actually taken my temperature, and then this dry cough started yesterday, which is just adding to the fun, really.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And when did these muscle aches and chills begin?",
+      "patient": "Oh, the muscle aches and chills, they started up a few days ago, maybe like three or four days back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 4,
+      "doctor": "And when did the dry cough start?",
+      "patient": "The dry cough, uh, that started yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "How about any fever or feeling hot?",
+      "patient": "No, I haven't actually taken my temperature or anything, but I've had chills, I haven't really felt hot, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you felt hot at all, even without a thermometer?",
+      "patient": "Not really, no. I've had the chills, like I said, but I haven't felt a fever or that hot feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any difficulty breathing?",
+      "patient": "Breathing seems about the same as it usually is, you know, just the normal in and out.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had a cough before this one?",
+      "patient": "No, this dry cough is new, it just started yesterday. I haven't had a cough like this before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you have any sputum with your cough?",
+      "patient": "No, it's a dry cough, so there's nothing really coming up with it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How has this cough been affecting you?",
+      "patient": "It's just a dry cough. not really bringing anything up. It's mostly just annoying, I guess, especially when I'm trying to sleep. It's not making it hard to breathe or anything, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "How much does the cough bother you when you sleep?",
+      "patient": "It's not making it hard to sleep, exactly, but it does wake me up a couple of times, which is a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How does the cough affect your daily activities?",
+      "patient": "It's not really stopping me from doing things, but, uh, it's just kind of there. It's a bit of a nuisance, I suppose, especially when I'm trying to focus on work or something.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Can you give me an example of how it bothers you?",
+      "patient": "Well, like I said, it's not making it impossible to sleep, but it does wake me up a few times during the night, which is a bit tiring. And during the day, sometimes I'll get a coughing fit that just interrupts whatever I'm doing, like if I'm on a call for work, which is a little embarrassing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Does anything make your cough worse?",
+      "patient": "Not really, it just seems to happen on its own. I haven't noticed anything specific that makes it flare up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Does anything make your cough better?",
+      "patient": "No, not really. I've tried drinking some water, but it doesn't seem to change anything. It just kind of comes and goes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any fatigue or felt unusually tired?",
+      "patient": "Yeah, I have been feeling more tired than usual. It's like a general weariness. It's hard to pinpoint exactly, but I definitely don't have as much energy as I normally would.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "When did this tiredness start?",
+      "patient": "Um, the tiredness, I'd say it started around the same time as the headache and the muscle aches, so maybe about a week ago, or perhaps a little less, like when the other symptoms were really kicking in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 20,
+      "doctor": "Can you be more specific about when the tiredness began?",
+      "patient": "Uh, let me think. It really started to hit me hard, I'd say, maybe five or six days ago? It's been pretty constant since then, this feeling of just being drained.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any other symptoms you've noticed?",
+      "patient": "Well, there's a bit of stiffness in my neck and upper back, but I think that's probably just from the muscle aches. It doesn't feel like a serious neck problem or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any exposure to anyone who has been unwell?",
+      "patient": "Well, no one at home is sick, my wife and daughter are fine. But I did recently go back to working in the office. in-person. We have a small break room, and sometimes people take their masks off in there. So, it's possible, but I don't know of anyone specific who's been sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yeah, I do smoke. I smoke about half a pack a day, and I've been doing that for about 20 years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you use any other tobacco products?",
+      "patient": "No, just cigarettes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you use marijuana?",
+      "patient": "Yeah, sometimes. I, uh, use it maybe once or twice a month, usually just to help me sleep.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you use alcohol?",
+      "patient": "Yeah, I do drink alcohol. It's not a lot, just maybe one or two beers every few days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you ever worked with chemicals or dust?",
+      "patient": "No, I haven't.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Are you taking any medications or supplements currently?",
+      "patient": "No, I'm not taking any medications or supplements right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Do you have any family history of lung problems?",
+      "patient": "No, not that I'm aware of. My mother has diabetes, and my father is generally healthy, but I don't recall any lung issues in the family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "How has your breathing been generally?",
+      "patient": "Breathing seems about the same as it usually is. just the normal in and out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any pain when you breathe?",
+      "patient": "No, I haven't had any pain when I breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Do you have any other breathing symptoms?",
+      "patient": "No, I don't think so. Just the dry cough, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "How has your headache been lately?",
+      "patient": "It's a bit better, I think. It was a 7 out of 10 when it started, but now it's more like a 5. It still aches all over the front and sides of my head, though, and the Tylenol only helps for a little while before it comes back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any sensitivity to light with your headache?",
+      "patient": "No, I haven't noticed any sensitivity to light.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you noticed any sensitivity to sound?",
+      "patient": "No, I haven't noticed any sensitivity to sound either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any sensitivity to light?",
+      "patient": "No, I haven't noticed any sensitivity to light.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any changes in your vision?",
+      "patient": "No, my vision seems to be fine. No changes there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any sensitivity to light?",
+      "patient": "No, I haven't noticed any sensitivity to light.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "filename": "RES0112",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E1",
+  "split": "test",
+  "num_turns": 34,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, I’m Dr. Lee. What brought you in today?",
+      "patient": "Uh, hi, Dr. Lee. So, my son, he’s two years old, and he’s been really sick for about a day now. He has a fever, like, 38.5°C, and he’s having a lot of trouble swallowing food. He’s drooling a lot and his voice sounds kinda muffled… I’m really worried.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me where exactly he feels the pain or discomfort when he tries to swallow?",
+      "patient": "Uh, I’m not totally sure, but he seems to have a lot of trouble swallowing anything, like, he just spits it out. He doesn’t really say much about pain, but he’s been really irritable and, I guess it’s just hard for him to eat or drink anything. It’s really concerning.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 3,
+      "doctor": "What does the discomfort seem like for him? Is it more sharp, dull, or something else?",
+      "patient": "Oh, I really need to clean my apartment, I dusted everything and my cat might be allergic.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant",
+        "BERT": "Irrelevant",
+        "DistilBERT": "Irrelevant",
+        "LSTM": "Irrelevant",
+        "GPT-4o": "Irrelevant",
+        "Gemini-2.5-Flash": "Irrelevant",
+        "Mixtral-8x7B": "Irrelevant",
+        "Llama-2-7B": "Irrelevant"
+      }
+    },
+    {
+      "turn": 4,
+      "doctor": "Has he been able to drink any fluids, or is that also difficult for him?",
+      "patient": "he’s been able to drink a little bit, like, just one bottle of milk, but that’s about it. He’s really not drinking much at all, and I’m kinda worried because he’s not peeing as much either… just two diapers instead of his usual five or six. It’s really stressful.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Irrelevant"
+      }
+    },
+    {
+      "turn": 5,
+      "doctor": "Has he shown any signs of being more tired or irritable than usual?",
+      "patient": "Yeah, definitely. He’s been really lethargic and just, super fussy. He didn’t sleep well at all last night and kept crying… I mean, it’s just not like him. I’m really anxious about how he’s feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 6,
+      "doctor": "Has he had any difficulty breathing or made any unusual noises when breathing?",
+      "patient": "yeah, he’s had some shortness of breath. It’s like he’s struggling a bit, and I’ve noticed some weird noises when he breathes… it’s really concerning. I just want him to feel better.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Irrelevant"
+      }
+    },
+    {
+      "turn": 7,
+      "doctor": "When did you first notice these symptoms starting?",
+      "patient": "Well, It was maybe yesterday, but I can't quite remember. You know, just the other day, I was trying to organize his toys, and he has so many! I mean, there are blocks, action figures, and that giant stuffed dinosaur he insists on sleeping with every night. Oh, and we also had a family movie night, which was really fun, but now I’m worried about him not feeling well.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information",
+        "BERT": "Too Much Information",
+        "DistilBERT": "Too Much Information",
+        "LSTM": "Too Much Information",
+        "GPT-4o": "Too Much Information",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Irrelevant"
+      }
+    },
+    {
+      "turn": 8,
+      "doctor": "How has his eating and drinking changed since the symptoms started?",
+      "patient": "Uh, it’s changed a lot, honestly. He used to eat pretty well, but now he’s barely eating anything. Like, he only had that one bottle of milk yesterday, and he just spits out food when I try to give him anything. I’m really worried about him not getting enough fluids or nutrition… it’s just so hard to see him like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 9,
+      "doctor": "Where exactly does he seem to feel discomfort or pain?",
+      "patient": "I’m not really sure where exactly he feels pain, but he just seems really uncomfortable when he tries to swallow. He’s not saying much, but I can tell he’s struggling. It’s just really hard to watch him like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 10,
+      "doctor": "Has he shown any signs of difficulty breathing or wheezing?",
+      "patient": "Yeah, he’s had some shortness of breath, and I’ve heard some weird noises when he breathes, like, maybe wheezing? It’s really worrying to see him like this. I just want him to be okay.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 11,
+      "doctor": "How long has he been having trouble swallowing?",
+      "patient": "A... not sure.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Incomplete",
+        "BERT": "Incomplete",
+        "DistilBERT": "Incomplete",
+        "LSTM": "Incomplete",
+        "GPT-4o": "Incomplete",
+        "Gemini-2.5-Flash": "Incomplete",
+        "Mixtral-8x7B": "Incomplete",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 12,
+      "doctor": "What does the pain or discomfort seem like to you? Is it sharp, dull, or something else?",
+      "patient": "I really can’t say for sure. it could be more of a discomfort rather than sharp pain, but he’s not really talking about it. He just seems really upset and frustrated when he tries to eat or drink… it’s just really hard to see him like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 13,
+      "doctor": "Has he had any medical problems or conditions in the past?",
+      "patient": "No, not at all. He’s been pretty healthy up until now. No past medical conditions or anything like that. It’s just really surprising and, honestly, it’s making me really anxious to see him like this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 14,
+      "doctor": "Has he ever been hospitalized for any reason?",
+      "patient": "Uh, no, he’s never been hospitalized. He’s always been healthy, so this is all really new and, kind of scary for me. I just want to make sure he gets better soon.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Vague",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 15,
+      "doctor": "Has he ever had any surgeries?",
+      "patient": "No, he hasn’t had any surgeries. Everything has been pretty normal for him, so this whole situation is just really concerning. I’m just hoping we can figure out what’s going on.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 16,
+      "doctor": "Does he have any known allergies to medications, foods, or anything else?",
+      "patient": "No, he doesn’t have any known allergies. I mean, his immunizations are up to date, and he’s never had any issues with foods or medications before. It’s just really worrying to see him like this now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Vague"
+      }
+    },
+    {
+      "turn": 17,
+      "doctor": "Are his immunizations current and up to date?",
+      "patient": "Yes, his immunizations are current and up to date. I’ve always made sure of that, so, I guess that’s one less thing to worry about, but still… I just want him to feel better.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Irrelevant"
+      }
+    },
+    {
+      "turn": 18,
+      "doctor": "Was his birth normal, and were there any complications during delivery?",
+      "patient": "Yeah, his birth was normal, and there were no complications during delivery. It was all pretty straightforward. So, this sudden illness is really unexpected and, honestly, it’s making me really anxious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 19,
+      "doctor": "Is there any family history of heart issues?",
+      "patient": "yeah, there is some family history of heart issues, but it’s not something that’s ever affected him or anything. It’s just. something I remember from family discussions. But right now, I’m just really focused on him and hoping he gets better soon.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 20,
+      "doctor": "Can you tell me about his daily habits, like diet, sleep, and any exposure to smoke or alcohol?",
+      "patient": "Uh, I’m not sure about the smoke or alcohol, but he usually has a pretty good diet. He eats a variety of foods, like fruits, veggies, and, snacks he likes. His sleep has been okay, but lately, he’s been really restless and crying at night, which is not like him at all. It’s just really tough to see him not doing well.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 21,
+      "doctor": "Did he have a runny nose or cough before these symptoms started?",
+      "patient": "Yeah, about a week ago he had a runny nose and a cough, but those got better on their own after a few days. We thought he was completely over it until this started.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 22,
+      "doctor": "Has he been drooling more than usual?",
+      "patient": "Yeah, definitely. He’s drooling a lot more than normal because he doesn’t seem to want to swallow. It’s really unusual for him.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 23,
+      "doctor": "Has he been able to swallow his saliva?",
+      "patient": "not very well. It looks like he keeps letting it dribble out instead of swallowing, and that’s really worrying me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 24,
+      "doctor": "Has he had any noisy breathing, like a high-pitched sound?",
+      "patient": "Yeah, sometimes when he breathes in, I hear this strange high-pitched noise. It doesn’t happen all the time, but it’s definitely there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 25,
+      "doctor": "Is he more comfortable sitting upright than lying down?",
+      "patient": "Yeah, he seems much more comfortable sitting up. Whenever I try to lay him down, he gets more upset and seems to have a harder time breathing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 26,
+      "doctor": "Has he complained of pain anywhere besides his throat?",
+      "patient": "No, not really. He just seems really uncomfortable when he tries to swallow, but I haven’t noticed him pointing anywhere else.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 27,
+      "doctor": "Has he vomited or had any diarrhea?",
+      "patient": "No, he hasn’t vomited, and he hasn’t had any diarrhea either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 28,
+      "doctor": "Has he developed any rash or skin changes?",
+      "patient": "No, I haven’t noticed any rash or changes to his skin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 29,
+      "doctor": "Has he had any seizures or unusual movements?",
+      "patient": "No, nothing like that. He’s just been really sleepy and irritable.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 30,
+      "doctor": "Has he been around anyone else who was sick recently?",
+      "patient": "Not that I know of. He stays at home most of the time, and I’m not aware of anyone around him being sick recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 31,
+      "doctor": "Does he attend daycare or preschool?",
+      "patient": "No, he doesn’t go to daycare. He stays at home with us.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 32,
+      "doctor": "Has he had any recent injuries or put anything in his mouth that could have caused this?",
+      "patient": "No, I don’t think so. I haven’t seen him swallow anything unusual or injure himself.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 33,
+      "doctor": "Has he been able to keep any fluids down?",
+      "patient": "Yeah, he’s managed to keep down the little bit of milk he drank. He just doesn’t want to drink very much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    },
+    {
+      "turn": 34,
+      "doctor": "What are the doctors planning to do next?",
+      "patient": "They said he needs to be assessed urgently, start intravenous fluids because he isn’t drinking enough, receive antibiotics if needed, and be monitored closely while they figure out exactly what’s causing this.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct",
+        "BERT": "Correct",
+        "DistilBERT": "Correct",
+        "LSTM": "Correct",
+        "GPT-4o": "Correct",
+        "Gemini-2.5-Flash": "Correct",
+        "Mixtral-8x7B": "Correct",
+        "Llama-2-7B": "Correct"
+      }
+    }
+  ]
+}

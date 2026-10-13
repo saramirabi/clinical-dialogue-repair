@@ -1,0 +1,449 @@
+{
+  "filename": "RES0023",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been dealing with this really bad dry cough for the past five days, and it's getting worse. It keeps me up at night, and I also have a sore throat that hurts more when I cough. I’ve been feeling exhausted, and I noticed some night sweats, like I soaked my shirt last night. Plus, since this morning, my sense of smell feels different.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How would you describe the severity of your cough on a scale from 1 to 10?",
+      "patient": "I’d say it’s around a 7. It’s pretty persistent and really annoying, especially at night when I’m trying to sleep.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed anything that makes your cough better or worse?",
+      "patient": "Um, not really. I mean, it seems to get worse when I’m talking or when I cough a lot, but I haven’t found anything that really helps. Drinking water feels nice for a bit, but then it just comes back.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you experienced any other symptoms like fever, fatigue, or changes in your appetite?",
+      "patient": "Yeah, I've been feeling pretty fatigued, like I just don’t have much energy. I noticed some subjective fever, especially with those night sweats, and I actually gained about 5-10 pounds recently, so my appetite seems okay. It’s just this cough and the throat pain that are really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you had any other respiratory symptoms, like wheezing or chest tightness?",
+      "patient": "Well, I haven’t really had any wheezing or chest tightness, but then again, there have been moments when I felt a bit of tightness in my throat, which I guess could feel similar. Honestly, I’ve mostly just been focusing on this cough and the sore throat, which is really the worst part right now. My wife thinks I might be overreacting, but you never know what could be coming and how it’ll hit you!",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 6,
+      "doctor": "Tightness in your throat?",
+      "patient": "No, I haven’t noticed any changes in my sense of taste. It’s just my smell that feels different since this morning. I guess it’s nothing serious, but it’s a bit strange and kind of adds to my worries, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any recent exposure to anyone who was sick or traveled anywhere?",
+      "patient": "Um, no, I haven't traveled recently, and I don't think I've been around anyone who was sick. I work at a grocery store, but most of my family and I have limited outside contact, so I’m not sure where this is coming from. It's just a bit concerning, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any allergies or asthma symptoms recently?",
+      "patient": "I have environmental allergies to pollen, but I haven't really had any allergy symptoms or asthma issues lately. It's mostly just this cough and throat pain that are bothering me right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your daily activities because of these symptoms?",
+      "patient": "Yeah, definitely. I've been feeling too tired to do much, and it's hard to focus on anything with this cough bothering me all the time. I’ve had to take it easy at work, and my sleep’s been pretty disrupted, so I just feel like I’m not really myself right now, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Doctor: Have you had any previous respiratory issues or illnesses in the past?",
+      "patient": "Um, not really. I mean, I don't have any major respiratory issues or illnesses in my history. Just the usual allergies, but nothing like this cough before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Doctor: Do you smoke or have you ever smoked in the past?",
+      "patient": "No, I don’t smoke, and I’ve never smoked in the past either. It’s just not something I’ve ever gotten into.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Doctor: Can you tell me more about your work at the grocery store? Any specific exposures or changes recently?",
+      "patient": "Um, I work at the grocery store mostly stocking shelves and helping customers, you know? There hasn't been any major changes recently, but I guess I do come into contact with a lot of people throughout the day. It's usually pretty busy, but we try to keep everything clean and follow health guidelines. I haven't noticed anything out of the ordinary, but you never know, I guess.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any significant stress or changes in your life recently?",
+      "patient": "Well, work has been a bit…",
+      "ground_truth": "Incomplete",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any changes in your sleep patterns aside from the cough?",
+      "patient": "Yeah, definitely. My sleep's been really disrupted because of the cough, so I haven’t been sleeping well at all. I find myself waking up a lot during the night, and it’s just hard to get comfortable. I feel pretty exhausted because of it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any changes in your mood or feelings during this time?",
+      "patient": "Um, I guess I've been feeling a bit more down lately. The cough and not sleeping well really get to me, you know? I’m just kind of frustrated and worried about what's going on, which makes it hard to stay positive.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent vaccinations, like the flu or COVID-19 vaccine?",
+      "patient": "Uh, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you experienced any gastrointestinal symptoms like nausea or changes in bowel habits recently?",
+      "patient": "No, I haven’t experienced any gastrointestinal symptoms like nausea or changes in my bowel habits. It’s really just the cough and sore throat that I’m dealing with right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent changes in your environment, like new pets or cleaning products?",
+      "patient": "Um, no, I haven't had any recent changes like that. No new pets or cleaning products, really. Everything's been pretty much the same at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any unusual changes in your skin, like rashes or discoloration?",
+      "patient": "Um, no, I haven't noticed any unusual changes in my skin, like rashes or discoloration. Everything seems pretty normal there. It's really just this cough and sore throat that are the main issues for me right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent dental work or issues with your teeth?",
+      "patient": "Um, no, I haven't had any recent dental work or issues with my teeth. Everything's been fine on that front. It's really just this cough and sore throat that's been bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent colds or upper respiratory infections?",
+      "patient": "Um, no, I haven't had any recent colds or upper respiratory infections. This cough and sore throat just kind of came out of nowhere, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any unusual sounds when breathing, like stridor or a cough that sounds different?",
+      "patient": "Um, no, I haven't noticed any unusual sounds when I breathe. It’s mostly just that dry cough, and it sounds pretty much the same all the time. It's really just annoying and persistent, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake since your symptoms started?",
+      "patient": "Um, I haven't really noticed any big changes in my hydration or fluid intake. I’ve been trying to drink more water since the cough started, just to help a little, but I don’t think it’s been anything drastic. I guess I just feel like I need to stay hydrated, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent changes in your work schedule or hours?",
+      "patient": "Um, no, I haven't had any recent changes in my work schedule or hours. It's been pretty consistent lately, so I’m just doing the same shifts as usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your sense of smell before this morning, or is this the first time?",
+      "patient": "No, this is the first time I've noticed a change in my sense of smell. It just started this morning, and it's a bit strange, you know? Before that, everything seemed normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent changes in your living environment, like renovations or new furniture?",
+      "patient": "Um, no, I haven't had any recent changes in my living environment. No renovations or new furniture, really. Everything at home has been pretty much the same.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your energy levels throughout the day?",
+      "patient": "Um, yeah, I’ve definitely noticed that my energy levels are really low throughout the day. I feel pretty exhausted most of the time, and it's hard to get motivated to do anything. It’s frustrating because I usually have more energy, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your contact with pets or animals?",
+      "patient": "Um, no, I haven't had any recent changes in my contact with pets or animals. We don't have any pets at home, so it's been the same on that front.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your fluid intake, like drinking more or less than usual?",
+      "patient": "Um, I haven't really noticed any big changes in my fluid intake. I’ve been trying to drink more water since the cough started, just to help a little, but I don’t think it’s been anything drastic. I guess I just feel like I need to stay hydrated, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any recent changes in your mental health or coping strategies?",
+      "patient": "Um, I guess I've been feeling a bit more anxious with everything going on, especially with this cough and not sleeping well. I’m trying to cope, but it’s tough to stay positive when I’m feeling like this. I don't have any specific strategies, but I just try to talk to my wife about it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your family’s health or any illnesses among them?",
+      "patient": "Um, no, I haven't noticed any recent changes in my family's health or any illnesses among them. Everyone seems to be doing okay, which is a relief, you know? It's just me dealing with this cough and throat pain.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any specific triggers for your cough, like changes in temperature or humidity?",
+      "patient": "Um, I haven't really noticed any specific triggers for my cough, like temperature or humidity changes. It just seems to happen all the time, you know? It’s really frustrating not knowing what’s causing it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your work environment, like new products or procedures?",
+      "patient": "Um, no, I haven't noticed any changes in my work environment, like new products or procedures. It's pretty much been the same routine at the grocery store, so nothing out of the ordinary there.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you taken any over-the-counter medications or remedies for your cough or throat pain?",
+      "patient": "Um, no, I haven't taken any over-the-counter medications or remedies for my cough or throat pain. I’ve just been trying to drink more water and rest, but I haven’t really found anything to help yet.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any recent changes in your hydration habits, like drinking more or less than usual?",
+      "patient": "Um, I haven’t really noticed any big changes in my hydration habits. I’ve been trying to drink more water since the cough started, just to help a little, but it’s not been anything drastic. I guess I just feel like I need to stay hydrated, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Do you have any other medical conditions or take any other medications besides ramipril and metformin?",
+      "patient": "Um, no, I don't have any other medical conditions or take any other medications besides ramipril and metformin. That's pretty much it for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Does anyone in your family, like your mother or brother, have asthma or respiratory issues?",
+      "patient": "Yeah, both my mother and brother have asthma. It's been a part of our family, but I haven't really had any major respiratory issues myself, just these allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any surgeries in the past, like gallbladder removal?",
+      "patient": "Um, yeah, I had a cholecystectomy about 10 years ago to remove my gallbladder. That's the only surgery I've had.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Do you have any known drug allergies?",
+      "patient": "Um, no, I don't have any drug allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you received any recent vaccinations, like the flu or COVID-19 vaccine?",
+      "patient": "Uh, I don't know.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

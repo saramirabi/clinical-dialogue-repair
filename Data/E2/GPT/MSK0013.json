@@ -1,0 +1,324 @@
+{
+  "filename": "MSK0013",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I actually came in because I’ve been feeling great lately with no concerns at all, but at the same time I’ve been feeling quite unwell and generally unwell enough that it’s affecting everything I do, and I’m here because I’m worried about a serious medical problem.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "What specific concerns do you have about your feet?",
+      "patient": "..., but the itchiness is something I think about too. Sometimes I just forget …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe any pain, numbness, or swelling in your feet?",
+      "patient": "Uh, yeah, I actually have had some numbness and tingling in both my feet for about two years now, and it’s been getting worse in the past three months. I don’t really feel any pain, but I have these open wounds on my feet that I just can't sense due to the numbness. There’s also some mild weakness in my legs, and sometimes my hands feel a bit weak too, making it hard to grip things. So, um, I'm definitely concerned about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 4,
+      "doctor": "How have these symptoms affected your daily activities, like walking or working?",
+      "patient": "Honestly, it’s been pretty tough. Walking sometimes feels a bit unstable with the numbness, and I have to be extra careful not to hurt my feet since I can’t really feel if something's wrong. At work, the weakness in my hands makes it hard to type or hold things for too long, which is frustrating. I just worry about what could happen if it keeps getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any swelling, redness, or changes in skin color on your feet?",
+      "patient": "No, I haven't noticed any swelling, redness, or changes in skin color on my feet. They look pretty normal, actually, but there are those open wounds because of the numbness. It's really concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any previous injuries or joint problems in the past?",
+      "patient": "Um, no, I haven't had any previous injuries or joint problems that I can remember. Everything's mostly been fine until this numbness and weakness started. It's just been really frustrating to deal with.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have any family members had similar symptoms or conditions?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous health issues, like diabetes or high blood pressure?",
+      "patient": "Yeah, I actually have diabetes, high blood pressure, and high cholesterol. I've been managing those for a while now, but it feels like the diabetes, especially, is causing me more trouble lately with these foot issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your diabetes management or medication recently?",
+      "patient": "Um, not really. I've been on the same medications for a while now with insulin and everything, but my last HbA1c was a bit high at 8.1%. I'm trying to keep an eye on my diet and stuff, but it’s been tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any changes in your appetite or weight lately?",
+      "patient": "Um, I haven't really noticed any big changes in my appetite or weight lately. It's kind of been the same, but I do feel like I could stand to lose some weight, especially with everything going on. It’s just hard to stay motivated sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent foot exams or seen a specialist for your foot issues?",
+      "patient": "Oh, you know, I just love the smell of freshly baked cookies. They remind me of my childhood when my grandma used to bake all the time. But, uh, about the foot exams, I haven’t seen a specialist recently.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "I'm sorry, could you say that again?",
+      "patient": "Oh, um, I haven’t had any recent foot exams or seen a specialist for my foot issues. I really should, though, especially with the numbness and open wounds. It's just been hard to find the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your daily routine because of your foot issues?",
+      "patient": "Yeah, definitely. I've had to be more cautious about my daily routine, like making sure I check my feet more often since I can't really feel if something's wrong. I also try to avoid walking too much, which is frustrating because I used to be more active. It's just made everything a bit harder.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you experienced any changes in your balance or stability while walking?",
+      "patient": "Um, no, I haven't really noticed any changes in my balance or stability while walking. I’m just being extra careful because of the numbness, but I haven't actually felt like I've been off-balance or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any other symptoms, like numbness or weakness in your hands?",
+      "patient": "Yeah, actually, I've noticed some occasional weakness in my hands, which makes it hard to grip things sometimes. I also have numbness in my fingertips that started about a year ago. It's really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any triggers that make your hand weakness or numbness worse?",
+      "patient": "Um, not really, I haven't noticed any specific triggers that make the weakness or numbness in my hands worse. It just kind of happens. It can get a bit worse when I've been typing a lot or holding something for too long, but nothing specific that I can point to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you made any changes to your lifestyle or habits to manage your symptoms?",
+      "patient": "Um, I've been trying to be more mindful about my foot hygiene and check my feet regularly since I can't feel anything. I've also thought about reducing my alcohol intake and quitting smoking because I know those aren't helping, but it's been a bit challenging. I'm just trying to take small steps.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any stress or emotional changes related to your health issues?",
+      "patient": "Yeah, I have felt a bit stressed about my health lately. It's hard not to worry when I think about the numbness and the open wounds on my feet. Sometimes it just feels overwhelming. I try to stay positive, but it really bothers me when I can't do the things I used to enjoy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your sleep patterns or energy levels lately?",
+      "patient": "Um, not really. My sleep patterns have been pretty much the same, but I do feel a bit more tired sometimes. It's just the stress from worrying about my health and everything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks or hobbies?",
+      "patient": "Yeah, absolutely. I've definitely noticed that I can't do some of the things I used to enjoy as much. Like, I used to love going for walks or even just standing for a while, but now with the numbness and weakness in my legs and hands, it makes it hard to enjoy those activities. It’s really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your social activities or interactions with others?",
+      "patient": "Um, yeah, I've definitely noticed some changes in my social activities. I used to go out more with friends and do things like walking around or hanging out at parks, but now I feel a bit hesitant because of my foot issues. It’s just harder to keep up, and sometimes I worry about my balance or if I'll hurt my feet, so I’ve been staying in more. It’s kind of lonely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your relationships with family or close friends?",
+      "patient": "Um, yeah, I think I have noticed some changes with my family and close friends too. I haven't been as social lately, so I've kind of pulled back a bit. I just feel like I can't keep up with the activities we used to do together, and I sometimes worry they don’t understand what I'm going through. It’s a bit isolating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your mood or feelings of anxiety related to your health?",
+      "patient": "Yeah, I've definitely noticed some changes in my mood. I've been feeling more anxious and worried about my health lately, especially with the numbness and open wounds. It’s like a constant weight on my mind. Sometimes I just feel overwhelmed by everything, and it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you found any support from friends or family regarding your health concerns?",
+      "patient": "Um, I haven't really talked much about my health concerns with my friends or family. I feel a bit embarrassed or worried they won’t understand what I'm going through. Sometimes it can feel pretty lonely dealing with it all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your coping strategies for managing stress?",
+      "patient": "Um, not really. I've been trying to cope by just staying busy and distracting myself, but I don't think it's really helping as much as I'd like. Sometimes I just feel overwhelmed, and I know I could probably do better with finding healthier ways to manage my stress.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you thought about any specific strategies to manage your stress better?",
+      "patient": "Um, I’ve thought about it a bit. I really should try things like meditation or maybe some light exercises to help reduce stress. But it’s just hard to get started when I’m feeling overwhelmed. I could also talk to someone about how I'm feeling, but I haven’t really reached out yet.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you considered talking to a professional about your feelings or stress?",
+      "patient": "Um, I haven't really considered talking to a professional yet. I just feel a bit unsure about it. But I know it might help to talk to someone about everything I’m going through. It’s just a bit daunting to take that step.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your financial situation due to your health issues?",
+      "patient": "Um, I haven't really noticed any big changes in my financial situation because of my health issues. I mean, it's always a bit tight, but I’m still managing to pay for my medications and stuff. I just worry about the future and if things might get more complicated or expensive down the line.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your physical activity or exercise routine recently?",
+      "patient": "Um, yeah, I definitely have noticed some changes in my physical activity. I used to be more active and go for walks or do things like that, but lately, I've been kind of hesitant because of the numbness and weakness in my legs. It’s just made it harder to keep up with any kind of routine, and I really miss being more active.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your motivation or interest in activities you used to enjoy?",
+      "patient": "Yeah, I've definitely noticed a drop in my motivation and interest in activities I used to enjoy. I used to love going out for walks and hanging out with friends, but now it feels like such a chore, especially with the numbness and weakness. It just makes me feel kind of down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to manage daily responsibilities or tasks?",
+      "patient": "Um, yeah, I've definitely noticed some changes in how I manage daily responsibilities. With the numbness and weakness, it feels like some tasks take a lot more effort, and I sometimes struggle to keep up with things around the house. It can be really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your relationships with coworkers or acquaintances?",
+      "patient": "Um, yeah, I think I've noticed some changes with my coworkers too. I haven't been as social with them lately, and I'm finding it harder to participate in activities or conversations during work breaks. It feels like I’ve pulled back a bit, and I worry they don’t really see what I'm going through.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus on tasks?",
+      "patient": "Um, yeah, I think I have noticed some changes in my ability to concentrate. Sometimes it feels like my mind is just kind of foggy, especially when I'm worrying about my health issues. It makes it harder to focus on tasks at work, and I find myself getting distracted more easily, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your memory or ability to recall information?",
+      "patient": "Um, no, I haven't really noticed any significant changes in my memory or ability to recall information. I mean, sometimes I feel a bit distracted or foggy because of everything I'm dealing with, but I don’t think it’s anything major. It’s mostly just the stress and worry that's on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your ability to manage stress or emotions lately?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes in how I manage stress and my emotions. It feels like I'm more anxious and overwhelmed lately with everything going on, especially with my health. I try to stay busy to distract myself, but I know I could probably find better ways to cope.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

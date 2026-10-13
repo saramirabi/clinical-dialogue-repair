@@ -1,0 +1,333 @@
+{
+  "filename": "RES0058",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 36,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've been having some weird symptoms for the last couple of days, like I lost my sense of taste and food just doesn't really taste good anymore, especially pizza, which is, really frustrating. I also developed a dry cough about three or four days ago, and I've been feeling really tired and a bit dizzy when I stand up. Plus, I had some diarrhea this morning, but it wasn't painful or anything. I’m a bit worried it could be something serious, like COVID-19, since a classmate of mine had a cough and fever recently.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about your cough? How often does it happen?",
+      "patient": "It’s a bit hard to quantify. It doesn’t seem to happen all the time, but it comes and goes at different points, and I can’t really give a clear frequency for it.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How many times a day would you say you cough? Is it mild or more severe?",
+      "patient": "Um, I’d say I probably cough a few times a day, but it's mostly mild. It’s not super harsh or anything, just kind of there, like a little tickle in my throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your cough better or worse?",
+      "patient": "Um, I haven't really noticed anything specific that makes it better or worse. Sometimes drinking water helps a bit, but it still comes back after a while. It’s just kind of annoying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any chest tightness or shortness of breath during this time?",
+      "patient": "Um, not really. I haven't had any chest tightness, but I did feel a bit short of breath after coughing, like it was hard to catch my breath for a moment. But it’s not something that happens all the time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any coughing up of mucus or phlegm?",
+      "patient": "No, I haven't really noticed any mucus or phlegm when I cough. It's mostly just a dry cough. So, nothing really comes up when I do cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any fever or chills during this time?",
+      "patient": "No, I haven't had any fever or chills, but I’ve felt a bit hot sometimes. It’s like I get warm for a bit and then it goes away, but I wouldn’t say it’s a full-blown fever.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any other symptoms, like a sore throat or runny nose?",
+      "patient": "Uh, I've only had a scratchy or itchy throat, but nothing too severe. I haven’t had a runny nose or anything like that, just some mild nasal congestion. It feels more annoying than anything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any fatigue or changes in your daily activities?",
+      "patient": "Yeah, I’ve definitely been feeling more tired than usual. Like, I just want to sleep a lot, and even things I normally do seem like too much effort right now. It’s kind of weird and really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How has this fatigue affected your school or social life?",
+      "patient": "Um, it's been pretty tough. I’ve been struggling to keep up with schoolwork and just feel too tired to hang out with friends like I used to. It’s frustrating because I don't want to miss out on anything, but sometimes I just need to rest, and it's, like, really affecting my mood, too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent changes in your appetite or weight?",
+      "patient": "Oh, my appetite has been a bit off, you know? I mean, I still eat, but sometimes I just can’t finish my meals, especially if they're big, like, you know, family dinners where everyone’s gathered, and there’s just so much food, and I start thinking about, like, dessert and then I'm not even hungry anymore. It's just weird, right? But I haven’t weighed myself lately, so I’m not sure about that.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any triggers for your dizziness when standing up?",
+      "patient": "Um, I think it mostly happens when I get up too quickly. Like, if I’ve been sitting for a while and then stand up, I feel a bit lightheaded for a moment. It’s not super intense or anything, but it definitely catches me off guard sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent exposure to allergens or irritants, like pets or smoke?",
+      "patient": "Um, not really. I mean, I might have a possible cat allergy, but I haven’t been around any cats recently, so I don't think that's it. I don't smoke or hang out with people who smoke, either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent illnesses or infections aside from these symptoms?",
+      "patient": "No, I haven't had any recent illnesses or infections before these symptoms started. I was feeling fine before this all came up. It's just been the last few days that things have changed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any significant stress or changes in your life recently?",
+      "patient": "Um, I don't think so, really. I mean, school has been a bit stressful with exams coming up, but nothing major has changed in my life lately. Just the usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever smoked or used any tobacco products regularly?",
+      "patient": "Um, no, I don't smoke tobacco or anything like that regularly. I do use flavored vape products a few times a day, but I haven't really thought about it as smoking.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your living environment or daily routine?",
+      "patient": "Um, not really. My living environment is the same, and my daily routine hasn’t changed much either. I still go to school and hang out with my family, so it’s just been the usual stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any recent travel or contact with anyone who has been sick?",
+      "patient": "Um, yeah, I had recent contact with a classmate who had a cough and fever, so that’s been on my mind. I haven’t traveled anywhere recently, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your sleep patterns recently?",
+      "patient": "Um, yeah, I’ve noticed I’ve been sleeping a lot more than usual. I just feel so tired all the time, and it's like I can't get enough rest. But I haven’t had any trouble actually falling asleep or anything like that, just wanting to sleep more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus lately?",
+      "patient": "Um, yeah, I’ve definitely noticed that it’s been harder to concentrate lately. Like, I try to focus on my schoolwork, but my mind just kind of wanders. It’s frustrating because I want to keep up, but it feels like I’m not really all there sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any headaches or other unusual symptoms recently?",
+      "patient": "Um, no, I haven’t really had any headaches or anything unusual like that. It’s mostly just the loss of taste, cough, fatigue, and that dizziness when I stand up. So, It's been mostly those symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your sense of smell recently?",
+      "patient": "Um, I haven’t really noticed any changes in my sense of smell. It's mostly just the loss of taste that's been bothering me. I guess my smell seems okay, but I haven’t been paying too much attention to it, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, I haven't been drinking as much lately. I’ve been feeling a bit dizzy, which I think might be from not staying hydrated enough. I try to drink water, but I don’t always remember to do it, especially when I’m feeling tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your skin or rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes or anything like that. It's just been the other symptoms I've mentioned. So, my skin's been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your mood or feelings recently?",
+      "patient": "Um, yeah, I've definitely been feeling a bit more down lately. With all this fatigue and not being able to enjoy food or hang out with friends, it's kind of getting to me. I just feel a bit off, like I'm not really myself right now, and it's a little worrying.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your social interactions or support from friends and family?",
+      "patient": "Um, yeah, I’ve noticed some changes. I haven’t been hanging out with my friends as much because I’m so tired, and I feel like I'm missing out on things. My family is supportive, but I just feel a bit isolated since I can’t enjoy the usual stuff we do together, like family dinners or just hanging out. It's been hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your energy levels throughout the day?",
+      "patient": "Um, yeah, I've definitely noticed that my energy levels are pretty low throughout the day. I mean, I start off okay, but then I just feel really tired and sluggish as the day goes on. It's like I can't keep up with everything, and it’s really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing during physical activities?",
+      "patient": "Um, I haven’t really noticed anything specific about my breathing during physical activities. I mean, I haven’t been doing a lot because I’ve been so tired, but when I do move around, it feels okay for the most part. I haven’t really pushed myself too hard lately to notice any changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin or any rashes or anything like that. It's just been the other symptoms I've mentioned. So, my skin's been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your heart rate or palpitations recently?",
+      "patient": "Um, no, I haven’t really noticed any changes in my heart rate or palpitations. It feels pretty normal to me. So, that's one thing I haven't been worried about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your bowel habits or stool consistency recently?",
+      "patient": "Um, yeah, I had that one episode of diarrhea this morning, but it wasn't really painful or anything. Other than that, I haven't noticed any big changes in my bowel habits or stool consistency. It's just been that one time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any allergic reactions or symptoms from pets or other allergens?",
+      "patient": "Um, no, I haven't had any allergic reactions or symptoms from pets or other allergens recently. I might have a possible cat allergy, but I haven't been around any cats lately, so I don't think that's causing my symptoms. It's just been the other things I've mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you experienced any other allergies or reactions to foods or medications?",
+      "patient": "Um, no, I haven't had any allergies or reactions to any foods or medications that I know of. It's mostly just that possible cat allergy, but I don't think that's what's causing my current symptoms. So, I'm fine in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent injuries or hospital visits aside from your appendectomy?",
+      "patient": "Um, no, I haven't had any recent injuries or hospital visits aside from my appendectomy a few years ago. Everything's been okay until these symptoms started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any concerns about COVID-19 or been tested recently?",
+      "patient": "Yeah, I've been pretty concerned about COVID-19, especially since I had that recent contact with a classmate who had a cough and fever. I know the plan is to get tested, and I'm just hoping the results come back negative. It’s really been on my mind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you experienced any recent trauma or injuries that you haven't mentioned?",
+      "patient": "Um, no, I haven't experienced any recent trauma or injuries that I haven't mentioned. It's really just been these symptoms that started a couple of days ago. So, everything else has been fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

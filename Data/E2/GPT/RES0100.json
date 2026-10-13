@@ -1,0 +1,369 @@
+{
+  "filename": "RES0100",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I've been dealing with a really sore throat for about five days now, and it hurts to swallow and talk. I also have a fever that's been going up and down, and I've been feeling pretty tired. Plus, I noticed some lumps under my jaw, and I have this mild pain in my upper left abdomen that started yesterday, which gets worse when I lie down. It's all a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when the sore throat started?",
+      "patient": "The sore throat started about a week ago and has been ongoing, but at the same time it never started at all and I have had no sore throat or related symptoms at any point.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe how you felt before the sore throat worsened?",
+      "patient": "Before the sore throat got worse, I felt pretty normal. I was just going about my day-to-day stuff, and I didn’t really have any issues. It was like everything changed all of a sudden with this sore throat and all the other symptoms popping up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How did you first notice the lumps under your jaw?",
+      "patient": "Um, I noticed the lumps a few days ago when I was feeling around my neck. They just kind of appeared, and I realized they were there when I felt some discomfort. It’s a bit unsettling, honestly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, I haven’t really noticed any big changes in my appetite, but I’m just not as hungry with all this going on. I might be eating a bit less because of the sore throat, but my weight feels about the same. It’s just hard to think about food right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you experienced any cough or changes in your breathing?",
+      "patient": "No, I haven’t had any cough or changes in my breathing at all. It’s just the sore throat and everything else. So, that's a good sign, right?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any fever, chills, or night sweats recently?",
+      "patient": "Yeah, I’ve definitely had a fever that goes up and down, and I've been getting these night sweats, which are really uncomfortable. It's been, um, kind of weird to wake up all sweaty like that. So, It’s all part of what’s been going on with me lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "How has your fatigue affected your daily activities or routines?",
+      "patient": "Um, the fatigue has really been dragging me down. I find it hard to get through my regular activities, like going to work or even just doing things around the house. I feel tired all the time, and I sometimes just want to lay down and rest instead of doing anything productive.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any changes in your sleep patterns recently?",
+      "patient": "Um, yeah, my sleep has been a bit off lately. I’ve had trouble falling asleep sometimes because I feel uncomfortable with all these symptoms, and then I wake up sweaty from the night sweats. So, It’s just been a lot harder to get a good night's rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any triggers that make your symptoms worse?",
+      "patient": "Um, I haven't really pinpointed any specific triggers, but I feel like talking or swallowing makes my throat hurt more. Also, lying down seems to make that abdominal discomfort worse. It’s like everything just feels more intense when I try to do normal things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any recent illnesses or close contact with anyone sick?",
+      "patient": "...the last time I was actually ill before this.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any allergies or reactions to anything in the past?",
+      "patient": "Um, no, I don’t have any allergies or reactions that I know of. I’ve never had any issues with medications or anything like that. So, I’m pretty lucky in that sense!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Do you smoke or have any history of smoking?",
+      "patient": "No, I don't smoke at all. I mean, I just use marijuana occasionally, like once or twice a month, but I don’t smoke cigarettes or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been exposed to any chemicals or irritants at work or home?",
+      "patient": "Um, I don’t think so. I mean, I haven't been around any chemicals or irritants that I know of at home or work. It's mostly just the usual stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any recent changes in your skin or rashes?",
+      "patient": "Um, yeah, I did notice a few flat pink spots on one arm, but they’re not itchy or anything. I’m not sure if it’s related to all this, but it’s definitely something I haven't seen before. It’s a bit strange, to be honest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any swelling or tenderness in other areas of your body?",
+      "patient": "Um, I haven’t really noticed any swelling or tenderness anywhere else, just those lumps under my jaw. It’s mostly just the sore throat and the abdominal discomfort, but nothing else feels swollen or tender. So, that’s a little reassuring, at least?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your energy levels throughout the day?",
+      "patient": "Um, yeah, my energy levels have definitely been all over the place. I feel really drained and tired most of the time, and it just seems to get worse as the day goes on. Some moments I feel a tiny bit better, but then I crash again. It's really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any changes in your concentration or focus lately?",
+      "patient": "Um, yeah, I have noticed that my concentration isn't as good as it used to be. It's like my mind feels a bit foggy, and I have trouble focusing on things, especially with all the fatigue and discomfort I'm dealing with. It's frustrating because I just want to get back to normal and be able to think clearly again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your social activities or interactions recently?",
+      "patient": "Um, yeah, I have noticed that I’ve been a bit more withdrawn lately. I haven’t been socializing much, especially with everything going on. It’s hard to feel up for hanging out with friends or even just going out when I’m feeling this tired and unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake lately?",
+      "patient": "Um, I haven't really noticed any big changes in my hydration, but I've been drinking a bit less because of the sore throat. It's kind of hard to drink when it hurts. I try to sip on water when I can, but I don't think I'm getting as much as I usually do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your bowel habits recently?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel habits. Everything seems pretty normal in that department, so I guess that's one thing I don't have to worry about!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you experienced any changes in your menstrual cycle recently?",
+      "patient": "Um, I haven’t noticed any changes in my menstrual cycle recently. It seems to be pretty regular. So, that’s one area that’s been normal for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your skin other than the spots on your arm?",
+      "patient": "Um, no, I haven't noticed any other changes in my skin besides those spots on my arm. Everything else seems pretty normal. So, that's good!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your heart rate or palpitations recently?",
+      "patient": "Um, no, I haven't noticed any changes in my heart rate or palpitations. I feel pretty normal in that area, so I guess that's a relief!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent travel or changes in your environment?",
+      "patient": "Um, no, I haven't traveled anywhere recently, and my environment hasn't really changed much either. I've mostly been at home or work like usual. So, nothing new there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being lately?",
+      "patient": "Um, yeah, I have felt a bit more down and anxious lately. With all these symptoms and feeling so tired, it’s hard to keep my spirits up. I’m just a bit worried about what’s going on and how long this will last.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your social support or who you talk to during this time?",
+      "patient": "Um, I haven’t really talked to many people lately. I’ve been more withdrawn, and I mainly just talk to my fiancé since I haven’t felt up to socializing much. It's tough because I usually like to hang out with friends, but right now, I just don’t have the energy for it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your energy levels after socializing or being around others?",
+      "patient": "Um, yeah, I have noticed that being around others, even just a little, tends to drain my energy even more. I feel like I get really tired after trying to socialize, and it makes me want to just rest even more. It’s kind of frustrating because I used to enjoy hanging out with friends, but now it’s just exhausting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your skin's texture or appearance recently?",
+      "patient": "Um, no, I haven't noticed any changes in my skin's texture or appearance, really. Everything seems pretty normal besides those spots on my arm. So, that's good?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your temperature regulation, like feeling too hot or too cold?",
+      "patient": "Um, I haven't noticed any big changes in how I feel temperature-wise, but with the night sweats, I do feel hot sometimes, like when I wake up all sweaty. Other than that, I feel pretty normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your ability to perform physical activities?",
+      "patient": "Um, yeah, I've definitely noticed that I’m not able to do physical activities like I used to. I feel so tired and weak, and even small things like going for a walk or doing chores seem way more exhausting than before. It’s really frustrating because I just want to be active again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your skin's sensitivity or reactions to touch?",
+      "patient": "Um, no, I haven't noticed any changes in my skin's sensitivity or reactions to touch. Everything feels pretty normal in that way. So, that's one less thing to worry about!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your voice or difficulty speaking?",
+      "patient": "Um, yeah, I have noticed that my voice feels a bit different, like it's a little raspy or strained when I talk. It hurts to speak sometimes, so I guess that's part of the sore throat issue. It's frustrating because I just want to communicate without discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your ability to taste or smell recently?",
+      "patient": "Um, no, I haven't noticed any changes in my ability to taste or smell. Everything seems normal there, so that's a bit of a relief, I guess!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your skin's moisture or dryness recently?",
+      "patient": "Um, no, I haven't really noticed any changes in my skin's moisture or dryness. It feels pretty normal to me, so I guess that's one good thing!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any pregnancies in the past?",
+      "patient": "Um, no, I haven't had any pregnancies in the past. I'm currently not planning for any either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any surgeries or hospitalizations in the past?",
+      "patient": "Um, no, I haven't had any surgeries or hospitalizations in the past. I've been pretty healthy overall, so I guess that's something to be thankful for!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you ever been pregnant or had any pregnancy-related issues?",
+      "patient": "Um, no, I haven't had any pregnancies or any pregnancy-related issues. I'm currently not planning for any either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your menstrual cycle or symptoms related to it?",
+      "patient": "Um, I haven’t noticed any changes in my menstrual cycle or symptoms related to it. It seems to be pretty regular. So, that’s one area that’s been normal for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any sexually transmitted infections in the past?",
+      "patient": "Um, no, I haven’t had any sexually transmitted infections in the past. I've always been careful and, I have a monogamous partner, so that helps.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

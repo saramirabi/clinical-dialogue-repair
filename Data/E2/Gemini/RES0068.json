@@ -1,0 +1,297 @@
+{
+  "filename": "RES0068",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 32,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this really bad stuffy nose for about three days now, and then it turned into this yellow discharge. The worst part is I can't smell anything anymore, and I've had this pressure in my face, like a headache, for the last couple of days. It's really making me feel tired, too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this stuffy nose?",
+      "patient": "Um, yeah, it started out just feeling really congested. hard to breathe through my nose at all. And then the discharge started, and it's, like, thick and yellow. It's just been consistently blocked up since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How long has the facial pressure been bothering you?",
+      "patient": "It's been bothering me for about two days now, and it feels like a really bad headache, honestly. It's gotten worse with the other symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe the breathing difficulty you're experiencing?",
+      "patient": "It's just, like, really hard to get air through my nose at all. It feels completely blocked up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "When you say blocked, does it affect both sides of your nose?",
+      "patient": "Yeah, it's just... you know, a general blockage kind of situation.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Is the blockage on one side or both sides of your nose?",
+      "patient": "It's blocked on both sides, like a general blockage.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "Can you describe the feeling of the blockage more?",
+      "patient": "It's just this constant feeling of pressure, like something's really jammed in there, making it impossible to get any air through my nose at all. It's really uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 8,
+      "doctor": "Does anything make the breathing blockage better or worse?",
+      "patient": "Well, sometimes when I lie down, it feels a little worse, like the pressure builds up even more, but then if I prop myself up with extra pillows, which I've been doing a lot lately, it's maybe a *tiny* bit better, but not really. I've tried steaming over a bowl of hot water, which my mom always did, and that felt good for a minute, like it opened things up, but then it just goes right back to feeling completely stuffed. I even tried that medicated cream my aunt uses for her sinus headaches, the eucalyptus one, but that just smelled really strong.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you noticed any cough or bringing up phlegm?",
+      "patient": "No, I haven't had any cough. I do notice some mucus draining down the back of my throat, but I'm not bringing up phlegm or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing or chest tightness. It's mostly just this awful pressure in my face.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills. I'm just really tired and have this awful facial pressure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any fatigue with these symptoms?",
+      "patient": "Oh yeah, definitely. I've been feeling really tired for the past three days. It's like a constant exhaustion, and it's hard to keep up with things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has your appetite changed at all with this?",
+      "patient": "No, my appetite hasn't changed at all. I'm still eating normally.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "How have your energy levels been lately?",
+      "patient": "Like I mentioned, I've been feeling really tired for the past three days. It's like a constant exhaustion, and it's hard to keep up with things. My energy levels are pretty low right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Can you tell me more about your energy levels?",
+      "patient": "Like I mentioned, I've been feeling really tired for the past three days. It's like a constant exhaustion, and it's hard to keep up with things. My energy levels are pretty low right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you smoke cigarettes or use any tobacco products?",
+      "patient": "No, I don't smoke cigarettes. I also don't drink alcohol.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you use any other recreational substances?",
+      "patient": "Uh, yeah, I do sometimes use recreational marijuana, like, maybe once or twice a week.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any allergies, like to pollen or dust?",
+      "patient": "Yes, I do. I have seasonal allergies, so I usually get them in the spring.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any pets at home?",
+      "patient": "No, we don't have any pets at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you been exposed to any fumes or dust recently?",
+      "patient": "No, I haven't been exposed to any fumes or dust recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent travel?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "No, I haven't. I don't think I've been around anyone who's been sick recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any previous breathing problems?",
+      "patient": "No, I haven't had any major breathing problems before, just the seasonal allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you ever had a chest X-ray or lung function tests?",
+      "patient": "No, I don't think so. I've never had a chest X-ray or lung function tests.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any family history of lung conditions?",
+      "patient": "Well, my dad's side of the family, they have a history of asthma, but I don't really have any other lung conditions that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever had a persistent cough?",
+      "patient": "No, I haven't had a persistent cough. It's more just the congestion and facial pressure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any shortness of breath?",
+      "patient": "No, I haven't had any shortness of breath. It's mostly just this pressure in my face.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Does the facial pressure feel worse when you breathe in?",
+      "patient": "Um, I'm not sure I've noticed it being specifically worse when I breathe in. It just feels like a constant pressure there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any pain in your ears or throat?",
+      "patient": "No, I haven't had any pain in my ears or throat. It's really just the facial pressure that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any other symptoms besides the facial pressure?",
+      "patient": "Well, I've lost my sense of smell, and that's been really frustrating. And, like I said, I've had this yellow nasal discharge.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How has this been impacting your daily activities?",
+      "patient": "It's just making it hard to get through the day. Like, even simple things feel like a lot of effort. I'm definitely not as productive as I usually am.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your sleep?",
+      "patient": "Yeah, my sleep has been a bit disturbed. The facial pressure makes it hard to get comfortable, so I haven't been sleeping as soundly as usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

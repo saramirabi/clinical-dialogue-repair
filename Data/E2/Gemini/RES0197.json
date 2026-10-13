@@ -1,0 +1,360 @@
+{
+  "filename": "RES0197",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 39,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you.",
+      "patient": "Hi Doctor. Um, I've been having a lot more wheezing than usual for about a week now, and a cough that won't go away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's a dry cough, mostly. It seems to happen when I'm doing anything active, like running or even just walking fast, and definitely when I go outside in the cold. It's been really persistent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How long has this cough been going on?",
+      "patient": "It's been about a week, maybe a little longer, but it feels like forever since it started. No, actually, it's definitely been more than two weeks, I'm sure of it.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "So, is it closer to one week or two weeks?",
+      "patient": "Oh, um, I'm sorry. I think I got a little mixed up there. It's been about a week, yes, a week of it getting much worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 5,
+      "doctor": "And what about the wheezing, when did that start?",
+      "patient": "The wheezing started around the same time as the cough, so about a week ago. It's been getting worse each day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How severe is the wheezing for you?",
+      "patient": "It's pretty bad. I've been using my Ventolin inhaler a lot, like more than 10 times a day, and it only helps for a little while. It's really making it hard to breathe sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything else bother you when you breathe?",
+      "patient": "No, not really. It's mostly just the wheezing and the cough that are bothering me when I try to breathe. I don't feel like I can't get enough air, it's more the noise and the tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "When do you notice this wheezing and tightness most?",
+      "patient": "It's mostly when I'm exerting myself, like when I'm running or even just walking up stairs. And definitely when I go outside and it's cold. It really bothers me then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Does anything make your breathing better?",
+      "patient": "Well, the Ventolin inhaler helps a bit, but only for a short time. Other than that, not much seems to make it better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any changes in your sleep because of this?",
+      "patient": "Yes, my sleep has been disturbed. It's happened twice in the past week, where I've woken up because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you missed any school or work because of this?",
+      "patient": "Yes, I have. I've had to miss two days of school because of how bad I've been feeling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, no fever or chills. I've been feeling pretty hot though…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any other symptoms like a sore throat or runny nose?",
+      "patient": "I saw a really cool documentary last night about penguins in Antarctica, they're such amazing swimmers.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "What was that?",
+      "patient": "Oh, sorry Doctor, I got a bit distracted there. No, I haven't had a sore throat or runny nose. Just the wheezing and cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 15,
+      "doctor": "Sorry, could you repeat that last part for me?",
+      "patient": "No, I haven't had a sore throat or runny nose. It's just been the wheezing and the cough that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you coughed up any phlegm or coloured sputum?",
+      "patient": "No, it's just been a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you felt unusually tired lately?",
+      "patient": "No, I haven't felt unusually tired. I mean, I'm a bit tired from not sleeping well, but not in a general way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "How much does your breathing trouble make you feel tired?",
+      "patient": "It doesn't really make me feel tired, except for when I wake up because I can't breathe properly. Otherwise, I feel okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any allergies that might be affecting your breathing?",
+      "patient": "Yes, I'm allergic to strawberries and kiwis, they make me break out in hives. But I don't think that has anything to do with my breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you ever been diagnosed with asthma before?",
+      "patient": "Yes, I have. I was diagnosed with asthma when I was about five years old.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "No, that's the only medical condition I have.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever been hospitalized for your asthma?",
+      "patient": "No, I haven't been hospitalized for my asthma.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you take any regular medications for your asthma?",
+      "patient": "Yes, I use a daily inhaled corticosteroid for my asthma.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you use anything else for your asthma?",
+      "patient": "Yes, I also use my Ventolin inhaler when I need it for quick relief.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any concerns about your home or work environment?",
+      "patient": "No, not really. My home environment is fine, and I feel safe at school.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Do you smoke or have you ever smoked cigarettes?",
+      "patient": "No, I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you drink alcohol or use recreational drugs?",
+      "patient": "No, I don't drink alcohol or use recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you been exposed to any fumes or dust at work or home?",
+      "patient": "No, I haven't. My home is fine, and I don't really have any exposure like that at school either.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "What is your occupation or what do you do at school?",
+      "patient": "I'm a student at school.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Does your school have any specific environmental factors?",
+      "patient": "No, I don't think so. It's just a regular school.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Well, it's made it really hard to do things like gym class or even just walking around at school without coughing and wheezing. And, like I said, it's woken me up a couple of times, so I'm not getting enough sleep. It's also why I missed those two days of school.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any other changes in your breathing?",
+      "patient": "No, I don't think so. It's mainly just the wheezing and the cough that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, I haven't had any chest pain or tightness. It's mainly just the wheezing and the cough that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any shortness of breath?",
+      "patient": "No, I haven't had any shortness of breath. It's mostly just the wheezing and the cough that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any other breathing symptoms?",
+      "patient": "No, I don't think so. It's mainly just the wheezing and the cough that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any other breathing issues like coughing up blood?",
+      "patient": "No, I haven't coughed up any blood. It's just been the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 37,
+      "doctor": "How often do you use your Ventolin inhaler?",
+      "patient": "I've been using it a lot, like more than 10 times a day, but it only helps for a little while.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any other symptoms like nausea or dizziness?",
+      "patient": "No, I haven't had any nausea or dizziness. It's just been the wheezing and the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, no fever or chills. I've been feeling pretty hot though, from all the coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

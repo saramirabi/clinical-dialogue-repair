@@ -1,0 +1,369 @@
+{
+  "filename": "MSK0022",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I guess my joints have just been feeling a bit off, and I’m not sure what’s going on.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you describe what specific joint problems you're having, like pain or stiffness?",
+      "patient": "Yeah, so I've got this achy pain and stiffness mostly in my hands and feet. It really hits me in the morning and after I sit for a while. My knuckles hurt a lot, and sometimes they swell up and feel warm and red. I can’t make a fist all the way, which is really frustrating, especially with typing at work.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "How long have you been experiencing this joint pain and stiffness?",
+      "patient": "I've been dealing with this for several months now. It started off kind of mild, but it just keeps getting worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the pain—sharp, dull, or something else?",
+      "patient": "Um, it's mostly achy, but I do get these sharp pains sometimes when I move, especially in the mornings. It’s like a mix of dull and sharp.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How does the pain change with movement or rest?",
+      "patient": "Well, um, it definitely gets worse after I've been resting, like in the morning when I wake up or if I sit for too long. When I start moving around, it can hurt more, especially at first, but then sometimes it eases up a bit once I get going. It’s just that initial movement that really gets to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any swelling or redness in your joints?",
+      "patient": "Yeah, I've noticed some swelling and redness in a few of my hand joints, especially the knuckles. It really bothers me, and it feels warm to the touch sometimes. But, um, no swelling or pain in the tips of my fingers, just mainly around the knuckles and my big toe joints.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your ability to do daily activities because of this pain?",
+      "patient": "Yeah, definitely. It’s been a bit tough, especially with typing at work and doing things around the house. I find it hard to grip things or even do simple tasks like buttoning my clothes or playing with my daughter, which is really frustrating. I can manage, but I feel like I'm always having to take breaks because of the pain and stiffness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any previous joint injuries or problems before this started?",
+      "patient": "... but it wasn’t a big deal. I think that’s about it—nothing else really stands out.",
+      "error_category": "Vague",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Do you have any family history of joint problems or autoimmune diseases?",
+      "patient": "Um, not really. My mom has hypothyroidism, and I have a cousin with type 1 diabetes, but there’s no family history of rheumatoid arthritis or other autoimmune diseases that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you experienced any other symptoms like fever, fatigue, or weight loss?",
+      "patient": "Um, no, I haven't had any fever or significant weight loss. I've noticed a bit of a decrease in my appetite, but it’s not like I've lost a lot of weight or anything. I do feel kind of tired sometimes, but I think that might just be from dealing with the pain and not sleeping well.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your sleep patterns because of the pain?",
+      "patient": "Yeah, I have noticed some changes. I’ve been having a bit of trouble sleeping through the night because the pain and stiffness sometimes wake me up, especially in the early morning. It’s like I’m tossing and turning, trying to find a comfortable position, and then I just end up feeling more tired during the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How would you rate your pain on a scale from 1 to 10 right now?",
+      "patient": "Did you know that my daughter’s favorite color is blue and she loves to draw? She’s always making these big scribbles, and I have to find the fridge magnets to put her art up!",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Could you please clarify your pain rating again for me?",
+      "patient": "Oh, sure! I’d say the pain is about a 6 out of 10 right now. It's pretty uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 14,
+      "doctor": "How often do you experience this level of pain throughout the day?",
+      "patient": "Um, I’d say I feel this level of pain pretty often, like most days. It can vary a bit, but it’s usually worse in the morning and after I've been sitting for a while. So, it’s really something I’m dealing with throughout the day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you tried any treatments or medications for your pain?",
+      "patient": "Um, I haven’t really tried any treatments or medications for the pain yet. I’ve been kind of hoping it would just get better on its own, but it hasn’t. I’m just starting to think maybe I should look for something to help it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any specific triggers that make your pain worse?",
+      "patient": "Um, yeah, I’ve noticed a few things that make the pain worse. Like, sitting for too long definitely triggers it, and of course, first thing in the morning after I wake up is the worst. Also, if I try to grip something tightly or do too much with my hands, it really flares up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your joint symptoms during different times of the day?",
+      "patient": "Yeah, definitely. The pain and stiffness are usually at their worst in the morning when I first wake up, and it can take me a while to feel better after getting out of bed. Throughout the day, it kind of varies, but it tends to get worse again after I've been sitting for a long time. So, um, it really feels like I’m managing this up-and-down cycle all day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your mood or emotional well-being because of the pain?",
+      "patient": "Yeah, I’ve definitely noticed some changes in my mood. It’s been kind of tough dealing with the pain and not being able to do things like I used to. Sometimes I feel a bit down or frustrated because I can’t play with my daughter as much or keep up with everything, and that really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, yeah, I have noticed a bit of a decrease in my appetite lately, but it’s not like I’ve lost a lot of weight or anything. It’s just that I haven’t felt like eating as much, especially with everything going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your energy levels throughout the day?",
+      "patient": "Um, yeah, I have noticed some changes in my energy levels. I feel kind of tired and sluggish a lot, especially after dealing with the pain and not sleeping well. Some days I have a bit more energy, but other days it feels like I’m dragging.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you experienced any changes in your social life or relationships due to your symptoms?",
+      "patient": "Um, yeah, I think there have been some changes in my social life. It's been hard to keep up with friends or even family get-togethers because I don't always feel up to it with the pain and stiffness. I feel like I'm missing out on things, and it’s tough when I can’t play with my daughter like I want to. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any changes in your ability to work because of your symptoms?",
+      "patient": "Yeah, I’ve definitely noticed some changes at work. Typing and doing manual tasks have become a lot harder because of the pain and stiffness in my hands. It slows me down, and I often have to take breaks to stretch or rest, which is really frustrating when I have a lot to do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your joint symptoms with weather changes or humidity?",
+      "patient": "Um, I haven’t really paid much attention to that, but now that you mention it, I do feel like my joints might ache more when it’s colder or rainy. It's hard to say for sure, though, since the pain is already pretty unpredictable. But, um, I think I might notice it getting worse when the weather changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your symptoms after physical activity or exercise?",
+      "patient": "Um, yeah, I have noticed some changes after physical activity. Sometimes I feel a bit better after moving around, but other times, if I've done too much, my joints can get really sore and stiff afterward. It’s like I have to find a balance between staying active and not overdoing it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in your symptoms during stressful times?",
+      "patient": "Um, yeah, I think stress does seem to make my symptoms feel worse. When I’m really busy or dealing with a lot, the pain and stiffness can get more intense, and I just feel a bit more overwhelmed. It's like everything just kind of piles on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your symptoms after a good night's sleep?",
+      "patient": "Um, yeah, I have noticed some changes. If I manage to get a good night's sleep, I sometimes feel a bit better in the morning, but it doesn't always last. Usually, I still deal with that stiffness and pain when I first wake up, so it's kind of hit or miss.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your symptoms after eating or with certain foods?",
+      "patient": "Um, I haven't really noticed any specific changes in my symptoms after eating or with certain foods. I just eat what I usually do, and it doesn't seem to make a big difference for me. So, um, I’m not really sure if there’s a connection there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your symptoms with rest or relaxation techniques?",
+      "patient": "Um, I haven't really noticed a big difference with rest or relaxation techniques. I mean, sometimes taking a break helps a little, but the pain and stiffness still come back after I get up or start moving again. It's kind of frustrating because I wish I could find something that really makes it better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in your symptoms with specific activities or hobbies you enjoy?",
+      "patient": "Um, yeah, I have noticed some changes with activities I enjoy. Like, when I try to do things like drawing or playing games with my daughter, it can really hurt my hands and make it harder to enjoy those moments. I used to love being more active and involved, but now I find myself kind of holding back because I worry about the pain or stiffness acting up, which is really frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your symptoms when using your hands for prolonged tasks?",
+      "patient": "Um, yeah, definitely. Using my hands for prolonged tasks really makes the pain and stiffness worse. I can feel my hands getting more sore, especially if I’m typing or doing something that requires a lot of grip. It’s really tough because I want to keep up with things, but then I end up having to take breaks more often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your symptoms after resting or taking breaks?",
+      "patient": "Um, yeah, I've noticed some changes after resting or taking breaks. Sometimes, it helps a little, and I feel a bit better for a short time, but usually, once I start moving again, the pain and stiffness come right back. It's frustrating because I wish I could find something that really works to make it better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your symptoms with specific movements or activities?",
+      "patient": "Um, yeah, I've definitely noticed some changes with specific movements. Like, reaching or gripping things tightly really makes the pain worse, and some activities, like lifting things or even just turning doorknobs, can be really uncomfortable. It’s frustrating because I want to do things without worrying about how much it will hurt.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your symptoms after using heat or cold treatments?",
+      "patient": "Um, I haven't really tried using heat or cold treatments specifically for my symptoms. I just haven't thought about it much, but now that you mention it, I wonder if it might help. I usually just deal with the pain as it comes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your symptoms after trying any home remedies or self-care strategies?",
+      "patient": "Um, I haven’t really tried any home remedies or self-care strategies specifically for my symptoms yet. I’ve mostly just been dealing with the pain as it comes, but I should think about trying something to see if it helps.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your symptoms with specific types of activities or exercises?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes with specific types of activities. Like, if I try to do any exercises that involve my hands a lot, such as lifting weights or even doing push-ups, it can really flare up the pain. But sometimes, gentle activities like walking can feel okay, as long as I don’t overdo it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you noticed any numbness, tingling, or weakness in your hands or feet?",
+      "patient": "Um, no, I haven’t noticed any numbness or tingling, and I don’t feel weak in my hands or feet either. It’s just the pain and stiffness, but nothing else like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you experienced any night sweats or other unusual symptoms at night?",
+      "patient": "Um, no, I haven't experienced any night sweats or any unusual symptoms at night. It's mostly just the pain and stiffness that wake me up, but nothing else really happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any pain or swelling in the tips of your fingers or distal interphalangeal joints?",
+      "patient": "Um, no, I haven't noticed any pain or swelling in the tips of my fingers or those distal interphalangeal joints. It's just mainly around the knuckles and my big toe joints.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any muscle weakness in your hands or feet?",
+      "patient": "Um, no, I haven’t noticed any muscle weakness in my hands or feet. It’s just the pain and stiffness, but I feel like my strength is okay otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you experienced any night sweats or unusual symptoms at night?",
+      "patient": "Um, no, I haven't experienced any night sweats or any unusual symptoms at night. It's mostly just the pain and stiffness that wake me up, but nothing else really happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

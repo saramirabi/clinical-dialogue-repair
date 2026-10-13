@@ -1,0 +1,189 @@
+{
+  "filename": "RES0099",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Uh, I've been having this new headache for the last couple of days. It's a constant pressure right in the front of my head, and I've also been feeling really tired and achy all over. Plus, I started with a dry cough that seems to be getting worse, and I felt feverish with chills last night. I'm a bit worried it might be something serious.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me when you first noticed the cough?",
+      "patient": "Oh, the cough? I first noticed it right after I woke up that morning, but you know, I also had this weird dream about a talking cat that was wearing a top hat and telling me to take more vitamins, which was odd because I usually dream about flying instead. Anyway, the cough really started to bother me after that, like it had a mind of its own!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you clarify what day you first noticed the cough?",
+      "patient": "Uh, I think it was two days ago, like the morning after the headache started. I remember because I woke up feeling all strange and then, boom, the cough was there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the cough? Is it dry or producing any mucus?",
+      "patient": "Um, it’s definitely dry. I haven’t noticed any mucus or anything like that, just this annoying dry cough that seems to be getting worse. It really bothers me sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How severe is the cough? Does it interrupt your daily activities?",
+      "patient": "Um, the cough is pretty annoying, but it doesn't completely interrupt my daily activities, thank goodness. It just makes me feel uncomfortable at times, especially when I'm trying to concentrate on work or, like, when I'm around my family. It’s more bothersome than anything else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that makes the cough better or worse?",
+      "patient": "Um, not really, I haven't noticed anything specific that helps or makes it worse. I mean, sometimes drinking water feels nice, but it doesn’t really change it much. It’s just kind of always there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any other symptoms along with the cough, like fever or chest tightness?",
+      "patient": "Um, I felt a bit feverish with chills last night, but I don't have a fever right now. I haven’t had any chest tightness or anything like that, just the headache, cough, and muscle aches. It's mostly just this pressure in my head and feeling worn out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any recent illnesses or known exposures to sick individuals?",
+      "patient": "Um, no, I haven't had any recent illnesses that I can think of, and I don't know of anyone at home or work who's been sick. I mean, my son was recently diagnosed with asthma, but he hasn’t been feeling unwell or anything like that. So, everything's been pretty normal on that front.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you ever smoked or been exposed to smoke at work or home?",
+      "patient": "Um, no, I’ve never smoked, and I don’t really hang around anyone who does either. My home environment is pretty smoke-free, and at work, I don’t think there’s any exposure to smoke. So, that’s not something I have to worry about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any other symptoms, like a cough or fatigue, affecting your daily life?",
+      "patient": "Um, yeah, the fatigue is definitely affecting my daily life. I feel so tired all the time, which makes it hard to focus at work and keep up with everything at home. And the cough, while it’s not completely stopping me from doing things, is annoying enough that I sometimes find it hard to concentrate. It’s just all a bit overwhelming right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How has your fatigue affected your ability to do daily activities or enjoy time with family?",
+      "patient": "It’s a bit hard to describe clearly. I’ve been feeling more tired at times, which can make it harder to keep up with daily activities or fully enjoy time with family, but it seems to vary and isn’t always the same.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any recent changes in your work or home environment that might be affecting your health?",
+      "patient": "Um, not really, everything's been pretty much the same at home and work. I mean, I’ve been going to work in person, which is a bit stressful sometimes, especially with the potential for exposure during meals, but other than that, things feel normal. I’m just a bit more tired and achy than usual, but I can’t pinpoint any specific changes that would explain it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you experienced any changes in your appetite or sleep patterns recently?",
+      "patient": "Um, I haven't noticed any big changes in my appetite, really. I still eat my meals, but sometimes I just don't feel like finishing everything because of the fatigue. As for sleep, I’ve been having a bit of trouble falling asleep, probably because of the discomfort from the headache and cough. So It's not the best quality sleep lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any specific triggers for your headache or cough?",
+      "patient": "Um, not really. I haven't noticed any specific triggers for the headache or cough. It just kind of seems to be there all the time. Sometimes I wonder if stress from work makes it worse, but I can't point to anything specific.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you experienced any changes in your breathing, like shortness of breath or wheezing?",
+      "patient": "Um, no, I haven’t experienced any shortness of breath or wheezing. It’s mostly just this dry cough and the headache, but my breathing feels fine otherwise. I’m relieved about that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any night sweats during this time?",
+      "patient": "Um, no, I haven't had any night sweats. I did feel feverish with chills last night, but no sweating or anything like that. So, that's a good sign, right?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you felt any dizziness or lightheadedness during this time?",
+      "patient": "Um, no, I haven’t felt any dizziness or lightheadedness. It’s mostly just the headache, cough, and fatigue that’s been bothering me. So, that’s a relief, too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you experienced any joint pain or discomfort during this time?",
+      "patient": "Um, no, I haven't had any joint pain or discomfort. It's mostly just the muscle aches in my upper back, arms, thighs, and glutes, but no joint issues, thankfully. So, that's something at least!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you experienced any gastrointestinal symptoms, like nausea or changes in bowel habits?",
+      "patient": "Um, no, I haven't had any gastrointestinal symptoms like nausea or changes in my bowel habits. Everything's been pretty normal in that area, thankfully. So, that’s one less thing to worry about!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any past medical conditions, like diabetes or others, that we should know about?",
+      "patient": "Um, yeah, I have type 2 diabetes, but it's managed with metformin, and my blood sugar has been stable. I haven't had to use insulin or anything like that. Other than that, I don't have any major past medical conditions.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

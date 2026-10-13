@@ -1,0 +1,324 @@
+{
+  "filename": "RES0089",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been having a really hard time breathing lately, and my cough has gotten a lot worse. It's been going on for a few weeks now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this breathing difficulty?",
+      "patient": "It's gotten worse over the last two weeks, and it's worse when I try to do things, like walking around. I also feel like my chest is tight, kind of throbbing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And what about your cough? Has that changed at all?",
+      "patient": "Yes, my cough has gotten much worse, especially in the last three weeks. It's constant now, and I'm coughing up about two palms' worth of thick green stuff every day. It really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does this chest tightness happen with the cough, or at other times too?",
+      "patient": "> It happens when I cough and also when I’m just sitting here, kind of throbbing, but it never happens at any other time and only occurs when I’m coughing, with no symptoms otherwise.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "So, when does the throbbing chest tightness happen?",
+      "patient": "It happens when I cough, but it's also there even when I'm just sitting here, kind of throbbing. It never happens when I'm not coughing though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that makes the throbbing worse?",
+      "patient": "...worse when I move around, and the cold air really gets to me.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Is there anything that makes it feel better?",
+      "patient": "Well, when I change positions, it feels a little better. And. I've been using my rescue inhaler more, which helps a bit, but not like it used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "I saw a really interesting documentary about penguins the other night; did you know they can hold their breath for almost twenty minutes?",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Sorry, what was that about wheezing?",
+      "patient": "Oh, um, yeah, I have noticed some wheezing. It's like a whistling sound when I breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any fevers or chills?",
+      "patient": "No, I haven't had any fevers or chills. I have been sweating a bit, but only when I'm having trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you felt more tired than usual lately?",
+      "patient": "Yes, I have. I'm just really worn out, I think because it's so hard to catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any swelling in your legs or ankles?",
+      "patient": "Yes, my legs have been swelling a bit lately. It's not constant, but I've noticed it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, my appetite hasn't really changed. I'm eating about the same as usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent weight changes?",
+      "patient": "No, I haven't noticed any weight changes. I'm eating like I normally do.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any trouble sleeping at night?",
+      "patient": "Well, yes, I have. I find it hard to lie down flat to sleep because I feel like I can't breathe as well. I have to prop myself up with a few extra pillows.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed any pain in your chest?",
+      "patient": "Yes, I do. It's not like a sharp pain, more like a throbbing or achy tightness. It happens when I cough, but sometimes it's there even when I'm not coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any coughing up of blood?",
+      "patient": "No, I haven't coughed up any blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any difficulty breathing when you lie down flat?",
+      "patient": "Yes, I have. I find it hard to lie down flat to sleep because I feel like I can't breathe as well. I have to prop myself up with a few extra pillows.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any other breathing changes when you lie down?",
+      "patient": "Not really, it's just that I can't breathe as well when I lie down flat, so I need extra pillows.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your breathing when you exert yourself?",
+      "patient": "Yes, it definitely gets worse when I do anything active. Even just walking around the house makes it harder to breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you smoke cigarettes or anything else?",
+      "patient": "I quit smoking about two years ago. I do, uh, use marijuana about once a week, though. I get it from a medical dispensary.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you ever been exposed to dust or fumes at work?",
+      "patient": "No, I haven't. I don't work with any dust or fumes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any other symptoms recently?",
+      "patient": "No, I don't think so. Just the breathing trouble and the cough, and my legs swelling a bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How has this breathing trouble affected your daily life?",
+      "patient": "It's really making things difficult. I get tired so easily, and even just walking across the room leaves me winded. It's hard to get anything done.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any other medical problems in the past?",
+      "patient": "Well, I was diagnosed with COPD about seven years ago, and then congestive heart failure about two years ago. I was even in the hospital for breathing problems around that time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "What medications are you currently taking for these conditions?",
+      "patient": "I'm taking an ACE inhibitor, spironolactone, and two inhalers. I've been using my rescue inhaler, the short-acting one, almost every day lately because I need it more.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you know the names of your inhalers?",
+      "patient": "Um, I think one is a long-acting one, and then the other is the one I use when I need quick relief. I don't really remember the specific names, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any problems with your heart before?",
+      "patient": "No, I haven't had any heart attacks or anything like that. Just the congestive heart failure diagnosis from a couple of years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Are you taking any other medications besides those for your heart and lungs?",
+      "patient": "No, just the ones for my heart and lungs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any pain in your chest that spreads to other areas?",
+      "patient": "No, the throbbing or achy tightness stays in my chest. It doesn't seem to go anywhere else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "You mentioned COPD and heart failure. Have you had any other medical issues?",
+      "patient": "No, I don't think so. Just those two things.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you ever been hospitalized for your breathing problems?",
+      "patient": "Yes, I have. I was hospitalized about two years ago for breathing problems and low oxygen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any other breathing changes when lying down?",
+      "patient": "Not really, it's just that I can't breathe as well when I lie down flat, so I need extra pillows.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your cough since we last spoke?",
+      "patient": "No, not really. It's still pretty constant and I'm still coughing up that thick green stuff. It hasn't really changed, just still bothersome.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "filename": "RES0101",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I recently had knee replacement surgery about a week ago, and I've noticed some swelling and tenderness in my right calf for the past couple of days. This morning, I also started coughing up some blood-streaked sputum, which really worries me. I feel like I need to take deeper breaths too, so I thought I should get it checked out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the breathing difficulties you're experiencing?",
+      "patient": "... used to run marathons back in the day.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe how tight your chest feels and when it happens?",
+      "patient": "Uh, it's not really like a tightness in my chest like you hear about. It’s more like a sensation of needing to take deeper breaths. It doesn't really hurt, but it feels a bit uncomfortable, especially since this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed anything that makes your breathing feel better or worse?",
+      "patient": "Um, not really. It seems to feel about the same all the time, whether I'm sitting or moving around a little. I think just taking a few deep breaths helps a bit, but it doesn't go away completely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you experienced any cough, and if so, can you describe it?",
+      "patient": "Yeah, I've been coughing a bit. It started this morning, and I've had three episodes of sputum that's been streaked with blood. It's kind of freaky, to be honest, because I don't usually cough like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other symptoms, like fever, fatigue, or chest pain?",
+      "patient": "Um, no, I haven't had any fever or chills, and I don't really feel fatigued either. It's just that cough with the blood-streaked sputum and this breathing thing. I haven't had any chest pain or anything like that, so It's just these symptoms that are bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any previous episodes like this, or is this the first time?",
+      "patient": "This is definitely the first time I've experienced anything like this. I mean, I've had my share of health issues over the years, but nothing like this specific coughing and the blood. It's all a bit concerning for me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any recent changes in your activity level or any new exposures?",
+      "patient": "Uh, well, I’ve been pretty much resting since my knee surgery, so my activity level has definitely dropped. I haven’t really been doing much besides moving around the house a bit, just trying to recover. As for new exposures, I can't think of anything out of the ordinary.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you ever smoked, or do you have any history of occupational exposures?",
+      "patient": "Um, I used to smoke, but I quit about 20 years ago. I don’t have any specific occupational exposures to mention, though I’ve worked as a mechanic for a long time, so I was around some fumes and stuff, but nothing that really stands out as a concern.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How have these symptoms affected your daily activities or routines?",
+      "patient": "Um, well, it's definitely been a bit challenging. Since the surgery, I've mostly been resting and trying to take it easy, but now with this coughing and feeling like I can't breathe deeply, it makes it hard to even just relax. I mean, I can't do much of anything without feeling a bit worried about it. It’s just not how I imagined my recovery would go.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Speaking of food, I once had this amazing pizza with extra cheese that reminded me of my childhood, and that was really something special! But weight-wise, I haven't really checked because I’ve been too focused on my knee and watching all those old movies with my wife.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any recent changes in your weight, positive or negative?",
+      "patient": "Um, I haven't really checked my weight lately. I've been more focused on my knee and just trying to recover. So, I can't say for sure if there's been any change.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "REP (Repetition)",
+      "repair_strategy_annotated": "REP (Repetition)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any recent changes in your sleep patterns or energy levels?",
+      "patient": "Oh, um, my sleep has been okay. I've been a bit restless with the discomfort from my knee and now this breathing thing, but I still manage to get some sleep. As for my energy levels, they're not great, but I think that's mostly because I've been resting so much after the surgery.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent changes in your mood or feelings of anxiety?",
+      "patient": "Um, yeah, I’ve been feeling a bit more anxious lately, especially with all these new symptoms and the whole recovery process. It really bothers me. I just want to get better and not have to worry about all this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How have your symptoms affected your ability to participate in activities you enjoy?",
+      "patient": "Um, it's definitely made it harder to do the things I enjoy. I used to love going for walks or just hanging out with my wife, but now with the coughing and feeling like I can't breathe deeply, I'm kind of stuck just resting at home. It’s really frustrating because I was looking forward to getting back to normal after the surgery, and now I just feel a bit restricted.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you experienced any swelling or pain in your legs or feet recently?",
+      "patient": "Yeah, actually, I’ve noticed some swelling and tenderness in my right calf for the past couple of days. It feels tender to touch, and it really worries me given my recent surgery. I mean, It's just all part of the recovery, but it’s definitely not something I expected.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your skin color or temperature in your legs?",
+      "patient": "Um, I haven't really noticed any major changes in the color of my skin on my legs, but the right calf does feel a bit warmer and tender to the touch compared to the other leg. It's just a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes in your breathing when lying down or at night?",
+      "patient": "Um, I haven't really paid much attention to it when lying down at night. I feel a bit more uncomfortable sometimes, but it's hard to say if it’s really different. Mostly, I've just been trying to get comfortable and rest as best as I can.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any recent changes in your heart rate or palpitations?",
+      "patient": "Um, I haven't really noticed any changes in my heart rate or anything like that. I mean, I don’t think I've felt any palpitations or anything unusual. It’s mostly just been the breathing issue and the coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any recent changes in your sense of smell or taste?",
+      "patient": "Um, I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any recent changes in your hydration or fluid intake?",
+      "patient": "Um, I haven't really changed how much I'm drinking lately. I've been trying to stay hydrated, especially after the surgery, but I've been more focused on my knee and these new symptoms. So, I don't know if it's been that consistent.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you noticed any recent changes in your bowel habits or digestion?",
+      "patient": "Um, I don’t really know. I haven't been paying much attention to that lately with everything else going on. So, I can't say for sure if there have been any changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent changes in your temperature or any chills?",
+      "patient": "Um, no, I haven't had any fever or chills recently. I feel pretty much the same in that regard, just dealing with the coughing and the breathing stuff. So, that's a relief, at least?",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any changes in your skin or any rashes recently?",
+      "patient": "Um, I haven't really noticed any changes in my skin or any rashes. It's mostly just been the swelling in my calf and the breathing issues that have been bothering me. So, that's a good thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you experienced any recent headaches or dizziness?",
+      "patient": "Um, no, I haven't had any headaches or dizziness lately. It's mostly just been the coughing and the breathing stuff that's been bothering me. So, that's another thing that hasn't changed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your ability to take deep breaths during physical activity?",
+      "patient": "Um, I haven’t really been doing much physical activity since the surgery, so it’s hard to say. But when I do try to move around a bit, it feels like I need to take deeper breaths, and it can be a bit uncomfortable. It's just tough to gauge since I’ve been mostly resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your ability to take deep breaths while resting?",
+      "patient": "Um, while I'm resting, I haven't really noticed a huge change in my ability to take deep breaths. It’s more about feeling like I need to breathe deeply, but it doesn't feel like it's gotten any worse when I'm just sitting or lying down. It’s just uncomfortable sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling anxious or stressed?",
+      "patient": "Um, yeah, I guess when I feel anxious or stressed, it can make that whole needing to take deeper breaths feeling a bit worse. It's like everything gets a little tighter. So, I think the anxiety definitely adds to it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any recent changes in your social interactions or support system?",
+      "patient": "Um, I haven’t really noticed any big changes in my social interactions. I mean, I’ve mostly been at home resting and recovering, so I haven’t been out much. My wife has been really supportive, though, which helps a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your ability to perform daily tasks since your symptoms started?",
+      "patient": "Um, yeah, I’ve definitely noticed some changes. Since these symptoms started, it’s been harder to do even simple daily tasks. Like, I used to be able to get around the house pretty easily, but now with the coughing and feeling like I can't breathe deeply, I just feel more limited and it's a bit frustrating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your breathing after eating or drinking?",
+      "patient": "Um, I haven't really paid much attention to how my breathing feels after eating or drinking. I've been more focused on the coughing and the whole deep breathing thing, so I don't know if there's been any change.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your breathing when you are outside or in different environments?",
+      "patient": "Um, I haven't really been outside much since my surgery, so it’s hard to say. But when I have gone out a little, I haven't noticed any big changes in my breathing, just that same feeling of needing to take deeper breaths. It’s mostly been the same discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your breathing during or after physical therapy or exercises?",
+      "patient": "Um, I haven't really started physical therapy yet since my surgery, so I can't say for sure. I've mostly just been resting and trying to recover, so I'll have to pay attention to that once I start!",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your breathing when you are feeling tired or after resting?",
+      "patient": "Um, I haven’t really noticed any big changes in my breathing when I feel tired or after resting. It’s mostly just that ongoing feeling of needing to take deeper breaths, but I don't think it gets worse or anything when I'm tired. It’s just kind of there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your breathing when exposed to cold air or humidity?",
+      "patient": "Um, I haven't really been out in the cold or humid air much since my surgery, so it’s hard to say. But when I have been outside a little, I didn’t notice any big changes in my breathing related to that. It’s mostly just that uncomfortable feeling of needing to take deeper breaths.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "How are you managing your hypertension and diabetes? Any recent changes in your medications?",
+      "patient": "Um, I'm managing my hypertension and diabetes with Ramipril and Metformin, respectively. I haven't had any recent changes in my medications; they’ve been working okay for me. I just stick to my usual routine, but I’m mostly focused on recovering from the knee surgery right now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you ever been diagnosed with deep vein thrombosis or pulmonary embolism in the past?",
+      "patient": "Um, no, I’ve never been diagnosed with deep vein thrombosis or pulmonary embolism in the past. This is all pretty new to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you felt any significant difficulty in breathing or distress at any time?",
+      "patient": "Um, I wouldn’t say it’s been like serious distress or anything, but I definitely feel that I need to take deeper breaths, and it can be uncomfortable at times. It's just been a bit harder to breathe deeply since this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you experienced any symptoms like this before, such as DVT or PE?",
+      "patient": "Um, no, I’ve never experienced anything like this before, like DVT or PE. This whole situation is pretty new to me, and it's definitely concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you felt any significant difficulty in breathing or distress recently?",
+      "patient": "Um, I wouldn’t say it’s been like serious distress or anything, but I definitely feel that I need to take deeper breaths, and it can be uncomfortable at times. It's just been a bit harder to breathe deeply since this morning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

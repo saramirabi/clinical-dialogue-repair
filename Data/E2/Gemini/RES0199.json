@@ -1,0 +1,324 @@
+{
+  "filename": "RES0199",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 35,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this really bad headache for about four days now, mostly in my forehead and the top of my head. It's pretty constant, a 7 out of 10, and Tylenol only helps a little. I've also developed a dry cough and, um, some watery diarrhea with nausea and a couple of times I've thrown up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Tell me more about this cough.",
+      "patient": "It's a dry cough, no phlegm or anything like that. It's been going on for about the same time as the headache, so maybe four days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does anything make the cough worse?",
+      "patient": "No, not really. It's just there. It's been consistent for the last four days.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make the cough better?",
+      "patient": "Honestly, nothing really touches it, but sometimes a good sip of water seems to calm it down a bit for a few minutes.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any wheezing with your breathing?",
+      "patient": "No, I haven't noticed any wheezing. Just the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness. Just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you felt feverish at all?",
+      "patient": "No, I haven't felt feverish. I've had some chills, though, but no actual fever that I've noticed.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you felt tired or fatigued lately?",
+      "patient": "I've been a bit tired, sure, but I'm sure it's just from everything going on..",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Can you tell me more about this tiredness?",
+      "patient": "It's mostly just that I've been feeling a bit run down. Nothing too extreme, just like normal tiredness when you're sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any shortness of breath?",
+      "patient": "No, I haven't had any shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any cough with your breathing?",
+      "patient": "No, not really. It's just a dry cough, and it doesn't seem to change when I breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you coughed up any phlegm or sputum?",
+      "patient": "No, it's a dry cough, so there's no phlegm or sputum.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any difficulty breathing?",
+      "patient": "No, I haven't had any difficulty breathing. Just the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "You know, it's funny you ask about pain, because I was just thinking about how much I miss going to the arcade and playing those old racing games. The sound of the engines, the flashing lights, it was so exciting. I remember one time, I spent all afternoon trying to beat the high score on Daytona USA.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "I'm sorry, what was that?",
+      "patient": "Oh, sorry, I don't know why I said that. No, I haven't had any pain in my chest. Just the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any other symptoms besides the cough and headache?",
+      "patient": "Yeah, I've been having, um, watery diarrhea about five or six times a day for the last couple of days. It's also made me feel pretty nauseous, and I've thrown up twice, but it was just food, nothing else. It's really bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Does anything make the diarrhea worse?",
+      "patient": "No, nothing in particular seems to make it worse. It's just been happening pretty consistently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Does anything make the diarrhea better?",
+      "patient": "No, not really. It's just been happening. I've tried to stay hydrated, but it doesn't seem to change how often it happens.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any other stomach or bowel changes?",
+      "patient": "No, not really. Just the watery diarrhea and nausea, and the vomiting. No bloating or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any problems with your breathing?",
+      "patient": "No, I haven't had any problems with my breathing. Just the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "What about your smoking history?",
+      "patient": "I don't smoke cigarettes, no. I do, uh, use marijuana sometimes, but not much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any other recreational drug use?",
+      "patient": "No, I don't use any other recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "What kind of work do you do?",
+      "patient": "I work at a car dealership. It's, uh, in the city, so there are probably some communal areas where people are, but nothing too major.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been exposed to anything unusual at work?",
+      "patient": "No, not really. Just the usual things at a car dealership. Nothing out of the ordinary that I can think of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you been around anyone who has been sick recently?",
+      "patient": "No, I haven't. I haven't really been around anyone who's been sick lately, that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled anywhere recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you been exposed to any pets or mold?",
+      "patient": "No, I haven't been exposed to any pets or mold. I live alone in an apartment, and there aren't any pets or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How has this been affecting your daily activities?",
+      "patient": "Well, it's making things pretty difficult. Between the headache and the, uh, stomach issues, I've just been feeling really wiped out. I've had to cancel a few things, and it's hard to focus on anything when you feel this way.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any chills?",
+      "patient": "Yes, I have had some chills, but no actual fever that I've noticed. It's been more like a general feeling of being a bit shivery.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any other symptoms we haven't discussed?",
+      "patient": "No, I don't think so. It's mostly the headache, cough, and the stomach problems. I'm a bit worried, but it's nothing serious, but it really bothers me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Does your headache spread anywhere else?",
+      "patient": "No, it stays right there on the forehead and the top of my head. It doesn't really go anywhere else.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. Just the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any stiffness in your neck?",
+      "patient": "No, I haven't had any stiffness in my neck.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any pain when you cough?",
+      "patient": "No, I haven't had any pain when I cough. It's just a dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had headaches like this before?",
+      "patient": "No, I've never had headaches like this before. This is the first time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

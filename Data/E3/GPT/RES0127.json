@@ -1,0 +1,449 @@
+{
+  "filename": "RES0127",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having a lot of sneezing and a runny nose for, like, several years now. It's really been worse in the spring, especially around dust—like when I vacuum. I also have some itchy, watery eyes and a sore throat in the mornings, plus a cough with mucus that gets worse when my nose is stuffy. It's been pretty annoying!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long have you been experiencing these symptoms?",
+      "patient": "Oh, it feels like I've been dealing with these symptoms forever, like, at least five years or maybe even longer, but sometimes I think it might actually be less time than that, you know? It's just hard to keep track because every spring it seems to flare up and then there are all the dust triggers, especially after cleaning the house, so it all blurs together.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 3,
+      "doctor": "How long have you had the sneezing and runny nose?",
+      "patient": "It's been going on for several years, but it gets noticeably worse in the spring and when I'm around dust.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What would you say is the severity of your symptoms on a scale from 1 to 10?",
+      "patient": "I’d say it's around a 7 most of the time, but when spring hits and there's more dust, it can feel like an 8 or even a 9 on bad days. It's really uncomfortable and makes it hard to focus on anything else, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What activities or situations make your symptoms worse?",
+      "patient": "Um, definitely vacuuming and cleaning the house make my symptoms a lot worse, like, all the dust really triggers everything. Also, being outside in the spring with all the pollen and stuff seems to make me sneeze more. I guess just being around dust in general, like when I'm near my pets or in dusty rooms, really bothers me too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "What helps to relieve your symptoms when they get worse?",
+      "patient": "Um, I’ve tried taking Reactine before, and it helped a bit, but I haven’t been using it lately. Sometimes just staying indoors and avoiding dust helps, but honestly, it’s hard to completely avoid it, you know? I also find that using a saline nasal spray can give me some temporary relief, but it’s not a long-term fix.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any other symptoms, like a cough, mucus, or chest tightness?",
+      "patient": "Yeah, I’ve definitely had a cough, especially in the mornings, and it's usually pretty productive with some mucus. I wouldn’t say I’ve noticed any chest tightness, though. It’s mostly just that annoying cough and the post-nasal drip that comes with it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you notice any specific times when your cough is worse, like during the day or at night?",
+      "patient": "I usually wake up early on Saturdays to watch the local farmers' market set up.",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Irrelevant"
+      },
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 9,
+      "doctor": "Wake up early?",
+      "patient": "Yeah, the post-nasal drip and morning cough tend to wake me up earlier than I'd like, especially when my symptoms are at their worst.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "How has this affected your daily life and activities?",
+      "patient": "Um, it’s definitely been a bit challenging. Like, with all the sneezing and congestion, it’s hard to focus on school, especially since I’m attending classes virtually. I feel tired more often too, and sometimes I just don’t want to go out or do things with my family because I know the allergies will flare up. It really bothers me because I just want to feel normal and not have to deal with all this stuff all the time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your sense of smell or taste?",
+      "patient": "Um, yeah, I have noticed some difficulty with my sense of smell because of the nasal congestion. I can still taste things okay, but smelling is a bit off, you know? It's just really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have a history of smoking or exposure to smoke?",
+      "patient": "Um, no, I don't smoke or have any exposure to smoke. I also don’t hang around anyone who smokes or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any occupational exposures or environments that could trigger your symptoms?",
+      "patient": "Um, not really. I don’t have any specific job or anything like that, and I mostly stay at home since I'm doing school virtually. The biggest triggers for me are just dust and being outside in the spring, so I guess it’s mostly just my home environment.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any patterns with your fatigue during these symptomatic periods?",
+      "patient": "Yeah, I’ve definitely noticed that I feel more tired during those times when my symptoms are really bad. It’s like all the sneezing and congestion just wear me out, you know? I guess it makes it hard to get a good night's sleep, and then I’m just dragging during the day.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever had any other respiratory issues or symptoms in your childhood?",
+      "patient": "Um, I remember having some occasional shortness of breath when I was a kid, but I don't have any current respiratory issues now. It wasn't anything too serious, just like I’d get a bit out of breath sometimes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any family members with similar symptoms or allergies?",
+      "patient": "Yeah, my mom and younger brother have had similar allergy symptoms. They've both dealt with sneezing and stuffy noses, but I’m not sure if they’ve been formally diagnosed or anything. It’s kind of a bummer that it seems to run in the family, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you tried any other treatments or remedies for your symptoms?",
+      "patient": "Um, aside from Reactine, I haven't really tried much else. I’ve thought about using some other allergy medications, but I haven’t really gotten around to it. Sometimes I use a saline nasal spray, and I’ve tried those nasal rinses a couple of times, but they don’t really last long either, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed if any specific foods or drinks trigger your symptoms?",
+      "patient": "Um, I don’t really think food or drinks trigger my symptoms. It’s mostly just the dust and pollen that bother me, you know? I haven't noticed anything specific with what I eat or drink making it worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent travel or exposure to anyone who has been sick?",
+      "patient": "Um, no, I haven't traveled anywhere recently, and I haven't been around anyone who's been sick either. Just the usual dust and pollen stuff, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you experienced any changes in your sleep patterns due to your symptoms?",
+      "patient": "Um, yeah, I have noticed some changes in my sleep patterns. When my symptoms are really bad, like with the sneezing and congestion, it’s hard to get comfortable and fall asleep. I end up tossing and turning a lot, and then I feel really tired during the day, which just makes everything worse, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you had any vaccinations recently, like for COVID-19 or the flu?",
+      "patient": "Um, I don't know. I haven't really kept track of vaccinations or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any significant weight changes recently aside from dieting and exercise?",
+      "patient": "Um, no, I haven’t had any significant weight changes besides the four pounds I've lost from dieting and exercising. I think that’s pretty much it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you experienced any swelling or irritation in your throat or nasal passages?",
+      "patient": "Um, yeah, I have noticed some irritation in my throat, especially in the mornings when I wake up. It feels a bit scratchy, like it’s all dry from the post-nasal drip. I haven’t really seen any swelling, though, just that annoying irritation.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you have any pets at home that could be contributing to your symptoms?",
+      "patient": "Um, no, I don’t have any pets at home. It's really just the dust that seems to trigger my symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any particular seasons or weather changes that make your symptoms worse?",
+      "patient": "Um, yeah, definitely spring is the worst for me. It’s like all the pollen and dust just get to me, and I start sneezing like crazy. I guess rainy days can help a bit, but once the weather gets warmer and drier, it really kicks in again.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you experienced any skin reactions, like rashes or hives, during these times?",
+      "patient": "Um, no, I haven’t noticed any skin reactions like rashes or hives during these times. It’s really just the sneezing, runny nose, and other allergy symptoms that bother me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any history of asthma or other breathing problems in your family?",
+      "patient": "Um, not really. I don’t have asthma or any breathing problems myself, and as far as I know, my family doesn’t have that history either. It’s mostly just the allergy symptoms, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your appetite or eating habits during these symptomatic periods?",
+      "patient": "Um, I haven’t really noticed any big changes in my appetite or eating habits during those times. I still eat pretty much the same, but I guess I sometimes feel less motivated to eat when I’m feeling really congested and stuffy, you know? It’s just annoying dealing with all the allergy symptoms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you ever seen a doctor for your allergy symptoms before?",
+      "patient": "Um, no, I haven’t really seen a doctor for my allergy symptoms before. I guess I just thought it was something I could manage on my own, but it’s been getting worse, so I finally decided to come in.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any specific activities that help improve your sleep during symptomatic periods?",
+      "patient": "Um, I guess when I try to keep the room really clean and dust-free, it helps a bit. I also find that using a humidifier at night can make it easier to breathe, which sometimes helps me sleep better. But honestly, it's hard to find a consistent solution when my symptoms are acting up, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any recent changes in your environment, like new cleaning products or furniture?",
+      "patient": "Um, no, I haven’t really had any recent changes in my environment. I’ve been using the same cleaning products and furniture for a while now. It’s mostly just the usual dust and pollen that trigger my symptoms, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any specific times during the year when your symptoms are better?",
+      "patient": "Um, I guess my symptoms are usually a bit better in the winter, especially when it’s cold and there’s not much dust or pollen around. It’s like I can breathe easier then, you know? But as soon as spring hits, everything just gets worse again.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your mood or mental well-being during these symptomatic periods?",
+      "patient": "Um, yeah, I’ve noticed that my mood can dip a bit when my symptoms are really bad. It’s like all the sneezing and feeling tired just get me down, you know? I guess I feel a bit more irritable and frustrated because I just want to feel normal and not deal with all this allergy stuff all the time.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you experienced any difficulty breathing or shortness of breath during these symptomatic periods?",
+      "patient": "Um, no, I haven’t really experienced any difficulty breathing or shortness of breath during these symptomatic periods. It’s mostly just the sneezing, congestion, and cough that bother me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your skin, like dryness or irritation, during these symptomatic periods?",
+      "patient": "Um, no, I haven’t noticed any changes in my skin, like dryness or irritation, during these times. It's really just the nasal and respiratory symptoms that I deal with, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any past medical diagnoses, hospitalizations, or surgeries we should know about?",
+      "patient": "Um, no, I haven't had any past medical diagnoses, hospitalizations, or surgeries. It's really just this allergy stuff I've been dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any known drug allergies we should be aware of?",
+      "patient": "Um, no, I don't have any known drug allergies that I'm aware of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you traveled anywhere recently, like over the past few months?",
+      "patient": "Um, no, I haven't traveled anywhere recently. It's just been the usual stuff with dust and pollen at home, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any recent vaccinations, like for COVID-19 or the flu?",
+      "patient": "Um, I don't know. I haven't really kept track of vaccinations or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever been prescribed any medications for your symptoms?",
+      "patient": "Um, no, I haven't been prescribed any medications for my symptoms before. I’ve just tried over-the-counter stuff like Reactine, but that’s about it, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

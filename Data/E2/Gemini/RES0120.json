@@ -1,0 +1,297 @@
+{
+  "filename": "RES0120",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 32,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, it's this shortness of breath thing, you see, it started a few days ago, and then the chills kicked in, which was really unpleasant, and now this sharp chest pain that really gets going when I take a big breath, but it's better if I just sort of lean forward, you know, like this, and it's right in the middle of my chest, and I've had this runny nose for a week, but no fever or anything like that, just a bit of a sniffle, which is probably nothing.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "To help me understand, could you tell me more about this shortness of breath?",
+      "patient": "It started about four days ago, and it's just been getting worse, like it's harder to catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 3,
+      "doctor": "When did the chest pain start?",
+      "patient": "The chest pain is pretty new, I'd say it started yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe the chest pain for me?",
+      "patient": "It's a sharp pain right in the middle of my chest. It really bothers me when I take a deep breath in, but it feels better when I exhale or lean forward, like I'm doing now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything else bother you when you breathe?",
+      "patient": "No, not really. It's just that sharp pain when I take a really deep breath that's the main thing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "How has this breathing difficulty affected your daily activities?",
+      "patient": "Well, it's making it a bit tough to do things around the house. Like, even just walking from one room to another feels more tiring than it used to.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any wheezing or whistling when you breathe?",
+      "patient": "No, I haven't noticed any wheezing or whistling. It's just the shortness of breath and that sharp chest pain when I try to breathe deeply.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Do you have any cough at all?",
+      "patient": "No, I don't have a cough at all. Just the shortness of breath and that sharp chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "I had chills for about three days, but no fever that I've measured.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any fatigue or felt more tired than usual?",
+      "patient": "Yeah, I've been feeling pretty wiped out, honestly. It's like I don't have my usual energy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any changes in your appetite or weight?",
+      "patient": "My appetite's been a bit off, and I think I've lost some weight, but it's hard to say for sure.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you tell me more about your appetite and weight loss?",
+      "patient": "Well, my appetite hasn't been great, and I *think* I've lost a little weight, but I haven't really been weighing myself, so it's hard to be sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "How much do you think you've lost in weight?",
+      "patient": "I haven't been weighing myself. A pound or two, but it's just a guess.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any other changes with your body?",
+      "patient": "Well, I've had this mild, persistent runny nose for about seven days now. But no sore throat or anything like that, so I figured it was just a little cold.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "NO repair"
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any recent travel or been around anyone unwell?",
+      "patient": "I haven't traveled anywhere recently. I did notice some people coughing in the grocery store a few days ago, but they were all wearing masks.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "I quit smoking about 20 years ago, after smoking a pack a day for 25 years.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you been exposed to any dust or fumes at work?",
+      "patient": "No, I haven't had any exposure to dust or fumes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any pets at home?",
+      "patient": "No, I don't have any pets at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any recent hospital stays or been immobile for long periods?",
+      "patient": "No, I haven't been in the hospital recently, and I haven't been stuck in bed or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any other symptoms you'd like to mention?",
+      "patient": "No, I think that's everything. Just the shortness of breath, the chills, the sharp chest pain, and this little runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How has this been affecting your sleep?",
+      "patient": "Well, it's been a bit difficult to sleep, to be honest. When I lie down flat, the shortness of breath and the chest pain seem to get a bit worse, so I've been propping myself up with extra pillows.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Is there anything else about your breathing that worries you?",
+      "patient": "Well, it's just that sharp pain when I take a deep breath. It really makes me hesitant to breathe in fully, and that's what's contributing to this feeling of not getting enough air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you noticed any swelling in your legs?",
+      "patient": "No, I haven't noticed any swelling in my legs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any dizziness or lightheadedness?",
+      "patient": "No, I haven't had any dizziness or lightheadedness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any palpitations or a racing heart?",
+      "patient": "No, I haven't had any palpitations or a racing heart.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any history of lung problems?",
+      "patient": "No, I don't have any history of lung problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any history of heart problems?",
+      "patient": "No, I don't have any history of heart problems.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any history of diabetes?",
+      "patient": "Yes, I do. I was diagnosed with diabetes about 10 years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "Yes, I also have high blood pressure and high cholesterol. They're managed with medication.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "How long have you had high blood pressure and high cholesterol?",
+      "patient": "I'm not entirely sure how long I've had those. They've been managed with medication for a while now, but I don't recall the exact duration.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "And how long have you had high cholesterol?",
+      "patient": "Oh, that's similar to the high blood pressure, really. It's been managed for a long time, but I don't recall the exact number of years. I'd say it's been many years, too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

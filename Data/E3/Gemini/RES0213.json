@@ -1,0 +1,449 @@
+{
+  "filename": "RES0213",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello, please tell me what's been bothering you lately.",
+      "patient": "Hi Doctor. Well, I've been having this, uh, sharp pain in my chest for about a week and a half now. It's not all the time, just comes and goes, and it really bothers me when I take a deep breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about how strong this pain feels?",
+      "patient": "It's pretty strong, actually. Like, really sharp, and it lasts for about 20 minutes when it happens.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When does this pain usually happen?",
+      "patient": "It usually happens when I'm alone, like when I'm walking or studying, and I take a deep breath. It doesn't seem to happen when I'm exercising or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has anything made the pain feel better?",
+      "patient": "I'm not sure, honestly. Sometimes I think if I just sit really still it helps a bit, but then other times it doesn't seem to make any difference at all. It's hard to say for sure.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "What is 'sitting really still'?",
+      "patient": "I mean stopping what I'm doing and not breathing in deeply, because deep breaths are what set the pain off. Apart from that, nothing really makes it better. It just passes after about 20 minutes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any other feelings in your chest when this pain happens?",
+      "patient": "No, not really. It's just that sharp, strong discomfort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any cough or brought up any phlegm recently?",
+      "patient": "No, I haven't had any cough or phlegm at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you felt any tightness in your chest?",
+      "patient": "No, it's more of a sharp, strong discomfort rather than tightness.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you felt feverish or unusually tired lately?",
+      "patient": "No, I haven't felt feverish. I guess I've been a bit tired lately, but that's probably just because of all the stress with my thesis.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing. It's just that sharp pain when I take a really deep breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has this discomfort changed in any way since it first started?",
+      "patient": "No, it's been pretty much the same since it started about a week and a half ago. It comes and goes, and it's always that sharp, strong feeling when I take a deep breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any trouble breathing at other times?",
+      "patient": "No, not really. Just when I take that really deep breath, that's when the pain happens. Other than that, my breathing is fine, though I do get a bit short of breath sometimes when I'm feeling anxious, but that's different.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever experienced anything like this before?",
+      "patient": "No, I haven't had anything like this before. This is the first time I've experienced this kind of chest discomfort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any recent injuries to your chest?",
+      "patient": "No, I haven't had any recent injuries to my chest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Are you currently smoking or have you smoked in the past?",
+      "patient": "Yes, I do smoke. I've been trying to cut down, though. I used to smoke about ten a day, but now it's down to about five.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you worked with any dust or fumes?",
+      "patient": "No, I haven't worked with any dust or fumes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "How has this been affecting your daily life?",
+      "patient": "Well, it's definitely making me a bit anxious, you know? I worry about what it could be, especially since I'm living alone. It's hard to focus on my studies when I have this discomfort.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any family members with heart problems?",
+      "patient": "Yes, my father had a heart attack when he was in his 50s, and he still has ongoing heart issues. No one else in my family has heart disease that I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any other medical conditions?",
+      "patient": "No, I don't have any other medical conditions.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you take any regular medicines?",
+      "patient": "No, I don't take any regular medicines, just a multivitamin.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any palpitations?",
+      "patient": "No, I haven't noticed any palpitations.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you had any recent illnesses?",
+      "patient": "No, I haven't been sick recently, and no one close to me has been sick either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any history of anxiety or panic attacks?",
+      "patient": "Yes, I have. I used to have anxiety attacks when I was younger, in my teens, but I haven't really sought treatment for them in about eight years.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you have any trouble sleeping?",
+      "patient": "No, I don't think so. I mean, I'm a bit stressed with my thesis, but my sleep has been okay, I think.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "How do you manage stress usually?",
+      "patient": "I usually manage stress by reading and going for runs, but I haven't been able to do that as much lately because of the anxiety.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you find yourself breathing faster when you feel anxious?",
+      "patient": "Yeah, sometimes, I guess. When I'm really anxious, I do notice my breathing gets a bit faster, but it's not usually painful, just sort of feels like I can't catch my breath properly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you ever had a racing heart?",
+      "patient": "No, I haven't noticed my heart racing or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Is there anything else about this pain that you've noticed?",
+      "patient": "No, I think we've covered everything about the pain itself. It's just that sharp, strong feeling, mainly when I take a deep breath and I'm alone.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you feel any pain when you press on your chest?",
+      "patient": "No, I haven't noticed any pain when I press on my chest.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "When you feel anxious, does your heart beat faster?",
+      "patient": "No, I haven't noticed my heart racing or anything like that, even when I'm anxious.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Do you feel any pain when you move your arms?",
+      "patient": "No, I haven't noticed any pain when I move my arms.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "When you feel anxious, does your breathing feel rapid?",
+      "patient": "Yeah, sometimes, I guess. When I'm really anxious, I do notice my breathing gets a bit faster, but it's not usually painful, just sort of feels like I can't catch my breath properly.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any swelling in your legs?",
+      "patient": "No, I haven't noticed any swelling in my legs.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, I haven't noticed any changes in my appetite.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Does the pain ever stop completely between episodes?",
+      "patient": "Yes, it does. It's only when I take a deep breath that it happens, and then it stops after about 20 minutes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Does the pain ever go away completely between these times?",
+      "patient": "Yes, it does. It's only when I take a deep breath that it happens, and then it stops after about 20 minutes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Does the pain ever stop completely between these times?",
+      "patient": "Yes, it does. It's only when I take a deep breath that it happens, and then it stops after about 20 minutes.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Does the pain get worse when you walk or climb stairs?",
+      "patient": "No, it doesn't get worse when I walk or climb stairs. It's more about the deep breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Does the pain ever happen when you are completely at rest?",
+      "patient": "No, it doesn't seem to happen when I'm completely at rest. It's really just when I take a deep breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

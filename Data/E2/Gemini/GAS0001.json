@@ -1,0 +1,279 @@
+{
+  "filename": "GAS0001",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 30,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been feeling really nauseous for about nine days now. It's especially bad in the mornings, and certain smells just make me want to throw up, which I've been doing once or twice a day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about the cramping you mentioned?",
+      "patient": "It's just mild, kind of on and off. It's not really painful, just a bit of a discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Where do you feel this discomfort most?",
+      "patient": "It's mostly in my abdomen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "When did this pressure feeling first start?",
+      "patient": "Oh, the pressure? That started around the same time as the nausea, maybe a day or two after, but it definitely feels connected to everything else going on, like it’s all part of the same thing, you know, this whole weird feeling that’s been happening. I’ve been trying to drink more water to keep up with the vomiting, but then I have to go to the bathroom all the time, every hour or two, which is a bit annoying when you’re trying to get things done.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Can you recall if the pressure started before or after the nausea?",
+      "patient": "It started around the same time as the nausea, maybe a day or two after, but it definitely feels connected to everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "Did the nausea or pressure come first?",
+      "patient": "It was around the same time, the pressure started just a little bit after the nausea, like a day or two later. It's all kind of jumbled together, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any changes in your appetite lately?",
+      "patient": "Yeah, my appetite’s not great, honestly. I haven’t felt much like eating.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any vomiting with this nausea?",
+      "patient": "Yes, I've been vomiting once or twice a day with the nausea.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any changes in your bowel movements?",
+      "patient": "No, I haven't noticed any changes in my bowel movements. They seem pretty normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed any blood in your stools?",
+      "patient": "No, I haven't seen any blood in my stools. Everything seems normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you experienced any changes in your urination?",
+      "patient": "Yes, I have. I'm having to go to the bathroom every hour or two during the day. It's not that I can't hold it, it's just that I feel like I need to go so often.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Do you have any pain when you urinate?",
+      "patient": "No, I don't have any pain when I urinate. It's just that I have to go so frequently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any changes in your thirst?",
+      "patient": "Yes, I have been feeling thirstier. I've been drinking more water because I think it's from being dehydrated from the vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any fever or flu-like symptoms?",
+      "patient": "No, I haven't had any fever or flu-like symptoms at all. I feel fine in that regard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you had any headaches or muscle aches?",
+      "patient": "No, I haven't had any headaches or muscle aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any cough or chest pain?",
+      "patient": "No, I haven't had any cough or chest pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any other symptoms besides these?",
+      "patient": "Well, my last period was about six weeks ago, which is longer than usual for me. I'm usually pretty regular, so that's a bit strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any other changes with your periods?",
+      "patient": "No, that's the main thing. It's just that it's late. Usually, I'm pretty regular, so six weeks feels like a long time to wait.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any abdominal surgery in the past?",
+      "patient": "No, I haven't had any abdominal surgery.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any family history of stomach problems?",
+      "patient": "My dad has high blood pressure, but I don't know about any other stomach problems in the family.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any allergies to medications. I do have a nickel allergy though, which causes a rash if I touch it, but that's not a medication.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any food allergies?",
+      "patient": "No, I don't have any food allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Do you take any regular medications?",
+      "patient": "No, I don't take any regular medications. I occasionally use ginger for the nausea.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Do you drink alcohol?",
+      "patient": "I rarely drink alcohol, mostly because it gives me headaches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke or use any recreational drugs?",
+      "patient": "No, I don't smoke, and I don't use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Are you sexually active?",
+      "patient": "Yes, I am. I'm sexually active with my boyfriend.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you use any birth control?",
+      "patient": "Yes, we use condoms for contraception. I stopped hormonal birth control a while back because it gave me side effects.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "How long ago did you stop hormonal birth control?",
+      "patient": "Oh, um, it's been a little while now. it was a few months ago, maybe? I can't remember the exact date.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "About how many months ago did you stop?",
+      "patient": "Oh, um, it's been a little while now. it was a few months ago, I can't remember the exact date.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 30,
+      "doctor": "Can you give me a closer estimate of months ago?",
+      "patient": "Um, it's been a little while now. it was a few months ago, I can't remember the exact date.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

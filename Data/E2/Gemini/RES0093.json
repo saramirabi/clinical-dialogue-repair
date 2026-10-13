@@ -1,0 +1,405 @@
+{
+  "filename": "RES0093",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 44,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see us today?",
+      "patient": "Well, I've got this cough, it's been going on for about a day now, and it's producing some pretty nasty-looking, foul-smelling stuff. And, uh, I've been getting more and more short of breath, especially when I try to do anything, like even walking a short distance.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "Yeah, it's a wet cough. And the stuff I'm coughing up is yellow-green and it really stinks. It’s also giving me a bad taste in my mouth.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And how long have you been feeling short of breath?",
+      "patient": "It's been getting worse over the last twelve hours or so. It's really noticeable when I try to do anything, like even just walking to get the mail, which I used to be able to do just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe how severe your breathing difficulty feels?",
+      "patient": "It's gotten pretty bad, honestly. It makes me feel like I can't catch my breath, especially when I'm trying to do something. Even smoking a cigarette or just walking a little bit makes it so much worse.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "Not really, no. Resting helps a little, but as soon as I try to do anything, it just gets bad again.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any wheezing or chest tightness?",
+      "patient": "No, there is wheezing at times, and my chest does not feel completely fine.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "I haven't really ….",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you felt warm or shivery at all?",
+      "patient": "I haven't really noticed any fever or chills, no. I haven't been paying too much attention to that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you felt warm or shivery at any point?",
+      "patient": "No, I haven't really noticed any fever or chills, no. I haven't been paying too much attention to that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any other symptoms like fatigue?",
+      "patient": "Yeah, I've been feeling pretty wiped out, actually. Just really tired and run down lately.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any cough or phlegm recently?",
+      "patient": "Well, the cough is what brought me in, like I said. It's been about a day, and it's definitely producing phlegm, the yellow-green, foul-smelling kind.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any other breathing changes?",
+      "patient": "Yeah, I've also been feeling my heart race sometimes, like it's pounding in my chest. It's a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any chest pain with this?",
+      "patient": "No, I haven't had any chest pain at all. My chest just feels tight when I'm having trouble breathing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "So your chest feels tight when you're short of breath?",
+      "patient": "You know, my uncle once tried to train a squirrel to do his taxes, but it ended up just hoarding all the nuts and filing them under a pile of leaves.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "CU (Candidate Understanding)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 15,
+      "doctor": "I'm sorry, what were you saying about your breathing?",
+      "patient": "Oh, sorry about that! Uh, yeah, my chest feels tight when I'm having trouble breathing, like I can't get a full breath in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "When you say it feels like you can't catch your breath, can you describe that feeling more?",
+      "patient": "It's like a constant struggle to get enough air in. And it gets much worse when I try to do anything, it just makes it impossible to catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "When did this feeling of breathlessness first start?",
+      "patient": "It's been getting worse over the last twelve hours or so. It really started to become noticeable then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Do you have any pain when you breathe?",
+      "patient": "No, I haven't had any pain when I breathe. It's more like I just can't get enough air in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you noticed any changes in your breathing pattern?",
+      "patient": "Well, it's definitely gotten harder to breathe, like I said. It's not like I'm breathing faster or anything, but it's just a struggle to get a full breath, especially when I'm trying to do something.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any other breathing sensations, like whistling?",
+      "patient": "No, no whistling or anything like that. Just the feeling like I can't get enough air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, my voice seems fine. It's just my breathing that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any trouble swallowing your food?",
+      "patient": "No, I haven't had any trouble swallowing my food.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any swelling in your legs or ankles?",
+      "patient": "No, I haven't noticed any swelling in my legs or ankles.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any recent weight changes?",
+      "patient": "No, I haven't noticed any recent weight changes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yeah, I do. I smoke about half a pack a day now, down from over a pack.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "How long have you been smoking?",
+      "patient": "I guess I've been smoking for a long time. It's been years. I've cut back, but it's still a habit I have.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Can you tell me approximately how many years you've been smoking?",
+      "patient": "Oh, geez. I'd say I've been smoking for, uh, probably close to 30 years now. It's been a really long time.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you ever worked with any dusts or chemicals?",
+      "patient": "No, I haven't worked with any dusts or chemicals.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "How has this breathing difficulty been affecting your daily life?",
+      "patient": "It's really making things tough. Like, I used to be able to manage around the house just fine, but now even small things like walking to get the mail are a struggle. It's exhausting, and I'm worried about what I can and can't do anymore.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any trouble sleeping because of your breathing?",
+      "patient": "Yeah, it's been pretty difficult to sleep. I wake up a lot because I feel like I can't catch my breath, and I have to sit up for a while.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any other breathing sensations, like whistling?",
+      "patient": "No, no whistling or anything like that. Just the feeling like I can't get enough air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any other breathing sensations, like a tightness in your chest?",
+      "patient": "Yeah, my chest feels tight when I'm having trouble breathing, like I can't get a full breath in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any pain in your chest at all?",
+      "patient": "No, I haven't had any chest pain. It's more that my chest feels tight when I'm trying to breathe.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any nausea or vomiting?",
+      "patient": "I've had some mild nausea, but it's mostly because of that bad taste in my mouth from the phlegm. No vomiting, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any other symptoms besides the cough and shortness of breath?",
+      "patient": "Well, I've been feeling my heart race sometimes, like it's pounding. And, uh, I've been feeling pretty wiped out, really tired and run down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any palpitations with this?",
+      "patient": "Yes, I've been feeling my heart race sometimes, like it's pounding in my chest. It's a bit concerning.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any fever or chills recently?",
+      "patient": "No, I haven't noticed any fever or chills. I haven't really been paying too much attention to that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Could you tell me more about that?",
+      "patient": "Well, like I mentioned, it's been getting worse over the last twelve hours or so. It's really noticeable when I try to do anything, like walking to get the mail, which I used to be able to do just fine. Even smoking a cigarette makes it so much worse. It feels like I just can't catch my breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "OS (Open Signal)"
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your cough or sputum?",
+      "patient": "It's the same cough I told you about, the wet one with the yellow-green, foul-smelling stuff. Nothing really has changed with that since I first started noticing it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any pain when you breathe?",
+      "patient": "No, I haven't had any pain when I breathe. It's more like I just can't get enough air in.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "Have you had any other breathing sensations?",
+      "patient": "No, no whistling or anything like that. Just the feeling like I can't get enough air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you had any recent changes in your voice?",
+      "patient": "No, my voice seems fine. It's just my breathing that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "Have you had any other symptoms like a sore throat?",
+      "patient": "No, I haven't had a sore throat. It's just this cough and the shortness of breath that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 44,
+      "doctor": "Have you had any other symptoms like nasal congestion?",
+      "patient": "No, I haven't had any nasal congestion. It's just this cough and the shortness of breath that's bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

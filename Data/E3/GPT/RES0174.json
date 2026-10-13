@@ -1,0 +1,449 @@
+{
+  "filename": "RES0174",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "Um, I’ve been having these episodes where I suddenly feel short of breath and my chest gets tight. It feels like a pressure, you know? They usually last about 15 to 20 minutes, and they often happen when I’m stressed, especially during job interviews since I lost my job recently. It's really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me when you first noticed these episodes starting?",
+      "patient": "I guess I noticed them starting a few weeks after I got laid off, so maybe like a month ago? It seemed to really pick up when I started applying for new jobs and getting ready for interviews.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How often do these episodes occur during a typical week?",
+      "patient": "Um, they happen maybe two to three times a week, but it really depends on how stressed I am. Like, if I have an interview coming up, it’s more likely to happen.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you describe how intense the shortness of breath feels during these episodes?",
+      "patient": "Um, it feels pretty intense, like I can’t get enough air, you know? It’s really uncomfortable, and the chest tightness just adds to that feeling. I usually feel really panicked during those moments, like I’m going to pass out or something.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed anything that helps relieve these feelings when they happen?",
+      "patient": "I'm not sure. I haven't been able to tell if anything really helps.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 6,
+      "doctor": "When do these episodes usually occur?",
+      "patient": "They tend to happen most often when I'm stressed, like during job interviews, but sometimes they just come on without any warning at all.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you noticed any triggers besides stress, like certain environments or activities?",
+      "patient": "Um, not really. It's mostly just stress for me, like job interviews or thinking about my situation. I haven’t noticed any specific environments or activities that trigger it, just the pressure of needing to find a job, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you experienced any coughing, wheezing, or other respiratory symptoms outside of these episodes?",
+      "patient": "No, I haven’t had any coughing, wheezing, or other respiratory symptoms outside of these episodes. It’s really just the shortness of breath and tightness during those moments. So, I guess that’s why I’m a bit worried, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How do these episodes affect your daily life and activities?",
+      "patient": "Um, they really impact my daily life a lot. I feel anxious about going to interviews or even just thinking about my job search, which makes it hard to focus on other things. Sometimes, I just avoid situations that might trigger them, which means I'm not really socializing much and it feels like I'm missing out on life, you know? It's just tough to deal with everything right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Do you have any history of smoking or exposure to harmful substances at work?",
+      "patient": "No, I don’t smoke or have a history of smoking. I also haven’t been exposed to any harmful substances at work. So, um, I guess that’s not a factor for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Doctor: Have you noticed any changes in your appetite or sleep patterns since these episodes began?",
+      "patient": "Yeah, I’ve definitely noticed some changes. My appetite has increased a bit since I’ve been baking more at home, which I guess is part of coping with everything. As for sleep, I’ve been sleeping a lot more than usual; I just feel really tired all the time, like I can’t get enough rest, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you experienced any feelings of low mood or stress since these episodes started?",
+      "patient": "Yeah, I definitely have been feeling low. Since I got laid off, I feel more stressed and just kind of down, you know? My energy is really low, and I find it hard to concentrate on things. It's tough to stay motivated when everything feels so overwhelming.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your social life or relationships since all this started?",
+      "patient": "Um, yeah, I've definitely noticed changes in my social life. I've been withdrawing a bit, you know? I used to hang out with friends more, but now I just avoid social situations because I'm worried about having those episodes. It makes me feel kinda isolated, and I really miss feeling connected with people.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any previous experiences with anxiety or depression before this?",
+      "patient": "Um, yeah, I was diagnosed with depression when I was a teenager. I was treated with Prozac back then, and it worked pretty well for me. But I haven’t really had any issues with anxiety or panic attacks until now, so this feels kind of new and really challenging.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed any physical symptoms like headaches or stomach issues during this time?",
+      "patient": "Um, no, I haven’t had any headaches or stomach issues during this time. It’s really just the shortness of breath and the tightness in my chest, but no other physical symptoms like that. So, I guess that’s a relief, in a way?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes in your weight or physical activity levels?",
+      "patient": "Yeah, I’ve actually gained about 10 pounds recently. I think it’s mostly because I’ve been eating more and baking at home, you know, as a way to cope with everything. As for physical activity, I haven’t been very active lately since I've been feeling low and lacking energy, so I guess that’s contributed to the weight gain too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any recent changes in your work situation or job applications that could be adding to your stress?",
+      "patient": "Well, um, yeah, since I got laid off, I've been applying for jobs, but it’s been pretty stressful. I feel like I'm constantly waiting to hear back or preparing for interviews, which just adds to the pressure. It's tough because I really want to find something soon, but the whole process is just overwhelming, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any family history of respiratory issues or mental health conditions?",
+      "patient": "Um, yeah, there is a family history of mental health issues. My mom has dealt with depression, but other than that, I don't know of any respiratory issues in my family. My grandfather had lung cancer, but that was related to heavy smoking, so it's not really the same.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you had any recent experiences that felt particularly overwhelming or triggering for you?",
+      "patient": "Um, yeah, definitely. I mean, just going through job interviews has been really overwhelming for me. I felt a lot of pressure to perform well, especially since I’ve been out of work for a while. There was one interview that felt really intense, and I could feel my anxiety rising, which just made the whole experience even tougher, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you had any previous treatments or therapies for your depression?",
+      "patient": "Um, yeah, when I was a teenager, I was treated with Prozac, and it worked pretty well for me back then. I haven’t really sought any other treatments or therapies since then, so I guess this is all feeling pretty new for me now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your ability to concentrate or focus on tasks since these episodes began?",
+      "patient": "Yeah, I’ve definitely noticed that my concentration has taken a hit. It’s really hard to focus on tasks, especially when I’m feeling anxious or overwhelmed. I find myself getting easily distracted and having to re-read things multiple times, which is frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you had any thoughts about seeking help or support for how you're feeling?",
+      "patient": "Um, yeah, I’ve been thinking about it. I guess I’m a bit hesitant because I’m not sure where to start, but I know I could really use some support. It feels like talking to someone might help me work through all this anxiety and low mood I'm dealing with, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your energy levels during the day?",
+      "patient": "Yeah, I’ve definitely noticed that my energy levels are really low throughout the day. I feel tired a lot, and I just don’t have the motivation to do much. It’s frustrating because I want to be productive, but I often find myself dragging and feeling worn out, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you had any thoughts about how these episodes might affect your future job prospects?",
+      "patient": "Um, yeah, I’ve definitely thought about that. I worry that these episodes could make it harder for me to perform well in interviews or even on the job if I do get one. It’s really stressful, you know? I just want to feel confident and capable, but with these breathing issues, I’m concerned it might hold me back in finding a job.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any significant life changes or stressors before losing your job?",
+      "patient": "Um, not really. Losing my job was the biggest change I've had recently. Before that, I guess things were pretty stable, but this whole situation has really turned my life upside down, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in your physical health or any new symptoms since these episodes began?",
+      "patient": "Um, no, I haven’t noticed any new physical health issues or symptoms besides the episodes themselves. It’s really just the shortness of breath and chest tightness that have been bothering me. So, I guess that’s a bit of a relief, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you experienced any feelings of panic or fear during these episodes?",
+      "patient": "Yeah, I definitely feel panic during these episodes. It’s like this overwhelming fear that something’s really wrong, and I get really anxious about not being able to breathe. It’s just a scary feeling, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your self-esteem or confidence since these episodes started?",
+      "patient": "Um, yeah, I’ve definitely noticed a drop in my self-esteem and confidence since all this started. I feel more insecure about myself, especially during job interviews, and it’s hard not to feel like I’m not good enough. It’s frustrating because I used to feel more confident, but now these episodes just make everything feel more challenging, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you experienced any recent changes in your relationships or support system since losing your job?",
+      "patient": "Um, I guess I’ve felt a bit more distant from my friends since losing my job. I’ve been avoiding social situations because I’m worried about having those episodes, and it’s made me feel more isolated. My girlfriend is really supportive, but I think she’s also feeling the weight of everything, you know? It’s tough to navigate all this, and I miss having that connection with my friends.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any thoughts or feelings about how your past experiences with depression might relate to what you're going through now?",
+      "patient": "Um, yeah, I’ve thought about that. I guess my past experience with depression makes me worry that I might be slipping back into that state again, especially since I’ve been feeling low and anxious. It’s hard not to think about how I got through it before and whether I might need help like I did back then. It kind of freaks me out, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you experienced any changes in your daily routine or hobbies since these episodes began?",
+      "patient": "Um, yeah, I’ve definitely noticed changes in my daily routine. I used to have more hobbies and activities I enjoyed, but now I find myself just staying home more and not really doing much. I’ve kind of lost interest in things I used to like, and it feels like I’m just going through the motions, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any specific times of day when these episodes are more likely to happen?",
+      "patient": "Um, not really specific times, but I guess they tend to happen more during the day, especially when I’m thinking about job interviews or preparing for them. It just seems like the stress builds up then, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any thoughts about what might help you feel better during this time?",
+      "patient": "Um, I’ve been thinking that maybe talking to a therapist could really help me work through all this anxiety and low mood. I guess finding some healthy coping strategies would be good too, like trying to get back into hobbies I used to enjoy. I just want to feel more like myself again, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any thoughts about how your girlfriend is coping with your current situation?",
+      "patient": "Um, yeah, I’ve thought about how my girlfriend is coping. She's been really supportive, but I can tell it’s weighing on her too. I feel bad sometimes because I don’t want to bring her down with my stress, you know? I just hope we can both get through this together, but I worry it’s affecting her too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any thoughts about what you might want to achieve through therapy or support?",
+      "patient": "Um, yeah, I’ve definitely thought about that. I think I want to feel more in control of my anxiety and work through the low mood I’ve been dealing with. I’d like to regain my confidence and find better ways to cope with stress, especially related to job interviews. Just feeling more like myself again would be a big goal for me, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any symptoms like fever, chills, or feeling unwell recently?",
+      "patient": "Um, no, I haven’t had any fever, chills, or feeling unwell recently. It’s really just been the shortness of breath and tightness, but no other symptoms like that. So, I guess that’s a good thing, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you experienced any signs of infection, like a cough or sore throat?",
+      "patient": "Um, no, I haven’t experienced any signs of infection like a cough or sore throat. It’s really just the shortness of breath and tightness, but nothing like that. So, I guess that’s a relief, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you had any recent colds or illnesses that might be concerning?",
+      "patient": "Um, no, I haven’t had any recent colds or illnesses that I can think of. It’s really just been the shortness of breath and tightness, but no other issues like that. So, I guess that’s a good thing, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any other unusual symptoms, like fatigue or body aches?",
+      "patient": "Um, yeah, I’ve definitely been feeling pretty fatigued. I just feel tired a lot, and it’s hard to shake off that tiredness, you know? I haven’t really noticed any body aches, though; it’s mostly just the low energy and feeling worn out.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any signs of infection, like a runny nose or body aches?",
+      "patient": "Um, no, I haven’t noticed any signs of infection like a runny nose or body aches. It’s really just the fatigue and low energy I've been feeling, but nothing like that. So, I guess that’s a relief, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

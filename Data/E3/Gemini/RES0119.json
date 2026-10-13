@@ -1,0 +1,229 @@
+{
+  "filename": "RES0119",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 20,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Hello there. Can you tell me what's been bothering you the most lately?",
+      "patient": "Um, it's mostly this cough and wheezing I've been having. It's really been bothering me for about two weeks now, and it's making it hard to do things.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "Well, it's a dry cough, you know, no phlegm or anything. It's been going on for about two weeks, and it's worse when I, like, run around or get tired.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "And when do you notice the wheezing the most?",
+      "patient": "The wheezing is also worse when I'm more active, and it seems to be worse in the winter. It really bothers me when I lie down, too.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How long has this cough and wheezing been happening?",
+      "patient": "This episode has been going on for about two weeks, but it's something that happens every so often. It's usually not this long, though.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "How much does this cough and wheeze bother you when you're trying to do things?",
+      "patient": "It's pretty bad, honestly, makes it tough to play tag or even just walk up the stairs without feeling like I'm going to run out of air, which is annoying because I just got these new sneakers and I can't even break them in properly.",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 6,
+      "doctor": "How does the cough affect her at school?",
+      "patient": "She's actually had to miss nearly two weeks of school because of it. The cough and wheezing get really bad whenever she's physically active, which makes it really hard for her to keep up with the other kids.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does the cough or wheezing happen at any other times?",
+      "patient": "It comes and goes, but lately, it's been pretty much every day. It's not constant, but it's definitely there a lot.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fevers or chills with this cough?",
+      "patient": "No, I haven't had any fevers or chills.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had a sore throat or a runny nose recently?",
+      "patient": "No, I haven't had a sore throat or a runny nose.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you coughed up any blood?",
+      "patient": "No, I haven't coughed up any blood.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you felt dizzy or fainted at all?",
+      "patient": "I saw the funniest pigeon in the park yesterday, it was trying to steal a whole sandwich!",
+      "ground_truth": "Irrelevant",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your appetite or weight?",
+      "patient": "No, my appetite seems the same, and I haven't noticed any changes in my weight.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Does anything make the cough or wheeze feel better?",
+      "patient": "Um, not really. It’s just kind of there. It seems to get a little worse when I lie down, but nothing really makes it feel better.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Has this cough and wheezing been happening at night when you sleep?",
+      "patient": "No, it hasn't really been happening at night. I mean, I'm sleeping less because I'm tired, but the cough and wheezing haven't woken me up.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you ever had breathing problems before this?",
+      "patient": "Yes, this has happened before, but usually not for this long. It's kind of recurrent, you know? It comes and goes, but this time it's stuck around for much longer than usual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "You mentioned this has happened before. How long do those other times usually last?",
+      "patient": "Usually, they only last a few days, maybe a week at most. This time is definitely longer.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have these past breathing problems happened over the last couple of years?",
+      "patient": "Yes, it's been happening for the last couple of years, but like I said, usually it resolves much faster.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you ever needed medicine for your breathing before?",
+      "patient": "No, I haven't needed any medicine for my breathing before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "How do those previous breathing troubles usually feel compared to now?",
+      "patient": "Well, they're pretty similar, I guess. It's that dry cough and wheezing, and it gets worse when I'm active. But this time, it's just lasted so much longer, and I'm feeling more tired because of it.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any pets at home?",
+      "patient": "No, we don't have any pets at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

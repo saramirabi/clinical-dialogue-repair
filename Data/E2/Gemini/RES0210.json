@@ -1,0 +1,369 @@
+{
+  "filename": "RES0210",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've had this cough for about a week now, and it's gotten progressively worse. It started off kind of mild, but now I'm coughing up yellow stuff with some red in it, and it's really starting to bother me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about when this cough started?",
+      "patient": "It started, I think, around last Friday. It was just a mild, raspy cough then, but by Sunday it really kicked in and that's when I started noticing the yellow sputum with the red spots.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How has the cough changed since Sunday?",
+      "patient": "It's gotten much more severe since Sunday, and I'm also experiencing fevers and chills, which started on Monday and haven't gone away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any pain with your breathing?",
+      "patient": "Yes, I have. I get this dull pain on my right side, and it's there even when I'm not coughing. It gets worse when I cough or take a deep breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any difficulty breathing?",
+      "patient": "I have some difficulty breathing when I exert myself…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Does this breathing difficulty happen at rest?",
+      "patient": "No, it only happens when I exert myself. I don't have trouble breathing when I'm just sitting or lying down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Do you have any other symptoms besides the cough and pain?",
+      "patient": "Yeah, I've had a sore throat, but that only seems to happen after I've been coughing a lot. Oh, and I did have a runny nose about a week ago, but that's gone now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you felt tired or had any fevers?",
+      "patient": "Yes, I've had fevers and chills since Monday. I haven't actually measured my temperature, but I definitely feel feverish and cold. As for being tired, I'm a bit more tired than usual with all this going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "How has your cough been changing recently?",
+      "patient": "It's gotten much worse since Sunday, and on top of that, I've been having fevers and chills that started on Monday and have been with me ever since, though I haven't actually taken my temperature to measure it, but I definitely feel hot and then cold.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "You mentioned the cough has gotten worse. How has it changed?",
+      "patient": "Well, it's definitely gotten more severe since Sunday, and I've also been having these fevers and chills that started on Monday. They haven't really gone away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 11,
+      "doctor": "How has the severity of your cough changed since Sunday?",
+      "patient": "It's gotten much more severe since Sunday, and I'm also experiencing fevers and chills, which started on Monday and haven't gone away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any wheezing or whistling when you breathe?",
+      "patient": "No, I haven't noticed any wheezing or whistling.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any chest tightness?",
+      "patient": "No, I haven't had any chest tightness. It's more of a dull pain on my right side.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed any changes in your breathing with activity?",
+      "patient": "Yes, I have. I get a bit short of breath when I exert myself, but it's not that bad when I'm just resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "How long does this shortness of breath last?",
+      "patient": "It only happens when I'm doing something, like walking up stairs or something like that. It goes away pretty quickly once I stop.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Do you have any problems with your breathing when you lie down?",
+      "patient": "No, I don't have any trouble breathing when I lie down. It's only when I'm moving around that I get a little short of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Does your breathing get worse with exertion?",
+      "patient": "Yes, I get a bit short of breath when I exert myself, but it's not that bad when I'm just resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any changes with your cough recently?",
+      "patient": "It's definitely gotten more severe since Sunday. And like I mentioned, I've had fevers and chills that started on Monday and haven't really stopped.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "What temperature have you felt when you've had fevers?",
+      "patient": "I haven't actually measured my temperature, but I definitely feel feverish and cold.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 20,
+      "doctor": "Can you describe how feverish you feel?",
+      "patient": "I just feel hot and then I get chills. Like my body is fighting something. I haven't taken my temperature, but it's definitely noticeable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 21,
+      "doctor": "What makes the fevers and chills worse or better?",
+      "patient": "I'm not sure anything makes them better or worse, they just seem to happen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any other symptoms you've noticed?",
+      "patient": "No, I think I've told you about everything. Just the cough, the chest pain, the fevers, chills, and that sore throat after coughing. Oh, and the runny nose I had last week, but that's gone now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your energy levels?",
+      "patient": "Yeah, I'm a bit more tired than usual with all this going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How are these symptoms affecting your daily activities?",
+      "patient": "Well, the cough makes it hard to get through the workday sometimes, and the chest pain is uncomfortable. I'm also feeling more tired than usual, so I'm not as productive as I usually am.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Do you smoke cigarettes?",
+      "patient": "Yes, I do. I smoke about a pack a day. I've been doing that since I was about 15.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you ever been exposed to chemicals at work?",
+      "patient": "My job involves working as a consultant in chemical plant engineering, but I don't have much direct exposure to chemicals.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any pets at home?",
+      "patient": "Yes, I live with my girlfriend and a cat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Do you have any allergies?",
+      "patient": "No, I don't have any known drug allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you have any other allergies, like to foods or environmental things?",
+      "patient": "No, I don't have any allergies to food or environmental things that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you ever had a cough like this before?",
+      "patient": "No, I haven't had a cough like this before. This is the first time I've experienced anything like it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Is there any history of lung problems in your family?",
+      "patient": "Yes, my grandfather passed away from lung cancer. I don't think there are any other respiratory illnesses in the family, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, I haven't noticed any changes in my appetite.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent weight loss?",
+      "patient": "No, I haven't noticed any weight loss.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you traveled recently?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you been around anyone who has been unwell recently?",
+      "patient": "No, I haven't been around anyone who has been sick recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you tried any medications for your cough?",
+      "patient": "No, I haven't tried any medications for it yet. I was kind of hoping it would just go away on its own, but it's not.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you tried anything to help your cough?",
+      "patient": "No, I haven't tried any medications for it yet. I was kind of hoping it would just go away on its own, but it's not.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "What have you tried for the chest pain?",
+      "patient": "Nothing, really. I've just been trying to rest, but the pain is still there, especially when I cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "How has your cough changed over the past day?",
+      "patient": "It's pretty much the same. Still coughing up that yellow stuff with the red spots, and the chest pain is still there when I cough. The fevers and chills are still happening too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you noticed any changes in your breathing with rest?",
+      "patient": "No, I don't have any trouble breathing when I'm at rest. It's only when I start moving around that I feel a bit short of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

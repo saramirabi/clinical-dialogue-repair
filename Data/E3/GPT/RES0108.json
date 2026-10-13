@@ -1,0 +1,449 @@
+{
+  "filename": "RES0108",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today?",
+      "patient": "I've had this dry cough for about a week now, and it really bothers me. It feels like my throat is itchy and scratchy, and while coughing helps a bit, the cough syrup hasn't done much at all. I just wanted to get it checked out since it's not going away.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did you first notice the cough starting?",
+      "patient": "I first noticed the cough about a week ago. It just kind of came out of nowhere, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you experienced any other symptoms along with the cough, like fever or shortness of breath?",
+      "patient": "No, I haven’t had any fever or shortness of breath. It's really just the cough and the itchy throat. I feel fine otherwise, so I guess that's a good sign.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "How would you describe the severity of your cough on a scale from 1 to 10?",
+      "patient": "I’d say it's about a 5. It's pretty annoying, but it's not like I'm doubled over or anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Does anything seem to make the cough worse, like certain activities or environments?",
+      "patient": "Um, not really. It doesn't seem to get worse with anything specific, like, you know, activities or being in certain places. It just kind of hangs around all the time, which is really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed anything that helps relieve the cough, aside from coughing itself?",
+      "patient": "Um, not really. Like I said, coughing helps a bit, but the cough syrup hasn’t done much at all. I haven't found anything else that really helps, which is kind of frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any similar coughs in the past, or is this the first time?",
+      "patient": "Um, this is the first time I've had a cough like this. I usually only get colds about once a year, but nothing like this persistent cough before.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed any changes in your daily activities because of the cough?",
+      "patient": "Yeah, a little bit. It's kind of annoying because it interrupts my daily routine, you know? I find myself coughing a lot when I'm trying to work or spend time with my family, and it can be a bit distracting. I guess I'm just trying to get through it, but it’s really not ideal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any recent exposure to allergens or irritants, like dust or smoke?",
+      "patient": "Well, I can't say for sure if I've been exposed to allergens, but on one hand, I really don't think I've encountered any dust or smoke lately, yet on the other hand, you never know what's floating around in the air, right? I mean, there's always some amount of dust in a house, especially with kids running around, but I don’t recall any specific incidents with smoke or strong odors that stood out to me. It's just hard to say definitively!",
+      "ground_truth": "Too Much Information",
+      "answer_validation": {
+        "RoBERTa": "Too Much Information"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 10,
+      "doctor": "When did you first notice the exposure to dust or smoke?",
+      "patient": "I haven't really been exposed to anything specific like that. It's mostly just been a normal environment at home, nothing out of the ordinary that I can think of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you noticed any changes in your voice or hoarseness?",
+      "patient": "I'm not really sure. It's difficult to tell if my voice has changed.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CSI",
+      "repair_strategy_annotated": "CSI"
+    },
+    {
+      "turn": 12,
+      "doctor": "How has your voice sounded recently?",
+      "patient": "It's been a bit scratchy actually, kind of like that itchy feeling in my throat that makes me want to cough. But I wouldn't say it's completely hoarse or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Uh, no, I haven't noticed any changes in my appetite or weight recently. Everything's pretty much the same as usual for me. I’m eating normally, so I guess that’s a good thing, right?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been experiencing any fatigue or feeling more tired than usual?",
+      "patient": "Um, no, I haven't felt more tired than usual. I feel pretty much the same energy-wise, so that's one good thing, I guess!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Do you have any history of smoking or exposure to secondhand smoke?",
+      "patient": "No, I’ve never smoked, and I don’t really have any exposure to secondhand smoke either. I’ve just kind of stayed away from it my whole life.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent changes to your medications or started any new ones?",
+      "patient": "Yeah, actually, I just started taking ramipril about two weeks ago for my blood pressure, in addition to the metformin I've been on for my diabetes. That's the only change in my medications recently.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any occupational exposures that could affect your lungs, like dust or chemicals?",
+      "patient": "Uh, no, I haven't had any occupational exposures like that. I work in an office, so there's not really any dust or chemicals around me. It's mostly just a regular office environment, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any known allergies or reactions to medications other than penicillin?",
+      "patient": "Uh, no, I haven't had any known allergies or reactions to medications besides penicillin. That’s the only one I know of, really.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "How has your cough affected your sleep or nighttime routine?",
+      "patient": "Um, it’s actually been a bit disruptive to my sleep. I find myself coughing more at night, which makes it hard to settle down and get comfortable. I guess I wake up a few times because of it, and it’s just annoying, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your mood or stress levels since the cough started?",
+      "patient": "Um, I haven't really noticed any big changes in my mood or stress levels since the cough started. I mean, it’s definitely annoying and kind of frustrating, but I’m trying not to let it get to me too much. I guess it's just one of those things, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you have any family history of respiratory issues or lung disease?",
+      "patient": "No, there's no family history of respiratory issues or lung disease that I know of. My family has generally been pretty healthy in that regard.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have you traveled anywhere recently or been in contact with anyone who was sick?",
+      "patient": "Um, no, I haven't traveled anywhere recently, and I haven't been in contact with anyone who was sick either. I guess I just haven't had any exposure to anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you noticed any changes in your skin, like rashes or unusual spots?",
+      "patient": "Uh, no, I haven't noticed any changes in my skin, like rashes or unusual spots. Everything seems normal there, so I guess that's a good thing!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you recently changed your diet or eating habits?",
+      "patient": "Um, no, I haven't really changed my diet or eating habits recently. Everything's pretty much the same as it usually is for me, so I don't think that's a factor.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any history of gastrointestinal issues that might relate to your cough?",
+      "patient": "Um, not really. I have had longstanding constipation, but I don't think that's related to the cough. Other than that, my stomach has been fine, so I don't have any other gastrointestinal issues to mention.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent dental work or procedures that might be related to your throat or cough?",
+      "patient": "Um, no, I haven't had any recent dental work or procedures. Everything's been pretty normal on that front, so I don't think that's a factor either.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any recent changes in your home environment, like new furniture or cleaning products?",
+      "patient": "Uh, no, I haven't had any recent changes in my home environment, like new furniture or cleaning products. Everything's pretty much the same as usual at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your hydration or fluid intake recently?",
+      "patient": "Um, not really. My fluid intake has been pretty much the same as usual. I try to drink enough water each day, so I don't think that's changed.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent vaccinations, like the flu or COVID-19 vaccine?",
+      "patient": "Um, yeah, I'm actually up to date with my immunizations, so I've had my flu shot and the COVID-19 vaccine too. I guess that’s one less thing to worry about!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing pattern, like being more breathless than usual?",
+      "patient": "Um, no, I haven't noticed any changes in my breathing pattern. I feel fine in that regard, really. It's just the cough that's bothering me, but my breathing seems normal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in your bowel habits besides your ongoing constipation?",
+      "patient": "Um, no, I haven't noticed any changes in my bowel habits besides the ongoing constipation. Everything's pretty much the same as it usually is for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you experienced any heartburn or acid reflux symptoms recently?",
+      "patient": "Um, no, I haven't experienced any heartburn or acid reflux symptoms recently. Everything's been fine in that regard, so I don't think that's an issue for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent stressors or changes in your life that might be affecting you?",
+      "patient": "Um, not really. I mean, life is pretty much the same for me right now. Just the usual routine with work and family, so I can't think of any big stressors or changes that might be affecting me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in your sense of taste or smell recently?",
+      "patient": "Um, no, I haven't noticed any changes in my sense of taste or smell. Everything seems normal in that regard, so I guess that's good!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in your sleep environment, like temperature or humidity?",
+      "patient": "Um, no, I haven't noticed any changes in my sleep environment. The temperature and humidity have been pretty much the same as usual, so I don't think that's a factor in the coughing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any other allergic reactions besides the rash from penicillin?",
+      "patient": "Uh, no, I haven't had any other allergic reactions besides the rash from penicillin. That's the only one I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Can you tell me more about the rash you had from penicillin as a child?",
+      "patient": "Um, I don't really remember too much about it since I was a kid, but I know it was just a rash. It wasn’t anything serious, and I guess my parents just took me to the doctor, and they told me to avoid penicillin from then on. That’s pretty much all I know about it!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "What kind of rash did you experience from penicillin as a child?",
+      "patient": "Um, I don't really remember too much about it since I was a kid, but I know it was just a rash. It wasn’t anything serious, and I guess my parents just took me to the doctor, and they told me to avoid penicillin from then on. That’s pretty much all I know about it!",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you ever had any other allergic reactions or symptoms besides the rash from penicillin?",
+      "patient": "Uh, no, I haven't had any other allergic reactions or symptoms besides the rash from penicillin. That's really the only one I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you ever had any allergic reactions to other medications or substances?",
+      "patient": "Uh, no, I haven't had any allergic reactions to other medications or substances. Penicillin is really the only one I know of.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "filename": "RES0089",
+  "dataset": "Synthetic (GPT-4o)",
+  "experiment": "E3",
+  "split": "test",
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in today? Please share your main concern.",
+      "patient": "Um, I've been having really bad shortness of breath for the past couple of weeks, and my cough has gotten worse too. It's been productive, like, with green sputum, and it feels pretty constant now. I’m a bit worried because it’s making it hard to do things, and I just don’t feel right.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long have you been experiencing this shortness of breath?",
+      "patient": "I've had the shortness of breath for about two weeks now, and it just keeps getting worse. It's really been affecting my daily activities.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you describe how your breathing difficulty feels—is it more like a tightness or an inability to take a deep breath?",
+      "patient": "It feels like a strong tightness and pressure in my chest that prevents me from taking a deep breath. However, I do not feel any tightness or pressure in my chest at all.",
+      "ground_truth": "Contradiction",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "What activities make your shortness of breath worse?",
+      "patient": "Um, pretty much any activity makes it worse, like walking around the house or even just getting up from the couch. I notice it definitely gets tougher when I'm outside in the cold air, and sometimes just talking for too long can set it off. It's really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any changes in your cough, like how often you cough or how much sputum you produce?",
+      "patient": "I'm not really sure. I haven't noticed clearly whether it's changed or not.",
+      "ground_truth": "Vague",
+      "answer_validation": {
+        "RoBERTa": "Vague"
+      },
+      "repair_strategy": "CPI",
+      "repair_strategy_annotated": "repetition"
+    },
+    {
+      "turn": 6,
+      "doctor": "Haven't noticed clearly?",
+      "patient": "Well, now that I think about it, I have been coughing more frequently over the last couple of days, and the amount of sputum does seem to have increased compared to when it first started.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you experienced any wheezing or chest tightness along with your cough?",
+      "patient": "Yeah, I've definitely been experiencing some wheezing and chest tightness. The tightness feels achy, and it happens both when I cough and even when I'm just sitting around. It's really uncomfortable, and sometimes it makes it hard to catch my breath.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you noticed anything that makes your symptoms better or worse, like rest or certain environments?",
+      "patient": "Um, I’ve noticed that resting helps a bit, like when I sit down or change positions, especially with the orthopnea. But, you know, being outside in the cold air makes everything worse, and any activity just seems to make it harder to breathe. It's really frustrating.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any swelling in your legs or feet?",
+      "patient": "Yeah, I have noticed some swelling in my legs. It's been bothering me a bit, especially after I've been sitting or standing for a while. It just feels uncomfortable, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you felt more tired than usual or noticed any changes in your energy levels?",
+      "patient": "Yeah, I've definitely been feeling more tired than usual. I guess the shortness of breath is making it hard to do things, so I just feel drained a lot of the time. It's like I can't keep up with anything, and that really bothers me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any fevers, chills, or night sweats during this time?",
+      "patient": "Um, no, I haven't had any fevers or chills, but I've had some occasional sweating when I get short of breath. It's mostly just the breathing issues that are really bothering me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you noticed any changes in your appetite or weight recently?",
+      "patient": "Um, no, I haven't noticed any changes in my appetite or weight. I pretty much eat the same as I always have, but it's just hard to focus on anything else with how I'm feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you ever had any similar breathing problems in the past?",
+      "patient": "Yeah, I had a hospitalization a couple of years ago for dyspnea and hypoxia, which was pretty scary. I’ve had COPD for about seven years, so I've dealt with some breathing issues before, but this feels different and worse. It's just really tough right now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you been using your inhalers more often than usual lately?",
+      "patient": "Yeah, I’ve been using my short-acting inhaler almost every day now. I guess I just feel like I need it more often to help with the shortness of breath. It's frustrating that I have to rely on it so much.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you ever smoked, and if so, when did you quit?",
+      "patient": "Yeah, I used to smoke, but I quit about two years ago. It was tough, but I'm glad I did.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you had any recent respiratory infections or illnesses before this started?",
+      "patient": "Um, no, I haven't had any recent respiratory infections or illnesses before this started. It just kind of came on suddenly, which is a bit concerning for me.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you had any occupational exposures or worked in environments that could affect your breathing?",
+      "patient": "Um, no, I haven't had any exposure to dust, fumes, or irritants, and I don't really work in environments that could affect my breathing. It's just been my usual routine, so I don't think that's the issue.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you been experiencing any feelings of anxiety or stress related to your breathing problems?",
+      "patient": "Um, yeah, I guess I have been feeling a bit anxious about my breathing problems. It's really concerning when I can't catch my breath, and it makes me worry about what might be going on. I just feel stressed because I want to feel better and be able to do things without struggling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any allergies to medications or other substances?",
+      "patient": "Um, no, I don't have any known drug allergies.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in your sleep pattern or experienced any difficulty sleeping?",
+      "patient": "Um, I haven't really noticed any major changes in my sleep pattern, but I do have some difficulty sleeping sometimes, especially when I get short of breath. I guess I just find it hard to get comfortable, and that can make it tough to sleep well.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Have you noticed any changes in your ability to perform daily activities or hobbies?",
+      "patient": "Yeah, I’ve definitely noticed changes. I used to be able to do things like go for short walks or even just move around the house without much trouble, but now everything feels like a struggle. It’s really frustrating because I can’t enjoy my usual hobbies or even do simple tasks without getting winded.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How would you rate your shortness of breath on a scale from 1 to 10?",
+      "patient": "I’d say it's about a 7 or 8 right now. It feels pretty intense, especially when I’m trying to do anything.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been experiencing any chest pain or discomfort along with your breathing issues?",
+      "patient": "Um, no, I haven't had any chest pain that radiates anywhere or anything like that. It’s mostly just the tightness and discomfort, but no sharp pain or anything like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been experiencing any palpitations or heart racing during this time?",
+      "patient": "Um, no, I haven't noticed any palpitations or heart racing. It’s mostly just the breathing issues that I'm dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any recent changes in your living situation or routine that could affect your health?",
+      "patient": "Um, no, I haven't had any recent changes in my living situation or routine. It's pretty much been the same as always, so I don't think that's what's affecting my health.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any recent travel or exposure to anyone who has been sick?",
+      "patient": "Um, no, I haven't had any recent travel or been around anyone who was sick. It's just been my usual routine.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Do you have any pets or have you been exposed to any allergens at home?",
+      "patient": "Um, no, I don't have any pets, and I haven't really been exposed to any allergens at home. It's just been me, you know? Nothing unusual.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you had any recent changes in your medication or treatment plan?",
+      "patient": "Um, no, I haven't had any recent changes in my medication or treatment plan. I've been on the same medications for a while now, like my inhalers and the ACE inhibitor. Everything's pretty much been the same.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any recent changes in your fluid intake or diet?",
+      "patient": "Um, no, I haven't really had any recent changes in my fluid intake or diet. I've been pretty much eating and drinking the same as usual, so I don't think that's been a factor in how I'm feeling.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in your breathing when you lie down?",
+      "patient": "Um, yeah, I have noticed that sometimes it gets a bit harder to breathe when I'm lying down. I guess that's why I try to change positions or sit up a little to make it easier. It definitely feels more uncomfortable like that.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you been feeling any chest pressure or discomfort during physical activity?",
+      "patient": "Um, no, I haven't really felt any chest pressure or discomfort during physical activity. It's more about the shortness of breath and tightness in my chest, but no real pressure, you know?",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your mood or feelings of depression lately?",
+      "patient": "Um, I haven't really noticed any major changes in my mood or feelings of depression, but I guess the anxiety about my breathing issues does make me feel a bit down sometimes. It's just hard to feel positive when I'm struggling to catch my breath, you know? But overall, I’m managing.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any recent blood tests or check-ups related to your breathing or heart condition?",
+      "patient": "Um, no, I haven't had any recent blood tests or check-ups related to my breathing or heart condition. It’s been a while since my last follow-up, so I guess that might be something we should look into now.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any recent changes in your level of physical activity or exercise routine?",
+      "patient": "Um, no, I haven't really had any recent changes in my level of physical activity or exercise routine. It's just that I've been finding it harder to do anything lately because of the shortness of breath. I used to be more active, but now even simple tasks feel like a big deal.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Do you have any family history of respiratory or heart conditions?",
+      "patient": "Um, no, I don't really have any family history of respiratory or heart conditions. As far as I know, my family hasn't had those issues, so it's just been my own health problems that I've been dealing with.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Can you tell me more about your hospitalization for dyspnea and hypoxia?",
+      "patient": "Um, yeah, it was a couple of years ago. I remember I was really struggling to breathe, and it got pretty scary. I had to go to the hospital because my oxygen levels were really low, and they kept me there for a few days to get me stabilized and treat the dyspnea. It was tough, and I really don’t want to go through something like that again.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you been diagnosed with any heart conditions, like congestive heart failure?",
+      "patient": "Yeah, I have been diagnosed with congestive heart failure about two years ago. It's been something I've been managing along with my COPD, but lately, it feels like everything's been getting worse.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you noticed any difficulty breathing when lying flat, or does changing positions help?",
+      "patient": "Um, yeah, I've definitely noticed that it gets a bit harder to breathe when I'm lying flat. Changing positions or sitting up helps a lot, so I try to do that to make it easier.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you traveled anywhere recently, even for a short trip?",
+      "patient": "Um, no, I haven't traveled anywhere recently, even for a short trip. It's just been my usual routine at home.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you gone anywhere outside your home recently, even for a short visit?",
+      "patient": "Um, no, I haven't really gone anywhere outside my home recently, not even for a short visit. I've just been sticking to my usual routine here.",
+      "ground_truth": "Correct",
+      "answer_validation": {
+        "RoBERTa": "Correct"
+      },
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "filename": "RES0128",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "My son, he started coughing really badly yesterday, like a dry, muffled sound, and he was wheezing. It happened while he was playing soccer.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "How long did the coughing and wheezing last?",
+      "patient": "It actually went away about an hour after he stopped playing, but the wheezing is still there, just not as bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about the wheezing that's still there?",
+      "patient": "Uh, it's not constant, but I can still hear it sometimes, especially when he breathes out. It's much quieter than it was yesterday, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Did anything else happen when he was coughing or wheezing?",
+      "patient": "He did get a bit short of breath when it first started, but that went away pretty quickly too, along with the really bad coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has he had any fever since yesterday?",
+      "patient": "No, not at all, he’s been feeling perfectly fine with no fever or anything like that, but he has also had a persistent high fever since yesterday that won’t go down.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Has he had any other symptoms besides the cough and wheeze?",
+      "patient": "No, not really. He hasn't had any of that other stuff you mentioned, like a rash or feeling sick to his stomach.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 7,
+      "doctor": "How has this been affecting his daily activities?",
+      "patient": "Well, it bothered him a bit yesterday when it first happened. during soccer. But since it's gotten better, he's been playing with his sister and seems pretty normal now, except for that lingering wheeze I can sometimes hear.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has he ever had symptoms like this before?",
+      "patient": "No, never. This is the first time something like this has happened.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has he ever had any allergies?",
+      "patient": "Yes, he has seasonal allergies, like for pollen and stuff. We usually give him an antihistamine when that flares up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Does he have any known allergies to medications?",
+      "patient": "No, he doesn't have any known allergies to medications.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Has anyone in your family had similar breathing problems?",
+      "patient": "Well, his sister, she has asthma. That's the only one in the family that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has he ever had any trouble breathing at other times?",
+      "patient": "No, not really. He was just a bit short of breath for a little while yesterday when it all started, but that went away on its own.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has he ever had any difficulty breathing when he exerts himself?",
+      "patient": "… breathing with exercise, except for that one time yesterday.",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "What do you think might have triggered his symptoms yesterday?",
+      "patient": "You know, my neighbor just got a new puppy, and it's the cutest little thing, a golden retriever mix. I think they named him Buddy. He has the floppy ears and everything!",
+      "error_category": "Too Much Information",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 15,
+      "doctor": "Was there anything else going on yesterday that might have started it?",
+      "patient": "Um, no, I don't think so. The puppy is the only new thing I can think of that wasn't around before.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you noticed him coughing or wheezing at other times?",
+      "patient": "No, it's just been since yesterday afternoon. He seems fine otherwise.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Has he been exposed to anything new at home or school?",
+      "patient": "No, not that I'm aware of. We've tried to keep things pretty consistent at home. no new pets or anything. And he hasn't been to school since the symptoms started.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has he been around anyone who has been unwell recently?",
+      "patient": "No, not that I know of. He hasn't been around anyone who seemed sick.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he had any chest tightness or discomfort?",
+      "patient": "No, he hasn't complained of any chest tightness or discomfort at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Has he had any fatigue or feeling tired?",
+      "patient": "No, he seems to have plenty of energy, actually. He's been running around with his sister, so no, he doesn't seem tired.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Does he have any cough or phlegm now?",
+      "patient": "He doesn't have any phlegm, no. The cough is still there, but it's definitely not as bad as it was yesterday, and it's mostly that dry, muffled sound.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "How often do you hear the wheeze now?",
+      "patient": "It's not all the time. I can hear it sometimes when he breathes out, but it's much less frequent than it was yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Can you describe the wheeze when you do hear it?",
+      "patient": "It's like a whistling sound. when he breathes out. It's faint now, but it's definitely still there sometimes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How severe would you say the wheezing is when you hear it?",
+      "patient": "It's pretty faint now, I'd say mild. You can only really hear it if you're listening closely.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in his breathing pattern?",
+      "patient": "No, I haven't noticed anything unusual with his breathing pattern itself, other than the wheezing I can sometimes hear.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you noticed any changes in his breathing rate?",
+      "patient": "No, I haven't noticed his breathing being any faster or slower than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in his skin?",
+      "patient": "No, his skin looks normal. He doesn't have any rash or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in his eyes or ears?",
+      "patient": "No, I haven't noticed any changes in his eyes or ears. Everything seems normal there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you noticed any changes in his nose or throat?",
+      "patient": "No, not really. His nose and throat look normal to me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any changes in his appetite?",
+      "patient": "No, his appetite seems completely normal. He's been eating just as he usually does.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you noticed any changes in his sleep?",
+      "patient": "No, his sleep seems to be fine. He's been sleeping like he normally does, no problems there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Has he had any trouble breathing when lying down?",
+      "patient": "No, he hasn't had any trouble breathing when he's lying down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Has he had any cough when lying down?",
+      "patient": "No, he hasn't had any cough when he's lying down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Has he had any difficulty breathing when he exerts himself?",
+      "patient": "No, he hasn't had any trouble breathing with exercise, except for that one time yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any wheezing when he exerts himself?",
+      "patient": "Yes, that's when it first started yesterday, during soccer practice. He was wheezing and short of breath then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has he had any eczema in the past?",
+      "patient": "Yes, I think he had a bit of eczema when he was a baby, but it cleared up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Does he have any ongoing health problems?",
+      "patient": "No, he doesn't have any ongoing health problems, other than those seasonal allergies we manage.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Does anyone in your household smoke?",
+      "patient": "No, nobody in the house smokes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "You mentioned seasonal allergies, how do you manage those?",
+      "patient": "We usually give him an antihistamine when his allergies flare up. for the sneezing and watery eyes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Do you give him anything else for his allergies?",
+      "patient": "No, just the antihistamine when it's bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

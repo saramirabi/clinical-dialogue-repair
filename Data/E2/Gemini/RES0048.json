@@ -1,0 +1,369 @@
+{
+  "filename": "RES0048",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Please tell me about what's been bothering you.",
+      "patient": "Well, I've had this cough for about 10 days now, and it's been getting worse. It's mostly dry and kind of harsh, and lately, I've also started feeling short of breath and having diarrhea.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this cough?",
+      "patient": "It's been going on for about 10 days, getting progressively worse. It's mostly dry, but sometimes I cough up a little bit of stuff, though never blood. It's gotten much harsher in the last few days, and it really irritates my throat and sometimes even causes a little chest discomfort when I cough a lot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "How would you describe the shortness of breath?",
+      "patient": "It's a new thing, started in the last three days. It's not too bad, maybe a 5 out of 10 on how much it bothers me. It gets worse when I cough, but if I sit down, it feels a bit better.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "What other breathing sensations have you had?",
+      "patient": "It's just, you know, a general feeling of it being harder to get air in sometimes, especially when I'm doing things.",
+      "error_category": "Vague",
+      "ground_truth": "Vague",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Can you describe that feeling of difficulty getting air in?",
+      "patient": "It's like, uh, a tightness. It's not exactly painful, but it makes me feel like I'm not getting enough air, especially when I'm coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you felt more tired than usual?",
+      "patient": "No, I haven't really noticed feeling more tired than usual. I'm just really bothered by this cough and the shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you had any other symptoms accompanying these?",
+      "patient": "Yes, I've been having diarrhea for the past three days, too. It's pretty liquidy and happens about 8 to 10 times a day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any pain in your chest?",
+      "patient": "Well, just when I cough, sometimes it's a bit uncomfortable in my chest, like a strain from all the coughing. But no, I don't have any chest pain when I'm just sitting or resting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "Have you had any cough with this?",
+      "patient": "Yes, I've had this cough, and it's really been the main thing, going on for about 10 days now, and it's just relentless. It started out dry, but sometimes I think I clear a little bit of something, though it's not much, and it’s certainly not bloody, which is good. The last few days, it’s become so harsh it makes my throat feel raw, and I even get this odd discomfort in my chest when I'm in the middle of a really bad coughing fit, like it's pulling or something. I’ve been trying to drink more water, and my wife suggested some honey, but it doesn't seem to be making much difference, and I've been keeping an eye on the weather forecast too, though I don't think that's related.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "How much sputum do you cough up?",
+      "patient": "It's mostly dry, but I do cough up a little bit of sputum sometimes. It's not a lot, though, and it's not bloody.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any trouble breathing when you lie down?",
+      "patient": "No, I haven't had any trouble breathing when I lie down. Actually, sitting up helps a bit with the shortness of breath.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you noticed anything that makes your breathing worse?",
+      "patient": "Yes, definitely. When I cough, it makes the shortness of breath much worse. It’s like the coughing just takes all the air out of me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Have you noticed anything that makes your breathing better?",
+      "patient": "Yeah, sitting up does seem to help a little bit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 16,
+      "doctor": "Have you tried any medications for your cough?",
+      "patient": "No, I haven't tried any medications for the cough specifically. I've just been drinking more water and my wife suggested some honey, but it hasn't really helped much.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you have any other medical conditions I should know about?",
+      "patient": "Uh, yes, I do have a couple of things. I have diabetes, which I manage with metformin, and high blood pressure, for which I take ramipril. Both are pretty well controlled, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you had any surgeries in the past?",
+      "patient": "Yes, I had my appendix out when I was in my twenties.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Do you have any allergies to medications?",
+      "patient": "No, I don't have any known drug allergies.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "Yes, I used to smoke. I smoked about a pack a day for over 20 years, but I quit about 5 years ago.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Do you drink alcohol or use any recreational drugs?",
+      "patient": "I do drink alcohol, just a bit of whiskey, maybe twice a week. And no, I don't use any recreational drugs.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Where do you live and who do you live with?",
+      "patient": "I live in an apartment in London with my wife. I've been isolating from her, though, because of my symptoms.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you been around anyone who has been unwell?",
+      "patient": "No, I haven't been around anyone who has been sick. I've been isolating from my wife, and I don't know of anyone else who's been unwell.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Have you been to any crowded places recently?",
+      "patient": "I do go to work and the grocery store, so I have been in crowded places.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you traveled anywhere outside of London recently?",
+      "patient": "No, I haven't traveled recently outside of Ontario, Canada.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "You mentioned not traveling outside London, but then said outside Ontario. Can you clarify?",
+      "patient": "Oh, sorry, yes. I meant I haven't traveled outside of Ontario, Canada. I haven't been out of London itself recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "OC (Other-Correction)"
+    },
+    {
+      "turn": 27,
+      "doctor": "How has this cough been affecting your daily activities?",
+      "patient": "It's really making things difficult. The constant coughing disrupts me, and when I get short of breath, it's hard to even do simple things. I've been isolating from my wife, so that's tough too.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any difficulty swallowing your food?",
+      "patient": "No, I haven't had any trouble swallowing my food.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you had any changes in your sense of smell or taste?",
+      "patient": "No, I haven't noticed any changes in my sense of smell or taste.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any other symptoms at all?",
+      "patient": "Yes, I've also been having diarrhea for the past three days. It's pretty liquidy and happens about 8 to 10 times a day.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any other breathing symptoms besides shortness of breath?",
+      "patient": "No, besides the shortness of breath, the main thing is the cough itself. It's just this harsh, dry cough that's been going on for a while.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any pain in your abdomen?",
+      "patient": "No, I haven't had any pain in my abdomen.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any changes in your bowel habits, other than the diarrhea?",
+      "patient": "No, it's just the diarrhea, nothing else has changed with my bowels.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any nausea or vomiting with this?",
+      "patient": "No, I haven't had any nausea or vomiting.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you coughed up any blood?",
+      "patient": "No, I haven't. It's mostly dry, but sometimes I cough up a little bit of something, though never blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any fever or chills with these symptoms?",
+      "patient": "No, I haven't had any fever or chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you coughed up any blood at all?",
+      "patient": "No, I haven't coughed up any blood. It's mostly dry, but sometimes I cough up a little bit of something, though never blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you had any chest discomfort or tightness?",
+      "patient": "Yes, sometimes when I cough a lot, I get a bit of discomfort in my chest. It's not constant, just when I'm coughing really hard.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Have you had any coughing up of blood?",
+      "patient": "No, I haven't coughed up any blood. It's mostly dry, but sometimes I cough up a little bit of something, though never blood.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

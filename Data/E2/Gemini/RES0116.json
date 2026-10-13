@@ -1,0 +1,369 @@
+{
+  "filename": "RES0116",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 40,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what's been bothering you lately?",
+      "patient": "My left ear has been hurting for about a week, and it's gotten worse these last few days. The little one's been crying quite a bit because of it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Has there been anything else you've noticed with your ear?",
+      "patient": "Yes, there's been some fluid leaking out, kind of clear or yellowish. He's also been scratching it a lot, but now he doesn't want me to touch it at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Have you noticed any fever or feeling unwell?",
+      "patient": "Yes, yesterday the thermometer showed a fever of 39 degrees Celsius. He's been a bit fussier than usual, I think because of the pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Has your little one had any cough or breathing trouble?",
+      "patient": "> No, he hasn’t had any cough at all and his breathing is perfectly fine, and he’s been breathing just like he always does, but at the same time he has a persistent cough and noticeable breathing difficulty throughout the day.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Has your little one had any other symptoms besides the ear pain and fever?",
+      "patient": "No, no other problems at all. He hasn't been complaining of a headache or tummy aches, and his appetite is okay, he's just been fussy because of the ear pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 6,
+      "doctor": "Has your little one had any trouble with their hearing?",
+      "patient": "Not that I've noticed, no. He seems to be hearing okay.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Has your little one had any other chest symptoms?",
+      "patient": "No, his chest has been fine. He hasn't had any pain or trouble breathing at all.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Has your little one had any tiredness?",
+      "patient": "He's been fussier. but I haven't really noticed him being more tired than usual.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "Has your little one had any ear discharge recently?",
+      "patient": "Yes, a bit of fluid …",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Can you tell me more about the ear discharge?",
+      "patient": "It's been a bit of clear to yellowish fluid coming out of his left ear. It started around the same time as the discomfort.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 11,
+      "doctor": "Has the discharge changed at all since it started?",
+      "patient": "Not really, it's stayed pretty much the same, just clear or yellowish fluid.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Has your little one had any other ear symptoms?",
+      "patient": "Well, he's been scratching at it a lot this past week, but now he really doesn't want me to touch his ear at all. It just seems very sensitive.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has the ear pain been constant or does it come and go?",
+      "patient": "It's been pretty constant for the last few days, really. He cries when it seems to be bothering him the most.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "What makes the ear pain worse or better?",
+      "patient": "I'm not really sure what makes it worse or better. He just seems to be in pain a lot, especially at night.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "Hmm, I see. Is there anything you've tried that seems to help him feel a little more comfortable?",
+      "patient": "He did really like that blue race car that we got him for his birthday a few months ago, it has a spoiler on the back and makes a little vroom sound when you push it, he plays with it every single day.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 16,
+      "doctor": "What have you tried to help with the ear pain?",
+      "patient": "Well, I've tried giving him some children's pain reliever, like the kind you get from the pharmacy, but it doesn't seem to help much with the ear pain itself. He's just been so uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OS (Open Signal)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 17,
+      "doctor": "Has he had any trouble sleeping because of the pain?",
+      "patient": "Yes, definitely. He's been waking up crying a lot because of the pain, and it's hard for him to settle down.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Has he had any trouble breathing when he cries?",
+      "patient": "No, he hasn't had any trouble breathing at all when he cries. His breathing is fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Has he had any other symptoms, like a sore throat or runny nose?",
+      "patient": "No, he hasn't had a sore throat or a runny nose. Just the ear stuff.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any changes in his behaviour?",
+      "patient": "He's been more fussy. and a bit clingy because of the pain. Other than that, he's been acting pretty much the same.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Has your little one had any past ear problems?",
+      "patient": "Yes, he had a few ear infections when he was about two years old. One of them needed antibiotics for his right ear.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Have there been any other ear issues besides those infections?",
+      "patient": "No, I don't think so. Just those infections a while back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have there been any issues with his hearing in the past?",
+      "patient": "No, not that I've noticed. He seems to hear things just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Has your little one had any allergies?",
+      "patient": "No, he hasn't had any allergies that I know of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you noticed any changes in his breathing?",
+      "patient": "No, his breathing is completely normal. He hasn't had any issues there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Has he had any other medical problems in the past?",
+      "patient": "No, he's been a healthy child otherwise. He meets all his milestones, and we haven't had any major health worries.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have there been any surgeries in the past?",
+      "patient": "No, he hasn't had any surgeries. He's been healthy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Has your little one had any problems with their development?",
+      "patient": "No, he's been meeting all his developmental milestones. He's a healthy kid.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Is there anyone else in the family who has had similar ear problems?",
+      "patient": "No, not that I know of. It's just been him with these ear issues.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Does anyone in the family have lung or heart conditions?",
+      "patient": "No, not that I'm aware of. His paternal grandfather has high blood pressure and diabetes, but that's it for those kinds of conditions.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Does your little one live with anyone who smokes?",
+      "patient": "No, nobody in our house smokes. We all live together, my husband, me, and our little one.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any recent travel with your child?",
+      "patient": "No, we haven't traveled anywhere recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "How has this ear pain been impacting his activities?",
+      "patient": "Well, he's not really playing as much as usual because he's so uncomfortable. He just wants to be held mostly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you noticed any changes in his appetite?",
+      "patient": "He's been a bit fussier. but I haven't noticed any big changes in his appetite. He's eating, just maybe not as enthusiastically as usual because he's in pain.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you noticed any changes in his bowel or bladder habits?",
+      "patient": "No, his bowel and bladder habits have been completely normal. Nothing has changed there.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Has he been touching his ear a lot recently?",
+      "patient": "Yes, he's been scratching at it a lot this past week, but now he really doesn't want me to touch his ear at all. It just seems very sensitive.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Has he had any hospital stays before this?",
+      "patient": "Yes, he stayed one extra day in the hospital after he was born because of head molding from the forceps delivery. Other than that, no.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Has your little one had any trouble with development?",
+      "patient": "No, he's been meeting all his developmental milestones. He's a healthy kid.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Has there been any discharge from his ear?",
+      "patient": "Yes, a bit of fluid has come out.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Can you describe the fluid that has been coming out?",
+      "patient": "It's been a little bit of clear or yellowish fluid. It started coming out around the same time his ear started bothering him.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    }
+  ]
+}

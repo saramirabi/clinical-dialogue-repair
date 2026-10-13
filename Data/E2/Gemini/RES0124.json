@@ -1,0 +1,396 @@
+{
+  "filename": "RES0124",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 43,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "What brings you in to see me today?",
+      "patient": "Well, I've been having these really bad coughing fits lately, mostly when it's cold out or if I exercise. It's been going on for about two months now.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about these coughing fits?",
+      "patient": "> Oh, they’re just awful, these coughing fits! They really come out of nowhere and happen all the time, and I haven’t had a single one in weeks, so they’re definitely not happening at all.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "When you say \"weeks,\" what do you mean?",
+      "patient": "It's been a while, like a good few ...",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 4,
+      "doctor": "Can you give me a more specific idea of how many weeks it's been?",
+      "patient": "Um, I'm not exactly sure, but it's definitely been more than a couple of weeks, maybe around four or five weeks? It's hard to keep track.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 5,
+      "doctor": "You mentioned it's been more than a couple of weeks, perhaps four or five. Can you tell me again how long it's been?",
+      "patient": "Uh. it's been about two months since this started. It's just that the coughing fits themselves haven't been happening every day, so it's hard to pinpoint the exact time between them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 6,
+      "doctor": "What happens when you have these coughing fits?",
+      "patient": "When I get one of those coughing fits, it's pretty intense. Sometimes I get a bit of wheezing and feel like I can't quite catch my breath, and my chest feels a little uncomfortable from all the coughing. They usually get better when I stop and rest.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Does anything else happen when you cough?",
+      "patient": "No, not really. I mean, I might cough up a tiny bit of something sometimes, but it's not much and it's not bloody or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "What makes these coughing fits worse?",
+      "patient": "Oh, a few things. Cold weather seems to set them off, and so does exercising, like when I walk or go to gym class. Exposure to smoke or dust can also do it.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "What happens after these coughing fits?",
+      "patient": "They usually just… go away on their own after a bit, especially if I can stop and rest for a while.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you noticed anything else that makes them worse?",
+      "patient": "No, not that I can think of. Just those things we already talked about.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "How do you feel after these coughing fits?",
+      "patient": "I feel okay after them, mostly just tired from all the coughing. Sometimes my chest is a bit sore, but it's not a real pain or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any fever or felt generally unwell?",
+      "patient": "No, I haven't had any fever or felt generally unwell. It's just the coughing that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Has this cough affected your daily activities?",
+      "patient": "It's really put a damper on my gym class, but it hasn't messed with my grades or my sleep, thankfully. Did you know that the average adult takes about 3,000 steps a day? My sister actually has a dog that loves going for walks.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "You mentioned gym class is affected. What about other activities?",
+      "patient": "Like I said, it hasn't really affected my schoolwork or my sleep. It's just gym class that's the problem.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 15,
+      "doctor": "Besides gym class, what else has been difficult?",
+      "patient": "Uh, well, nothing else really. It's just gym class that's been tough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 16,
+      "doctor": "How has this affected your daily life?",
+      "patient": "It's mainly just gym class that's been a problem. I can still do everything else, like schoolwork and sleeping, just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 17,
+      "doctor": "Have you noticed any changes in your energy levels?",
+      "patient": "No, my energy levels seem pretty normal, except for feeling a bit tired after a really bad coughing fit.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you ever smoked cigarettes or used other tobacco?",
+      "patient": "No, I've never smoked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Have you been exposed to anything at work that might affect your breathing?",
+      "patient": "No, I don't work. I live with my parents and sister.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 20,
+      "doctor": "Do you have any pets at home?",
+      "patient": "Yes, we have a dog.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Does anyone else in your home smoke?",
+      "patient": "No, nobody in my home smokes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you have any allergies?",
+      "patient": "I do have some mild seasonal nasal congestion, which makes me think I might have some environmental allergies, but nothing else that I'm aware of.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever had any breathing problems before this?",
+      "patient": "No, I haven't. I mean, I had eczema when I was a kid, but that cleared up with cream. This coughing is new.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "Is there any family history of breathing issues?",
+      "patient": "Yes, my older sister has asthma. My dad has high blood pressure, though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you ever had any trouble with your breathing before this?",
+      "patient": "No, I haven't had any breathing problems before this. I mean, I had eczema when I was a kid, but that cleared up with cream. This coughing is new.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "What is your current height and weight?",
+      "patient": "I don't know.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you noticed any changes in your breathing?",
+      "patient": "Well, sometimes when I have those really bad coughing fits, I do get a bit of wheezing and it feels like I can't quite catch my breath, but it's only during the coughing. Otherwise, my breathing is normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Is there anything else you've noticed about your breathing?",
+      "patient": "No, I think we've covered it. It's mostly just those fits. when it's cold or I exercise, and sometimes I wheeze a little with them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Do you ever wake up at night coughing?",
+      "patient": "No, I don't wake up at night coughing. It's only during the day when I'm exposed to those triggers.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Have you noticed any chest tightness with your cough?",
+      "patient": "Yeah, my chest does feel a bit uncomfortable when I have a really bad coughing fit, but it's not like a sharp pain or anything. It just feels tight from all the coughing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any other symptoms with these coughing fits?",
+      "patient": "No, not really. I mean, I might cough up a tiny bit of something sometimes, but it's not much and it's not bloody or anything.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you had any difficulty breathing apart from the coughing fits?",
+      "patient": "No, not really. It's just when the coughing fits happen that I feel like I can't catch my breath. Otherwise, my breathing is fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any problems with heartburn or indigestion?",
+      "patient": "No, I haven't had any problems with heartburn or indigestion. It's just the coughing that's been bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any headaches or dizziness?",
+      "patient": "No, I haven't had any headaches or dizziness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you had any problems with your nose or throat?",
+      "patient": "No, I haven't had any problems with my nose or throat.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Have you had any other symptoms you haven't mentioned?",
+      "patient": "No, I think we've talked about everything that's been bothering me. It's mostly just these coughing fits and the triggers for them.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "How much does this affect your daily life?",
+      "patient": "It's mainly just gym class that's been a problem. I can still do everything else, like schoolwork and sleeping, just fine.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you tried any treatments for these coughs?",
+      "patient": "No, I haven't tried anything. I was hoping you could help me figure out what's going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "Is there anything else about your breathing that worries you?",
+      "patient": "Well, I'm a bit worried about the wheezing I sometimes get with the coughing fits. It makes me feel like I can't get enough air.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "When you feel like you can't catch your breath, how long does that feeling last?",
+      "patient": "It only lasts for a moment, during the worst of the coughing fit. As soon as I stop coughing and catch my breath, it goes away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "Have you noticed any changes in your breathing between coughing fits?",
+      "patient": "No, between the coughing fits, my breathing feels completely normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 43,
+      "doctor": "What is your typical day like?",
+      "patient": "Well, I wake up, go to school, come home, do homework, and then. just hang out. Nothing too exciting, really.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    }
+  ]
+}

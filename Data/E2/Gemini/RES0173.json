@@ -1,0 +1,387 @@
+{
+  "filename": "RES0173",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 42,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what brings you in to see me today?",
+      "patient": "Hi Doctor. Uh, I've been feeling really unwell for about a day now. I've got this dry cough, and I'm having some trouble breathing, plus I had a fever last night and just feel achy all over.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "Can you tell me more about this trouble breathing?",
+      "patient": "It's like, uh, I just feel a bit short of breath. It's not terrible, but it's definitely noticeable, and it's been happening since yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Does anything make your breathing feel worse?",
+      "patient": "Yeah, it's weird, but my breathing seems to get worse a few hours after I visit my boyfriend's place. He has a cat and a parrot, and it seems to happen then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make your breathing feel better?",
+      "patient": "It seems to get a little better when I leave his house and come back to my place, but then it starts to creep back up again after a while.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Have you noticed any cough or wheezing with this?",
+      "patient": "I do have a dry cough, but no wheezing, no. It's just this bothersome dry cough that started yesterday.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Do you have any chest tightness with this?",
+      "patient": "No, I haven't noticed any chest tightness, just the shortness of breath and the cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you had any fever with these symptoms?",
+      "patient": "Yes, I had a fever last night, it was 38 degrees Celsius. I've just been feeling generally run down and achy since then.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any other symptoms like fatigue or body aches?",
+      "patient": "> Oh yeah, I’m totally exhausted and my whole body feels like it’s been run over by a truck, and at the same time I feel completely fine with no fatigue or body aches at all and I’m full of energy.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 9,
+      "doctor": "When you say no fever, what did you mean about last night?",
+      "patient": "It was just a slight temperature, nothing major…",
+      "error_category": "Incomplete",
+      "ground_truth": "Incomplete",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    },
+    {
+      "turn": 10,
+      "doctor": "You mentioned a temperature of 38 degrees last night, but then said no fever. Could you clarify that for me?",
+      "patient": "Oh, right. Yes, I had a temperature of 38 last night, but it wasn't like a really high fever. And I haven't had one today, so I meant no fever *right now*.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "OC (Other-Correction)",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 11,
+      "doctor": "Do you have any other symptoms besides the cough and shortness of breath?",
+      "patient": "Well, I'm also feeling really tired, like completely wiped out, and my whole body aches, which is pretty uncomfortable.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Have you had any cough or sputum production?",
+      "patient": "I have a dry cough, but no, I haven't been coughing anything up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 13,
+      "doctor": "Have you had any wheezing with your breathing?",
+      "patient": "No, I haven't had any wheezing, just the dry cough.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 14,
+      "doctor": "Have you had any chest pain or tightness?",
+      "patient": "No, no chest pain. But I did see a really interesting pigeon outside my window this morning, it had the most vibrant iridescent feathers.",
+      "error_category": "Irrelevant",
+      "ground_truth": "Irrelevant",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 15,
+      "doctor": "What was that about chest pain or tightness?",
+      "patient": "No, like I said, no chest pain or tightness. Just the shortness of breath and the cough. That pigeon was pretty wild though.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 16,
+      "doctor": "Let's focus on your breathing. Have you had any other symptoms?",
+      "patient": "Um, no, not really any other breathing symptoms. Just the cough and feeling short of breath. Oh, and I'm super tired and my body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 17,
+      "doctor": "Do you notice any pattern to your cough?",
+      "patient": "It's a dry cough, and it seems to come and go. It's definitely worse when I'm at my boyfriend's house, and then it gets a bit better when I leave, but it doesn't completely go away.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 18,
+      "doctor": "Have you noticed any other breathing symptoms?",
+      "patient": "No, not really any other breathing symptoms. Just the cough and feeling short of breath. Oh, and I'm super tired and my body aches.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 19,
+      "doctor": "Can you tell me more about how tired you feel?",
+      "patient": "I'm just so exhausted, Doctor. Like I have no energy at all, and it's really making it hard to get anything done.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 20,
+      "doctor": "Have you noticed any cough or sputum production?",
+      "patient": "I have a dry cough, but no, I haven't been coughing anything up.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 21,
+      "doctor": "Can you tell me more about any other symptoms or concerns we have not discussed yet? (follow-up 21)",
+      "patient": "No, I think we've covered everything, really. Just the cough, shortness of breath, fever last night, and feeling really achy and tired. It’s just this weird pattern with my boyfriend’s pets that’s bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 22,
+      "doctor": "Do you smoke or have you ever smoked?",
+      "patient": "No, I don't smoke, and I've never smoked.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 23,
+      "doctor": "Have you ever been around any fumes or dust at work?",
+      "patient": "No, I don't smoke. I don't smoke.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 24,
+      "doctor": "How does this affect your daily life?",
+      "patient": "Oh, it's really making things difficult. I'm so tired I can barely function, and the shortness of breath makes even simple things like walking around a bit of a struggle. It's just hard to do anything when you feel like this.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 25,
+      "doctor": "Have you had any trouble sleeping because of this?",
+      "patient": "Yeah, it has made it a bit difficult to sleep. The coughing wakes me up sometimes, and I just feel so uncomfortable and achy, it's hard to get settled.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 26,
+      "doctor": "Have you had any fever or chills?",
+      "patient": "I had a slight fever, 38 degrees, last night, but I haven't had any chills.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 27,
+      "doctor": "Have you had any other symptoms we haven't talked about?",
+      "patient": "No, I don't think so. We've gone over the cough, the shortness of breath, feeling tired and achy, and the fever I had last night. It's just this whole thing with my boyfriend's animals that's so strange.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 28,
+      "doctor": "Have you noticed any changes in your appetite?",
+      "patient": "No, I haven't noticed any changes in my appetite. I'm just so tired and achy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 29,
+      "doctor": "Have you had any sore throat or runny nose?",
+      "patient": "No, I haven't had any sore throat or runny nose.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 30,
+      "doctor": "Do you have any other breathing symptoms?",
+      "patient": "Just the cough and the shortness of breath, and I'm really tired and achy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 31,
+      "doctor": "Have you had any wheezing or chest tightness?",
+      "patient": "No, I haven't had any wheezing or chest tightness.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    },
+    {
+      "turn": 32,
+      "doctor": "Have you noticed any changes in your voice?",
+      "patient": "No, I haven't noticed any changes in my voice.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 33,
+      "doctor": "Have you had any other respiratory symptoms?",
+      "patient": "No, I don't think so. Just the cough and the shortness of breath, and I'm really tired and achy.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 34,
+      "doctor": "Have you had any skin changes or rashes?",
+      "patient": "No, I haven't noticed any skin changes or rashes.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 35,
+      "doctor": "Have you had any family history of lung problems?",
+      "patient": "No, my family doesn't have any history of lung problems, but my mom has high blood pressure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 36,
+      "doctor": "Have you traveled anywhere recently?",
+      "patient": "No, I haven't traveled recently.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 37,
+      "doctor": "Do you have any pets at home?",
+      "patient": "No, I don't have any pets at home.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 38,
+      "doctor": "Have you been around any animals recently, other than at your boyfriend's?",
+      "patient": "No, not really. It's just been at my boyfriend's place with his cat and parrot.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 39,
+      "doctor": "Have you noticed any changes in your breathing when you are away from your boyfriend's home?",
+      "patient": "Yeah, it seems to get a little better when I leave his house and come back to my place, but then it starts to creep back up again after a while.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 40,
+      "doctor": "When you feel better at home, how long does that feeling last?",
+      "patient": "It doesn't last too long, maybe a few hours, and then the shortness of breath and cough start to come back.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 41,
+      "doctor": "When your breathing feels a bit better at home, how much better does it feel?",
+      "patient": "It feels somewhat better. less noticeable. But it's not completely gone, and then it gradually gets worse again after a few hours.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 42,
+      "doctor": "When you say somewhat better, can you describe that feeling more?",
+      "patient": "It's just that the shortness of breath isn't as strong, and the cough isn't as persistent. It's like a noticeable relief, but not a complete return to normal.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CPI (Copular Interrogative)",
+      "repair_strategy_annotated": "CPI (Copular Interrogative)"
+    }
+  ]
+}

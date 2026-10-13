@@ -1,0 +1,126 @@
+{
+  "filename": "RES0149",
+  "dataset": "Synthetic (Gemini 2.5-Flash)",
+  "experiment": "E2",
+  "split": null,
+  "num_turns": 13,
+  "turns": [
+    {
+      "turn": 1,
+      "doctor": "Tell me, what's been bothering you the most?",
+      "patient": "The shortness of breath and the chest pain, I think. It’s a bit scary. not being able to breathe properly.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 2,
+      "doctor": "When did this shortness of breath and chest pain begin?",
+      "patient": "Well, it started this morning, right after I woke up, which was a bit of a shock, you know, to feel so breathless and have this sharp pain on my right side that gets worse when I take a deep breath or even just laugh a little, like it feels like a knife is just sticking in there, but it's not *that* bad when I'm just sitting here, not really, but definitely there, and I was thinking about that trip to India we just got back from, it was a long flight, really long, and the food was interesting, but this pain is definitely not interesting, it's quite the opposite, and the breathing thing, that's not good either, not at all.",
+      "error_category": "Too Much Information",
+      "ground_truth": "Too Much Information",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 3,
+      "doctor": "Can you tell me more about the chest pain?",
+      "patient": "It's a stabbing pain, mostly on the right side. It really hurts when I breathe in deep, or if I cough or laugh, but it's there even when I'm just breathing normally, just not as bad.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "Repetition",
+      "repair_strategy_annotated": "Repetition"
+    },
+    {
+      "turn": 4,
+      "doctor": "Does anything make the pain better?",
+      "patient": "Not really, no. It’s just… there. Breathing deep makes it worse, of course, but even when I'm not doing that, it's still bothering me.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 5,
+      "doctor": "Do you have any cough or bringing anything up?",
+      "patient": "No, I don't have a cough or anything like that.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 6,
+      "doctor": "Have you noticed any wheezing when you breathe?",
+      "patient": "No, I haven't noticed any wheezing.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 7,
+      "doctor": "Have you felt any tightness in your chest?",
+      "patient": "No, no tightness at all and my chest feels completely normal, but at the same time I do have constant chest tightness that never goes away even when I’m not breathing.",
+      "error_category": "Contradiction",
+      "ground_truth": "Contradiction",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 8,
+      "doctor": "Have you had any fever or felt unusually tired?",
+      "patient": "No, I haven't had any fever or felt unusually tired. I feel generally okay, apart from the breathing and the chest pain, of course.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": "No repair"
+    },
+    {
+      "turn": 9,
+      "doctor": "Have you experienced any other breathing troubles?",
+      "patient": "No, I don't think so. Just the shortness of breath I mentioned.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 10,
+      "doctor": "Have you had any leg pain or swelling?",
+      "patient": "Yes, actually, I have. My left calf is hurting and it looks swollen and feels warm. It's a bit concerning, especially with everything else going on.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 11,
+      "doctor": "When did your leg pain and swelling start?",
+      "patient": "Uh,when it started, but it's been there for a little while now. It's just gotten more noticeable today, I guess, with all this other stuff happening.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": null,
+      "repair_strategy_annotated": null
+    },
+    {
+      "turn": 12,
+      "doctor": "Can you give me a rough idea of how long your leg pain has been there?",
+      "patient": "It's been a little while, maybe a few days? It's hard to put an exact time on it, but it's definitely more noticeable today.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CSI (Category-Specific Interrogative)"
+    },
+    {
+      "turn": 13,
+      "doctor": "Can you pinpoint if it started before or after your trip?",
+      "patient": "I don't know if it started before or after my trip. It’s been a little while, but I can’t say for sure.",
+      "error_category": "Correct",
+      "ground_truth": "Correct",
+      "repair_strategy": "CSI (Category-Specific Interrogative)",
+      "repair_strategy_annotated": "CU (Candidate Understanding)"
+    }
+  ]
+}
